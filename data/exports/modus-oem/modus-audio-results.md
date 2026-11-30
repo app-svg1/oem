@@ -1,6 +1,6 @@
 # Modus OEM: audio now, why Modus fits, social links
 
-Builders: 32 of 32. Research date: 2026-11-30. Every claim links to its source.
+Builders: 44 of 44. Research date: 2026-11-30. Every claim links to its source.
 
 | # | Builder | Active | Audio now | Why Modus fits | Social | Blocked |
 |---|---|---|---|---|---|---|
@@ -36,6 +36,18 @@ Builders: 32 of 32. Research date: 2026-11-30. Every claim links to its source.
 | 30 | [Andros Boatworks](https://androsboats.com) | yes | Not found. The captured spec text (Structural/Design) lists no stereo, and the Electrical section of the spec accordion was not captured. | Andros thru-bolts T-tops and towers on the Tarpon 26, and PREACT can drive tower speakers on low current while ACTEQ stops clipping. ([src](https://www.androsboats.com/tarpon-26))<br>The Offshore 32 sells on efficiency and 500-plus mile range, and a PREACT amp draws about 25 amps instead of 100, so it barely touches the batteries. ([src](https://www.androsboats.com/offshore-32)) | [facebook](https://www.facebook.com/AndrosBoats) [instagram](https://www.instagram.com/androsboats) [youtube](https://www.youtube.com/channel/UCrAIavWHiox6izkO-yhq9xw) | Spec accordion sections (Electrical etc.) not captured; boats.com and boattrader listings returned 403 |
 | 31 | [Sarasota Boat Works (Helms)](https://helmsboats.com) | unclear | Not found | - | - | Site down: HTTP 502 'upstream request failed' (jev home/audio/news and first-pass) |
 | 32 | [Apache Powerboats](https://apachepowerboats.com) | yes | Varies by model. 24' Speedster: Fusion MS-AV750 stereo (DVD/CD/HDMI/Bluetooth) with (4) JL Audio 6.5in speakers. 42' Diablo: JL Audio stereo with 6 speakers. 42' Raider: JL Audio 6-speaker sound system. 42' Renegade: 'JL Audio Fusion' stereo with 6 speakers. 38' Falcon: 'JL Audio Fusion' system, 6 speakers. 38' Eagle: Fusion audio system. 30' Rebel: Fusion stereo system. 47' Tomahawk: 'Fusion or CD/cassette audio with 6 speakers'. 50' Shaman: stereo with cassette or CD player, 6 speakers (2 cabin, 4 cockpit), no brand. 47' Longbow: stereo with 6 speakers (2 cabin, 4 cockpit), no brand. No amps or subs listed. | Most Apaches already carry JL or Fusion, both Garmin brands, so Modus is a step up with lower current draw and a milled-aluminum Peak Cool look that suits their custom cockpits. ([src](https://apachepowerboats.com/pages/boats))<br>These are triple-digit-speed race boats, and PREACT's 14-gauge power wire instead of 0-gauge cuts copper weight. ([src](https://apachepowerboats.com/pages/boats))<br>Apache pitches the Raider for poker runs, and Party Mode syncs music across boats up to 330 feet apart. ([src](https://apachepowerboats.com/pages/boats)) | [facebook](https://www.facebook.com/apachepowerboats/) [instagram](https://www.instagram.com/apachepowerboats/) [youtube](https://www.youtube.com/channel/UCsQpAESmTxIcOChKJPH6lpw) [x](https://twitter.com/ApachePowerboat) | - |
+| 33 | [Beachcat Boats](https://beachcatboats.net) | yes | Not found | Beachcat sells its cats for celebrations and family cruising, so Party Mode lets a group of their boats play the same music up to 330 feet apart. ([src](https://www.beachcatboats.net/))<br>Their commercial boats run as six-pack and Coast Guard inspected passenger boats, and ACTEQ keeps speakers and amps from clipping under that daily hard use. ([src](https://www.beachcatboats.net/)) | - | - |
+| 34 | [Cayo Boatworks](https://cayoboatworks.com) | yes | Not found | Cayo builds small tiller and console skiffs where space and weight are tight, and PREACT runs on 14-gauge wire with low current draw. ([src](https://www.cayoboatworks.com/)) | - | - |
+| 35 | [Beavertail Skiffs](https://beavertailskiffs.com) | yes | JL Audio speaker/amp/Bluetooth package with two speakers (factory option). | Beavertail already offers a JL speaker and amp package, so PREACT's low draw and the Peak Cool look are a step up on the same option line. ([src](https://www.beavertailskiffs.com/models/lightning/))<br>They rig 24-volt trolling systems and offer lithium batteries, and PREACT runs anywhere from 9 to 58 volts. ([src](https://www.beavertailskiffs.com/models/lightning/))<br>These are light poling skiffs, and PREACT's 14-gauge power wire saves copper and weight over a normal 0-gauge amp run. ([src](https://www.beavertailskiffs.com/models/lightning/)) | [facebook](https://www.facebook.com/beavertailskiffs) [instagram](https://www.instagram.com/beavertailskiffs/) [youtube](https://www.youtube.com/channel/UC42aozxO0Ht41UGTnHbnrPQ) [other](https://vimeo.com/beavertailskiffs) | - |
+| 36 | [Rabco Boats](https://rabcomarine.com) | yes | Not found | Rabco builds whatever the customer asks for, including T-tops, so PREACT's low current and ACTEQ protection make overhead speakers easy to add. ([src](https://rabcomarine.com/))<br>The Buccaneer also works commercial jobs, and ACTEQ stops clipping so speakers survive hard daily use. ([src](https://rabcomarine.com/buccaneer-14-new/)) | [facebook](https://www.facebook.com/RabcoMarine/) [instagram](https://www.instagram.com/rabco_marine/) [youtube](https://www.youtube.com/@RabcoBoats) [other](https://www.instagram.com/rabcomarine) | - |
+| 37 | [Tarpon Boatworks](https://tarponboatworks.com) | yes | Fusion stereo with 4 JL speakers ($1,150) or Fusion stereo with JL amp and 4 JL speakers ($1,600); a 'No stereo' choice is also offered. | Tarpon already sells Fusion and JL stereo packages, so PREACT's efficiency and the Peak Cool look give buyers a step-up package. ([src](https://tarponboatworks.com/tarpon-19/build/))<br>They offer a 36-volt lithium package, and PREACT runs on anything from 9 to 58 volts, lithium included. ([src](https://tarponboatworks.com/tarpon-19/build/))<br>A T-top is on the options list, and PREACT's low draw plus ACTEQ let you hang speakers up there without heavy cable. ([src](https://tarponboatworks.com/tarpon-19/build/)) | [facebook](https://www.facebook.com/tarponboatworks/) [instagram](https://www.instagram.com/tarponboatworks) [youtube](https://www.youtube.com/@tarponboatworks7055) | - |
+| 38 | [Atlas Boat Works (Acadia 25)](https://acadia25.com) | yes | Not found | The Acadia 21E runs on a 48-volt battery bank, and PREACT works straight off 48 volts with no converter. ([src](https://acadia25.com/acadia-21e/))<br>On the 21E every amp costs range, and PREACT pulls about 25 amps where a normal amp peaks near 100. ([src](https://acadia25.com/acadia-21e/)) | - | - |
+| 39 | [Marauder Marine Boatworks](https://maraudermarine.com) | unclear | No audio brand or model named. The Avenger 25 page lists 'sound systems' among the custom upgrades ('the options to supersize your new machine are endless from custom hull color, horsepower options, bright work/tower configurations, electronics, power poles, sound systems, LED lighting packages and more'). The captured standard equipment list (switch panel, Deka batteries and wiring, console) shows no stereo. | They offer tower setups and sound systems on the Avenger, so PREACT can power tower speakers on a quarter of the current while ACTEQ keeps them from clipping. ([src](https://maraudermarine.com/avenger_boats-avenger_25_custom_fishing_boat.html))<br>No audio brand is named on their boats, so Modus can be the marine-grade package they offer every custom buyer. ([src](https://maraudermarine.com/avenger_boats-avenger_25_custom_fishing_boat.html)) | [facebook](https://www.facebook.com/MarauderMarine) [instagram](https://www.instagram.com/avengerboats/) [youtube](https://www.youtube.com/channel/UCObhHhSfFQ7DG6zAscwWgJQ) | - |
+| 40 | [T-Craft Boatworks](https://t-craftboatworks.com) | yes | Not found. The home page and the 27' page name no stereo, speakers, amps or subs. | Their 27' was just added to the lineup, so the audio spec is likely still open for a Modus package. ([src](https://t-craftboatworks.com/27))<br>Many of their boats work commercially every day, and PREACT draws about 25 amps instead of 100, so it barely touches the batteries. ([src](https://t-craftboatworks.com/)) | [facebook](https://www.facebook.com/T-Craft-Boatworks-LLC-222764104448769) [instagram](https://www.instagram.com/tcraftboatworks/) | 503 temporarily unavailable on a later check today (site loaded on the earlier pass) |
+| 41 | [Lake and Bay Boats](https://lakeandbay.com) | yes | Unbranded 'Stereo System' listed as an option on the 25 Open page; no head unit, speaker, amp or sub brand or model named. Not in the standard equipment list. | They offer lithium batteries, and PREACT runs on anything from 9 to 58 volts, lithium included. ([src](https://lakeandbay.com/25-open/))<br>With T-top and tower options, PREACT drives the overhead speakers on low current while ACTEQ keeps them from clipping. ([src](https://lakeandbay.com/25-open/))<br>Their stereo option has no brand, so Modus can make it a named marine-grade upgrade. ([src](https://lakeandbay.com/25-open/)) | [facebook](https://www.facebook.com/lakeandbay/) [instagram](https://www.instagram.com/lakeandbayboats/) | 502 on a later check today (site loaded on the earlier pass) |
+| 42 | [Lanier Custom Boats](https://laniercustomboats.com) | unclear | Not found. The home page names no stereo, speakers, amps or subs. | They build fishing catamarans, and Party Mode lets owners sync music with buddy boats up to 330 feet away. ([src](https://laniercustomboats.com/home))<br>Every LCB Cat is custom built, so a Modus package can be offered on each build sheet. ([src](https://laniercustomboats.com/home)) | - | - |
+| 43 | [Banyan Boats](https://banyanboats.com) | yes | Garmin marine audio: the Specifications page shows a Garmin logo linking to garmin.com marine audio in its row of brand logos (alongside Mercury, Simrad, Power-Pole, Summit Battery and others). No head unit, speaker, amp or sub model named. | They show Garmin marine audio now, and PREACT's efficiency plus the Peak Cool look is a clear step up. ([src](https://www.banyanboats.com/specifications))<br>On an 18-foot, 7-foot-beam skiff, PREACT's thin 14-gauge wire and low draw save space, weight and battery. ([src](https://www.banyanboats.com/specifications)) | [facebook](https://www.facebook.com/profile.php?id=61571773375073) [instagram](https://www.instagram.com/banyan.boats/) | - |
+| 44 | [Devilfish Marine](https://devilfishmarine.com) | unclear | Not found. The home page names no stereo, speakers, amps or subs. | Their Hunter18 is a small shallow-draft skiff, so PREACT's thin wire and low current draw fit the tight space and weight. ([src](https://951594.us33.myftpupload.com/)) | [facebook](https://www.facebook.com/West-Coast-Fiberglass-LLC-352465818177128/) | - |
 
 ## Details
 
@@ -262,4 +274,88 @@ Builders: 32 of 32. Research date: 2026-11-30. Every claim links to its source.
 - **Audio sources:** https://apachepowerboats.com/pages/boats
 - **Other clues:** Active: the site lists 'Ten models, from the 24' Speedster to the 50' Shaman', each built to owner specs with custom cockpit design (https://apachepowerboats.com/pages/boats). The home page reports a 47' Apache #001 winning High Performance Class 2 at the 2026 Luminsea Bimini Cup, and the services page offers 'restorations, upgrades, and one-off builds' (https://apachepowerboats.com/). The 'one-offs/restorations' lead is partly right: they do that, and they also have a 10-model production line. 'Hybrid configurations' on the Raider means hatch options, not hybrid power. Good opener: the Shaman and Tomahawk specs still list cassette/CD players.
 - **Confidence:** high. **Browser:** jev-browser. **Blocked:** no
+
+### 33. Beachcat Boats
+
+- **Audio now:** Not found (Not found; models: )
+- **Audio sources:** none
+- **Other clues:** Site shows 2026 recreational pontoons (20 ft listed) and 2026 Commercial Series fiberglass catamarans; commercial line runs from six-pack boats to Coast Guard inspected vessels, aimed at tour boats, ferries and hospitality. Recreational and articles pages listed no stereo or speaker brand.
+- **Confidence:** medium. **Browser:** jev-browser. **Blocked:** no
+
+### 34. Cayo Boatworks
+
+- **Audio now:** Not found (Not found; models: )
+- **Audio sources:** none
+- **Other clues:** Home page shows current models Cayo 180 (5 degree), Cayo 180 (10 degree) and Cayo 173 (Tiller). Model specs are in Google Drive PDFs (e.g. Cayo 180-10.pdf) whose text did not load, so audio options in the spec sheets were not checked. Only a single embedded YouTube video found, no profile links.
+- **Confidence:** low. **Browser:** jev-browser. **Blocked:** no
+
+### 35. Beavertail Skiffs
+
+- **Audio now:** JL Audio speaker/amp/Bluetooth package with two speakers (factory option). (option; models: 20' Lightning (seen on Lightning option list; other models not checked))
+- **Audio sources:** https://www.beavertailskiffs.com/models/lightning/
+- **Other clues:** Current lineup: 16' Micro, 16' Rival, 18' Mosquito, 17' Strike, 17' Elite, 18' Vengeance, 18' Air, 20' Lightning; listed for the 53rd Stuart Boat Show 2027. Lightning standard: Blue Sea Systems switch panel, AGM starting battery; options include 24V trolling motor prerig, lithium deep cycle battery alternatives, Simrad and Garmin displays. News task did not reach a separate news page.
+- **Confidence:** high. **Browser:** jev-browser. **Blocked:** no
+
+### 36. Rabco Boats
+
+- **Audio now:** Not found (Not found; models: )
+- **Audio sources:** none
+- **Other clues:** Factory-direct custom builder since 1976 (727-254-6100). Current models: Buccaneer 14, Buccaneer 16, Rabco R21, Rabco R28 (28' offshore), plus spray boats. Fully custom builds: engine make/size, T-top and trailer on request. Buccaneer pitched for commercial applications too. R28 and Buccaneer 14 pages showed no stereo brand.
+- **Confidence:** medium. **Browser:** jev-browser. **Blocked:** no
+
+### 37. Tarpon Boatworks
+
+- **Audio now:** Fusion stereo with 4 JL speakers ($1,150) or Fusion stereo with JL amp and 4 JL speakers ($1,600); a 'No stereo' choice is also offered. (option; models: Tarpon 19 (build-and-price page); Tarpon 17 not checked)
+- **Audio sources:** https://tarponboatworks.com/tarpon-19/build/
+- **Other clues:** Pine Island, FL builder of the Tarpon 19 and full-carbon Tarpon 17. Tarpon 19 base $50,611 includes CZone switching with remote battery switch. Options: 24V AGM or 36V lithium trolling battery packages, Garmin GPSMAP displays, T-top with rod holder ($4,800), poling platform. Site has Music, Charters and demo ride pages.
+- **Confidence:** high. **Browser:** jev-browser. **Blocked:** no
+
+### 38. Atlas Boat Works (Acadia 25)
+
+- **Audio now:** Not found (Not found; models: )
+- **Audio sources:** none
+- **Other clues:** Current models: Acadia 25 Diesel, Acadia 25 Gas, Pompano 21, Pompano 23, Acadia 21, Acadia 21E, Atlas 23F (fishing model also at atlasboatworks.com). Acadia 25 Diesel standard list includes two 12 volt batteries, dual voltage refrigerator, enclosed head; no stereo listed. Acadia 21E has a 48 volt battery bank, shore power, optional solar charging, and a speed/amps/range table (5.8 mph cruise at 25 A, 46 miles).
+- **Confidence:** medium. **Browser:** jev-browser. **Blocked:** no
+
+### 39. Marauder Marine Boatworks
+
+- **Audio now:** No audio brand or model named. The Avenger 25 page lists 'sound systems' among the custom upgrades ('the options to supersize your new machine are endless from custom hull color, horsepower options, bright work/tower configurations, electronics, power poles, sound systems, LED lighting packages and more'). The captured standard equipment list (switch panel, Deka batteries and wiring, console) shows no stereo. (option; models: Avenger 25 (page says both Avenger 24 and 25 can be personalized))
+- **Audio sources:** https://maraudermarine.com/avenger_boats-avenger_25_custom_fishing_boat.html
+- **Other clues:** Site lists two models, Avenger 24 and Avenger 25 Custom Fishing Boat, plus stepped hull, gallery, services and build pages, with standard equipment packages. No dates, model years or news found (news task ended on the sitemap), and the site is an older HTML build, so whether it still builds is not confirmed. Gallery includes an Avenger shown with a tower. Instagram handle is avengerboats, matching the Avenger model line.
+- **Confidence:** medium. **Browser:** jev-browser. **Blocked:** no
+
+### 40. T-Craft Boatworks
+
+- **Audio now:** Not found. The home page and the 27' page name no stereo, speakers, amps or subs. (not found; models: not found)
+- **Audio sources:** https://t-craftboatworks.com/, https://t-craftboatworks.com/27
+- **Other clues:** Site shows a 24' and a new 27' ('Our 27' is now officially added to the lineup!'; 27', 9'6" beam, 13" draft, 5,400 lbs; several spec fields blank). Building since 2009, large-beam design; 'hybrid' on the home page means inshore-offshore use, not hybrid-electric power. Says many vessels are commercially owned and operated. Address 1270 12th Ave E, Palmetto FL 34221, phone +1 941 729-0393. The site returned 503 'temporarily unavailable' on a later check today; this record uses the pages captured on the earlier pass (home and 27'). The audio task got stuck on the 27' page.
+- **Confidence:** medium. **Browser:** jev-browser. **Blocked:** 503 temporarily unavailable on a later check today (site loaded on the earlier pass)
+
+### 41. Lake and Bay Boats
+
+- **Audio now:** Unbranded 'Stereo System' listed as an option on the 25 Open page; no head unit, speaker, amp or sub brand or model named. Not in the standard equipment list. (option; models: 25 Open (other model pages not checked))
+- **Audio sources:** https://lakeandbay.com/25-open/
+- **Other clues:** Current lineup on the menu: 22 Bay, 24 Bay, 25 Open (bay boats); 17 Predator, 17 Palm Beach, Backwater 20, Boca Grande 20, Boca Grande 21 (flats). Banner promotes 'the new Lake & Bay 25 Open'. 25 Open options also include Lithium Batteries, Hard or Canvas T-top, Tower with Second Station, GPS; standard has aluminum plates in deck for a future T-top and tinned copper wiring. Spec block on the 25 Open page reads Length 24'0", beam 8'6", 2100 lbs, so the page may be reusing a template. Site also sells pre-owned boats and parts; the captured pages do not say whether they build in-house. Site returned 502 on a later check today; this record uses the pages captured on the earlier pass.
+- **Confidence:** medium. **Browser:** jev-browser. **Blocked:** 502 on a later check today (site loaded on the earlier pass)
+
+### 42. Lanier Custom Boats
+
+- **Audio now:** Not found. The home page names no stereo, speakers, amps or subs. (not found; models: not found)
+- **Audio sources:** https://laniercustomboats.com/home
+- **Other clues:** Builds 'Custom Built High Performance Fishing Catamarans' (LCB Cat, designed by Errol Lanier). Newest model mentioned is the '2018 LCB Cat'; no later model year or news found, so current activity is unclear. Site says boats are 'normally completed in 8 to 12 weeks', which points to in-house building. Address on the site: 7780 S George Blvd, Sebring FL 33875; ph 863-402-0173, alt 954-650-9515; email troy@laniercustomboats.com. Site text says 'Check out our Facebook pages. Lanier Custom Boats and Errol Lanier' but links no URL, so facebook is left blank. No social links found on the site. The audio task got stuck on the home page.
+- **Confidence:** low. **Browser:** jev-browser. **Blocked:** no
+
+### 43. Banyan Boats
+
+- **Audio now:** Garmin marine audio: the Specifications page shows a Garmin logo linking to garmin.com marine audio in its row of brand logos (alongside Mercury, Simrad, Power-Pole, Summit Battery and others). No head unit, speaker, amp or sub model named. (not stated; models: Banyan 18 (the only model shown))
+- **Audio sources:** https://www.banyanboats.com/specifications
+- **Other clues:** One model: LOA 18'2", beam 7', 150 HP max, 39-gallon fuel, 10" draft. Home page invites buyers to 'Customize your Banyan' and 'come and build a boat with us'; copyright 2025; virtual tour 'Coming Soon'. Garmin is a logo link only, so whether the Garmin (Fusion/JL family) audio is standard or optional is not stated. The audio task did not load a page; audio facts come from the news pass on the Specifications page.
+- **Confidence:** medium. **Browser:** jev-browser. **Blocked:** no
+
+### 44. Devilfish Marine
+
+- **Audio now:** Not found. The home page names no stereo, speakers, amps or subs. (not found; models: not found)
+- **Audio sources:** https://951594.us33.myftpupload.com/
+- **Other clues:** Site says 'We are currently building pocket-hulled Hunter18 shallow draft skiffs' and 'Englewood's only boat builder'; also does marine repairs and outboard servicing. Newest photo uploads are dated 2022, so 'currently' may be stale. devilfishmarine.com loaded at a GoDaddy staging address (951594.us33.myftpupload.com). The only social link ('Stay Social') is a Facebook page named West Coast Fiberglass LLC, kept as its Facebook since the site links it as its own.
+- **Confidence:** low. **Browser:** jev-browser. **Blocked:** no
 
