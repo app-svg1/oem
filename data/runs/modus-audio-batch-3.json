@@ -1,0 +1,363 @@
+[
+  {
+    "id": 17,
+    "name": "Trolley Boats LLC",
+    "url": "https://trolleyboats.net",
+    "active": "unclear",
+    "audio_now": "Listed on the specs page: AM/FM/CD Bluetooth Music System, Wireless Public Address System, and an '8 Weather Resistant, High-quality Speaker System' (no brands given). The OPTIONS list adds a 'Bose sound system' and a 22-language GPS-triggered tour guide system with controls at each seat. No amp or sub brands are named.",
+    "audio_standard_or_option": "Music system, wireless PA and 8-speaker system are in the main spec list (appear standard). Bose sound system and the GPS tour guide system are under OPTIONS.",
+    "audio_on_models": "Trolley Boat amphibious tour vehicle (one model; the specs page covers the 2022 Trolley Boats)",
+    "audio_sources": [
+      "https://trolleyboats.net/services/",
+      "https://trolleyboats.net/advantages/"
+    ],
+    "other_clues": "Amphibious tour vehicle for the tour-ride industry. Specs page: 'Optional Advanced Diesel Electric Hybrid' and a 12 volt electrical system. The advantages page says current models add an electric drive system for water propulsion and a 'quality sound system'. Active is unclear: the home page says 'the new 2024 Boats are now being built' and 'check back here soon' for the 2024 boat, the footer says Copyright 2020, and no 2025/2026 content was found. Earlier lead 'audio not shown' was wrong: the specs page lists a stereo, PA, speakers and a Bose option. The tour PA/music need is confirmed.",
+    "modus_fit": [
+      {
+        "reason": "Trolley Boats offers a diesel-electric hybrid with electric drive in the water, and PREACT runs on 9 to 58 volts with very low current draw.",
+        "fact": "Specs page lists 'Optional Advanced Diesel Electric Hybrid'; the advantages page says current models have an electric drive system for water propulsion.",
+        "modus_feature": "PREACT (9-58 V, ~25 A vs ~100 A peaks)",
+        "source_url": "https://trolleyboats.net/services/"
+      },
+      {
+        "reason": "Their stock stereo is an unbranded AM/FM/CD unit and the upgrade is Bose, so a marine-grade Modus system with ACTEQ is a real step up.",
+        "fact": "Standard 'AM/FM/CD Bluetooth Music System' and '8 Weather Resistant, High-quality Speaker System' with no brand; 'Bose sound system' is an option.",
+        "modus_feature": "ACTEQ (clean volume without clipping; protects speakers and amps)",
+        "source_url": "https://trolleyboats.net/services/"
+      },
+      {
+        "reason": "These are tour boats with a PA and music on every trip, and Party Mode can sync audio across a fleet running within 330 feet.",
+        "fact": "Trolley Boat is built as an amphibious tour vehicle with a Wireless Public Address System and a GPS-triggered tour guide system option.",
+        "modus_feature": "Party Mode (syncs audio across boats up to 330 ft)",
+        "source_url": "https://trolleyboats.net/services/"
+      }
+    ],
+    "social_links": {
+      "facebook": "",
+      "instagram": "",
+      "youtube": "",
+      "x": "",
+      "tiktok": "",
+      "linkedin": "",
+      "other": []
+    },
+    "confidence": "medium",
+    "blocked": "",
+    "browser_used": "jev-browser+playwright"
+  },
+  {
+    "id": 18,
+    "name": "Gause Built Boats",
+    "url": "https://gausebuiltboats.com",
+    "active": "yes",
+    "audio_now": "JL Audio (no models given) on Gause 26 builds: a 'JL Audio Set Up' photo caption on the Boca Grande Edition custom 26 (builder site), and 'JL Audio' listed on two 2023 Gause Built 26 pre-owned listings on the builder site. No head unit, amp or sub models found.",
+    "audio_standard_or_option": "Not stated. Every boat is custom built to owner spec, and the 26 page says electronics, towers and accessories are chosen per owner. No audio package name.",
+    "audio_on_models": "Gause Built 26 (Boca Grande Edition and 2023 26 builds). Not found for the 20 Skiff or 23.",
+    "audio_sources": [
+      "https://gausebuiltboats.com/boca-grande-edition/",
+      "https://gausebuiltboats.com/gause-boats/2023-gause-built-26-for-sale/",
+      "https://gausebuiltboats.com/gause-boats/2023-gause-built-boat/"
+    ],
+    "other_clues": "Tarpon Springs, FL custom builder. The 26 page offers Full Tower, Half Tower or T-Top. The Boca Grande Edition has a 24-inch Garmin display and a full tower. A new 20' Skiff (production starts 2027) and a redesigned 23' (coming 2027) are announced, and the build list covers 2026-2027. Earlier lead 'audio not shown' was wrong: JL Audio shows on builder-site pages. Socials: the youtu.be link is a single video, not a profile, so it was dropped.",
+    "modus_fit": [
+      {
+        "reason": "Gause already puts JL Audio in its 26s, so PREACT's lower current draw and the Peak Cool look give them a step up from the usual Garmin-owned brand.",
+        "fact": "'JL Audio Set Up' on the Boca Grande Edition 26; 'JL Audio' on 2023 Gause 26 listings.",
+        "modus_feature": "PREACT efficiency + Peak Cool look",
+        "source_url": "https://gausebuiltboats.com/boca-grande-edition/"
+      },
+      {
+        "reason": "Their new 20-foot skiff starts production in 2027, so its audio spec isn't locked yet, and PREACT's thin 14-gauge wire saves weight on a small boat.",
+        "fact": "'Production is scheduled to begin in 2027' for the new 20' Gause Built Skiff; a redesigned 23' is also coming in 2027.",
+        "modus_feature": "PREACT (14-gauge power wire instead of 0-gauge)",
+        "source_url": "https://gausebuiltboats.com/20-gause-skiff/"
+      },
+      {
+        "reason": "Gause owners use the 26 for family cruising and island hopping, and Party Mode syncs music across boats rafted up within 330 feet.",
+        "fact": "26 page: each boat is built for 'tournament fishing, family cruising, island hopping, or a combination of it all'.",
+        "modus_feature": "Party Mode (syncs audio across boats up to 330 ft)",
+        "source_url": "https://gausebuiltboats.com/26-gause-built-boat/"
+      }
+    ],
+    "social_links": {
+      "facebook": "https://www.facebook.com/profile.php?id=100064381706001",
+      "instagram": "https://www.instagram.com/gausebuiltboats/",
+      "youtube": "https://www.youtube.com/channel/UC1Ennr5g5M66OR0DcxRoMlA",
+      "x": "",
+      "tiktok": "https://www.tiktok.com/@gausebuiltboats99",
+      "linkedin": "",
+      "other": [
+        "https://www.youtube.com/@GauseBuiltCustomBoats"
+      ]
+    },
+    "confidence": "medium",
+    "blocked": "",
+    "browser_used": "jev-browser+playwright"
+  },
+  {
+    "id": 19,
+    "name": "Dorado Custom Boats",
+    "url": "https://doradocustomboats.com",
+    "active": "yes",
+    "audio_now": "Not found. The 25 Flat Deck and 25 SE build-your-boat forms list no stereo, speaker, amp or sub brand in standard or optional equipment. The only audio item is 'speaker pods' included with the 1/2 Tower w/ fiberglass hardtop option.",
+    "audio_standard_or_option": "Speaker pods come with the 1/2 Tower w/ fiberglass hardtop option. No stereo option is listed.",
+    "audio_on_models": "25 Dorado Flat Deck, 25 Dorado SE (build forms checked)",
+    "audio_sources": [
+      "https://www.doradocustomboats.com/25-dorado-flat-deck-build-your-custom-fishing-boat/?gf_page_5=2#gf_5",
+      "https://www.doradocustomboats.com/25-dorado-se-build-your-custom-fishing-boat-2/#gf_4"
+    ],
+    "other_clues": "Tarpon Springs, FL. Current models: 16 Skiff, 23 Pro Guide, 23 SE, 25 Flat Deck, 25 SE, each with a build page. The build forms offer Garmin or Simrad electronics and an optional Minn Kota 36V trolling motor with batteries (a trolling system, not a 24/48 V house system, so it was not used as a trigger). Earlier lead 'audio not shown' is confirmed.",
+    "modus_fit": [
+      {
+        "reason": "Dorado's half tower with hardtop comes with speaker pods, and PREACT plus ACTEQ drives tower speakers loud and clean on low current.",
+        "fact": "Build form: '1/2 Tower w/fiberglass hardtop and life jacket storage, spreaders, 6 rod holders, speaker pods'.",
+        "modus_feature": "PREACT low current + ACTEQ",
+        "source_url": "https://www.doradocustomboats.com/25-dorado-flat-deck-build-your-custom-fishing-boat/?gf_page_5=2#gf_5"
+      },
+      {
+        "reason": "Their build sheet has no stereo line at all, so a Modus package could be the factory audio option, with ACTEQ protecting the speakers.",
+        "fact": "25 Flat Deck and 25 SE build forms list electronics, trolling motor and optional equipment but no stereo or speaker brand.",
+        "modus_feature": "ACTEQ (stops clipping; protects speakers and amps)",
+        "source_url": "https://www.doradocustomboats.com/25-dorado-se-build-your-custom-fishing-boat-2/#gf_4"
+      }
+    ],
+    "social_links": {
+      "facebook": "https://www.facebook.com/DoradoBoats",
+      "instagram": "https://www.instagram.com/doradoboats/",
+      "youtube": "https://www.youtube.com/channel/UCqRdLHBnhFP9VMh2025k_lA",
+      "x": "",
+      "tiktok": "https://www.tiktok.com/@doradoboats",
+      "linkedin": "",
+      "other": []
+    },
+    "confidence": "medium",
+    "blocked": "",
+    "browser_used": "jev-browser"
+  },
+  {
+    "id": 20,
+    "name": "Phantom Boats",
+    "url": "https://phantomboats.com",
+    "active": "yes",
+    "audio_now": "Not found. The 34 Phantom Classic I/O listing names Garmin GPS, Auto Meter Monster gauges and checkered racing bolsters but no stereo.",
+    "audio_standard_or_option": "Not found",
+    "audio_on_models": "Not found",
+    "audio_sources": [
+      "https://phantomboats.com/product/34-phantom-classic-io"
+    ],
+    "other_clues": "Sarasota, FL offshore racing boat builder. Current lineup includes the 30 Phantom I/O, 30 OB Sportster, 32 OB Speed Skiff, 32 OB Speedster and 34 Phantom Classic I/O. The site lists a 2026 34 Phantom Classic I/O demo with twin 500 hp BBC engines and Bravo drives. The home page shows '128 MPH at the 2025 Shootout in a V hull'. Build options include theme graphics and interior bolsters. Earlier lead 'audio not shown' is confirmed. Socials: the platform.twitter.com link is a widget script, not a profile.",
+    "modus_fit": [
+      {
+        "reason": "Phantom ran 128 mph at the 2025 Shootout, and PREACT's 14-gauge power wire instead of 0-gauge cuts copper weight on a race boat.",
+        "fact": "Home page: '128 MPH at the 2025 Shootout in a V hull!!'",
+        "modus_feature": "PREACT (14-gauge wire; less copper and weight)",
+        "source_url": "https://phantomboats.com/"
+      },
+      {
+        "reason": "Phantom sells the racing look with checkered bolsters and theme graphics, and Peak Cool's milled aluminum and carbon fiber amps match that style.",
+        "fact": "34 Phantom Classic I/O lists checkered racing bolsters; build options include Phantom Theme Graphics.",
+        "modus_feature": "Peak Cool (sculpted milled aluminum and carbon fiber look)",
+        "source_url": "https://phantomboats.com/product/34-phantom-classic-io"
+      }
+    ],
+    "social_links": {
+      "facebook": "https://www.facebook.com/profile.php?id=100063699664487",
+      "instagram": "https://www.instagram.com/phantomboats6/",
+      "youtube": "",
+      "x": "",
+      "tiktok": "",
+      "linkedin": "",
+      "other": []
+    },
+    "confidence": "medium",
+    "blocked": "",
+    "browser_used": "jev-browser"
+  },
+  {
+    "id": 21,
+    "name": "Barker Boatworks",
+    "url": "https://barkerboatworks.com",
+    "active": "yes",
+    "audio_now": "JL Audio standard across the line. 26 Calibogue Bay: (4) JL Audio 8in speakers, (2) 10in JL Audio subs, a JL Audio 5-channel amp, recessed speakers and subs. 26 Open: (4) JL Audio M6 8in speakers, (2) JL Audio M6 10in subs, (1) JL Audio M 5-channel amp. 34 HPC: (4) JL 6in and (4) JL 8in speakers, (2) JL 10in subs, (2) JL Audio MV 1000/5i amps, and a Fusion WB675 hideaway head unit. 40 HPC: (10) JL 6in and (4) JL 8in speakers, (4) JL 10in subs, (4) JL Audio MV 1000/5i amps (head unit not named). An 'Available Options' price list on the 40 HPC page offers a Fusion Black Box Bluetooth Stereo ($480), Wet Sounds 8.8in and 6x9 speakers, a 10in sub and 4/6-channel Sinister amps, and JL Audio 8.8in speakers, a 10in sub and 4/6-channel digital amps, plus $850 install per electronic.",
+    "audio_standard_or_option": "Standard 'Entertainment System' in each model's equipment list (40 HPC under 'Standard Features'). A priced audio options list (Fusion / Wet Sounds / JL Audio) is also shown. Its items mention Bay/Open, so which models it covers is unclear.",
+    "audio_on_models": "26 Calibogue Bay, 26 Open, 34 HPC, 40 HPC",
+    "audio_sources": [
+      "https://barkerboatworks.com/26-bay/",
+      "https://barkerboatworks.com/26-open/",
+      "https://barkerboatworks.com/34-hpc/",
+      "https://barkerboatworks.com/40-hpc/"
+    ],
+    "other_clues": "Sarasota, FL. The 'Build My Barker: 40 Cat' page loads a configurator with product_id 'barker-40-hpc'. The 40 HPC has quad Mercury 300 Verados. The 26 Bay text reads '(2) 10″ JL Audio 5 Channel Amplifier', which looks like two 10in subs plus a 5-channel amp. Used boats link to a BoatTrader dealer page. A second Instagram link (numeric id) is the same account's feed widget, so it was dropped.",
+    "modus_fit": [
+      {
+        "reason": "The 40 HPC runs four JL Audio MV 1000/5i amps and four subs, and PREACT draws about 25 amps instead of 100-amp peaks per amp, which takes a big load off the batteries.",
+        "fact": "40 HPC standard: (4) JL Audio MV 1000/5i amps, (4) 10in JL subs, (14) JL speakers.",
+        "modus_feature": "PREACT low current + ACTEQ",
+        "source_url": "https://barkerboatworks.com/40-hpc/"
+      },
+      {
+        "reason": "Barker builds the 34 HPC on JL amps and a Fusion head unit, both Garmin brands, so PREACT efficiency and the Peak Cool look give them something their competitors don't have.",
+        "fact": "34 HPC standard: (2) JL Audio MV 1000/5i amps, JL speakers and subs, Fusion Audio WB675 hideaway unit.",
+        "modus_feature": "PREACT efficiency + Peak Cool look",
+        "source_url": "https://barkerboatworks.com/34-hpc/"
+      },
+      {
+        "reason": "Barker already sells audio upgrades a la carte from three brands, so Modus with ACTEQ speaker protection could slot in as a premium line.",
+        "fact": "Options list: Fusion Black Box Bluetooth Stereo $480, Wet Sounds speakers/subs/Sinister amps, JL Audio speakers/subs/digital amps, $850 install each.",
+        "modus_feature": "ACTEQ (stops clipping; protects speakers and amps)",
+        "source_url": "https://barkerboatworks.com/40-hpc/"
+      }
+    ],
+    "social_links": {
+      "facebook": "https://www.facebook.com/Barkerboatworks/",
+      "instagram": "https://www.instagram.com/barkerboatworks/",
+      "youtube": "",
+      "x": "",
+      "tiktok": "",
+      "linkedin": "",
+      "other": []
+    },
+    "confidence": "high",
+    "blocked": "",
+    "browser_used": "jev-browser+playwright"
+  },
+  {
+    "id": 22,
+    "name": "Catalina Yachts",
+    "url": "https://catalinayachts.com",
+    "active": "yes",
+    "audio_now": "Not found. The Catalina 356, 386, 426 and 445 spec pages list electrical systems and sailing instruments (Raymarine i70 and/or Garmin MFDs) but no stereo, speakers or amps.",
+    "audio_standard_or_option": "Not found",
+    "audio_on_models": "Not found (checked 356, 386, 426, 445, 549 pages)",
+    "audio_sources": [
+      "https://www.catalinayachts.com/cruiser-series/catalina-356/",
+      "https://www.catalinayachts.com/ocean-series/catalina-386/",
+      "https://www.catalinayachts.com/ocean-series/catalina-426/",
+      "https://www.catalinayachts.com/ocean-series/catalina-445/"
+    ],
+    "other_clues": "Sailboat builder based in Largo, FL (per the Catalina 48 press release dateline). Current fleet: Sport (12.5 Expo to 276 Sport), Cruiser (316, 356), Ocean (386, 426, 445, 549). The Catalina 446 is listed as 'COMING SOON'. The all-new Catalina 48 with Tripp Design was announced August 7, 2025. The 426 has three 8-D 12 V deep-cycle batteries. No lithium or 24/48 V system found. Earlier lead confirmed: the site links to True North Yachts, Catalina's Downeast-style powerboat line (truenorthbycatalina.com, not collected). No True North audio data.",
+    "modus_fit": [
+      {
+        "reason": "Catalina is designing the all-new Catalina 48 right now, so its audio spec is still open, and PREACT is easy to put in at that stage.",
+        "fact": "Aug 7, 2025 press release: Catalina and Tripp Design partner on the all-new Catalina 48, its first production 48-footer; the 446 is listed as coming soon.",
+        "modus_feature": "PREACT (low current; spec not locked yet)",
+        "source_url": "https://www.catalinayachts.com/catalina-yachts-and-tripp-design-partner-on-all-new-catalina-48-a-new-era-of-american-sailing-luxury/"
+      },
+      {
+        "reason": "The 426 runs on 12-volt house batteries at anchor, and a PREACT amp pulls about 25 amps instead of 100-amp peaks, so the music doesn't drain the bank.",
+        "fact": "426 electrical: 'Three Heavy Duty 8-D 12 Volt Marine Deep Cycle Batteries'.",
+        "modus_feature": "PREACT (~25 A vs ~100 A peaks at 12 V)",
+        "source_url": "https://www.catalinayachts.com/ocean-series/catalina-426/"
+      },
+      {
+        "reason": "Catalina sells itself as American luxury, and Peak Cool's milled aluminum and carbon fiber finish fits that cockpit better than plain black boxes.",
+        "fact": "Home page: 'Elevate your sailing experience with a touch of true American luxury'.",
+        "modus_feature": "Peak Cool (clean sculpted look; milled aluminum and carbon fiber)",
+        "source_url": "https://www.catalinayachts.com/"
+      }
+    ],
+    "social_links": {
+      "facebook": "https://www.facebook.com/catalinayachts",
+      "instagram": "https://www.instagram.com/catalinayachts/",
+      "youtube": "https://www.youtube.com/@catalinayachts1969",
+      "x": "",
+      "tiktok": "",
+      "linkedin": "",
+      "other": []
+    },
+    "confidence": "medium",
+    "blocked": "",
+    "browser_used": "jev-browser+playwright"
+  },
+  {
+    "id": 23,
+    "name": "Island Packet / Seaward Yachts",
+    "url": "https://ipy.com",
+    "active": "yes",
+    "audio_now": "No audio brand found on builder pages. The IP 349 is pre-wired for speakers (builder site). A 2023 IP 439 'Bristol Star' factory resale listing PDF on ipy.com says 'fan and speaker wires throughout interior' are pre-wired (listing). No head unit, amp or sub brands found.",
+    "audio_standard_or_option": "Speaker pre-wiring is standard on the IP 349. No audio package found.",
+    "audio_on_models": "IP 349 (speaker pre-wire); IP 439 (pre-wire per resale listing)",
+    "audio_sources": [
+      "https://ipy.com/yachts/ip-349/",
+      "https://ipy.com/wp-content/uploads/2026/06/2023-Island-Packet-439-bristol-star.pdf"
+    ],
+    "other_clues": "Current lineup: new IP 459, IP 349, IP 439, 42 Motor Sailer. The 2026 standard equipment PDFs for the 42 MS and 439 list four 125ah Lifeline AGM house batteries 'with option for 4 additional or lithium'. The IP 349 has three AGM 12 V house batteries and a Victron inverter. The 42 Motor Sailer has a 110 HP Yanmar diesel: a motor sailer, not hybrid-electric. Seaward Yachts was not found in the collected pages, so the Seaward part is unconfirmed. Earlier lead 'audio not shown' is mostly confirmed: no brand, only speaker pre-wiring. The jev audio task hit an AntiBot 'Access Denied' page at ipy.com/yachts/ip-439/439-interior/.",
+    "modus_fit": [
+      {
+        "reason": "Island Packet offers lithium house banks on the 42 MS and 439, and PREACT runs happily on lithium with very low current draw.",
+        "fact": "2026 42 MS and 439 standard equipment: (4) 125ah Lifeline AGM house batteries 'with option for 4 additional or lithium'.",
+        "modus_feature": "PREACT (works on lithium; ~25 A vs ~100 A peaks)",
+        "source_url": "https://ipy.com/wp-content/uploads/2025/05/2026-IP-42-MS-Standard-Equipment-Master.pdf"
+      },
+      {
+        "reason": "The IP 349 is pre-wired for speakers but has no system named, so a factory Modus package with ACTEQ could fill that gap.",
+        "fact": "IP 349: 'Pre-wiring for windlass, bow thruster, fans, and speakers adds flexibility for upgrades'.",
+        "modus_feature": "ACTEQ (stops clipping; protects speakers and amps)",
+        "source_url": "https://ipy.com/yachts/ip-349/"
+      },
+      {
+        "reason": "The new IP 459 is just coming out, so its audio spec isn't locked, and PREACT's low draw suits a cruiser living on batteries.",
+        "fact": "Home page menu lists 'THE NEW IP 459' under Next Gen models.",
+        "modus_feature": "PREACT (low current; spec not locked yet)",
+        "source_url": "https://ipy.com/"
+      }
+    ],
+    "social_links": {
+      "facebook": "https://www.facebook.com/IslandPacketYachts/",
+      "instagram": "https://www.instagram.com/islandpacketyachts/",
+      "youtube": "https://www.youtube.com/channel/UCv-m_xm-4Vh_gNkxgOWu5_w",
+      "x": "https://twitter.com/islandpackets",
+      "tiktok": "",
+      "linkedin": "",
+      "other": []
+    },
+    "confidence": "medium",
+    "blocked": "jev audio task blocked by AntiBot firewall (Access Denied) on https://ipy.com/yachts/ip-439/439-interior/",
+    "browser_used": "jev-browser+playwright"
+  },
+  {
+    "id": 24,
+    "name": "Aquila Catamarans",
+    "url": "https://aquilaboats.com",
+    "active": "yes",
+    "audio_now": "Not found. The jev audio and news tasks stayed on the home page, and no stereo, speaker or amp brand appears there.",
+    "audio_standard_or_option": "Not found",
+    "audio_on_models": "Not found",
+    "audio_sources": [
+      "https://www.aquilaboats.com/"
+    ],
+    "other_clues": "Power and sail catamaran builder. Current lineup includes the 65 Sail (arriving 2028), 50 Sail and 45 Sail (new models), the 47/36/28 Molokai and 28 Molokai Cuddy, the 45 Sport and 35 Sport (new models), the 36/32 Sport, and the 54/50/46 Yacht. The site has Charter Partners and Find a Dealer pages. Factory location was not found in the collected pages, so it is unconfirmed whether the factory is abroad with only a US office in Florida. Check before assuming factory-install decisions are made in Florida. Earlier lead 'audio not shown' is confirmed. No hybrid/electric or lithium found.",
+    "modus_fit": [
+      {
+        "reason": "Aquila builds power and sail catamarans that raft up together, and Party Mode syncs music across boats up to 330 feet apart.",
+        "fact": "Site title: 'Luxury Power & Sail Catamarans | Aquila Catamarans'.",
+        "modus_feature": "Party Mode (syncs audio across boats up to 330 ft)",
+        "source_url": "https://www.aquilaboats.com/"
+      },
+      {
+        "reason": "Aquila has several new models out and a 65 Sail arriving in 2028, so audio specs aren't locked yet, and PREACT's low draw fits big cats on house power.",
+        "fact": "Menu lists '65 SAIL - Arriving 2028', '50 SAIL - New Model', '45 SAIL - New Model', '45 SPORT - New Model', '35 SPORT - New Model'.",
+        "modus_feature": "PREACT (low current; spec not locked yet)",
+        "source_url": "https://www.aquilaboats.com/"
+      },
+      {
+        "reason": "Aquila sells into charter fleets, where guests turn it all the way up, and ACTEQ stops clipping so the speakers and amps survive.",
+        "fact": "Site footer links a 'Charter Partners' page.",
+        "modus_feature": "ACTEQ (stops clipping; protects speakers and amps)",
+        "source_url": "https://www.aquilaboats.com/"
+      }
+    ],
+    "social_links": {
+      "facebook": "https://www.facebook.com/pages/Aquila-Power-Catamarans/510077092363796",
+      "instagram": "https://www.instagram.com/aquilaboats/",
+      "youtube": "https://www.youtube.com/channel/UC3Q63RytuJYI032le906OHw",
+      "x": "",
+      "tiktok": "",
+      "linkedin": "https://www.linkedin.com/company/aquila-boats",
+      "other": []
+    },
+    "confidence": "low",
+    "blocked": "",
+    "browser_used": "jev-browser"
+  }
+]

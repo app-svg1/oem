@@ -1,0 +1,360 @@
+[
+  {
+    "id": 1,
+    "name": "Chris-Craft",
+    "url": "https://chriscraft.com",
+    "active": "yes",
+    "audio_now": "Not found. The home page names no audio brand, and the jev audio and news tasks stayed on the home page.",
+    "audio_standard_or_option": "Not found",
+    "audio_on_models": "Not found",
+    "audio_sources": [
+      "https://www.chriscraft.com/"
+    ],
+    "other_clues": "Current lineup on the home page: Launch, Launch GT (sterndrive/outboard/surf), Sportster (sterndrive/outboard/surf), Corsair, Calypso and Catalina series; 'An Icon Returns' promotes the Corsair 27 and 'The Reimagined Launch 27'; images are hosted on winnebago.scene7.com. Lead 'JL speakers + Fusion stereo on every model' is UNCONFIRMED: no model page or spec sheet in the saved data. LinkedIn link cleaned of tracking parameters. Research note: jev audio and news tasks got stuck on the home page; no model or spec pages saved.",
+    "modus_fit": [
+      {
+        "reason": "Chris-Craft is bringing back the Corsair 27 and a reimagined Launch 27, so the audio spec on those boats may still be open.",
+        "fact": "Home page promotes 'An Icon Returns' (Corsair 27) and 'The Reimagined Launch 27'.",
+        "modus_feature": "New model launching: spec not locked (PREACT amps + ACTEQ package)",
+        "source_url": "https://www.chriscraft.com/"
+      },
+      {
+        "reason": "They sell the Launch GT as 'Art in Motion', and Peak Cool's milled aluminum and carbon fiber look fits that design story.",
+        "fact": "Home page headline 'ART IN MOTION' for the Launch GT series.",
+        "modus_feature": "Peak Cool (sculpted milled aluminum / carbon fiber look)",
+        "source_url": "https://www.chriscraft.com/"
+      }
+    ],
+    "social_links": {
+      "facebook": "https://www.facebook.com/chriscraftboats",
+      "instagram": "https://www.instagram.com/chriscraftboats/",
+      "youtube": "https://www.youtube.com/user/ChrisCraftBoats",
+      "x": "",
+      "tiktok": "",
+      "linkedin": "https://www.linkedin.com/company/152100",
+      "other": []
+    },
+    "confidence": "low",
+    "blocked": "",
+    "browser_used": "jev-browser"
+  },
+  {
+    "id": 2,
+    "name": "Jupiter Marine International",
+    "url": "https://jupitermarine.com",
+    "active": "yes",
+    "audio_now": "Fusion head units with JL Audio speaker and amp packages. 26: JL Audio package, 4 x 7.7in coaxials, 1 x 1000 W 5-ch amp, 1 x 10in sub. 30: Fusion Apollo WB670 head unit with ERx400 remote, JL Audio package with 4 x 7.7in and 2 x 6.5in coaxials, 1 x 10in sub, 1000 W MVi 5-ch and 400 W MVi 4-ch amps. 32: Fusion Apollo WB670 head unit ('Fusion Stereo System'), JL Audio package with 6 x 8.8in and 2 x 7.7in coaxials, 4 x 10in subs, 2 x 700 W MVi 5-ch amps. 40: JL Audio package with (8) 8.8in, (4) 6.5in and (2) 7.7in speakers, (4) 10in subs, (2) 1000 W MVi 5-ch and (1) 400 W MVi 4-ch amps. 41SB: JL Audio package with (2) 8.8in, (4) 7.7in and (2) 6.5in coaxials, (1) 10in sub, (2) 900 W 5-ch amps, plus a cabin AM/FM/BT player with speakers. 43: Fusion MS-RA770 head unit, JL Audio package with (6) 8.8in, (4) 7.7in and (2) 6.5in speakers, (6) 10in subs (4 with dual row), (3) 1000 W MVi 5-ch amps.",
+    "audio_standard_or_option": "Standard: listed under 'Standard Features' in the builder configurator (26, 30, 32) and in the 2027 'Standard Equipment' spec sheets (40, 41SB, 43). Package name: 'JL Audio Speaker and Amp Package'.",
+    "audio_on_models": "26, 30, 32 (configurator); 40, 41SB, 43 (2027 spec sheets). 34, 340LS, 38, 380LS not seen in saved text.",
+    "audio_sources": [
+      "https://jupitermarine.com/build-yours/",
+      "https://jupitermarine.com/wp-content/uploads/2023/10/40-2027-STND-FEATURES_40_VERSION-1.0-1.pdf",
+      "https://jupitermarine.com/wp-content/uploads/2023/08/41SB-2027-STND-FEATURES_VERSION-1.0.pdf",
+      "https://jupitermarine.com/wp-content/uploads/2023/10/43-2027-STND-FEATURES_43_VERSION-1.0.pdf"
+    ],
+    "other_clues": "Lead 'JL package + Fusion stereo in configurator' CONFIRMED (26/30/32 in configurator; Fusion head unit named on 30, 32 and 43). The spec-sheet text was saved without a URL; it is matched to the 2027 STND-FEATURES PDFs linked from the builder's model pages (same title, version 1.0). The new 40 Dual Row (news Oct 20, 2026) debuts 'Jupiter QuietHorizon': Epoch lithium house bank plus Victron power management, generator-free, with DC air conditioning; shown at the 2026 Fort Lauderdale show. T-tops/hardtops with Lumitec lighting are standard on the spec sheets. Garmin EmpirBus digital switching on 40/43. Research note: jev audio task stuck with no page loaded; news task stuck on home page. Facts come from first-pass configurator, spec sheets and news page.",
+    "modus_fit": [
+      {
+        "reason": "Jupiter's new QuietHorizon system runs the 40 Dual Row off a lithium house bank with no generator, so a low-draw PREACT amp keeps more of that battery for AC and the gyro.",
+        "fact": "40 Dual Row introduces Jupiter QuietHorizon: Epoch lithium house bank with Victron power management, no traditional generator.",
+        "modus_feature": "PREACT (~25 A vs ~100 A peaks; lithium-ready, 9-58 V)",
+        "source_url": "https://jupitermarine.com/jupiter-marine-introduces-the-new-40-dual-row/"
+      },
+      {
+        "reason": "The 43 ships with six 10-inch subs on three 1000-watt amps, and PREACT gives that sound at a fraction of the current with 14-gauge wire and ACTEQ protecting the speakers.",
+        "fact": "43 standard JL Audio package: (6) 10in subwoofers, (3) 1000 W MVi 5-ch amps, (6) 8.8in and (4) 7.7in speakers.",
+        "modus_feature": "PREACT low current + 14-gauge wire + ACTEQ",
+        "source_url": "https://jupitermarine.com/wp-content/uploads/2023/10/43-2027-STND-FEATURES_43_VERSION-1.0.pdf"
+      },
+      {
+        "reason": "Every Jupiter comes standard with Fusion and JL Audio, so Modus lets them stand out from boats with the same Garmin-owned audio, with a lower-draw amp and the Peak Cool look.",
+        "fact": "Configurator 'Standard Features' lists the Fusion Apollo WB670 head unit and JL Audio Speaker and Amp Package (30, 32) and a JL Audio package (26).",
+        "modus_feature": "PREACT efficiency + Peak Cool look as a step up from JL/Fusion",
+        "source_url": "https://jupitermarine.com/build-yours/"
+      }
+    ],
+    "social_links": {
+      "facebook": "https://www.facebook.com/JupiterMarine/",
+      "instagram": "https://www.instagram.com/jupitermarine/",
+      "youtube": "https://www.youtube.com/@jupiter.marine",
+      "x": "",
+      "tiktok": "https://www.tiktok.com/@jupitermarineboats",
+      "linkedin": "",
+      "other": []
+    },
+    "confidence": "high",
+    "blocked": "",
+    "browser_used": "jev-browser+playwright"
+  },
+  {
+    "id": 3,
+    "name": "Yellowfin Yachts",
+    "url": "https://yellowfin.com",
+    "active": "yes",
+    "audio_now": "Builder site: no audio brand found; the 54 Offshore gallery has a photo captioned '54 offshore deck and speakers'. Dealer listing (Denison Yacht Sales, 2026 Yellowfin 36 Offshore new stock): 'Fusion RA-770 stereo with premium JL Audio sound system'. Dealer listing (Denison, 42 Yellowfin): 'Fusion Stereo System'.",
+    "audio_standard_or_option": "Unclear. The dealer 36 listing says the boat has 'every available option', so Fusion/JL may be optional.",
+    "audio_on_models": "36 Offshore (dealer listing), 42 (dealer listing); 54 Offshore shows speakers in a photo (builder site).",
+    "audio_sources": [
+      "https://yellowfin.com/boat/54-offshore/",
+      "https://www.denisonyachtsales.com/yachts-for-sale/new-stock-36-yellowfin",
+      "https://www.denisonyachtsales.com/yachts-for-sale/42-yellowfin-LXX"
+    ],
+    "other_clues": "Lineup: 21 Legacy, 24 Carbon Elite, 26 Hybrid, 32/34/36/39/42/48/54 Offshore. The '26 Hybrid' is a hull type, not hybrid-electric. New 48 Offshore announced ('stay tuned as we roll out more information'), with OEM Omni sonar and full gap tower options; revamped 42 Offshore 'coming soon' with an all-new hardtop. Factory direct sales expansion in Florida. Lead 'Fusion + JL package per a dealer spec sheet' PARTLY CONFIRMED: only dealer listings (first-pass files not shown in the digest) mention Fusion RA-770 + JL Audio; no spec sheet and nothing on Yellowfin's own site. Research note: jev audio and news tasks stuck on the home page.",
+    "modus_fit": [
+      {
+        "reason": "Yellowfin is just rolling out the new 48 Offshore, so its audio package may not be locked yet.",
+        "fact": "News page 'Introducing the 48 Offshore' says more information is still being rolled out.",
+        "modus_feature": "New model launching: spec not locked (PREACT + ACTEQ package)",
+        "source_url": "https://yellowfin.com/news/introducing-48-offshore/"
+      },
+      {
+        "reason": "The 48 offers a full gap tower and the 54 comes with a hardtop and deck speakers, and PREACT runs big tower sound on low current while ACTEQ keeps it from clipping.",
+        "fact": "48 Offshore premium tower option with full gap tower and hardtop; 54 Offshore standard hardtop and a photo of deck speakers.",
+        "modus_feature": "PREACT low current + ACTEQ",
+        "source_url": "https://yellowfin.com/news/introducing-48-offshore/"
+      },
+      {
+        "reason": "A dealer's 2026 Yellowfin 36 has Fusion with JL Audio, so Modus is a way to stand out with a lower-draw amp and the Peak Cool look.",
+        "fact": "Dealer listing: 2026 Yellowfin 36 Offshore with 'Fusion RA-770 stereo with premium JL Audio sound system'.",
+        "modus_feature": "PREACT efficiency + Peak Cool look as a step up from JL/Fusion",
+        "source_url": "https://www.denisonyachtsales.com/yachts-for-sale/new-stock-36-yellowfin"
+      }
+    ],
+    "social_links": {
+      "facebook": "https://www.facebook.com/YellowfinYachtsOfficial",
+      "instagram": "https://www.instagram.com/yellowfin_official/",
+      "youtube": "https://www.youtube.com/@yellowfinofficial",
+      "x": "",
+      "tiktok": "",
+      "linkedin": "",
+      "other": []
+    },
+    "confidence": "medium",
+    "blocked": "",
+    "browser_used": "jev-browser+playwright"
+  },
+  {
+    "id": 4,
+    "name": "ArrowCat Power Catamarans",
+    "url": "https://arrowcat.com",
+    "active": "yes",
+    "audio_now": "No brand named. 320: 'Entertainment package - Stereo AM/FM/Aux, bluetooth, 2 interior, 2 exterior speakers' with stereo remote on the aft deck. 420 Flybridge: satellite TV receiver, salon TV and a stereo remote at the aft deck. 420 Coupe: stereo remote at aft deck. 20 DC: 'Stereo (Bluetooth, AM/FM 2 Speakers)'.",
+    "audio_standard_or_option": "320: listed with standard equipment (Entertainment package). 420 Flybridge/Coupe: stereo remote is in the standard entertainment list. 20 DC: listed among optional upgrades.",
+    "audio_on_models": "320, 420 Flybridge, 420 Coupe, 20 DC (20 CC not checked).",
+    "audio_sources": [
+      "https://arrowcat.com/320-model/",
+      "https://arrowcat.com/420-flybridge-model/",
+      "https://arrowcat.com/420-coupe-model/",
+      "https://arrowcat.com/20-dc-model/"
+    ],
+    "other_clues": "Lead '320 stereo + 4 speakers, no brand' CONFIRMED (2 interior + 2 exterior). The 320 lists a lithium house battery and a CombiMaster 3000 W inverter as standard; the 420 has a 16.5 kW house battery bank standard (22 kW upgrade). Five current models: 420 Flybridge, 420 Coupe, 320, 20 DC, 20 CC. The 320/20 DC/420 Coupe pages were saved without a URL header; URLs come from the model links on the home page. Standard/option split read from list order and section counts. Research note: jev news task hit max steps on the home page.",
+    "modus_fit": [
+      {
+        "reason": "The ArrowCat 320 already runs a lithium house battery, and PREACT draws about a quarter of a normal amp's current so it barely dents that bank.",
+        "fact": "320 standard equipment lists a 'Lithium house battery'.",
+        "modus_feature": "PREACT (~25 A vs ~100 A peaks; lithium-ready)",
+        "source_url": "https://arrowcat.com/320-model/"
+      },
+      {
+        "reason": "Their 320 stereo is a no-name AM/FM/Bluetooth unit with four speakers, so a branded marine system with ACTEQ protection is an easy upgrade story.",
+        "fact": "320 'Entertainment package - Stereo AM/FM/Aux, bluetooth, 2 interior, 2 exterior speakers', no brand given.",
+        "modus_feature": "Marine-grade upgrade + ACTEQ (no clipping, protects speakers)",
+        "source_url": "https://arrowcat.com/320-model/"
+      },
+      {
+        "reason": "ArrowCat pitches its 20 DC for sandbar days, and Party Mode lets owners sync music with friends' boats up to 330 feet away.",
+        "fact": "20 DC page: 'From sandbars to fishing grounds'.",
+        "modus_feature": "Party Mode (sync across boats up to 330 ft)",
+        "source_url": "https://arrowcat.com/20-dc-model/"
+      }
+    ],
+    "social_links": {
+      "facebook": "https://www.facebook.com/ArrowCatboats",
+      "instagram": "https://www.instagram.com/arrowcatboats/",
+      "youtube": "https://www.youtube.com/c/ArrowCatPowerCatamarans",
+      "x": "",
+      "tiktok": "",
+      "linkedin": "",
+      "other": []
+    },
+    "confidence": "high",
+    "blocked": "",
+    "browser_used": "jev-browser+playwright"
+  },
+  {
+    "id": 5,
+    "name": "West End Boatworks",
+    "url": "https://westendboats.com",
+    "active": "yes",
+    "audio_now": "Abaco 30 (coming soon): 'Kicker sound system' and 'Fiberglass hardtop with lighting and two speakers' in the equipment list. No audio found for the Compass 24 or Bimini 25.",
+    "audio_standard_or_option": "Abaco 30: listed in the 'current catalog configuration'; the page says 'The standard package is being finalized.'",
+    "audio_on_models": "Abaco 30 only.",
+    "audio_sources": [
+      "https://westendboats.com/abaco-30/"
+    ],
+    "other_clues": "Lineup: Compass 24 (Guide, Luxury), Bimini 25 (Guide, Hybrid, Luxury), Abaco 30 coming soon (30 ft 6 in, twin Yamaha F300, up to 800 HP). 'Hybrid' here is a deck layout (forward casting deck), not hybrid-electric. Home page video on 'the double step hull advantage'. Lead 'Kicker speakers in the Abaco 30 hardtop' PARTLY CONFIRMED: the page lists a Kicker sound system and two hardtop speakers as separate items; it does not say the hardtop speakers are Kicker. Facebook link taken from the site footer (in the full page text, cut off in the digest). Research note: jev news task stuck on the home page.",
+    "modus_fit": [
+      {
+        "reason": "West End says the Abaco 30's standard package is still being finalized, so now is the time to get Modus on it.",
+        "fact": "Abaco 30 page: 'Shown as the current catalog configuration. The standard package is being finalized.'",
+        "modus_feature": "New model launching: spec not locked (PREACT + ACTEQ package)",
+        "source_url": "https://westendboats.com/abaco-30/"
+      },
+      {
+        "reason": "The Abaco 30 puts speakers in its hardtop with a Kicker system, and PREACT plus ACTEQ gives clean, loud hardtop sound on low current.",
+        "fact": "Abaco 30 equipment: 'Fiberglass hardtop with lighting and two speakers' and 'Kicker sound system'.",
+        "modus_feature": "PREACT low current + ACTEQ",
+        "source_url": "https://westendboats.com/abaco-30/"
+      },
+      {
+        "reason": "They sell a double-step performance hull, and PREACT's 14-gauge power wire saves copper weight compared with 0-gauge runs.",
+        "fact": "Home page video: 'The double step hull advantage'; Abaco 30 rated to 800 HP.",
+        "modus_feature": "PREACT 14-gauge wire (less copper and weight)",
+        "source_url": "https://westendboats.com/"
+      }
+    ],
+    "social_links": {
+      "facebook": "https://www.facebook.com/p/West-End-Boatworks-100064319190958/",
+      "instagram": "https://www.instagram.com/west_end_boatworks/",
+      "youtube": "https://www.youtube.com/@WestEndBoatworks-sj8gn/videos",
+      "x": "",
+      "tiktok": "",
+      "linkedin": "",
+      "other": []
+    },
+    "confidence": "high",
+    "blocked": "",
+    "browser_used": "jev-browser+playwright"
+  },
+  {
+    "id": 6,
+    "name": "Sabalo Custom Boats",
+    "url": "https://sabaloboats.com",
+    "active": "yes",
+    "audio_now": "No brand found. Sabalo says: 'We install all electronics and accessories in-house, from trolling motors to dual displays, sound systems, and custom switch panels.'",
+    "audio_standard_or_option": "Option / custom build item (Electronics & Rigging customization); not in the standard feature list.",
+    "audio_on_models": "Stated on the Sabalo 27 page; lineup is Sabalo 27, 23, 22 and Macabi 18.",
+    "audio_sources": [
+      "https://sabaloboats.com/sabalo-27/"
+    ],
+    "other_clues": "Lead 'Sabalo installs sound systems in-house' CONFIRMED (no brand given). Relaunched under new ownership (Tarpon Bay Boats, LLC; Largo, FL; Sept 3, 2025). Sabalo 27 standard: 2 Group 31 AGM batteries, NOCO 10 A dual-bank charger; tower options with second station steering; custom T-tops and towers. Research note: jev audio task hit max steps on the Sabalo 27 page.",
+    "modus_fit": [
+      {
+        "reason": "Sabalo installs sound systems in-house with no brand named, so a ready marine-grade Modus package gives them one system to standardize on.",
+        "fact": "Sabalo 27 page: 'We install all electronics and accessories in-house, from trolling motors to dual displays, sound systems, and custom switch panels.'",
+        "modus_feature": "Marine-grade upgrade (PREACT + ACTEQ package)",
+        "source_url": "https://sabaloboats.com/sabalo-27/"
+      },
+      {
+        "reason": "The 27 runs on two Group 31 AGM batteries, and PREACT pulls about 25 amps instead of 100-amp peaks, so the stereo will not drain them.",
+        "fact": "Sabalo 27 standard features: (2 Group 31 AGM) batteries and a NOCO 10 A dual-bank charger.",
+        "modus_feature": "PREACT low current (less battery load)",
+        "source_url": "https://sabaloboats.com/sabalo-27/"
+      },
+      {
+        "reason": "Sabalo relaunched under new owners in 2025, so their supplier list is likely still open.",
+        "fact": "News: 'Sabalo Boats Relaunches Under New Ownership' (Tarpon Bay Boats, LLC, Sept 3, 2025).",
+        "modus_feature": "Spec not locked: chance to set Modus as factory audio",
+        "source_url": "https://sabaloboats.com/sabalo-news/"
+      }
+    ],
+    "social_links": {
+      "facebook": "https://www.facebook.com/profile.php?id=61568567804978",
+      "instagram": "https://www.instagram.com/sabalocustomboats/",
+      "youtube": "",
+      "x": "",
+      "tiktok": "",
+      "linkedin": "",
+      "other": []
+    },
+    "confidence": "medium",
+    "blocked": "",
+    "browser_used": "jev-browser"
+  },
+  {
+    "id": 7,
+    "name": "Sightseer Marine",
+    "url": "https://sightseerboats.com",
+    "active": "unclear",
+    "audio_now": "Not found.",
+    "audio_standard_or_option": "Not found",
+    "audio_on_models": "Not found",
+    "audio_sources": [
+      "https://sightseerboats.com/",
+      "https://sightseerboats.com/custom-catamaran-2/"
+    ],
+    "other_clues": "Builds custom aluminum catamaran pontoons (25-50 ft, USCG Subchapter T passenger boats) for eco-tour, water taxi, sunset tour, themed party boat and entertainment cruise use; built a Tiki bar boat for the Bungalows of Key Largo. Active is unclear: model pages and a quote form are live, but the newest dated uploads are from 2020 and no news page was found. Lead 'Sightseer none (party/tour/water-taxi use)' CONFIRMED. Research note: jev home task hit max steps; audio task stuck on the 50 ft page.",
+    "modus_fit": [
+      {
+        "reason": "Sightseer builds party and sunset tour boats, and Party Mode can sync music across boats up to 330 feet apart.",
+        "fact": "Home page: 'Catamaran styled Pontoon Eco Tour, Water Taxi, Themed Party Boats, Sunset Tour, Entertainment Cruises'.",
+        "modus_feature": "Party Mode (sync across boats up to 330 ft)",
+        "source_url": "https://sightseerboats.com/"
+      },
+      {
+        "reason": "Their party boats play loud all day, and ACTEQ stops clipping so commercial operators do not blow speakers or amps.",
+        "fact": "50 ft page mentions the Tiki bar boat built for the Bungalows of Key Largo.",
+        "modus_feature": "ACTEQ (stops clipping, protects speakers and amps)",
+        "source_url": "https://sightseerboats.com/portfolio/50-ft-custom-build-commercial-vessel/"
+      }
+    ],
+    "social_links": {
+      "facebook": "https://www.facebook.com/Sightseer-Boats-LLC-180476561988877/",
+      "instagram": "",
+      "youtube": "",
+      "x": "",
+      "tiktok": "",
+      "linkedin": "",
+      "other": []
+    },
+    "confidence": "medium",
+    "blocked": "",
+    "browser_used": "jev-browser"
+  },
+  {
+    "id": 8,
+    "name": "TripleTail Boatworks",
+    "url": "https://tripletailboatworks.com",
+    "active": "yes",
+    "audio_now": "Audio is a listed upgrade ('Audio systems and comfort upgrades') with no brand on the options page. The builder's own Instagram feed, embedded on its home page, has a post: 'Enhance your day on the water with a Fusion Marine Sound System! #fusionmarine' (2026-02-17).",
+    "audio_standard_or_option": "Option (custom upgrade).",
+    "audio_on_models": "Skiff lineup generally (19 Side Console, 19 Technical, 21 Versatile, 21 SS Edition); no model named.",
+    "audio_sources": [
+      "https://tripletailboatworks.com/custom-rigging-options/",
+      "https://tripletailboatworks.com/"
+    ],
+    "other_clues": "Lead 'audio is a listed option, Fusion per social media' CONFIRMED (Fusion post appears to be https://www.instagram.com/p/DU3AI10Dbu1/). Bay 26 and Bay 26 SS are in development for a 2027 launch (preorders open). Trolling motors: 12V or 24V setups with dedicated battery systems. Electronics from Garmin and Simrad. Options page stresses personalizing 'without adding unnecessary weight or clutter'. Research note: jev home, audio and news tasks hit max steps.",
+    "modus_fit": [
+      {
+        "reason": "TripleTail's Bay 26 and Bay 26 SS launch in 2027, so their audio spec is not set yet.",
+        "fact": "Home page: 'The Bay 26 is currently in development and expected to launch in 2027' (same for Bay 26 SS).",
+        "modus_feature": "New model launching: spec not locked (PREACT + ACTEQ package)",
+        "source_url": "https://tripletailboatworks.com/"
+      },
+      {
+        "reason": "They already rig 24-volt trolling motor battery systems, and PREACT runs on anything from 9 to 58 volts.",
+        "fact": "Options page: trolling motors with '12V or 24V setups with dedicated battery systems'.",
+        "modus_feature": "PREACT (9-58 V: 12/24/48 V)",
+        "source_url": "https://tripletailboatworks.com/custom-rigging-options/"
+      },
+      {
+        "reason": "They promote Fusion on Instagram, so Modus offers a step up with a lower-draw amp and the Peak Cool look.",
+        "fact": "Builder's Instagram post embedded on the home page: 'Enhance your day on the water with a Fusion Marine Sound System!'",
+        "modus_feature": "PREACT efficiency + Peak Cool look as a step up from Fusion",
+        "source_url": "https://tripletailboatworks.com/"
+      }
+    ],
+    "social_links": {
+      "facebook": "",
+      "instagram": "https://www.instagram.com/tripletailboatworks/",
+      "youtube": "",
+      "x": "",
+      "tiktok": "",
+      "linkedin": "",
+      "other": []
+    },
+    "confidence": "medium",
+    "blocked": "",
+    "browser_used": "jev-browser"
+  }
+]

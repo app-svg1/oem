@@ -1,0 +1,279 @@
+[
+  {
+    "id": 25,
+    "name": "Century Boats",
+    "url": "https://centuryboats.com",
+    "active": "unclear",
+    "audio_now": "Not found. The site shows no current models, so no audio specs are published.",
+    "audio_standard_or_option": "Not found",
+    "audio_on_models": "None listed (new models in development)",
+    "audio_sources": [
+      "https://centuryboats.com/",
+      "https://centuryboats.com/faq-page/"
+    ],
+    "other_clues": "Restart under new owners, not producing yet. Home page says 'New Owners New Vision Coming Soon' (https://centuryboats.com/). FAQ: now owned by American Nautical Holdings; renovating the Zephyrhills production facility; hiring for manufacturing, engineering, rigging and QC 'will begin soon'; developing '22 new models'; new models to focus on 'performance, comfort, technology, and clean, efficient systems'; dealer vs direct sales not decided; warranties from the previous, unrelated owner do not transfer (https://centuryboats.com/faq-page/). Leads: the 'site error' lead is out of date (site loads now; only an earlier playwright fetch of the FAQ got a 502). 'New owners' is confirmed. Active: unclear, because no models are on sale yet. The 'hybrid approach' in the FAQ is about the sales model, not hybrid power.",
+    "modus_fit": [
+      {
+        "reason": "Century's new owners are designing 22 new models right now, so the audio spec isn't locked and we can get in early.",
+        "fact": "FAQ: team is actively developing a new generation of Century boats; '22 new models' being engineered.",
+        "modus_feature": "New model launching: spec not locked yet (full Modus line, PREACT amps)",
+        "source_url": "https://centuryboats.com/faq-page/"
+      },
+      {
+        "reason": "They say the new boats will have clean, efficient systems, and a PREACT amp pulls about 25 amps instead of 100 on 14-gauge wire.",
+        "fact": "FAQ: upcoming models focus on 'performance, comfort, technology, and clean, efficient systems'.",
+        "modus_feature": "PREACT low current draw (~25 A vs ~100 A), 14-gauge power wire",
+        "source_url": "https://centuryboats.com/faq-page/"
+      }
+    ],
+    "social_links": {
+      "facebook": "https://www.facebook.com/centuryboats",
+      "instagram": "https://www.instagram.com/centuryboats/",
+      "youtube": "https://www.youtube.com/@centuryboats3444",
+      "x": "",
+      "tiktok": "https://www.tiktok.com/@centuryboats",
+      "linkedin": "https://www.linkedin.com/company/century-boats/",
+      "other": []
+    },
+    "confidence": "medium",
+    "blocked": "",
+    "browser_used": "jev-browser"
+  },
+  {
+    "id": 26,
+    "name": "Action Craft",
+    "url": "https://actioncraft.com",
+    "active": "yes",
+    "audio_now": "Standard: Fusion RA210 head unit with JL speakers. The 17 Flyfisher gets 2 speakers; the 20 Flatsmaster, 22 Coastal Bay and 24 Coastal Bay get 4. Option: Fusion RA210 with (2) 6in + (2) 8in JL speakers, an amp and a 10in sub on the 20, 22 and 24 (the 17 Flyfisher option is (2) 8in JL speakers with amp and 10in sub). The option costs +$2,171 in the 24 Bay online builder. Amp and sub brand/model not stated.",
+    "audio_standard_or_option": "Standard: Fusion RA210 w/ JL speakers. Option: 'Upgrade to Fusion RA 210 Head Unit w/ two (2) 6\" & (2) 8\" JL Speakers, 10\" Sub w/ Amp' (+$2,171, 24 Bay builder).",
+    "audio_on_models": "17 Flyfisher, 20 Flatsmaster, 22 Coastal Bay, 24 Coastal Bay",
+    "audio_sources": [
+      "https://actioncraft.com/boats/flats/17-flats/",
+      "https://actioncraft.com/boats/flats/20-flats/",
+      "https://actioncraft.com/boats/bay/22-bay/",
+      "https://actioncraft.com/boats/bay/24-bay/",
+      "https://actioncraft.com/boats/bay/24-bay/build-24-bay/"
+    ],
+    "other_clues": "Active: the site shows 4 current models and is (c) 2026; address 6725 Bay Line Dr, Panama City, FL 32404 (https://actioncraft.com/). The 'site would not load' lead is out of date: the site loaded fine this run. 24 Bay has a standard aluminum D-frame hard top with windshield enclosure; the 22 Bay offers a T-top (canvas or hard top). Trolling motor options include 24V and 36V systems (Force Kraken, Minn Kota). Electronics are Garmin or Simrad displays.",
+    "modus_fit": [
+      {
+        "reason": "Every Action Craft ships with Fusion and JL, both Garmin brands, so Modus gives them a step-up option with lower current draw and the Peak Cool look.",
+        "fact": "Standard features list 'Fusion RA210 w/ JL Speakers (4)' on the 24 Coastal Bay (same on 17, 20 and 22).",
+        "modus_feature": "PREACT efficiency + Peak Cool sculpted look as a differentiator vs JL/Fusion",
+        "source_url": "https://actioncraft.com/boats/bay/24-bay/"
+      },
+      {
+        "reason": "The 24 Bay comes with a hard top and offers an amp and 10-inch sub package, and PREACT runs that on about a quarter of the current while ACTEQ keeps it from clipping.",
+        "fact": "24 Bay standard: Aluminum Powder-Coated D-Frame Hard Top w/ Windshield Enclosure; sound option: Fusion RA210, JL speakers, 10\" sub w/ amp +$2,171.",
+        "modus_feature": "PREACT low current draw + ACTEQ clipping protection",
+        "source_url": "https://actioncraft.com/boats/bay/24-bay/build-24-bay/"
+      },
+      {
+        "reason": "They already rig 24- and 36-volt trolling motor systems, and PREACT amps run on anything from 9 to 58 volts.",
+        "fact": "24 Bay options: Force Kraken 75in 24V/36V and Minn Kota Riptide Terrova 72in 24V/36V trolling motors.",
+        "modus_feature": "PREACT 9-58 V operation (12/24/48 V systems)",
+        "source_url": "https://actioncraft.com/boats/bay/24-bay/"
+      }
+    ],
+    "social_links": {
+      "facebook": "https://www.facebook.com/actioncraftboats/",
+      "instagram": "https://www.instagram.com/actioncraftboats/",
+      "youtube": "https://www.youtube.com/channel/UC2WsZu0HJ4WWoqLLDC6FAFw",
+      "x": "",
+      "tiktok": "https://www.tiktok.com/@actioncraftboats",
+      "linkedin": "",
+      "other": []
+    },
+    "confidence": "high",
+    "blocked": "",
+    "browser_used": "jev-browser+playwright"
+  },
+  {
+    "id": 27,
+    "name": "Spectre Powerboats",
+    "url": "https://spectrepowerboats.com",
+    "active": "unclear",
+    "audio_now": "Not found",
+    "audio_standard_or_option": "Not found",
+    "audio_on_models": "Not found",
+    "audio_sources": [],
+    "other_clues": "Site is behind a Cloudflare bot wall ('Just a moment...', 403) on every jev and playwright attempt (https://spectrepowerboats.com/). Web search: a U.S. Coast Guard manufacturer record (registry, per search result; page not opened) lists Spectre Powerboats LLC, 650 Summerhill Drive, DeLand, with an Out of Business date of 7/30/2025 (https://uscgboating.org/content/manufacturers-identification-detail.php?id=11588). A 2021 news story covers the move from Ohio to DeLand (https://beacononlinenews.com/2021/12/03/spectre-powerboats-drops-anchor-in-deland/). Search results also mention 32 and 36 ft catamarans, from an article whose URL was not pinned down. The 403 lead is confirmed. Status is likely inactive; confirm before calling.",
+    "modus_fit": [
+      {
+        "reason": "Spectre builds high-performance boats, so thin 14-gauge power wire instead of 0-gauge saves weight (news, 2021).",
+        "fact": "News (2021): Spectre Powerboats, a high-performance pleasure-boat design and manufacturing company, relocated to DeLand from Ohio.",
+        "modus_feature": "PREACT 14-gauge power wire: less copper and weight",
+        "source_url": "https://beacononlinenews.com/2021/12/03/spectre-powerboats-drops-anchor-in-deland/"
+      }
+    ],
+    "social_links": {
+      "facebook": "",
+      "instagram": "",
+      "youtube": "",
+      "x": "",
+      "tiktok": "",
+      "linkedin": "",
+      "other": []
+    },
+    "confidence": "low",
+    "blocked": "Cloudflare bot wall (403 'Just a moment...') on home, audio and news tasks and on first-pass fetches",
+    "browser_used": "web-search"
+  },
+  {
+    "id": 28,
+    "name": "Tampa Yacht Manufacturing",
+    "url": "https://tampa-yacht.com",
+    "active": "unclear",
+    "audio_now": "Not found",
+    "audio_standard_or_option": "Not found",
+    "audio_on_models": "Not found",
+    "audio_sources": [],
+    "other_clues": "Site down: 502 'upstream request failed' on jev and playwright (https://tampa-yacht.com/). Web search: trade-press and directory pages describe a military/paramilitary patrol and interceptor builder, not a leisure boat OEM. They mention the 35-SPC, 50-FAC and 44-FSR models and 29 Fast Coastal Interceptors for the Kuwaiti Coast Guard (https://www.offshore-technology.com/contractors/vessels/tampa-yacht-manufacturing/, https://www.marinelink.com/news/manufacturing-tampa-yacht377645). Most of that press dates from 2012-2014, so current activity is unconfirmed. The 'would not load' lead is confirmed. Weak fit for factory-installed entertainment audio.",
+    "modus_fit": [],
+    "social_links": {
+      "facebook": "",
+      "instagram": "",
+      "youtube": "",
+      "x": "",
+      "tiktok": "",
+      "linkedin": "",
+      "other": []
+    },
+    "confidence": "low",
+    "blocked": "Site down: HTTP 502 'upstream request failed' (jev home/audio/news and first-pass)",
+    "browser_used": "web-search"
+  },
+  {
+    "id": 29,
+    "name": "Harley Boat Corporation",
+    "url": "https://harleyboats.com",
+    "active": "unclear",
+    "audio_now": "Not found",
+    "audio_standard_or_option": "Not found",
+    "audio_on_models": "Not found",
+    "audio_sources": [],
+    "other_clues": "The home page renders only one image (54 chars) and jev got stuck (https://harleyboats.com/), so the 'home page empty' lead is confirmed. Earlier agents saved undated pages with no recorded URL (harley_home_page_003/004/005/017, harley_new_page_006). They describe a 58x14 Express Sportyacht (70+ mph; cockpit 'can be covered by Convertible Top, Hardtop, or Tower'), a 54x12 Center Console Cuddy, a 40'x10' Kevlar diesel center console 'now available', an 'upcoming 45x12 Express' and a Bartow, FL address (300 S. First Ave). These would be performance and tower fit triggers, but they are not used as reasons because no source URL was recorded. Web search: a U.S. Coast Guard manufacturer record lists Harley Boat Corporation as In Business, 300 S First Ave, Bartow (registry, per search result; https://uscgboating.org/content/manufacturers-identification-detail.php?id=4867). No current model lineup or recent news was found. Research note: Home page renders a single image only; jev stuck on all three tasks",
+    "modus_fit": [],
+    "social_links": {
+      "facebook": "",
+      "instagram": "",
+      "youtube": "",
+      "x": "",
+      "tiktok": "",
+      "linkedin": "",
+      "other": []
+    },
+    "confidence": "low",
+    "blocked": "",
+    "browser_used": "playwright"
+  },
+  {
+    "id": 30,
+    "name": "Andros Boatworks",
+    "url": "https://androsboats.com",
+    "active": "yes",
+    "audio_now": "Not found. The captured spec text (Structural/Design) lists no stereo, and the Electrical section of the spec accordion was not captured.",
+    "audio_standard_or_option": "Not found",
+    "audio_on_models": "Not found",
+    "audio_sources": [
+      "https://www.androsboats.com/tarpon-26",
+      "https://www.androsboats.com/offshore-32"
+    ],
+    "other_clues": "Active: the site shows two current models, the Tarpon 26 and the Offshore 32; contact page gives 1520 Northgate Blvd, Sarasota, FL 34234 (https://www.androsboats.com/contact). The 'Andros not shown' lead is wrong: both models are on the site. 'The Ultimate Hybrid' on the Tarpon 26 means an offshore/flats hull, not hybrid-electric power. Offshore 32: designed with Michael Peters Yacht Design, twin engines up to 800 hp, about 510-530 mile range, aimed at fishing families, charter operations and tournament anglers. A 2026 Tarpon 26 boats.com listing exists but returned 403 (https://www.boats.com/power-boats/2026-andros-tarpon-26-10070831). Ask them what is behind the 'Electrical' spec tab.",
+    "modus_fit": [
+      {
+        "reason": "Andros thru-bolts T-tops and towers on the Tarpon 26, and PREACT can drive tower speakers on low current while ACTEQ stops clipping.",
+        "fact": "Tarpon 26 standard features: 'T-tops and towers are thru-bolted'.",
+        "modus_feature": "PREACT low current draw + ACTEQ clipping protection",
+        "source_url": "https://www.androsboats.com/tarpon-26"
+      },
+      {
+        "reason": "The Offshore 32 sells on efficiency and 500-plus mile range, and a PREACT amp draws about 25 amps instead of 100, so it barely touches the batteries.",
+        "fact": "Offshore 32: 'fuel efficient', over 530 miles range at 35 kt cruise, 1.7 mpg average cruise @ 38 mph.",
+        "modus_feature": "PREACT low current draw (~25 A vs ~100 A) and lighter 14-gauge wiring",
+        "source_url": "https://www.androsboats.com/offshore-32"
+      }
+    ],
+    "social_links": {
+      "facebook": "https://www.facebook.com/AndrosBoats",
+      "instagram": "https://www.instagram.com/androsboats",
+      "youtube": "https://www.youtube.com/channel/UCrAIavWHiox6izkO-yhq9xw",
+      "x": "",
+      "tiktok": "",
+      "linkedin": "",
+      "other": []
+    },
+    "confidence": "medium",
+    "blocked": "Spec accordion sections (Electrical etc.) not captured; boats.com and boattrader listings returned 403",
+    "browser_used": "jev-browser+playwright"
+  },
+  {
+    "id": 31,
+    "name": "Sarasota Boat Works (Helms)",
+    "url": "https://helmsboats.com",
+    "active": "unclear",
+    "audio_now": "Not found",
+    "audio_standard_or_option": "Not found",
+    "audio_on_models": "Not found",
+    "audio_sources": [],
+    "other_clues": "Site down: 502 'upstream request failed' on jev and playwright (https://helmsboats.com/), so the 'site down' lead is confirmed. Web search: iBoats research listings describe Helms as part of Sarasota Boat Works, building low-cost family and fishing center consoles. They show only 2013-2014 model years (17 CC, 17 Flats, 20 SE, 21 Diesel, 23 CC) and a Draper, Utah address (listing; https://boats.iboats.com/research/helms-boats/m1505/). BBB lists a Sarasota Boat Works, Inc. in Sarasota (https://bbb.org/us/fl/sarasota/category/boat-builders). No current models or recent news found; possibly inactive.",
+    "modus_fit": [],
+    "social_links": {
+      "facebook": "",
+      "instagram": "",
+      "youtube": "",
+      "x": "",
+      "tiktok": "",
+      "linkedin": "",
+      "other": []
+    },
+    "confidence": "low",
+    "blocked": "Site down: HTTP 502 'upstream request failed' (jev home/audio/news and first-pass)",
+    "browser_used": "web-search"
+  },
+  {
+    "id": 32,
+    "name": "Apache Powerboats",
+    "url": "https://apachepowerboats.com",
+    "active": "yes",
+    "audio_now": "Varies by model. 24' Speedster: Fusion MS-AV750 stereo (DVD/CD/HDMI/Bluetooth) with (4) JL Audio 6.5in speakers. 42' Diablo: JL Audio stereo with 6 speakers. 42' Raider: JL Audio 6-speaker sound system. 42' Renegade: 'JL Audio Fusion' stereo with 6 speakers. 38' Falcon: 'JL Audio Fusion' system, 6 speakers. 38' Eagle: Fusion audio system. 30' Rebel: Fusion stereo system. 47' Tomahawk: 'Fusion or CD/cassette audio with 6 speakers'. 50' Shaman: stereo with cassette or CD player, 6 speakers (2 cabin, 4 cockpit), no brand. 47' Longbow: stereo with 6 speakers (2 cabin, 4 cockpit), no brand. No amps or subs listed.",
+    "audio_standard_or_option": "Listed in each model's Features & Equipment list (Tomahawk list headed 'Standard Equipment'); no audio option packages shown. Every boat is built to the owner's specifications.",
+    "audio_on_models": "Speedster 24, Rebel 30, Eagle 38, Falcon 38, Diablo 42, Raider 42, Renegade 42, Longbow 47, Tomahawk 47, Shaman 50",
+    "audio_sources": [
+      "https://apachepowerboats.com/pages/boats"
+    ],
+    "other_clues": "Active: the site lists 'Ten models, from the 24' Speedster to the 50' Shaman', each built to owner specs with custom cockpit design (https://apachepowerboats.com/pages/boats). The home page reports a 47' Apache #001 winning High Performance Class 2 at the 2026 Luminsea Bimini Cup, and the services page offers 'restorations, upgrades, and one-off builds' (https://apachepowerboats.com/). The 'one-offs/restorations' lead is partly right: they do that, and they also have a 10-model production line. 'Hybrid configurations' on the Raider means hatch options, not hybrid power. Good opener: the Shaman and Tomahawk specs still list cassette/CD players.",
+    "modus_fit": [
+      {
+        "reason": "Most Apaches already carry JL or Fusion, both Garmin brands, so Modus is a step up with lower current draw and a milled-aluminum Peak Cool look that suits their custom cockpits.",
+        "fact": "JL Audio or Fusion stereo listed on the Speedster, Rebel, Eagle, Falcon, Diablo, Raider and Renegade; every Apache built with custom cockpit design.",
+        "modus_feature": "PREACT efficiency + Peak Cool sculpted look (milled aluminum, carbon fiber) as a differentiator",
+        "source_url": "https://apachepowerboats.com/pages/boats"
+      },
+      {
+        "reason": "These are triple-digit-speed race boats, and PREACT's 14-gauge power wire instead of 0-gauge cuts copper weight.",
+        "fact": "47' Longbow: 'Triple Engines. Triple Digit Speed'; sit-down offshore performance lineup.",
+        "modus_feature": "PREACT 14-gauge power wire: less copper and weight",
+        "source_url": "https://apachepowerboats.com/pages/boats"
+      },
+      {
+        "reason": "Apache pitches the Raider for poker runs, and Party Mode syncs music across boats up to 330 feet apart.",
+        "fact": "42' Raider: 'Whether you're gearing up for a poker run or just making your presence known at the dock'.",
+        "modus_feature": "Party Mode (syncs audio across boats up to 330 ft)",
+        "source_url": "https://apachepowerboats.com/pages/boats"
+      }
+    ],
+    "social_links": {
+      "facebook": "https://www.facebook.com/apachepowerboats/",
+      "instagram": "https://www.instagram.com/apachepowerboats/",
+      "youtube": "https://www.youtube.com/channel/UCsQpAESmTxIcOChKJPH6lpw",
+      "x": "https://twitter.com/ApachePowerboat",
+      "tiktok": "",
+      "linkedin": "",
+      "other": []
+    },
+    "confidence": "high",
+    "blocked": "",
+    "browser_used": "jev-browser"
+  }
+]

@@ -1,0 +1,348 @@
+[
+  {
+    "id": 9,
+    "name": "Ocean 1 Yachts",
+    "url": "https://ocean1yachts.com",
+    "active": "yes",
+    "audio_now": "No audio brand named anywhere. HALO 210 page says it has a 'premium sound system'; its options list 'Am/Fm/CD System', 'Am/Fm/CD/DVD System' and 'Marine Loudspeakers (4)'. Rogue 400 lists the same AM/FM/CD and 4-speaker options. Rogue 370 options list 'Premium Entertainment System (WiFi & Streaming w/ Apple AirPlay)' and 'Premium Marine Audio Solutions'. No head unit, amp or sub brand/model found.",
+    "audio_standard_or_option": "Option (listed under Options > Mechanical & Electrical on HALO 210, Rogue 370, Rogue 400); HALO 210 copy also describes a premium sound system without saying standard or option",
+    "audio_on_models": "HALO 210, Rogue 370, Rogue 400 (no audio found for HALO/Off-Shore 470, Shadow, Patrol, Custom)",
+    "audio_sources": [
+      "https://ocean1yachts.com/models/halo-210",
+      "https://ocean1yachts.com/models/rogue-370",
+      "https://ocean1yachts.com/models/rogue-400"
+    ],
+    "other_clues": "Lead 'premium sound system, no brand' CONFIRMED. Sarasota FL builder of superyacht tenders, center consoles and patrol boats; Garmin and Mercury authorized dealer; Garmin Electronics Packages and digital switching on HALO 470; AGM batteries (not lithium). Flagship HALO 470 launched Oct 2023 (diesel inboard, hardtop, 2400 HP max). Rogue 400 twin Mercury 450R ~70 mph. Latest news item is Oct 2023. Research note: jev audio task ended 'stuck' on the models overview page; audio facts come from first-pass model pages.",
+    "modus_fit": [
+      {
+        "reason": "Their stereo options are unbranded AM/FM/CD units and four marine speakers, so a named MODUS package with ACTEQ speaker protection is a clear upgrade.",
+        "fact": "HALO 210 and Rogue 400 options list 'Am/Fm/CD System' and 'Marine Loudspeakers (4)' with no brand.",
+        "modus_feature": "Marine-grade branded upgrade + ACTEQ (stops clipping, protects speakers and amps)",
+        "source_url": "https://ocean1yachts.com/models/halo-210"
+      },
+      {
+        "reason": "The Rogue 400 runs about 70 mph on twin Mercury 450Rs, and PREACT runs on 14-gauge wire instead of 0-gauge, so they save copper and weight.",
+        "fact": "Rogue 400 power options: Twin Mercury 450R, half load 70 mph; large hardtop.",
+        "modus_feature": "PREACT (14-gauge power wire, less weight and battery load)",
+        "source_url": "https://ocean1yachts.com/models/rogue-400"
+      },
+      {
+        "reason": "They sell the HALO 210 for sandbar hops and build tenders, and Party Mode syncs music across boats up to 330 feet apart.",
+        "fact": "HALO 210 page: 'from peaceful sandbar hops to sophisticated sunset cruises'.",
+        "modus_feature": "Party Mode (syncs audio across boats up to 330 ft)",
+        "source_url": "https://ocean1yachts.com/models/halo-210"
+      }
+    ],
+    "social_links": {
+      "facebook": "https://www.facebook.com/Ocean1yachts/",
+      "instagram": "https://www.instagram.com/oceanoneyachts/",
+      "youtube": "",
+      "x": "",
+      "tiktok": "",
+      "linkedin": "https://www.linkedin.com/company/ocean1yachts",
+      "other": []
+    },
+    "confidence": "medium",
+    "blocked": "",
+    "browser_used": "jev-browser+playwright"
+  },
+  {
+    "id": 10,
+    "name": "Exuma Boatworks",
+    "url": "https://exumaboatworks.com",
+    "active": "yes",
+    "audio_now": "Not found for any Exuma model (17 Skiff, 20, 22, 24 pages show no audio). The only audio on the site is a used-boat listing on their own for-sale page: a 19' Sabalo (not an Exuma model) with 'Fussion [Fusion] Stereo Equipment with JBL Audio Speakers' (listing).",
+    "audio_standard_or_option": "Not found for Exuma models; the Fusion/JBL gear is on one used boat for sale (listing)",
+    "audio_on_models": "None of their own models; one used 19' Sabalo on the for-sale page (listing)",
+    "audio_sources": [
+      "https://www.exumaboatworks.com/new-used-boats-for-sale.html"
+    ],
+    "other_clues": "Lead 'Exuma Fusion stereo + JBL speakers on one boat' PARTLY WRONG: the Fusion/JBL boat is a used 19' Sabalo on Exuma's for-sale page, not an Exuma model. Small custom builder (727-599-4804); every boat is 'completely customizable' with a 'water ready' package; they also do repowers, restorations and tower fabrication and rigging. Fleet page lists Exuma 17 Skiff, 20, 22, 24. Only Facebook is linked.",
+    "modus_fit": [
+      {
+        "reason": "They fabricate and rig towers in-house, and PREACT's low current draw plus ACTEQ makes tower speakers loud without straining the battery.",
+        "fact": "Service page lists 'Tower Fabrication and Rigging'; 17 Skiff page mentions 'your custom tower'.",
+        "modus_feature": "PREACT low current (~25 A vs ~100 A) + ACTEQ",
+        "source_url": "https://www.exumaboatworks.com/service-and-customization.html"
+      },
+      {
+        "reason": "A boat on their for-sale page runs a Fusion stereo with JBL speakers, so MODUS PREACT efficiency and the Peak Cool look give their custom rigs a step up.",
+        "fact": "For-sale page: used 19' Sabalo with 'Fussion Stereo Equipment with JBL Audio Speakers' (listing).",
+        "modus_feature": "PREACT efficiency + Peak Cool styling vs Fusion (Garmin)",
+        "source_url": "https://www.exumaboatworks.com/new-used-boats-for-sale.html"
+      }
+    ],
+    "social_links": {
+      "facebook": "https://www.facebook.com/Exumaboatworks/",
+      "instagram": "",
+      "youtube": "",
+      "x": "",
+      "tiktok": "",
+      "linkedin": "",
+      "other": []
+    },
+    "confidence": "low",
+    "blocked": "jev home/news tasks hit max_steps on the home page; a first-pass BoatTrader listing returned Access Denied.",
+    "browser_used": "jev-browser+playwright"
+  },
+  {
+    "id": 11,
+    "name": "Bertram Yachts",
+    "url": "https://bertram.com",
+    "active": "yes",
+    "audio_now": "JL Audio System (no model or component list given) is an option in the 39CC Build & Price configurator under Navigation & Electronics > Audio & Visual, $3,715, not preselected. Also optional: Shakespeare 5120 8' AM/FM stereo antenna ($550) and cabin TV. No audio found for other models.",
+    "audio_standard_or_option": "Option ('JL Audio System', 39CC Build & Price, Audio & Visual group, $3,715)",
+    "audio_on_models": "39CC (only model whose configurator was captured); not found for 28CC, 34CC, 35 Flybridge, 50 Sport, 61 Convertible",
+    "audio_sources": [
+      "https://bertram.com/build-and-price/39cc"
+    ],
+    "other_clues": "Lead 'Bertram not shown on site, has Build Yours configurator' PARTLY WRONG: the JL Audio option is in the 39CC configurator data (not on model pages). Configurator also offers a Garmin dual GPSMAP 8616 navigation package ($25,645). 39CC: triple Mercury Verado 350/400 or twin Mercury 600 V12, hardtop (radar option). 61C performance report with Twin CAT C32A and Half Tower. Configurator notice: preliminary pricing and options for 2027 model year boats shown. Research note: jev audio task hit max_steps on the 61C page (cookie/CSS noise); JL Audio option came from first-pass saved configurator HTML.",
+    "modus_fit": [
+      {
+        "reason": "Their 39CC audio option is a JL Audio system, so MODUS PREACT efficiency and the Peak Cool milled-aluminum look give them a way to stand out from the Garmin brands.",
+        "fact": "39CC Build & Price lists 'JL Audio System' option at $3,715.",
+        "modus_feature": "PREACT efficiency + Peak Cool look vs JL Audio (Garmin)",
+        "source_url": "https://bertram.com/build-and-price/39cc"
+      },
+      {
+        "reason": "The configurator shows preliminary 2027 model-year options, so audio specs are still open for MODUS.",
+        "fact": "Build & Price notice: 'Preliminary pricing and available options for 2027 model year boats are shown.'",
+        "modus_feature": "PREACT + ACTEQ as the new factory package",
+        "source_url": "https://bertram.com/build-and-price/39cc"
+      },
+      {
+        "reason": "The 39CC carries a hardtop over triple outboards, and PREACT's low current plus ACTEQ suits hardtop speakers without heavy cable runs.",
+        "fact": "39CC specs list bridge clearance with hardtop and standard 3X Mercury Verado 350.",
+        "modus_feature": "PREACT low current + 14-gauge wire + ACTEQ",
+        "source_url": "https://bertram.com/cc-series/39cc"
+      }
+    ],
+    "social_links": {
+      "facebook": "https://www.facebook.com/bertramyacht/",
+      "instagram": "https://www.instagram.com/bertram_yachts/?hl=en",
+      "youtube": "https://www.youtube.com/channel/UCIK3gbIo7nD-j7p1zx3RVaQ",
+      "x": "",
+      "tiktok": "",
+      "linkedin": "",
+      "other": []
+    },
+    "confidence": "medium",
+    "blocked": "",
+    "browser_used": "jev-browser+playwright"
+  },
+  {
+    "id": 12,
+    "name": "Intrepid Powerboats",
+    "url": "https://intrepidpowerboats.com",
+    "active": "yes",
+    "audio_now": "Not found (home page, 50 Evolution model page and news page checked; no stereo, speaker or amp brand mentioned).",
+    "audio_standard_or_option": "Not found",
+    "audio_on_models": "Not found",
+    "audio_sources": [],
+    "other_clues": "Lead 'Intrepid not shown, new 35 Valor' CONFIRMED: no audio on pages captured; all-new 35 Valor press release March 23, 2026 ('offshore fishing, island hopping, and dayboat entertaining'); all-new 35 Panacea Feb 9, 2026. Largo FL; resin infusion, patented stepped hull. 50 Evolution: triple Mercury V-12 600, 59 mph max, 14 passengers. Only one model page was read, so audio could still be on other model pages. Research note: jev audio task ended 'stuck' on the 50 Evolution page; no first-pass pages for this builder.",
+    "modus_fit": [
+      {
+        "reason": "The 35 Valor just launched in March 2026, so its audio spec is the right one to win with MODUS PREACT and ACTEQ.",
+        "fact": "News: 'Intrepid Powerboats Introduces the All-New 35 Valor', March 23, 2026.",
+        "modus_feature": "PREACT + ACTEQ as the factory package on a new model",
+        "source_url": "https://www.intrepidpowerboats.com/news"
+      },
+      {
+        "reason": "They pitch the 35 Valor for island hopping and dayboat entertaining, and Party Mode syncs music with other boats up to 330 feet away.",
+        "fact": "Home page: 35 Valor delivers 'offshore fishing, island hopping, and dayboat entertaining'.",
+        "modus_feature": "Party Mode (syncs audio across boats up to 330 ft)",
+        "source_url": "https://www.intrepidpowerboats.com/"
+      },
+      {
+        "reason": "The 50 Evolution hits 59 mph on triple V-12s, and PREACT's 14-gauge wiring saves weight over 0-gauge amp cable.",
+        "fact": "50 Evolution: triple Mercury V-12 600, max speed 59 mph, stepped hull.",
+        "modus_feature": "PREACT (14-gauge power wire, less copper and weight)",
+        "source_url": "https://www.intrepidpowerboats.com/models/50-evolution"
+      }
+    ],
+    "social_links": {
+      "facebook": "https://www.facebook.com/IntrepidPowerboats",
+      "instagram": "https://www.instagram.com/intrepidpowerboats",
+      "youtube": "https://www.youtube.com/@intrepidpowerboats",
+      "x": "",
+      "tiktok": "https://www.tiktok.com/@intrepidpowerboats",
+      "linkedin": "https://www.linkedin.com/company/intrepid-powerboats/",
+      "other": [
+        "https://youtube.com/@intrepidboats"
+      ]
+    },
+    "confidence": "medium",
+    "blocked": "",
+    "browser_used": "jev-browser"
+  },
+  {
+    "id": 13,
+    "name": "Stamas Yacht",
+    "url": "https://stamas.com",
+    "active": "unclear",
+    "audio_now": "No brand named. Standard features list 'Stereo, AM/FM/Bluetooth/SiriusXM Ready' (390 Aegean: 'AM/FM/Bluetooth/Sirius Ready'), 'Speaker Pods' in the hardtop/T-top and 'Stereo Speaker Inserts w/ Drink Holders'. 31T Aventura copy: 'premium audio system that's Bluetooth and SiriusXM capable' and 'stereo speaker pods' on the hardtop. No amp or sub found.",
+    "audio_standard_or_option": "Standard (listed under Standard Features)",
+    "audio_on_models": "31T Aventura, 33T Aventura, 392 Tarpon, 390 Aegean (stereo + hardtop speaker pods); 326 and 370 Aegean not checked",
+    "audio_sources": [
+      "https://stamas.com/project/31t-aventura/",
+      "https://stamas.com/project/33t-aventura/",
+      "https://stamas.com/project/392-tarpon/",
+      "https://stamas.com/project/390-aegean/"
+    ],
+    "other_clues": "Lead 'Stamas not shown' WRONG: an unbranded standard stereo and hardtop speaker pods are listed on model pages (spec lists came from saved HTML of those builder pages). Tarpon Springs FL. Site shows 6 models (31T, 33T, 392 Tarpon, 326/370/390 Aegean) but footer says 'Copyright Stamas Yacht 2022', newest brochure is the 2023-24 catalog, and no news found, so current production is unclear. Research note: jev audio task returned nothing (stuck, 0 chars); home/news hit max_steps. Facts come from first-pass pages.",
+    "modus_fit": [
+      {
+        "reason": "Every Stamas center console has speaker pods in the hardtop, and PREACT's low current plus ACTEQ keeps those up-top speakers loud and clean.",
+        "fact": "Standard: 'Hard Top, D-Leg T-Top w/ Full 3 Sided Windshield, Rod Holders, Speaker Pods' on 31T, 33T and 392.",
+        "modus_feature": "PREACT low current + ACTEQ",
+        "source_url": "https://stamas.com/project/31t-aventura/"
+      },
+      {
+        "reason": "Their standard stereo is a no-name AM/FM/Bluetooth unit, so MODUS gives them a branded marine-grade system to advertise.",
+        "fact": "Standard: 'Stereo, AM/FM/Bluetooth/SiriusXM Ready', no brand.",
+        "modus_feature": "Marine-grade branded upgrade + ACTEQ",
+        "source_url": "https://stamas.com/project/392-tarpon/"
+      }
+    ],
+    "social_links": {
+      "facebook": "https://www.facebook.com/StamasYacht/",
+      "instagram": "https://www.instagram.com/stamas_yacht/",
+      "youtube": "",
+      "x": "",
+      "tiktok": "",
+      "linkedin": "",
+      "other": []
+    },
+    "confidence": "medium",
+    "blocked": "",
+    "browser_used": "playwright"
+  },
+  {
+    "id": 14,
+    "name": "Latitude Tournament Boats",
+    "url": "https://ltbboatworks.com",
+    "active": "yes",
+    "audio_now": "Fusion head unit packages in the Build configurators: '4 Speakers - Fusion Head Unit' $2,100; '4 Speakers - 1 10\" Sub - 1 Amp - Fusion Headunit' $3,300; '6 Speakers - 1 12\" Sub - 2 Amp - Fusion Headunit' $4,900; '4 Speakers - 3 10\" Sub - 2 Amp - Fusion Headunit' $5,800. Speaker, sub and amp brands/models not named; Fusion head unit model not named.",
+    "audio_standard_or_option": "Option ('Stereo system' section of Build configurator, 4 package levels)",
+    "audio_on_models": "LTB 25 and LTB 32 (same 4 packages and prices on both); LTB 20 Flats not checked",
+    "audio_sources": [
+      "https://ltbboatworks.com/build/",
+      "https://ltbboatworks.com/build-32/"
+    ],
+    "other_clues": "Lead 'Latitude not shown, uses Garmin and Simrad electronics' PARTLY WRONG: Fusion audio packages are shown in the configurators; Garmin and Simrad MFD/radar options CONFIRMED. Also options for 36V Lithium Battery w/ Tray ($1,800 on 25, $2,100 on 32), 3 Bank 36V Smart Charger, 12V AGM battery, Key West hardtop, T-top, Seakeeper. Mercury engines up to 400R. Models: LTB 20 Flats, LTB 25, LTB 32. Research note: jev audio/news tasks ended 'stuck' on the home page; audio facts come from first-pass configurator pages.",
+    "modus_fit": [
+      {
+        "reason": "Their stereo packages are all Fusion, so MODUS PREACT efficiency and the Peak Cool look give them a step up from the Garmin brand.",
+        "fact": "Build 32 stereo options: '4 Speakers - Fusion Head Unit' up to '4 Speakers - 3 10\" Sub - 2 Amp - Fusion Headunit'.",
+        "modus_feature": "PREACT efficiency + Peak Cool look vs Fusion (Garmin)",
+        "source_url": "https://ltbboatworks.com/build-32/"
+      },
+      {
+        "reason": "Their top package runs three 10-inch subs on two amps under T-top or hardtop options, and PREACT pulls about 25 amps instead of 100 while ACTEQ stops clipping.",
+        "fact": "Build 32: '4 Speakers - 3 10\" Sub - 2 Amp - Fusion Headunit' $5,800; hardtop and T-top options.",
+        "modus_feature": "PREACT low current + ACTEQ",
+        "source_url": "https://ltbboatworks.com/build-32/"
+      },
+      {
+        "reason": "They already offer a 36-volt lithium battery, and PREACT amps run on anything from 9 to 58 volts, including lithium banks.",
+        "fact": "Build 25 options: '36V Lithium Battery w/ Tray +$1,800' and '3 Bank 36V Smart Charger'.",
+        "modus_feature": "PREACT (9-58 V, lithium-friendly)",
+        "source_url": "https://ltbboatworks.com/build/"
+      }
+    ],
+    "social_links": {
+      "facebook": "https://www.facebook.com/profile.php?id=100066728828950",
+      "instagram": "https://www.instagram.com/ltb_boatworks",
+      "youtube": "",
+      "x": "",
+      "tiktok": "",
+      "linkedin": "",
+      "other": []
+    },
+    "confidence": "high",
+    "blocked": "",
+    "browser_used": "jev-browser+playwright"
+  },
+  {
+    "id": 15,
+    "name": "Costa Custom Boats",
+    "url": "https://costacustomboats.com",
+    "active": "yes",
+    "audio_now": "Not found (home, 39TE model page, FAQ, contact and updates pages show no stereo, speaker or amp).",
+    "audio_standard_or_option": "Not found",
+    "audio_on_models": "Not found",
+    "audio_sources": [],
+    "other_clues": "Lead 'Costa not shown' CONFIRMED. Clearwater FL; models 264HC, 32TE, 34SV, 39TE; 39TE up to 2000 HP quad outboards, up to 81 mph, 17,000 lbs; every 39TE built to order with custom towers, electronics, lighting; 100% vacuum infused, 250+ boats delivered, (c) 2026. Updates page empty. No social profile link found; home page embeds Instagram posts and shows the handle @COSTACUSTOMBOATS. Research note: jev audio/news tasks ended 'stuck'; home hit max_steps.",
+    "modus_fit": [
+      {
+        "reason": "Their 39TE runs up to 81 mph on quad outboards, and PREACT's 14-gauge wire instead of 0-gauge saves weight on a performance build.",
+        "fact": "Home: 39TE 'POWER up to 2000 HP, SPEED up to 81 mph'; quad outboard.",
+        "modus_feature": "PREACT (14-gauge power wire, less copper and weight)",
+        "source_url": "https://costacustomboats.com/"
+      },
+      {
+        "reason": "Every 39TE is built to order with custom towers and electronics, so MODUS PREACT and ACTEQ can go into the tower speaker build from day one.",
+        "fact": "39TE page: built to order, customized 'towers, electronics, fishing equipment, lighting'.",
+        "modus_feature": "PREACT low current + ACTEQ",
+        "source_url": "https://costacustomboats.com/models?model=39te"
+      }
+    ],
+    "social_links": {
+      "facebook": "",
+      "instagram": "",
+      "youtube": "",
+      "x": "",
+      "tiktok": "",
+      "linkedin": "",
+      "other": []
+    },
+    "confidence": "medium",
+    "blocked": "",
+    "browser_used": "jev-browser+playwright"
+  },
+  {
+    "id": 16,
+    "name": "Aries EV",
+    "url": "https://ariesev.com",
+    "active": "yes",
+    "audio_now": "No audio brand named. Signature 4-Forward AWD spec: 'Multimedia 10 Inch Smart Touchscreen', 'Display 10\" Digital Infotainment Center', 'Speakers 4 x 6\" speakers in roof'. No amp or sub found. Other models not checked for audio.",
+    "audio_standard_or_option": "Listed in the model's specifications (appears standard on Signature S4F AWD; not stated as option)",
+    "audio_on_models": "Signature 4-Forward AWD (S4F AWD)",
+    "audio_sources": [
+      "https://ariesev.com/vehicles.php?model=signature-1"
+    ],
+    "other_clues": "NOT A BOAT: Plant City FL maker of electric golf carts/LSVs (Classic, Signature) and Sabre UTV, lithium across the lineup. Classic series and Signature 2WD: 48V 5kW AC, 105AH lithium. Signature S4F AWD: 72V dual 7.5kW, 72V 105AH LiFePO4, onboard 120V inverter (72 V is above PREACT's 9-58 V, needs a 12 or 48 V feed). Sabre XR2: 144V. 2027 lineup teased. Lead 'Aries EV not shown, has a touchscreen' PARTLY WRONG: touchscreen CONFIRMED and 4 x 6\" roof speakers are listed on the S4F AWD spec, no brand.",
+    "modus_fit": [
+      {
+        "reason": "Their Classic carts run 48-volt lithium packs, and PREACT amps work directly from 9 to 58 volts, so no converter is needed.",
+        "fact": "Classic series (C2G through C8): '48V 5KW AC Powertrain', '105AH Lithium Battery'.",
+        "modus_feature": "PREACT (9-58 V, 48 V and lithium, golf carts/EVs)",
+        "source_url": "https://ariesev.com/vehicles.php"
+      },
+      {
+        "reason": "The Signature AWD runs a 72-volt pack with four roof speakers, so a PREACT amp on a 12 or 48 volt DC-DC feed adds real power with low current draw.",
+        "fact": "Signature S4F AWD: 72V 105AH LiFePO4 battery; 'Speakers 4 x 6\" speakers in roof'.",
+        "modus_feature": "PREACT low current (~25 A) via 12/48 V DC-DC converter",
+        "source_url": "https://ariesev.com/vehicles.php?model=signature-1"
+      },
+      {
+        "reason": "Their touchscreen and roof speakers carry no audio brand, so MODUS gives them a named marine-grade package with ACTEQ protection for outdoor use.",
+        "fact": "S4F AWD spec lists a 10 inch smart touchscreen and 4 x 6\" roof speakers with no brand.",
+        "modus_feature": "Marine-grade branded upgrade + ACTEQ",
+        "source_url": "https://ariesev.com/vehicles.php?model=signature-1"
+      }
+    ],
+    "social_links": {
+      "facebook": "https://www.facebook.com/profile.php?id=61588161196994",
+      "instagram": "",
+      "youtube": "",
+      "x": "",
+      "tiktok": "",
+      "linkedin": "",
+      "other": []
+    },
+    "confidence": "high",
+    "blocked": "",
+    "browser_used": "jev-browser+playwright"
+  }
+]
