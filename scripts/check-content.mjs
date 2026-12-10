@@ -1,0 +1,150 @@
+#!/usr/bin/env node
+/**
+ * Checks /content against the build plan's data rules. Run: npm run check:content
+ *
+ * - Every department category exists in categories.json, and every category belongs to one department.
+ * - Every category has criteria whose weights add up to 100.
+ * - A product only has a score after it has been tested (testedOn set); scores are 0–10.
+ * - No "sponsored" (or similar) field anywhere in ranking data.
+ * - Hotspots, featured items, pros, Field Studies and authors point at records that exist.
+ */
+import fs from "node:fs";
+import path from "node:path";
+import matter from "gray-matter";
+
+const root = path.join(path.dirname(new URL(import.meta.url).pathname), "..", "content");
+const errors = [];
+const warnings = [];
+const err = (m) => errors.push(m);
+const warn = (m) => warnings.push(m);
+
+const readJson = (rel) => JSON.parse(fs.readFileSync(path.join(root, rel), "utf8"));
+const readDir = (rel) => {
+  const dir = path.join(root, rel);
+  if (!fs.existsSync(dir)) return [];
+  return fs
+    .readdirSync(dir)
+    .filter((f) => f.endsWith(".json") && !f.startsWith("_"))
+    .map((f) => ({ file: `${rel}/${f}`, data: JSON.parse(fs.readFileSync(path.join(dir, f), "utf8")) }));
+};
+const SLUG = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
+const ISO = /^\d{4}-\d{2}-\d{2}$/;
+const BANNED_KEYS = /sponsor|paid|promoted|advert|affiliate_rank|placement/i;
+
+function scanBannedKeys(obj, where) {
+  if (obj && typeof obj === "object") {
+    for (const [k, v] of Object.entries(obj)) {
+      if (BANNED_KEYS.test(k)) err(`${where}: field "${k}" is not allowed. No brand pays for placement.`);
+      scanBannedKeys(v, where);
+    }
+  }
+}
+
+const departments = readJson("departments.json");
+const categories = readJson("categories.json");
+const catBySlug = new Map(categories.map((c) => [c.slug, c]));
+const deptBySlug = new Map(departments.map((d) => [d.slug, d]));
+
+// Departments
+if (departments.length !== 22) warn(`departments.json has ${departments.length} departments (plan says 22).`);
+const numbers = new Set();
+for (const d of departments) {
+  if (!SLUG.test(d.slug)) err(`department "${d.name}": bad slug "${d.slug}"`);
+  if (numbers.has(d.number)) err(`department number ${d.number} is used twice`);
+  numbers.add(d.number);
+  if (!d.bigWord) err(`department ${d.slug}: missing bigWord`);
+  if (!d.description) err(`department ${d.slug}: missing description`);
+  for (const c of d.categories) {
+    const cat = catBySlug.get(c);
+    if (!cat) err(`department ${d.slug}: category "${c}" is not in categories.json`);
+    else if (cat.department !== d.slug) err(`category ${c} says department "${cat.department}" but is listed under ${d.slug}`);
+  }
+}
+
+// Categories
+const seen = new Set();
+for (const c of categories) {
+  const where = `category ${c.slug}`;
+  if (seen.has(c.slug)) err(`${where}: duplicate slug`);
+  seen.add(c.slug);
+  if (!SLUG.test(c.slug)) err(`${where}: bad slug`);
+  if (!deptBySlug.has(c.department)) err(`${where}: department "${c.department}" does not exist`);
+  else if (!deptBySlug.get(c.department).categories.includes(c.slug)) err(`${where}: not listed in its department's categories`);
+  if (!c.description) err(`${where}: missing description`);
+  if (!Array.isArray(c.criteria) || c.criteria.length === 0) err(`${where}: needs ranking criteria and weights`);
+  else {
+    const total = c.criteria.reduce((s, k) => s + (Number(k.weight) || 0), 0);
+    if (total !== 100) err(`${where}: criteria weights add up to ${total}, not 100`);
+    for (const k of c.criteria) {
+      if (!k.name || !k.description) err(`${where}: every criterion needs a name and description`);
+      if (!(k.weight > 0)) err(`${where}: criterion "${k.name}" needs a positive weight`);
+    }
+  }
+  if (c.lastUpdated !== null && !ISO.test(c.lastUpdated)) err(`${where}: lastUpdated must be YYYY-MM-DD or null`);
+  scanBannedKeys(c, where);
+}
+
+// Field Studies (read before products so test links can be checked)
+const fsDir = path.join(root, "field-studies");
+const posts = fs.existsSync(fsDir) ? fs.readdirSync(fsDir).filter((f) => f.endsWith(".mdx") && !f.startsWith("_")) : [];
+const postSlugs = new Set(posts.map((f) => f.replace(/\.mdx$/, "")));
+const authors = readJson("authors.json");
+const authorIds = new Set(authors.map((a) => a.id));
+for (const f of posts) {
+  const where = `field-studies/${f}`;
+  const { data } = matter(fs.readFileSync(path.join(fsDir, f), "utf8"));
+  for (const k of ["title", "type", "department", "author", "date", "readTime", "shortAnswer", "description"]) {
+    if (data[k] === undefined || data[k] === "") err(`${where}: missing front matter "${k}"`);
+  }
+  if (data.type && !["tested", "tip"].includes(data.type)) err(`${where}: type must be "tested" or "tip"`);
+  if (data.department && !deptBySlug.has(data.department)) err(`${where}: department "${data.department}" does not exist`);
+  if (data.category && !catBySlug.has(data.category)) err(`${where}: category "${data.category}" does not exist`);
+  if (data.author && !authorIds.has(data.author)) err(`${where}: author "${data.author}" is not in authors.json`);
+  if (data.hero && !fs.existsSync(path.join(root, "..", "public", data.hero))) err(`${where}: hero photo ${data.hero} not found in /public`);
+}
+
+// Products
+const products = readDir("products");
+const productSlugs = new Set();
+for (const { file, data: p } of products) {
+  if (productSlugs.has(p.slug)) err(`${file}: duplicate product slug "${p.slug}"`);
+  productSlugs.add(p.slug);
+  if (!SLUG.test(p.slug ?? "")) err(`${file}: bad slug`);
+  if (!catBySlug.has(p.category)) err(`${file}: category "${p.category}" does not exist`);
+  if (p.score !== null && p.score !== undefined) {
+    if (typeof p.score !== "number" || p.score < 0 || p.score > 10) err(`${file}: score must be a number from 0 to 10`);
+    if (!p.testedOn) err(`${file}: has a score but no testedOn date. Only tested products get a score.`);
+    if (!p.verdict) err(`${file}: tested products need a verdict`);
+  } else if (p.verdict) {
+    warn(`${file}: has a verdict but no score`);
+  }
+  if (p.testLink && !postSlugs.has(p.testLink)) err(`${file}: testLink "${p.testLink}" is not a Field Study`);
+  if (p.photo && !fs.existsSync(path.join(root, "..", "public", p.photo))) err(`${file}: photo ${p.photo} not found in /public`);
+  scanBannedKeys(p, file);
+}
+
+// Pros
+for (const { file, data: p } of readDir("pros")) {
+  if (!SLUG.test(p.slug ?? "")) err(`${file}: bad slug`);
+  for (const c of p.categories ?? []) if (!catBySlug.has(c)) err(`${file}: category "${c}" does not exist`);
+  if (!["mobile", "shop", "both"].includes(p.type)) err(`${file}: type must be mobile, shop or both`);
+  if (p.rating && !p.rating.source) err(`${file}: a rating needs a named source`);
+  scanBannedKeys(p, file);
+}
+
+// Home diagram and featured list
+const diagram = readJson("boat-diagram.json");
+if (diagram.hotspots.length !== 15) warn(`boat-diagram.json has ${diagram.hotspots.length} hotspots (plan says 15).`);
+for (const h of diagram.hotspots) if (!catBySlug.has(h.category)) err(`boat-diagram hotspot ${h.number}: category "${h.category}" does not exist`);
+const featured = readJson("featured.json");
+for (const i of featured.items) if (!catBySlug.has(i.category)) err(`featured.json: category "${i.category}" does not exist`);
+
+for (const w of warnings) console.warn(`warning: ${w}`);
+if (errors.length) {
+  for (const e of errors) console.error(`error: ${e}`);
+  console.error(`\n${errors.length} content error(s).`);
+  process.exit(1);
+}
+console.log(
+  `Content OK: ${departments.length} departments, ${categories.length} categories, ${products.length} products, ${posts.length} Field Studies.`
+);

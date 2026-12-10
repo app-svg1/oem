@@ -1,0 +1,155 @@
+/**
+ * Content records. Every ranking, product, pro and post is a record in
+ * /content, and pages fill themselves from these. See content/README.md.
+ */
+
+export type Department = {
+  /** Display number, 1–22. Shown as "01", "02"… */
+  number: number;
+  name: string;
+  slug: string;
+  /** The huge cropped word in the navy header, e.g. "Power." */
+  bigWord: string;
+  /** One-line description for index rows and meta descriptions. */
+  description: string;
+  /** Category slugs in display order. Each must exist in categories.json. */
+  categories: string[];
+};
+
+export type Criterion = {
+  name: string;
+  /** Percent weight. A category's weights add up to 100. */
+  weight: number;
+  /** What we measure and how, in a sentence. */
+  description: string;
+};
+
+export type Category = {
+  name: string;
+  slug: string;
+  /** Department slug. */
+  department: string;
+  /** One-line description for index rows and meta descriptions. */
+  description: string;
+  /** Ranking criteria and weights. The "How we rank" note reads from here. */
+  criteria: Criterion[];
+  /** ISO date the ranking was last updated, or null if not ranked yet. */
+  lastUpdated: string | null;
+};
+
+export type Spec = { label: string; value: string };
+
+export type Product = {
+  slug: string;
+  name: string;
+  brand: string;
+  /** Category slug. */
+  category: string;
+  /** Path under /public, e.g. "/photos/products/x.jpg", or null until photographed. */
+  photo: string | null;
+  photoAlt?: string;
+  specs: Spec[];
+  /**
+   * Score out of 10. Only set after the product has been tested.
+   * null means "not yet ranked" and the site never shows a number.
+   */
+  score: number | null;
+  /** One- or two-sentence verdict from testing, or null until tested. */
+  verdict: string | null;
+  /** ISO date tested, or null. */
+  testedOn: string | null;
+  /** Slug of the Field Study that documents the test, or null. */
+  testLink: string | null;
+};
+
+export type ProType = "mobile" | "shop" | "both";
+
+export type Pro = {
+  slug: string;
+  businessName: string;
+  /** Home city, e.g. "Fort Lauderdale". */
+  city: string;
+  /** Cities or areas they cover. */
+  serviceArea: string[];
+  type: ProType;
+  /** Plain-language services, e.g. "Ceramic coating". */
+  services: string[];
+  /** Category slugs they detail or install, for "Find a pro" links. */
+  categories: string[];
+  phone: string;
+  website?: string;
+  email?: string;
+  /** Paths under /public. First photo is the card photo. */
+  photos: string[];
+  /** Public rating, only if it comes from a named source. */
+  rating?: { value: number; count: number; source: string } | null;
+  /** ISO date we last confirmed the listing, or null if not verified yet. */
+  verifiedDate: string | null;
+  description: string;
+};
+
+export type FieldStudyType = "tested" | "tip";
+
+export type FieldStudyFrontmatter = {
+  title: string;
+  type: FieldStudyType;
+  /** Department slug. */
+  department: string;
+  /** Category slug this post supports, if any (links to its ranking). */
+  category?: string;
+  /** Author id from authors.json. */
+  author: string;
+  /** ISO date. */
+  date: string;
+  /** Minutes. */
+  readTime: number;
+  /** Hero photo path under /public, or omitted until photographed. */
+  hero?: string;
+  heroAlt?: string;
+  /** Planned hero shot, shown on the placeholder until the photo exists. */
+  heroShot?: string;
+  /** The short answer shown at the top of the post (and to answer engines). */
+  shortAnswer: string;
+  /** Meta description. */
+  description: string;
+};
+
+export type FieldStudy = FieldStudyFrontmatter & {
+  slug: string;
+  /** Raw MDX body (without front matter). */
+  body: string;
+};
+
+export type Author = {
+  id: string;
+  name: string;
+  role: string;
+  photo: string | null;
+  bio: string;
+};
+
+export type Hotspot = {
+  number: number;
+  label: string;
+  /** Category slug the hotspot links to. */
+  category: string;
+  /** Position on the diagram, in percent of width/height. */
+  x: number;
+  y: number;
+};
+
+export type BoatDiagram = {
+  /** Photo path under /public once the real photo exists; null shows the drawn placeholder. */
+  photo: string | null;
+  photoAlt: string;
+  hotspots: Hotspot[];
+};
+
+export type FeaturedList = {
+  title: string;
+  bigWord: string;
+  intro: string;
+  /** ISO date. */
+  updated: string;
+  items: { category: string; note: string }[];
+};

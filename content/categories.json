@@ -1,0 +1,714 @@
+[
+  {
+    "name": "Lithium batteries",
+    "slug": "lithium-batteries",
+    "department": "batteries-and-power",
+    "description": "",
+    "criteria": [],
+    "lastUpdated": null
+  },
+  {
+    "name": "AGM batteries",
+    "slug": "agm-batteries",
+    "department": "batteries-and-power",
+    "description": "",
+    "criteria": [],
+    "lastUpdated": null
+  },
+  {
+    "name": "Battery chargers",
+    "slug": "battery-chargers",
+    "department": "batteries-and-power",
+    "description": "",
+    "criteria": [],
+    "lastUpdated": null
+  },
+  {
+    "name": "Marine solar panels",
+    "slug": "marine-solar-panels",
+    "department": "batteries-and-power",
+    "description": "",
+    "criteria": [],
+    "lastUpdated": null
+  },
+  {
+    "name": "Inverters",
+    "slug": "inverters",
+    "department": "batteries-and-power",
+    "description": "",
+    "criteria": [],
+    "lastUpdated": null
+  },
+  {
+    "name": "Chartplotters",
+    "slug": "chartplotters",
+    "department": "navigation-and-electronics",
+    "description": "",
+    "criteria": [],
+    "lastUpdated": null
+  },
+  {
+    "name": "Fish finders",
+    "slug": "fish-finders",
+    "department": "navigation-and-electronics",
+    "description": "",
+    "criteria": [],
+    "lastUpdated": null
+  },
+  {
+    "name": "Marine radar",
+    "slug": "marine-radar",
+    "department": "navigation-and-electronics",
+    "description": "",
+    "criteria": [],
+    "lastUpdated": null
+  },
+  {
+    "name": "Autopilots",
+    "slug": "autopilots",
+    "department": "navigation-and-electronics",
+    "description": "",
+    "criteria": [],
+    "lastUpdated": null
+  },
+  {
+    "name": "VHF radios",
+    "slug": "vhf-radios",
+    "department": "communication",
+    "description": "",
+    "criteria": [],
+    "lastUpdated": null
+  },
+  {
+    "name": "Handheld VHF radios",
+    "slug": "handheld-vhf-radios",
+    "department": "communication",
+    "description": "",
+    "criteria": [],
+    "lastUpdated": null
+  },
+  {
+    "name": "VHF antennas",
+    "slug": "vhf-antennas",
+    "department": "communication",
+    "description": "",
+    "criteria": [],
+    "lastUpdated": null
+  },
+  {
+    "name": "EPIRBs and PLBs",
+    "slug": "epirbs-and-plbs",
+    "department": "communication",
+    "description": "",
+    "criteria": [],
+    "lastUpdated": null
+  },
+  {
+    "name": "Marine stereos",
+    "slug": "marine-stereos",
+    "department": "audio",
+    "description": "",
+    "criteria": [],
+    "lastUpdated": null
+  },
+  {
+    "name": "Marine speakers",
+    "slug": "marine-speakers",
+    "department": "audio",
+    "description": "",
+    "criteria": [],
+    "lastUpdated": null
+  },
+  {
+    "name": "Tower speakers",
+    "slug": "tower-speakers",
+    "department": "audio",
+    "description": "",
+    "criteria": [],
+    "lastUpdated": null
+  },
+  {
+    "name": "Marine amplifiers",
+    "slug": "marine-amplifiers",
+    "department": "audio",
+    "description": "",
+    "criteria": [],
+    "lastUpdated": null
+  },
+  {
+    "name": "Marine subwoofers",
+    "slug": "marine-subwoofers",
+    "department": "audio",
+    "description": "",
+    "criteria": [],
+    "lastUpdated": null
+  },
+  {
+    "name": "Navigation lights",
+    "slug": "navigation-lights",
+    "department": "lighting",
+    "description": "",
+    "criteria": [],
+    "lastUpdated": null
+  },
+  {
+    "name": "Underwater lights",
+    "slug": "underwater-lights",
+    "department": "lighting",
+    "description": "",
+    "criteria": [],
+    "lastUpdated": null
+  },
+  {
+    "name": "Spreader lights",
+    "slug": "spreader-lights",
+    "department": "lighting",
+    "description": "",
+    "criteria": [],
+    "lastUpdated": null
+  },
+  {
+    "name": "Interior LED lights",
+    "slug": "interior-led-lights",
+    "department": "lighting",
+    "description": "",
+    "criteria": [],
+    "lastUpdated": null
+  },
+  {
+    "name": "Anchors",
+    "slug": "anchors",
+    "department": "anchoring-and-docking",
+    "description": "",
+    "criteria": [],
+    "lastUpdated": null
+  },
+  {
+    "name": "Windlasses",
+    "slug": "windlasses",
+    "department": "anchoring-and-docking",
+    "description": "",
+    "criteria": [],
+    "lastUpdated": null
+  },
+  {
+    "name": "Shallow-water anchors",
+    "slug": "shallow-water-anchors",
+    "department": "anchoring-and-docking",
+    "description": "",
+    "criteria": [],
+    "lastUpdated": null
+  },
+  {
+    "name": "Dock lines",
+    "slug": "dock-lines",
+    "department": "anchoring-and-docking",
+    "description": "",
+    "criteria": [],
+    "lastUpdated": null
+  },
+  {
+    "name": "Fenders",
+    "slug": "fenders",
+    "department": "anchoring-and-docking",
+    "description": "",
+    "criteria": [],
+    "lastUpdated": null
+  },
+  {
+    "name": "Life jackets",
+    "slug": "life-jackets",
+    "department": "safety-gear",
+    "description": "",
+    "criteria": [],
+    "lastUpdated": null
+  },
+  {
+    "name": "Inflatable PFDs",
+    "slug": "inflatable-pfds",
+    "department": "safety-gear",
+    "description": "",
+    "criteria": [],
+    "lastUpdated": null
+  },
+  {
+    "name": "Fire extinguishers",
+    "slug": "fire-extinguishers",
+    "department": "safety-gear",
+    "description": "",
+    "criteria": [],
+    "lastUpdated": null
+  },
+  {
+    "name": "Throwable devices",
+    "slug": "throwable-devices",
+    "department": "safety-gear",
+    "description": "",
+    "criteria": [],
+    "lastUpdated": null
+  },
+  {
+    "name": "Visual distress signals",
+    "slug": "visual-distress-signals",
+    "department": "safety-gear",
+    "description": "",
+    "criteria": [],
+    "lastUpdated": null
+  },
+  {
+    "name": "Outboard motors",
+    "slug": "outboard-motors",
+    "department": "engines-and-propulsion",
+    "description": "",
+    "criteria": [],
+    "lastUpdated": null
+  },
+  {
+    "name": "Propellers",
+    "slug": "propellers",
+    "department": "engines-and-propulsion",
+    "description": "",
+    "criteria": [],
+    "lastUpdated": null
+  },
+  {
+    "name": "Trolling motors",
+    "slug": "trolling-motors",
+    "department": "engines-and-propulsion",
+    "description": "",
+    "criteria": [],
+    "lastUpdated": null
+  },
+  {
+    "name": "Trim tabs",
+    "slug": "trim-tabs",
+    "department": "engines-and-propulsion",
+    "description": "",
+    "criteria": [],
+    "lastUpdated": null
+  },
+  {
+    "name": "Fuel-water separators",
+    "slug": "fuel-water-separators",
+    "department": "fuel-systems",
+    "description": "",
+    "criteria": [],
+    "lastUpdated": null
+  },
+  {
+    "name": "Fuel stabilizers",
+    "slug": "fuel-stabilizers",
+    "department": "fuel-systems",
+    "description": "",
+    "criteria": [],
+    "lastUpdated": null
+  },
+  {
+    "name": "Portable fuel tanks",
+    "slug": "portable-fuel-tanks",
+    "department": "fuel-systems",
+    "description": "",
+    "criteria": [],
+    "lastUpdated": null
+  },
+  {
+    "name": "Bilge pumps",
+    "slug": "bilge-pumps",
+    "department": "pumps-and-plumbing",
+    "description": "",
+    "criteria": [],
+    "lastUpdated": null
+  },
+  {
+    "name": "Float switches",
+    "slug": "float-switches",
+    "department": "pumps-and-plumbing",
+    "description": "",
+    "criteria": [],
+    "lastUpdated": null
+  },
+  {
+    "name": "Livewell pumps",
+    "slug": "livewell-pumps",
+    "department": "pumps-and-plumbing",
+    "description": "",
+    "criteria": [],
+    "lastUpdated": null
+  },
+  {
+    "name": "Washdown pumps",
+    "slug": "washdown-pumps",
+    "department": "pumps-and-plumbing",
+    "description": "",
+    "criteria": [],
+    "lastUpdated": null
+  },
+  {
+    "name": "Freshwater pumps",
+    "slug": "freshwater-pumps",
+    "department": "pumps-and-plumbing",
+    "description": "",
+    "criteria": [],
+    "lastUpdated": null
+  },
+  {
+    "name": "Boat soaps",
+    "slug": "boat-soaps",
+    "department": "cleaning-and-detailing",
+    "description": "",
+    "criteria": [],
+    "lastUpdated": null
+  },
+  {
+    "name": "Hull stain removers",
+    "slug": "hull-stain-removers",
+    "department": "cleaning-and-detailing",
+    "description": "",
+    "criteria": [],
+    "lastUpdated": null
+  },
+  {
+    "name": "Vinyl cleaners",
+    "slug": "vinyl-cleaners",
+    "department": "cleaning-and-detailing",
+    "description": "",
+    "criteria": [],
+    "lastUpdated": null
+  },
+  {
+    "name": "Metal polish",
+    "slug": "metal-polish",
+    "department": "cleaning-and-detailing",
+    "description": "",
+    "criteria": [],
+    "lastUpdated": null
+  },
+  {
+    "name": "Ceramic coatings",
+    "slug": "ceramic-coatings",
+    "department": "coatings-and-paint",
+    "description": "",
+    "criteria": [],
+    "lastUpdated": null
+  },
+  {
+    "name": "Boat wax",
+    "slug": "boat-wax",
+    "department": "coatings-and-paint",
+    "description": "",
+    "criteria": [],
+    "lastUpdated": null
+  },
+  {
+    "name": "Gelcoat compounds",
+    "slug": "gelcoat-compounds",
+    "department": "coatings-and-paint",
+    "description": "",
+    "criteria": [],
+    "lastUpdated": null
+  },
+  {
+    "name": "Antifouling paint",
+    "slug": "antifouling-paint",
+    "department": "coatings-and-paint",
+    "description": "",
+    "criteria": [],
+    "lastUpdated": null
+  },
+  {
+    "name": "Boat covers",
+    "slug": "boat-covers",
+    "department": "covers-and-canvas",
+    "description": "",
+    "criteria": [],
+    "lastUpdated": null
+  },
+  {
+    "name": "Bimini tops",
+    "slug": "bimini-tops",
+    "department": "covers-and-canvas",
+    "description": "",
+    "criteria": [],
+    "lastUpdated": null
+  },
+  {
+    "name": "Console covers",
+    "slug": "console-covers",
+    "department": "covers-and-canvas",
+    "description": "",
+    "criteria": [],
+    "lastUpdated": null
+  },
+  {
+    "name": "Helm seats",
+    "slug": "helm-seats",
+    "department": "seating-and-decking",
+    "description": "",
+    "criteria": [],
+    "lastUpdated": null
+  },
+  {
+    "name": "Seat cushions",
+    "slug": "seat-cushions",
+    "department": "seating-and-decking",
+    "description": "",
+    "criteria": [],
+    "lastUpdated": null
+  },
+  {
+    "name": "Traction decking",
+    "slug": "traction-decking",
+    "department": "seating-and-decking",
+    "description": "",
+    "criteria": [],
+    "lastUpdated": null
+  },
+  {
+    "name": "Marine carpet",
+    "slug": "marine-carpet",
+    "department": "seating-and-decking",
+    "description": "",
+    "criteria": [],
+    "lastUpdated": null
+  },
+  {
+    "name": "Rod holders",
+    "slug": "rod-holders",
+    "department": "fishing-and-rigging",
+    "description": "",
+    "criteria": [],
+    "lastUpdated": null
+  },
+  {
+    "name": "Outriggers",
+    "slug": "outriggers",
+    "department": "fishing-and-rigging",
+    "description": "",
+    "criteria": [],
+    "lastUpdated": null
+  },
+  {
+    "name": "Downriggers",
+    "slug": "downriggers",
+    "department": "fishing-and-rigging",
+    "description": "",
+    "criteria": [],
+    "lastUpdated": null
+  },
+  {
+    "name": "Fish boxes",
+    "slug": "fish-boxes",
+    "department": "fishing-and-rigging",
+    "description": "",
+    "criteria": [],
+    "lastUpdated": null
+  },
+  {
+    "name": "Towables",
+    "slug": "towables",
+    "department": "watersports",
+    "description": "",
+    "criteria": [],
+    "lastUpdated": null
+  },
+  {
+    "name": "Tow ropes",
+    "slug": "tow-ropes",
+    "department": "watersports",
+    "description": "",
+    "criteria": [],
+    "lastUpdated": null
+  },
+  {
+    "name": "Inflatable paddle boards",
+    "slug": "inflatable-paddle-boards",
+    "department": "watersports",
+    "description": "",
+    "criteria": [],
+    "lastUpdated": null
+  },
+  {
+    "name": "Swim ladders",
+    "slug": "swim-ladders",
+    "department": "watersports",
+    "description": "",
+    "criteria": [],
+    "lastUpdated": null
+  },
+  {
+    "name": "Trailer winches",
+    "slug": "trailer-winches",
+    "department": "trailering",
+    "description": "",
+    "criteria": [],
+    "lastUpdated": null
+  },
+  {
+    "name": "Trailer tires",
+    "slug": "trailer-tires",
+    "department": "trailering",
+    "description": "",
+    "criteria": [],
+    "lastUpdated": null
+  },
+  {
+    "name": "Trailer lights",
+    "slug": "trailer-lights",
+    "department": "trailering",
+    "description": "",
+    "criteria": [],
+    "lastUpdated": null
+  },
+  {
+    "name": "Bearing protectors",
+    "slug": "bearing-protectors",
+    "department": "trailering",
+    "description": "",
+    "criteria": [],
+    "lastUpdated": null
+  },
+  {
+    "name": "Marine air conditioners",
+    "slug": "marine-air-conditioners",
+    "department": "climate-and-ventilation",
+    "description": "",
+    "criteria": [],
+    "lastUpdated": null
+  },
+  {
+    "name": "12V fans",
+    "slug": "12v-fans",
+    "department": "climate-and-ventilation",
+    "description": "",
+    "criteria": [],
+    "lastUpdated": null
+  },
+  {
+    "name": "Solar vents",
+    "slug": "solar-vents",
+    "department": "climate-and-ventilation",
+    "description": "",
+    "criteria": [],
+    "lastUpdated": null
+  },
+  {
+    "name": "Dehumidifiers",
+    "slug": "dehumidifiers",
+    "department": "climate-and-ventilation",
+    "description": "",
+    "criteria": [],
+    "lastUpdated": null
+  },
+  {
+    "name": "Hydraulic steering",
+    "slug": "hydraulic-steering",
+    "department": "steering-and-controls",
+    "description": "",
+    "criteria": [],
+    "lastUpdated": null
+  },
+  {
+    "name": "Steering wheels",
+    "slug": "steering-wheels",
+    "department": "steering-and-controls",
+    "description": "",
+    "criteria": [],
+    "lastUpdated": null
+  },
+  {
+    "name": "Engine gauges",
+    "slug": "engine-gauges",
+    "department": "steering-and-controls",
+    "description": "",
+    "criteria": [],
+    "lastUpdated": null
+  },
+  {
+    "name": "Cleats",
+    "slug": "cleats",
+    "department": "hardware-and-deck",
+    "description": "",
+    "criteria": [],
+    "lastUpdated": null
+  },
+  {
+    "name": "Marine sealants",
+    "slug": "marine-sealants",
+    "department": "hardware-and-deck",
+    "description": "",
+    "criteria": [],
+    "lastUpdated": null
+  },
+  {
+    "name": "Deck hatches",
+    "slug": "deck-hatches",
+    "department": "hardware-and-deck",
+    "description": "",
+    "criteria": [],
+    "lastUpdated": null
+  },
+  {
+    "name": "Stainless fasteners",
+    "slug": "stainless-fasteners",
+    "department": "hardware-and-deck",
+    "description": "",
+    "criteria": [],
+    "lastUpdated": null
+  },
+  {
+    "name": "Marine toilets",
+    "slug": "marine-toilets",
+    "department": "galley-and-head",
+    "description": "",
+    "criteria": [],
+    "lastUpdated": null
+  },
+  {
+    "name": "Rail-mount grills",
+    "slug": "rail-mount-grills",
+    "department": "galley-and-head",
+    "description": "",
+    "criteria": [],
+    "lastUpdated": null
+  },
+  {
+    "name": "12V refrigerators",
+    "slug": "12v-refrigerators",
+    "department": "galley-and-head",
+    "description": "",
+    "criteria": [],
+    "lastUpdated": null
+  },
+  {
+    "name": "Marine coolers",
+    "slug": "marine-coolers",
+    "department": "galley-and-head",
+    "description": "",
+    "criteria": [],
+    "lastUpdated": null
+  },
+  {
+    "name": "Boat monitoring systems",
+    "slug": "boat-monitoring-systems",
+    "department": "security-and-monitoring",
+    "description": "",
+    "criteria": [],
+    "lastUpdated": null
+  },
+  {
+    "name": "Marine cameras",
+    "slug": "marine-cameras",
+    "department": "security-and-monitoring",
+    "description": "",
+    "criteria": [],
+    "lastUpdated": null
+  },
+  {
+    "name": "Outboard locks",
+    "slug": "outboard-locks",
+    "department": "security-and-monitoring",
+    "description": "",
+    "criteria": [],
+    "lastUpdated": null
+  }
+]

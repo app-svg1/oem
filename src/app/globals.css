@@ -1,0 +1,90 @@
+@import "tailwindcss";
+
+/*
+ * Best for Boats design tokens (from the build plan's DESIGN.md summary).
+ * When the Stitch exports and DESIGN.md are added to /design, check these
+ * values against them; every component reads from here.
+ */
+@theme {
+  /* Colors */
+  --color-navy: #0c1e24;
+  --color-navy-2: #16303a; /* slightly lifted navy for hover/dividers on navy */
+  --color-orange: #ff7f4d; /* accent: stripes, buttons, hotspots */
+  --color-orange-text: #c45326; /* orange used for text on light backgrounds */
+  --color-stone: #ecebe6; /* tiles */
+  --color-fog: #f4f6f7; /* light section backgrounds */
+  --color-studio: #d9dcda; /* studio grey: product photo backdrop */
+  --color-hairline: #dce1e3; /* rules and borders */
+  --color-ink: #0c1e24; /* body text = navy */
+  --color-muted: #5b6b70; /* secondary text on light backgrounds */
+  --color-muted-on-navy: #a9b6ba; /* secondary text on navy */
+
+  /* Type */
+  --font-display: var(--font-barlow-condensed), "Arial Narrow", Arial, sans-serif;
+  --font-sans: var(--font-barlow), Arial, Helvetica, sans-serif;
+
+  /* Shape: mostly square */
+  --radius-tile: 10px; /* tiles and the search field */
+  --radius-button: 4px; /* buttons */
+
+  /* Layout */
+  --container-site: 1280px;
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    background: #ffffff;
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    line-height: 0.95;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-orange);
+    outline-offset: 2px;
+  }
+
+  ::selection {
+    background: var(--color-orange);
+    color: var(--color-navy);
+  }
+}
+
+/* Tabular figures for every score and count. */
+@utility nums {
+  font-variant-numeric: tabular-nums lining-nums;
+}
+
+/* Small all-caps label used by the ledger, eyebrows and meta lines. */
+@utility label {
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+
+/* Centered page container with side padding that tightens on phones. */
+@utility site-container {
+  width: 100%;
+  max-width: var(--container-site);
+  margin-inline: auto;
+  padding-inline: 1.25rem;
+  @media (min-width: 768px) {
+    padding-inline: 2.5rem;
+  }
+}

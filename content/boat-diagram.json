@@ -1,0 +1,21 @@
+{
+  "photo": null,
+  "photoAlt": "Side view of a center console boat with numbered parts",
+  "hotspots": [
+    { "number": 1, "label": "Navigation lights", "category": "navigation-lights", "x": 47, "y": 12 },
+    { "number": 2, "label": "VHF antenna", "category": "vhf-antennas", "x": 38, "y": 8 },
+    { "number": 3, "label": "Tower speakers", "category": "tower-speakers", "x": 56, "y": 24 },
+    { "number": 4, "label": "Chartplotter", "category": "chartplotters", "x": 47, "y": 42 },
+    { "number": 5, "label": "VHF radio", "category": "vhf-radios", "x": 52, "y": 47 },
+    { "number": 6, "label": "Helm seat", "category": "helm-seats", "x": 60, "y": 50 },
+    { "number": 7, "label": "Lithium battery", "category": "lithium-batteries", "x": 48, "y": 60 },
+    { "number": 8, "label": "Outboard motor", "category": "outboard-motors", "x": 88, "y": 45 },
+    { "number": 9, "label": "Propeller", "category": "propellers", "x": 90, "y": 80 },
+    { "number": 10, "label": "Trim tabs", "category": "trim-tabs", "x": 81, "y": 72 },
+    { "number": 11, "label": "Bilge pump", "category": "bilge-pumps", "x": 74, "y": 68 },
+    { "number": 12, "label": "Livewell pump", "category": "livewell-pumps", "x": 68, "y": 58 },
+    { "number": 13, "label": "Hull coating", "category": "ceramic-coatings", "x": 32, "y": 66 },
+    { "number": 14, "label": "Anchor", "category": "anchors", "x": 10, "y": 52 },
+    { "number": 15, "label": "Fenders", "category": "fenders", "x": 24, "y": 58 }
+  ]
+}

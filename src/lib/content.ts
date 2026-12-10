@@ -1,0 +1,177 @@
+/**
+ * Content loaders. Server-only: these read /content from disk at build time.
+ * Client components should receive plain data as props instead of importing this.
+ */
+import fs from "node:fs";
+import path from "node:path";
+import matter from "gray-matter";
+import type {
+  Author,
+  BoatDiagram,
+  Category,
+  Department,
+  FeaturedList,
+  FieldStudy,
+  FieldStudyFrontmatter,
+  Pro,
+  Product,
+} from "./types";
+
+const CONTENT_DIR = path.join(process.cwd(), "content");
+
+function readJson<T>(relPath: string): T {
+  return JSON.parse(fs.readFileSync(path.join(CONTENT_DIR, relPath), "utf8")) as T;
+}
+
+/** Reads every *.json in a folder, skipping files that start with "_" (examples, drafts). */
+function readJsonDir<T>(relDir: string): T[] {
+  const dir = path.join(CONTENT_DIR, relDir);
+  if (!fs.existsSync(dir)) return [];
+  return fs
+    .readdirSync(dir)
+    .filter((f) => f.endsWith(".json") && !f.startsWith("_"))
+    .sort()
+    .map((f) => JSON.parse(fs.readFileSync(path.join(dir, f), "utf8")) as T);
+}
+
+/* Departments and categories */
+
+export function getDepartments(): Department[] {
+  return readJson<Department[]>("departments.json").sort((a, b) => a.number - b.number);
+}
+
+export function getDepartment(slug: string): Department | undefined {
+  return getDepartments().find((d) => d.slug === slug);
+}
+
+export function getCategories(): Category[] {
+  return readJson<Category[]>("categories.json");
+}
+
+export function getCategory(slug: string): Category | undefined {
+  return getCategories().find((c) => c.slug === slug);
+}
+
+/** Categories of a department, in the department's display order. */
+export function getCategoriesForDepartment(departmentSlug: string): Category[] {
+  const dept = getDepartment(departmentSlug);
+  if (!dept) return [];
+  const all = getCategories();
+  return dept.categories
+    .map((slug) => all.find((c) => c.slug === slug))
+    .filter((c): c is Category => Boolean(c));
+}
+
+/** URL of a category ranking page. */
+export function categoryHref(category: Pick<Category, "slug" | "department">): string {
+  return `/rankings/${category.department}/${category.slug}`;
+}
+
+/* Products */
+
+export function getProducts(): Product[] {
+  return readJsonDir<Product>("products");
+}
+
+export function getProduct(slug: string): Product | undefined {
+  return getProducts().find((p) => p.slug === slug);
+}
+
+/**
+ * Products in a category. Tested products come first, best score first;
+ * products not yet ranked follow in name order and never get a rank number.
+ */
+export function getProductsForCategory(categorySlug: string): Product[] {
+  return getProducts()
+    .filter((p) => p.category === categorySlug)
+    .sort((a, b) => {
+      if (a.score !== null && b.score !== null) return b.score - a.score;
+      if (a.score !== null) return -1;
+      if (b.score !== null) return 1;
+      return a.name.localeCompare(b.name);
+    });
+}
+
+/** Only tested products can be ranked. Returns them in rank order. */
+export function getRankedProducts(categorySlug: string): Product[] {
+  return getProductsForCategory(categorySlug).filter((p) => p.score !== null);
+}
+
+/** The #1 pick, or undefined until at least one product has been tested. */
+export function getTopPick(categorySlug: string): Product | undefined {
+  return getRankedProducts(categorySlug)[0];
+}
+
+/* Pros */
+
+export function getPros(): Pro[] {
+  return readJsonDir<Pro>("pros").sort((a, b) => a.businessName.localeCompare(b.businessName));
+}
+
+export function getPro(slug: string): Pro | undefined {
+  return getPros().find((p) => p.slug === slug);
+}
+
+export function getProsForCategory(categorySlug: string): Pro[] {
+  return getPros().filter((p) => p.categories.includes(categorySlug));
+}
+
+/* Field Studies */
+
+const FIELD_STUDIES_DIR = path.join(CONTENT_DIR, "field-studies");
+
+function readFieldStudy(file: string): FieldStudy {
+  const raw = fs.readFileSync(path.join(FIELD_STUDIES_DIR, file), "utf8");
+  const { data, content } = matter(raw);
+  const fm = data as FieldStudyFrontmatter;
+  const rawDate: unknown = data.date;
+  return {
+    ...fm,
+    // gray-matter turns unquoted YAML dates into Date objects.
+    date: rawDate instanceof Date ? rawDate.toISOString().slice(0, 10) : String(rawDate),
+    slug: file.replace(/\.mdx$/, ""),
+    body: content,
+  };
+}
+
+/** All Field Studies, newest first. Files starting with "_" are drafts and skipped. */
+export function getFieldStudies(): FieldStudy[] {
+  if (!fs.existsSync(FIELD_STUDIES_DIR)) return [];
+  return fs
+    .readdirSync(FIELD_STUDIES_DIR)
+    .filter((f) => f.endsWith(".mdx") && !f.startsWith("_"))
+    .map(readFieldStudy)
+    .sort((a, b) => b.date.localeCompare(a.date));
+}
+
+export function getFieldStudy(slug: string): FieldStudy | undefined {
+  return getFieldStudies().find((p) => p.slug === slug);
+}
+
+export function getFieldStudiesForCategory(categorySlug: string): FieldStudy[] {
+  return getFieldStudies().filter((p) => p.category === categorySlug);
+}
+
+export function getFieldStudiesForDepartment(departmentSlug: string): FieldStudy[] {
+  return getFieldStudies().filter((p) => p.department === departmentSlug);
+}
+
+/* Authors */
+
+export function getAuthors(): Author[] {
+  return readJson<Author[]>("authors.json");
+}
+
+export function getAuthor(id: string): Author | undefined {
+  return getAuthors().find((a) => a.id === id);
+}
+
+/* Home page and featured list */
+
+export function getBoatDiagram(): BoatDiagram {
+  return readJson<BoatDiagram>("boat-diagram.json");
+}
+
+export function getFeaturedList(): FeaturedList {
+  return readJson<FeaturedList>("featured.json");
+}

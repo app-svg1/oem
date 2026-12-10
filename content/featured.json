@@ -1,0 +1,18 @@
+{
+  "title": "The South Florida starter list",
+  "bigWord": "Featured.",
+  "intro": "Sun, salt, summer storms and shallow flats are hard on boats down here. These are the rankings we're building first, because they're the upgrades South Florida owners ask about most.",
+  "updated": "2026-12-09",
+  "items": [
+    { "category": "ceramic-coatings", "note": "Year-round UV is the fastest way to chalk a gelcoat. A coating is the first line of defense." },
+    { "category": "boat-covers", "note": "A cover that fits and breathes keeps afternoon storms and sun off everything else on this list." },
+    { "category": "bilge-pumps", "note": "Summer downpours fill a boat on a lift fast. The pump and its float switch are what save it." },
+    { "category": "lithium-batteries", "note": "Lighter, longer-lasting power for electronics, trolling motors and sound systems." },
+    { "category": "vhf-radios", "note": "Your best way to reach help offshore, where cell coverage drops out." },
+    { "category": "shallow-water-anchors", "note": "Built for the flats of Biscayne Bay and the Keys, where a hook isn't the right tool." },
+    { "category": "fuel-water-separators", "note": "Ethanol fuel and humid air mean water in the tank. A good separator protects the engine." },
+    { "category": "marine-air-conditioners", "note": "For cabin boats, cooling is what makes July usable." },
+    { "category": "tower-speakers", "note": "Sandbar days are a big part of boating here. These have to survive sun and spray." },
+    { "category": "boat-monitoring-systems", "note": "Know your bilge, battery and location from home, especially during hurricane season." }
+  ]
+}
