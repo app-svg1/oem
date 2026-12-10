@@ -1,45 +1,58 @@
 import type { ReactNode } from "react";
+import type { Product } from "@/lib/types";
 import { cx } from "./cx";
+import { testedScore } from "./tested";
 
-export type BadgeTone = "tested" | "tip" | "top" | "pending" | "neutral";
+export type BadgeTone = "tested" | "tip" | "top" | "pending";
 
 const toneClasses: Record<BadgeTone, string> = {
-  tested: "bg-navy text-white border-navy",
-  tip: "border-orange-text text-orange-text bg-transparent",
-  top: "bg-orange text-navy border-orange",
-  pending: "bg-studio text-ink border-studio",
-  neutral: "border-hairline text-muted bg-white",
+  // The orange "TESTED" tag on the Field Study post hero.
+  tested: "bg-accent text-on-accent",
+  tip: "bg-fog text-ink",
+  top: "bg-navy text-paper",
+  pending: "bg-studio text-ink",
 };
 
-const defaultLabels: Partial<Record<BadgeTone, string>> = {
+const defaultLabels: Record<BadgeTone, string> = {
   tested: "Tested",
   tip: "Tip",
   top: "#1 pick",
   pending: "Not yet ranked",
 };
 
-export type BadgeProps = {
-  tone: BadgeTone;
+type BadgeBase = {
   /** Defaults: tested "Tested", tip "Tip", top "#1 pick", pending "Not yet ranked". */
   children?: ReactNode;
   className?: string;
 };
 
+export type BadgeProps =
+  | (BadgeBase & { tone: "tested" | "tip" | "pending" })
+  | (BadgeBase & {
+      tone: "top";
+      /**
+       * The product the "#1 pick" badge is for: the first of getRankedProducts(). Required, so the
+       * badge can check it: it renders nothing unless the product has a tested score.
+       */
+      product: Pick<Product, "score"> | null | undefined;
+    });
+
 /**
- * Small pill in label type. tested = navy, tip = orange-text outline,
- * top = orange "#1 pick" (only for a tested #1), pending = studio grey "Not yet ranked".
- * Never render tone="top" yourself for a product without a tested score; RankRow does it for you.
+ * Small square-cornered tag in label caps, from the post export
+ * (px-sm py-xs rounded-sm bg-accent text-label-caps uppercase text-on-accent).
+ * tone="top" is only for the tested rank-1 product, and renders nothing for an untested one.
  */
-export function Badge({ tone, children, className }: BadgeProps) {
+export function Badge(props: BadgeProps) {
+  const { tone, children, className } = props;
+  if (props.tone === "top" && testedScore(props.product) === null) return null;
   return (
     <span
       className={cx(
-        "label nums inline-flex h-6 shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full border px-2.5",
+        "inline-block w-fit shrink-0 whitespace-nowrap rounded-sm px-sm py-xs font-label text-label-caps uppercase tabular-nums",
         toneClasses[tone],
         className,
       )}
     >
-      {tone === "tested" && <span aria-hidden="true" className="h-1.5 w-1.5 rounded-full bg-orange" />}
       {children ?? defaultLabels[tone]}
     </span>
   );

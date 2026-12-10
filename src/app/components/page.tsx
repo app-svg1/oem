@@ -9,170 +9,161 @@ import {
   Chip,
   ChipGroup,
   EmptyState,
-  Eyebrow,
+  FeaturedCard,
+  FeaturedCards,
   IndexList,
   IndexRow,
   JsonLd,
   Ledger,
+  ListHeader,
+  LockIcon,
+  Photo,
+  PhotoPair,
   PhotoPlaceholder,
   PostCard,
+  ProblemList,
   ProCard,
+  ProductRankRow,
+  ProGrid,
   Prose,
   RankList,
   RankRow,
   Score,
   SearchField,
   SectionHeader,
+  ShortAnswer,
   SignupForm,
   Tile,
   TileGrid,
 } from "@/components/ui";
-import { getDepartments } from "@/lib/content";
-import { plural } from "@/lib/format";
+import {
+  categoryHref,
+  getCategories,
+  getCategoriesForDepartment,
+  getDepartments,
+  getFeaturedList,
+  getFieldStudies,
+  getProducts,
+  getRankedProducts,
+  getTopPick,
+} from "@/lib/content";
+import { formatDate, pad2, plural } from "@/lib/format";
 import { buildSearchItems } from "@/lib/search";
 import { site } from "@/lib/site";
 import { ChipToggleDemo } from "./ChipToggleDemo";
-import { SAMPLE_NOTE, samplePosts, samplePros, sampleProducts } from "./sample-data";
+import {
+  SAMPLE_NOTE,
+  sampleCategories,
+  samplePosts,
+  sampleProblems,
+  sampleProducts,
+  samplePros,
+  sampleTested,
+  sampleTested2,
+  sampleUntested,
+} from "./sample-data";
 
 export const metadata: Metadata = {
   title: "Components",
-  description: "The shared Best for Boats components in every variant, for checking layouts. Not a public page.",
+  description: "The shared Best for Boats components in every state, for checking layouts. Not a public page.",
   robots: { index: false, follow: false },
 };
 
 const sections = [
-  { id: "tokens", name: "Tokens" },
-  { id: "buttons", name: "Button" },
-  { id: "chips", name: "Chip" },
+  { id: "big-word-header", name: "BigWordHeader" },
+  { id: "search-field", name: "SearchField" },
+  { id: "index-list", name: "IndexList + IndexRow + ListHeader" },
+  { id: "rank-row", name: "RankList + RankRow" },
+  { id: "product-rank-row", name: "ProductRankRow" },
+  { id: "featured", name: "FeaturedCards + FeaturedCard" },
+  { id: "tiles", name: "TileGrid + Tile" },
+  { id: "pro-card", name: "ProGrid + ProCard" },
+  { id: "post-card", name: "PostCard" },
+  { id: "chips", name: "Chip + ChipGroup" },
   { id: "badges", name: "Badge" },
-  { id: "eyebrow", name: "Eyebrow" },
+  { id: "score", name: "Score" },
+  { id: "ledger", name: "Ledger" },
+  { id: "short-answer", name: "ShortAnswer" },
+  { id: "prose", name: "Prose + PhotoPair" },
+  { id: "problem-list", name: "ProblemList" },
   { id: "section-header", name: "SectionHeader" },
   { id: "breadcrumbs", name: "Breadcrumbs" },
-  { id: "ledger", name: "Ledger" },
-  { id: "score", name: "Score" },
-  { id: "index-list", name: "IndexList" },
-  { id: "rank-row", name: "RankRow" },
-  { id: "tiles", name: "TileGrid + Tile" },
-  { id: "post-card", name: "PostCard" },
-  { id: "pro-card", name: "ProCard" },
-  { id: "search-field", name: "SearchField" },
-  { id: "big-word-header", name: "BigWordHeader" },
-  { id: "photo-placeholder", name: "PhotoPlaceholder" },
+  { id: "buttons", name: "Button" },
   { id: "empty-state", name: "EmptyState" },
-  { id: "prose", name: "Prose" },
+  { id: "photo", name: "Photo + PhotoPlaceholder" },
   { id: "signup-form", name: "SignupForm" },
   { id: "boot-stripe", name: "BootStripe + JsonLd" },
 ] as const;
 
-const colors = [
-  { name: "Navy", hex: "#0C1E24", className: "bg-navy", text: "text-white" },
-  { name: "Navy 2", hex: "#16303A", className: "bg-navy-2", text: "text-white" },
-  { name: "Orange", hex: "#FF7F4D", className: "bg-orange", text: "text-navy" },
-  { name: "Orange text", hex: "#C45326", className: "bg-orange-text", text: "text-white" },
-  { name: "Stone", hex: "#ECEBE6", className: "bg-stone", text: "text-navy" },
-  { name: "Fog", hex: "#F4F6F7", className: "bg-fog", text: "text-navy" },
-  { name: "Studio", hex: "#D9DCDA", className: "bg-studio", text: "text-navy" },
-  { name: "Hairline", hex: "#DCE1E3", className: "bg-hairline", text: "text-navy" },
-  { name: "Muted", hex: "#5B6B70", className: "bg-muted", text: "text-white" },
-  { name: "Muted on navy", hex: "#A9B6BA", className: "bg-muted-on-navy", text: "text-navy" },
-];
+/* ---------- Check-page scaffolding (this page only) ---------- */
 
-/* ---------- Showcase scaffolding (this page only) ---------- */
+function SampleTag() {
+  return (
+    <span className="inline-block rounded-sm border border-accent-ink px-sm py-xs font-label text-label-caps uppercase text-accent-ink">
+      {SAMPLE_NOTE}
+    </span>
+  );
+}
 
 function Section({
   id,
   name,
-  props,
   note,
+  sample = false,
+  bleed,
   children,
-  band = false,
 }: {
   id: string;
   name: string;
-  props?: string;
-  note?: ReactNode;
-  children: ReactNode;
-  band?: boolean;
+  note: ReactNode;
+  sample?: boolean;
+  /** Full-width demos that bring their own page-container (navy and stone bands). */
+  bleed?: ReactNode;
+  children?: ReactNode;
 }) {
   return (
-    <section
-      id={id}
-      aria-labelledby={`${id}-title`}
-      className={band ? "scroll-mt-24 border-t border-hairline bg-fog" : "scroll-mt-24 border-t border-hairline"}
-    >
-      <div className="site-container py-14 md:py-20">
-        <div className="mb-10 grid gap-4 md:mb-12 md:grid-cols-12 md:gap-10">
-          <div className="md:col-span-5">
-            <h2 id={`${id}-title`} className="font-display text-[2.25rem] font-bold uppercase leading-[0.92] text-navy md:text-[2.75rem]">
-              {name}
-            </h2>
+    <section id={id} aria-labelledby={`${id}-title`} className="scroll-mt-24 border-t border-hairline py-2xl">
+      <div className="page-container flex flex-col gap-sm">
+        <h2 id={`${id}-title`} className="font-headline text-headline-md text-ink">
+          {name}
+        </h2>
+        <div className="max-w-[48rem] font-body text-body-md text-pretty text-ink-muted">{note}</div>
+        {sample && (
+          <div>
+            <SampleTag />
           </div>
-          <div className="md:col-span-7 md:pt-1">
-            {props && (
-              <p className="font-mono text-[13px] leading-relaxed break-words text-navy">
-                <span className="label mr-2 font-sans text-muted">Props</span>
-                {props}
-              </p>
-            )}
-            {note && <div className="mt-2 text-[15px] leading-relaxed text-muted text-pretty">{note}</div>}
-          </div>
-        </div>
-        <div className="flex flex-col gap-10">{children}</div>
+        )}
       </div>
+      {children && <div className="page-container mt-xl flex flex-col gap-2xl">{children}</div>}
+      {bleed && <div className="mt-xl flex flex-col gap-2xl">{bleed}</div>}
     </section>
   );
 }
 
-/** A labeled demo. `surface` puts it on navy, fog or white. */
-function Specimen({
+function Demo({
   label,
   children,
-  surface = "plain",
-  className = "",
+  className,
+  dark = false,
 }: {
   label: string;
   children: ReactNode;
-  surface?: "plain" | "navy" | "white" | "fog";
   className?: string;
+  dark?: boolean;
 }) {
-  const surfaces = {
-    plain: "",
-    white: "border border-hairline bg-white p-5 md:p-8",
-    fog: "border border-hairline bg-fog p-5 md:p-8",
-    navy: "bg-navy p-5 text-white md:p-8",
-  };
   return (
-    <figure className={`min-w-0 ${className}`}>
-      <figcaption className="label mb-3 flex items-start gap-2 text-muted">
-        <span aria-hidden="true" className="mt-[0.55em] h-px w-4 shrink-0 bg-navy/30" />
-        {label}
-      </figcaption>
-      <div className={surfaces[surface]}>{children}</div>
-    </figure>
+    <div className={className}>
+      <p className={`mb-md font-label text-label-caps uppercase ${dark ? "text-navy-muted" : "text-ink-muted"}`}>{label}</p>
+      {children}
+    </div>
   );
 }
 
-/** Shows children inside a 390px-wide frame on wide screens, so the phone layout can be checked on a desktop. */
-function PhoneFrame({ children, label = "At phone width (390px)" }: { children: ReactNode; label?: string }) {
+function BleedLabel({ children }: { children: ReactNode }) {
   return (
-    <figure className="hidden lg:block">
-      <figcaption className="label mb-3 flex items-start gap-2 text-muted">
-        <span aria-hidden="true" className="mt-[0.55em] h-px w-4 shrink-0 bg-navy/30" />
-        {label}
-      </figcaption>
-      <div className="w-[390px] border border-hairline bg-white px-5 py-6 shadow-[0_24px_48px_-24px_rgba(12,30,36,0.25)]">
-        {children}
-      </div>
-    </figure>
-  );
-}
-
-function SampleFlag() {
-  return (
-    <span className="label inline-flex items-center gap-2 text-orange-text">
-      <span aria-hidden="true" className="h-2 w-2 bg-orange" />
-      {SAMPLE_NOTE}
-    </span>
+    <p className="page-container mb-md font-label text-label-caps uppercase text-ink-muted">
+      {children}
+    </p>
   );
 }
 
@@ -180,278 +171,472 @@ function SampleFlag() {
 
 export default function ComponentsPage() {
   const departments = getDepartments();
+  const categories = getCategories();
   const searchItems = buildSearchItems();
-  const [productA, productB, productC] = sampleProducts;
-  const ledgerItems = productA.specs.map((s) => ({ label: s.label, value: s.value }));
+  const testedProducts = getProducts().filter((p) => typeof p.score === "number");
+  const featured = getFeaturedList();
+
+  const dept = departments[0];
+  const deptCategories = dept ? getCategoriesForDepartment(dept.slug) : [];
+  const deptTested = deptCategories.reduce((n, c) => n + getRankedProducts(c.slug).length, 0);
+  const featuredCategories = featured.items
+    .map((item) => categories.find((c) => c.slug === item.category))
+    .filter((c): c is NonNullable<typeof c> => Boolean(c));
+  const featuredTested = featuredCategories.reduce((n, c) => n + getRankedProducts(c.slug).length, 0);
+  const fieldStudies = getFieldStudies();
+  const studyCount = (type?: "tested" | "tip") => fieldStudies.filter((f) => !type || f.type === type).length;
+  /** Says what the real content currently holds, so the label stays true once tests are published. */
+  const stateNote = (tested: number) => (tested === 0 ? "launch state: nothing tested" : `${plural(tested, "tested product")}`);
+  const deptName = (slug: string) => departments.find((d) => d.slug === slug)?.name ?? slug;
+  const deptNumber = (slug: string) => departments.find((d) => d.slug === slug)?.number ?? 0;
 
   return (
     <>
-      <JsonLd data={{ "@context": "https://schema.org", "@type": "WebPage", name: "Components", url: `${site.url}/components` }} />
+      {/* Page intro */}
+      <section className="bg-paper py-2xl">
+        <div className="page-container flex flex-col gap-lg">
+          <p className="font-label text-label-caps uppercase text-ink-muted">{site.name} · Owner&rsquo;s check page · Not public</p>
+          <h1 className="font-display text-display-lg text-ink max-sm:text-[52px]">Components</h1>
+          <p className="max-w-[48rem] font-body text-body-lg text-pretty text-ink-muted">
+            Every shared part from <code className="text-[0.9em] text-ink">src/components/ui</code>, rebuilt from the Stitch exports in{" "}
+            <code className="text-[0.9em] text-ink">/design</code>, in each of its states. Parts marked{" "}
+            <span className="font-semibold text-ink">{SAMPLE_NOTE}</span> use made-up data from this page&rsquo;s own file, never from{" "}
+            <code className="text-[0.9em] text-ink">/content</code>. Everything else reads the real content as it stands now:{" "}
+            {plural(departments.length, "department")}, {plural(categories.length, "category", "categories")},{" "}
+            {plural(testedProducts.length, "tested product")}.
+          </p>
+          <nav aria-label="Components on this page">
+            <ul className="flex flex-wrap gap-sm">
+              {sections.map((s) => (
+                <li key={s.id}>
+                  <Chip href={`#${s.id}`}>{s.name}</Chip>
+                </li>
+              ))}
+            </ul>
+          </nav>
+        </div>
+      </section>
 
-      <BigWordHeader
-        word="Parts."
-        breadcrumbs={[{ label: "Home", href: "/" }, { label: "Components" }]}
-        eyebrow="Design system"
-        title="Components"
-        intro={
+      {/* BigWordHeader */}
+      <Section
+        id="big-word-header"
+        name="BigWordHeader"
+        note={
           <>
-            Every shared component in its variants, for checking against the designs at desktop and phone widths. Import them
-            from <code className="font-mono text-[0.9em] text-white">@/components/ui</code>.
+            Navy band from rankings.html, batteries-and-power.html and featured-list.html: 280px cropped word at left (cut off by
+            the bottom of the band, over the boot stripe), accent number, breadcrumbs, title, intro, meta and optional children.
+            Real content and real counts. On phones the text comes first and the word scales down, still cropped.
+          </>
+        }
+        bleed={
+          <>
+            <div>
+              <BleedLabel>Rankings hub: word, title, SearchField as children, meta</BleedLabel>
+              <BigWordHeader
+                word="Ranked."
+                as="h2"
+                title="Every product that goes on a boat, ranked by the same rules."
+                // "ranked lists" would overstate it before anything is tested: count categories (DESIGN-SYSTEM.md).
+                meta={`${plural(departments.length, "department")} · ${plural(categories.length, "category", "categories")}`}
+              >
+                <SearchField items={searchItems} variant="rankings" id="demo-rankings-search" />
+              </BigWordHeader>
+            </div>
+            {dept && (
+              <div>
+                <BleedLabel>Department: breadcrumbs, accent number, word from departments.json</BleedLabel>
+                <BigWordHeader
+                  word={dept.bigWord}
+                  number={pad2(dept.number)}
+                  as="h2"
+                  breadcrumbs={[{ label: "Rankings", href: "/rankings" }, { label: `${pad2(dept.number)} ${dept.name}` }]}
+                  title={dept.name}
+                  intro={dept.description}
+                  meta={`${plural(deptCategories.length, "ranking")} · ${plural(deptTested, "product")} tested`}
+                />
+              </div>
+            )}
+            <div>
+              <BleedLabel>Featured list: word and intro from featured.json</BleedLabel>
+              <BigWordHeader
+                word={featured.bigWord}
+                number={pad2(featuredCategories.length)}
+                as="h2"
+                breadcrumbs={[{ label: "Rankings", href: "/rankings" }, { label: "Featured List" }]}
+                title={featured.title}
+                intro={featured.intro}
+                meta={`${plural(featuredCategories.length, "category", "categories")} · Updated ${formatDate(featured.updated)}`}
+              />
+            </div>
           </>
         }
       />
 
-      {/* Sample data notice + jump links */}
-      <div className="border-b border-hairline bg-fog">
-        <div className="site-container flex flex-col gap-5 py-6 md:flex-row md:items-center md:justify-between md:gap-10">
-          <div className="max-w-2xl">
-            <SampleFlag />
-            <p className="mt-2 text-[15px] leading-relaxed text-muted text-pretty">
-              Every product, brand, business, score and rating on this page is made up to show the layout. None of it is
-              real or appears anywhere else on the site. Departments, rankings and search results come from{" "}
-              <code className="font-mono text-[13px] text-navy">/content</code>.
-            </p>
-          </div>
-          <p className="label shrink-0 text-muted">Not indexed by search engines</p>
-        </div>
-      </div>
-
-      <nav aria-label="Components on this page" className="site-container py-8">
-        <ChipGroup label="Jump to a component" scroll>
-          {sections.map((s) => (
-            <Chip key={s.id} href={`#${s.id}`}>
-              {s.name}
-            </Chip>
-          ))}
-        </ChipGroup>
-      </nav>
-
-      {/* Tokens */}
-      <Section id="tokens" name="Tokens" note="Colors, type and shape from src/app/globals.css. Every component reads from these.">
-        <Specimen label="Colors">
-          <ul className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-5">
-            {colors.map((c) => (
-              <li key={c.name} className="border border-hairline">
-                <div className={`flex h-24 items-end p-3 ${c.className} ${c.text}`}>
-                  <span className="label">{c.name}</span>
-                </div>
-                <p className="nums flex justify-between gap-2 px-3 py-2 font-mono text-[12px] text-muted">
-                  <span>{c.hex}</span>
-                  <span className="truncate">{c.className}</span>
-                </p>
-              </li>
-            ))}
-          </ul>
-        </Specimen>
-        <div className="grid gap-10 lg:grid-cols-2">
-          <Specimen label="font-display: Barlow Condensed Bold, uppercase">
-            <p className="font-display text-[4rem] font-bold uppercase leading-[0.9] text-navy md:text-[5.5rem]">Ranked.</p>
-            <p className="mt-3 font-display text-[2rem] font-bold uppercase leading-[0.95] text-navy">Section title</p>
-          </Specimen>
-          <Specimen label="font-sans: Barlow · label utility · nums utility">
-            <p className="text-lg leading-relaxed text-ink">
-              Body copy in Barlow at 18px. Secondary text sits in <span className="text-muted">muted grey</span>, and orange
-              text on light backgrounds uses <span className="font-semibold text-orange-text">orange-text</span>.
-            </p>
-            <p className="label mt-5 text-muted">Ledger label · Meta line · Eyebrow</p>
-            <p className="nums mt-5 font-display text-[3rem] font-bold leading-none text-navy">01 02 03 · 0123456789</p>
-          </Specimen>
-        </div>
-        <Specimen label="Shape: rounded-tile 10px (tiles, search) · rounded-button 4px (buttons) · rounded-full (chips, badges, hotspots) · everything else square">
-          <div className="flex flex-wrap items-center gap-4">
-            <span className="h-16 w-28 rounded-tile bg-stone" />
-            <span className="h-11 w-28 rounded-button bg-orange" />
-            <span className="h-8 w-24 rounded-full border border-hairline" />
-            <span className="h-16 w-28 border border-hairline bg-studio" />
-          </div>
-        </Specimen>
-      </Section>
-
-      {/* Button */}
+      {/* SearchField */}
       <Section
-        id="buttons"
-        name="Button"
-        props={`href? or type, variant: "primary" | "navy" | "outline" | "outline-light", size?: "md" | "lg", arrow?`}
-        note="Site paths use next/link; tel:, mailto: and other sites use a plain link. 44px tall (md) and 56px (lg), so they're easy to tap."
+        id="search-field"
+        name="SearchField"
+        note={
+          <>
+            Client component. Typeahead over real departments, rankings and products (buildSearchItems). Arrow keys move, Enter
+            opens the highlighted (or first) match, Escape closes. Enter with no match goes to /rankings?q=…; a ZIP on its own
+            (home variant) goes to /find-a-pro?zip=…. Try &ldquo;batt&rdquo;, &ldquo;bilge&rdquo; or &ldquo;zzz&rdquo;.
+          </>
+        }
+        bleed={
+          <>
+            <div>
+              <BleedLabel>variant=&quot;home&quot; (index.html hero): query, divider, ZIP, navy &ldquo;Find the best&rdquo;</BleedLabel>
+              <div className="bg-navy py-2xl">
+                <div className="page-container">
+                  <div className="flex max-w-[760px] flex-col gap-lg">
+                    <p className="font-headline text-display-lg text-balance text-paper max-sm:text-[40px]">
+                      The right gear for your boat. The right pro to install it.
+                    </p>
+                    <SearchField items={searchItems} variant="home" id="demo-home-search" />
+                    <p className="inline-flex items-center gap-sm font-body text-body-md text-paper">
+                      <LockIcon size={17} />
+                      Free. No login. No paid rankings.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div>
+              <BleedLabel>variant=&quot;rankings&quot; (rankings.html): orange &ldquo;Search&rdquo; button</BleedLabel>
+              <div className="bg-navy py-2xl">
+                <div className="page-container">
+                  <div className="max-w-[640px]">
+                    <SearchField items={searchItems} variant="rankings" id="demo-rankings-search-2" />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </>
+        }
+      />
+
+      {/* IndexList */}
+      <Section
+        id="index-list"
+        name="IndexList + IndexRow + ListHeader"
+        note="The Rankings hub department index as one clean 01–22 list (the section plates are removed, per the plan). Real departments.json. Number in accent-ink when highlighted (the export marks 01), fog on hover."
       >
-        <Specimen label="On light · md" surface="white">
-          <div className="flex flex-wrap items-center gap-3">
-            <Button href="/rankings">Primary</Button>
-            <Button href="/rankings" variant="navy">
-              Navy
-            </Button>
-            <Button href="/rankings" variant="outline">
-              Outline
-            </Button>
-            <Button href="/rankings" arrow>
-              With arrow
-            </Button>
-            <Button type="button" disabled>
-              Disabled
-            </Button>
-          </div>
-        </Specimen>
-        <Specimen label="On light · lg" surface="white">
-          <div className="flex flex-wrap items-center gap-3">
-            <Button href="/rankings" size="lg" arrow>
-              See the rankings
-            </Button>
-            <Button href="/list-your-shop" size="lg" variant="navy">
-              List your shop
-            </Button>
-            <Button href="/how-we-rank" size="lg" variant="outline">
-              How we rank
-            </Button>
-          </div>
-        </Specimen>
-        <Specimen label="On navy · primary and outline-light" surface="navy">
-          <div className="flex flex-wrap items-center gap-3">
-            <Button href="/rankings" arrow>
-              Primary
-            </Button>
-            <Button href="/list-your-shop" variant="outline-light">
-              Outline light
-            </Button>
-            <Button href="/list-your-shop" variant="outline-light" size="lg">
-              Outline light lg
-            </Button>
-          </div>
-        </Specimen>
+        <div className="flex flex-col gap-lg">
+          <ListHeader left={`Department index · 01 — ${pad2(departments.length)}`} right="Field manual contents" />
+          <IndexList label="Departments">
+            {departments.map((d, i) => (
+              <IndexRow key={d.slug} number={d.number} title={d.name} subtitle={d.description} href={`/rankings/${d.slug}`} highlight={i === 0} />
+            ))}
+          </IndexList>
+        </div>
+        <Demo label="Optional meta (real count) and arrow">
+          <IndexList>
+            {departments.slice(0, 2).map((d) => (
+              <IndexRow
+                key={d.slug}
+                number={d.number}
+                title={d.name}
+                subtitle={d.description}
+                href={`/rankings/${d.slug}`}
+                meta={plural(d.categories.length, "ranking")}
+                arrow
+              />
+            ))}
+          </IndexList>
+        </Demo>
       </Section>
 
-      {/* Chip */}
+      {/* RankRow */}
+      <Section
+        id="rank-row"
+        name="RankList + RankRow"
+        sample
+        note={
+          <>
+            Category rows from batteries-and-power.html. Takes {"{ number, category, topPick?, rankedCount, large? }"}. With a
+            tested #1: photo, &ldquo;#1 Pick&rdquo;, name, &ldquo;x.x / 10&rdquo;, &ldquo;N ranked&rdquo;. Without one: studio block,
+            &ldquo;Not yet ranked&rdquo;, no score, no count, no #1. The first list uses sample products; the second is the real
+            Department 01 from /content.
+          </>
+        }
+      >
+        <div className="flex flex-col gap-lg">
+          <ListHeader left="Sample department · Ranked lists" right="#1 pick & overall score" />
+          <RankList>
+            <RankRow number={1} large category={sampleCategories[0]} topPick={sampleTested} rankedCount={2} />
+            <RankRow number={2} category={sampleCategories[1]} topPick={sampleTested2} rankedCount={1} />
+            <RankRow number={3} category={sampleCategories[2]} topPick={sampleUntested} rankedCount={0} />
+            <RankRow number={4} category={sampleCategories[3]} rankedCount={0} />
+          </RankList>
+        </div>
+        {dept && (
+          <Demo label={`Real content: ${pad2(dept.number)} ${dept.name} (${stateNote(deptTested)})`}>
+            <RankList>
+              {deptCategories.map((c, i) => (
+                <RankRow
+                  key={c.slug}
+                  number={i + 1}
+                  large={i === 0}
+                  category={{ name: c.name, description: c.description, href: categoryHref(c) }}
+                  topPick={getTopPick(c.slug)}
+                  rankedCount={getRankedProducts(c.slug).length}
+                />
+              ))}
+            </RankList>
+          </Demo>
+        )}
+      </Section>
+
+      {/* ProductRankRow */}
+      <Section
+        id="product-rank-row"
+        name="ProductRankRow"
+        sample
+        note="Products inside a category ranking (no Stitch design yet; same language as the department rows). Rank number and score only for tested products; “#1 Pick” only for a tested rank 1; untested products show “Not yet ranked” with no number."
+      >
+        <RankList label="Sample ranking">
+          <ProductRankRow product={sampleTested} rank={1} href="/components#product-rank-row" />
+          <ProductRankRow product={sampleTested2} rank={2} href="/components#product-rank-row" />
+          <ProductRankRow product={sampleUntested} rank={3} href="/components#product-rank-row" />
+        </RankList>
+      </Section>
+
+      {/* Featured */}
+      <Section
+        id="featured"
+        name="FeaturedCards + FeaturedCard"
+        sample
+        note="The Featured List block on the Rankings hub (stone band): wide card and stacked small cards. The #1 name and score slots read “Not yet ranked” until there is a tested product. The small card's big numeral is the item's position in the list, not a rank."
+        bleed={
+          <>
+            <div className="border-t border-hairline bg-stone py-2xl lg:py-3xl">
+              <div className="page-container">
+                <SectionHeader
+                  size="display"
+                  eyebrow={`Best across all ${departments.length} departments`}
+                  title="Featured List"
+                  titleHref="/components#featured"
+                  aside={
+                    <span className="flex flex-col items-end gap-xs text-right">
+                      <span className="font-label text-label-caps uppercase text-ink-muted">{SAMPLE_NOTE}</span>
+                    </span>
+                  }
+                  className="mb-xl border-b border-hairline pb-lg"
+                />
+                <FeaturedCards
+                  lead={
+                    <FeaturedCard
+                      href="/components#featured"
+                      title={sampleCategories[0].name}
+                      label="01 · Sample department"
+                      topPick={sampleTested}
+                      testedCount={2}
+                      shot="Sample shot: the #1 pick on studio ground"
+                    />
+                  }
+                  side={
+                    <>
+                      <FeaturedCard
+                        size="small"
+                        number={2}
+                        href="/components#featured"
+                        title={sampleCategories[1].name}
+                        label="Sample department"
+                        topPick={sampleTested2}
+                        shot="Sample shot"
+                      />
+                      <FeaturedCard
+                        size="small"
+                        number={3}
+                        href="/components#featured"
+                        title={sampleCategories[2].name}
+                        label="Sample department"
+                        shot="Sample shot"
+                      />
+                    </>
+                  }
+                />
+              </div>
+            </div>
+            <div className="bg-stone py-2xl">
+              <div className="page-container">
+                <p className="mb-md font-label text-label-caps uppercase text-ink-muted">
+                  Real content: featured.json categories ({stateNote(featuredTested)})
+                </p>
+                {featuredCategories.length > 0 && (
+                  <FeaturedCards
+                    lead={
+                      <FeaturedCard
+                        href={categoryHref(featuredCategories[0])}
+                        title={featuredCategories[0].name}
+                        label={`${pad2(deptNumber(featuredCategories[0].department))} · ${deptName(featuredCategories[0].department)}`}
+                        topPick={getTopPick(featuredCategories[0].slug)}
+                        testedCount={getRankedProducts(featuredCategories[0].slug).length}
+                        shot={`${featuredCategories[0].name}: product on studio ground`}
+                      />
+                    }
+                    side={featuredCategories.slice(1, 3).map((c, i) => (
+                      <FeaturedCard
+                        key={c.slug}
+                        size="small"
+                        number={i + 2}
+                        href={categoryHref(c)}
+                        title={c.name}
+                        label={deptName(c.department)}
+                        topPick={getTopPick(c.slug)}
+                        shot={`${c.name}: product on studio ground`}
+                      />
+                    ))}
+                  />
+                )}
+              </div>
+            </div>
+          </>
+        }
+      />
+
+      {/* Tiles */}
+      <Section
+        id="tiles"
+        name="TileGrid + Tile"
+        note="“Top rankings” cards from index.html: photo on top, white card, hairline border, 10px radius, title, description, accent-ink meta line. The meta line is a real count or “Not yet ranked”. First card uses a sample count; the rest are real categories."
+      >
+        <div>
+          <SectionHeader title="Top rankings" action={{ label: "See all categories", href: "/rankings" }} className="mb-xl" />
+          <TileGrid>
+            <Tile
+              href="/components#tiles"
+              title={`${sampleCategories[0].name} (sample)`}
+              description="Sample description: two products ranked."
+              shot="Sample shot"
+              rankedCount={2}
+            />
+            {categories.slice(0, 3).map((c) => (
+              <Tile
+                key={c.slug}
+                href={categoryHref(c)}
+                title={c.name}
+                description={c.description}
+                shot={`${c.name}, installed on a boat`}
+                rankedCount={getRankedProducts(c.slug).length}
+              />
+            ))}
+          </TileGrid>
+        </div>
+      </Section>
+
+      {/* ProCard */}
+      <Section
+        id="pro-card"
+        name="ProGrid + ProCard"
+        sample
+        note="“Detailers near you” cards from index.html on the fog band. Star rating only when the rating has a named source (third card has a rating with no source, so none shows). Call is a tel: link; Request a quote mails the pro or opens their profile. Real pros come only from /content/pros (none at launch)."
+        bleed={
+          <div className="bg-fog py-2xl">
+            <div className="page-container">
+              <SectionHeader title="Detailers near you" aside="Listed by hand. No one pays for placement." className="mb-xl" />
+              <ProGrid>
+                {samplePros.map((p) => (
+                  <ProCard key={p.slug} pro={p} />
+                ))}
+              </ProGrid>
+            </div>
+          </div>
+        }
+      />
+
+      {/* PostCard */}
+      <Section
+        id="post-card"
+        name="PostCard"
+        sample
+        note="Field Studies cards from field-studies.html: lead (21:9, display headline), wide (16:10, headline-lg) and narrow (4:5, headline-md). TESTED/TIP in accent-ink caps (ink on the stone band); read time at right; headline turns accent-ink on hover."
+      >
+        <div className="flex flex-col gap-2xl">
+          <PostCard post={samplePosts[0]} variant="lead" />
+          <div className="grid grid-cols-1 items-start gap-lg border-b border-hairline pb-2xl md:grid-cols-12">
+            <PostCard post={samplePosts[1]} variant="wide" departmentName="Batteries and power" className="md:col-span-6" />
+            <PostCard post={samplePosts[2]} variant="narrow" className="md:col-span-3" />
+            <PostCard post={samplePosts[3]} variant="narrow" className="md:col-span-3" />
+          </div>
+          <Demo label='surface="stone" (the “More Field Studies” band on a post)' className="bg-stone p-lg sm:p-xl">
+            <div className="grid grid-cols-1 items-start gap-lg md:grid-cols-2">
+              <PostCard post={samplePosts[0]} surface="stone" />
+              <PostCard post={samplePosts[2]} surface="stone" />
+            </div>
+          </Demo>
+        </div>
+      </Section>
+
+      {/* Chips */}
       <Section
         id="chips"
-        name="Chip"
-        props="active?, href? or onClick, count?, tone?"
-        note="Filter pills. Link chips mark the active one with aria-current; onClick chips (inside client components only) use aria-pressed. ChipGroup scrolls sideways on phones when asked."
+        name="Chip + ChipGroup"
+        note="Filter pills from field-studies.html: active = navy pill, white text; others fog, stone on hover. 32px tall with a 44px tap area. Link chips (href) for filter URLs; toggle chips (onClick) in client components."
       >
-        <Specimen label="Light · link chips (first is active)">
-          <ChipGroup label="Sample filter">
-            <Chip href="#chips" active>
-              All
-            </Chip>
-            <Chip href="#chips">Tested</Chip>
-            <Chip href="#chips">Tips</Chip>
-            <Chip href="#chips">Batteries &amp; Power</Chip>
-            <Chip href="#chips">Cleaning &amp; Detailing</Chip>
-            <Chip href="#chips" count={4}>
-              With a count
-            </Chip>
-          </ChipGroup>
-        </Specimen>
-        <Specimen label="Button chips with onClick (client component), aria-pressed">
+        <Demo label="Toggle chips (client)">
           <ChipToggleDemo />
-        </Specimen>
-        <Specimen label="Dark · on navy" surface="navy">
-          <ChipGroup label="Sample filter on navy">
-            <Chip href="#chips" tone="dark" active>
+        </Demo>
+        <Demo label={`Link chips with real Field Study counts (${fieldStudies.length === 0 ? "none yet" : plural(fieldStudies.length, "Field Study", "Field Studies")})`}>
+          <ChipGroup label="Sample link filter">
+            <Chip href="/components#chips" active count={studyCount()}>
               All
             </Chip>
-            <Chip href="#chips" tone="dark">
+            <Chip href="/components#chips" count={studyCount("tested")}>
               Tested
             </Chip>
-            <Chip href="#chips" tone="dark">
+            <Chip href="/components#chips" count={studyCount("tip")}>
               Tips
             </Chip>
           </ChipGroup>
-        </Specimen>
+        </Demo>
+        <Demo label="scroll: one sideways row on phones">
+          <ChipToggleDemo scroll />
+        </Demo>
       </Section>
 
-      {/* Badge */}
+      {/* Badges */}
       <Section
         id="badges"
         name="Badge"
-        props={`tone: "tested" | "tip" | "top" | "pending" | "neutral", children?`}
-        note={`"#1 pick" only ever appears on a product with a tested score. Untested products get "Not yet ranked".`}
+        sample
+        note="The orange TESTED tag from the post hero, plus tones for tip, top (“#1 pick”) and pending (“Not yet ranked”). tone=“top” takes the product and renders nothing unless it has a tested score: a second “top” badge here is given an untested product, so it doesn't appear."
       >
-        <Specimen label="All tones, default labels" surface="white">
-          <div className="flex flex-wrap items-center gap-3">
-            <Badge tone="tested" />
-            <Badge tone="tip" />
-            <Badge tone="top" />
-            <Badge tone="pending" />
-            <Badge tone="neutral">Neutral</Badge>
-          </div>
-        </Specimen>
-      </Section>
-
-      {/* Eyebrow */}
-      <Section id="eyebrow" name="Eyebrow" props={`children, tone?: "light" | "dark", rule?`}>
-        <div className="grid gap-6 md:grid-cols-3">
-          <Specimen label="Light (orange-text)" surface="white">
-            <Eyebrow>Top rankings</Eyebrow>
-          </Specimen>
-          <Specimen label="Dark (orange on navy)" surface="navy">
-            <Eyebrow tone="dark">Field Studies</Eyebrow>
-          </Specimen>
-          <Specimen label="Without the rule" surface="white">
-            <Eyebrow rule={false}>Department 01</Eyebrow>
-          </Specimen>
+        <div className="flex flex-wrap items-center gap-md">
+          <Badge tone="tested" />
+          <Badge tone="tip" />
+          <Badge tone="top" product={sampleTested} />
+          <Badge tone="top" product={sampleUntested} />
+          <Badge tone="pending" />
+        </div>
+        <div className="flex flex-wrap items-center gap-md bg-navy p-lg">
+          <Badge tone="tested" />
+          <Badge tone="tip" />
+          <Badge tone="pending" />
         </div>
       </Section>
 
-      {/* SectionHeader */}
+      {/* Score */}
       <Section
-        id="section-header"
-        name="SectionHeader"
-        props="eyebrow?, title, intro?, action?: {label, href}, tone?, as?"
-        note="The action link sits right on wide layouts and drops under the intro on phones."
+        id="score"
+        name="Score"
+        sample
+        note="“8.7 / 10” in the exports' data style with tabular figures. Only ever given a real tested score; renders nothing otherwise."
       >
-        <Specimen label="Light, with action">
-          <SectionHeader
-            as="h3"
-            eyebrow="Top rankings"
-            title="The best gear, by department"
-            intro="Short intro line under the title. It wraps to a second line on smaller screens and stays a comfortable width."
-            action={{ label: "See all rankings", href: "/rankings" }}
-          />
-        </Specimen>
-        <Specimen label="Dark, with action" surface="navy">
-          <SectionHeader
-            as="h3"
-            tone="dark"
-            eyebrow="Local pros"
-            title="Detailers and installers"
-            intro="Intro text in muted-on-navy."
-            action={{ label: "Find a pro", href: "/find-a-pro" }}
-          />
-        </Specimen>
-        <Specimen label="Title only">
-          <SectionHeader as="h3" title="How we rank" />
-        </Specimen>
-        <PhoneFrame>
-          <SectionHeader
-            as="h3"
-            eyebrow="Top rankings"
-            title="The best gear, by department"
-            intro="Short intro line under the title."
-            action={{ label: "See all rankings", href: "/rankings" }}
-          />
-        </PhoneFrame>
-      </Section>
-
-      {/* Breadcrumbs */}
-      <Section id="breadcrumbs" name="Breadcrumbs" props="items: {label, href?}[], tone?">
-        <div className="grid gap-6 md:grid-cols-2">
-          <Specimen label="Light" surface="white">
-            <Breadcrumbs
-              items={[
-                { label: "Rankings", href: "/rankings" },
-                { label: "Batteries & Power", href: "/rankings/batteries-and-power" },
-                { label: "Lithium batteries" },
-              ]}
-            />
-          </Specimen>
-          <Specimen label="Dark" surface="navy">
-            <Breadcrumbs
-              tone="dark"
-              items={[
-                { label: "Field Studies", href: "/field-studies" },
-                { label: "Sample post" },
-              ]}
-            />
-          </Specimen>
+        <div className="flex flex-wrap items-end gap-2xl">
+          <Demo label="md (default)">
+            <Score score={sampleTested.score as number} />
+          </Demo>
+          <Demo label="lg">
+            <Score score={sampleTested.score as number} size="lg" />
+          </Demo>
+          <Demo label="xl">
+            <Score score={sampleTested.score as number} size="xl" />
+          </Demo>
+          <Demo label="dark" dark className="bg-navy p-lg">
+            <Score score={sampleTested2.score as number} size="lg" tone="dark" />
+          </Demo>
         </div>
       </Section>
 
@@ -459,416 +644,269 @@ export default function ComponentsPage() {
       <Section
         id="ledger"
         name="Ledger"
-        props={`items: {label, value}[], columns?: 1 | 2 | 3 | 4, tone?: "light" | "dark"`}
-        note={
-          <>
-            Small all-caps labels over values, each pair on a hairline. 3 and 4 columns fold to 2 on phones. <SampleFlag />
-          </>
-        }
+        sample
+        note="Label-caps labels over values on a hairline (the featured list's SCORE / TESTED ON / RUNTIME), and the inline variant for the post meta line."
       >
-        <Specimen label="4 columns · light">
-          <Ledger columns={4} items={ledgerItems} />
-        </Specimen>
-        <div className="grid gap-10 lg:grid-cols-2">
-          <Specimen label="3 columns · dark" surface="navy">
-            <Ledger
-              columns={3}
-              tone="dark"
-              items={[
-                { label: "Type", value: "Tested" },
-                { label: "Published", value: "Dec 1, 2026" },
-                { label: "Read time", value: "8 min" },
-              ]}
-            />
-          </Specimen>
-          <Specimen label="1 column">
-            <Ledger
-              columns={1}
-              items={[
-                { label: "Service area", value: "Sample City, Sample Town" },
-                { label: "Works", value: "Mobile, at your slip or lift" },
-              ]}
-            />
-          </Specimen>
-        </div>
-        <PhoneFrame>
-          <Ledger columns={4} items={ledgerItems} />
-        </PhoneFrame>
-      </Section>
-
-      {/* Score */}
-      <Section
-        id="score"
-        name="Score"
-        props={`score: number, size?: "sm" | "md" | "lg" | "xl", tone?`}
-        note={
-          <>
-            Only ever given a real tested score; there is no placeholder number. <SampleFlag />
-          </>
-        }
-      >
-        <div className="grid gap-6 md:grid-cols-2">
-          <Specimen label="sm · md · lg · xl" surface="white">
-            <div className="flex flex-wrap items-end gap-x-10 gap-y-6">
-              <Score score={9.2} size="sm" />
-              <Score score={9.2} size="md" />
-              <Score score={9.2} size="lg" />
-              <Score score={9.2} size="xl" />
-            </div>
-          </Specimen>
-          <Specimen label="Dark" surface="navy">
-            <div className="flex flex-wrap items-end gap-x-10 gap-y-6">
-              <Score score={8.4} size="md" tone="dark" />
-              <Score score={8.4} size="xl" tone="dark" />
-            </div>
-          </Specimen>
-        </div>
-      </Section>
-
-      {/* IndexList */}
-      <Section
-        id="index-list"
-        name="IndexList + IndexRow"
-        props="number, title, subtitle?, meta?, href"
-        note="Real departments from content/departments.json (first five). The whole row is the link; hover turns the number and arrow orange. On phones the number shrinks and the meta moves under the subtitle."
-      >
-        <Specimen label="Light">
-          <IndexList label="Departments (first five)">
-            {departments.slice(0, 5).map((d) => (
-              <IndexRow
-                key={d.slug}
-                number={d.number}
-                title={d.name}
-                subtitle={d.description}
-                meta={plural(d.categories.length, "category", "categories")}
-                href={`/rankings/${d.slug}`}
-              />
-            ))}
-          </IndexList>
-        </Specimen>
-        <Specimen label="Dark · on navy" surface="navy">
-          <IndexList tone="dark" label="Departments (two)">
-            {departments.slice(5, 7).map((d) => (
-              <IndexRow
-                key={d.slug}
-                tone="dark"
-                number={d.number}
-                title={d.name}
-                subtitle={d.description}
-                meta={plural(d.categories.length, "category", "categories")}
-                href={`/rankings/${d.slug}`}
-              />
-            ))}
-          </IndexList>
-        </Specimen>
-        <PhoneFrame>
-          <IndexList label="Departments (first three)">
-            {departments.slice(0, 3).map((d) => (
-              <IndexRow
-                key={d.slug}
-                number={d.number}
-                title={d.name}
-                subtitle={d.description}
-                meta={plural(d.categories.length, "category", "categories")}
-                href={`/rankings/${d.slug}`}
-              />
-            ))}
-          </IndexList>
-        </PhoneFrame>
-      </Section>
-
-      {/* RankRow */}
-      <Section
-        id="rank-row"
-        name="RankRow"
-        props="rank?, product (Product), href · wrap rows in RankList (label?)"
-        note={
-          <>
-            Rank number, #1 pick and score only show for products with a tested score. Sample Product C has no score, so it
-            shows &ldquo;Not yet ranked&rdquo; and no number, even though it is passed <code className="font-mono text-[13px] text-navy">rank=&#123;3&#125;</code>.{" "}
-            <SampleFlag />
-          </>
-        }
-      >
-        <Specimen label="Two tested products, one not yet ranked">
-          <RankList label="Sample ranking">
-            <RankRow rank={1} product={productA} href="#rank-row" />
-            <RankRow rank={2} product={productB} href="#rank-row" />
-            <RankRow rank={3} product={productC} href="#rank-row" />
-          </RankList>
-        </Specimen>
-        <PhoneFrame>
-          <RankList label="Sample ranking at phone width">
-            <RankRow rank={1} product={productA} href="#rank-row" />
-            <RankRow rank={2} product={productB} href="#rank-row" />
-            <RankRow rank={3} product={productC} href="#rank-row" />
-          </RankList>
-        </PhoneFrame>
-      </Section>
-
-      {/* Tiles */}
-      <Section
-        id="tiles"
-        name="TileGrid + Tile"
-        props={`href, eyebrow?, title, body?, meta?, size: "sm" | "md" | "lg" | "wide" | "tall"`}
-        note="12-column grid on desktop: lg 8×2, md 4×2, tall 4×2, wide 8×1, sm 4×1. Two columns on tablets, one on phones. Real departments shown as tile content."
-      >
-        <TileGrid>
-          {(
-            [
-              ["lg", 0],
-              ["tall", 1],
-              ["sm", 2],
-              ["wide", 3],
-              ["md", 4],
-              ["sm", 5],
-              ["sm", 6],
-              ["wide", 7],
-            ] as const
-          ).map(([size, i]) => {
-            const d = departments[i];
-            return (
-              <Tile
-                key={d.slug}
-                size={size}
-                href={`/rankings/${d.slug}`}
-                eyebrow={`size="${size}"`}
-                title={d.name}
-                body={size === "sm" ? undefined : d.description}
-                meta={plural(d.categories.length, "category", "categories")}
-              />
-            );
-          })}
-        </TileGrid>
-      </Section>
-
-      {/* PostCard */}
-      <Section
-        id="post-card"
-        name="PostCard"
-        props={`post (FieldStudy), size?: "md" | "lg", departmentName?`}
-        note={
-          <>
-            Placeholder photo until the hero photo exists. TESTED or TIP badge, date, headline, and department · read time.{" "}
-            <SampleFlag />
-          </>
-        }
-      >
-        <Specimen label={`size="lg" (featured)`}>
-          <PostCard post={samplePosts[0]} size="lg" departmentName="Coatings & Paint" />
-        </Specimen>
-        <Specimen label={`size="md" in a three-column grid`}>
-          <div className="grid gap-x-6 gap-y-12 md:grid-cols-2 lg:grid-cols-3">
-            {samplePosts.map((p) => (
-              <PostCard key={p.slug} post={p} />
-            ))}
-          </div>
-        </Specimen>
-      </Section>
-
-      {/* ProCard */}
-      <Section
-        id="pro-card"
-        name="ProCard"
-        props="pro (Pro), quoteHref?"
-        note={
-          <>
-            Rating only shows when it has a named source. Call is a tel: link; Request a quote emails the pro if they have an
-            email, otherwise opens their profile. <SampleFlag />
-          </>
-        }
-      >
-        <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-          {samplePros.map((pro) => (
-            <ProCard key={pro.slug} pro={pro} />
-          ))}
-        </div>
-      </Section>
-
-      {/* SearchField */}
-      <Section
-        id="search-field"
-        name="SearchField"
-        props={`items: SearchItem[], variant: "navy" | "orange", placeholder?, id?, label?`}
-        note={
-          <>
-            Live: try &ldquo;batt&rdquo;, &ldquo;wax&rdquo; or &ldquo;radio&rdquo;. Arrow keys move, Enter opens the
-            highlighted (or first) match, Escape closes the list. Items come from buildSearchItems() in src/lib/search.ts.
-          </>
-        }
-      >
-        <Specimen label={`variant="navy" · on white`} surface="white">
-          <div className="max-w-3xl">
-            <SearchField items={searchItems} variant="navy" id="showcase-search-navy" />
-          </div>
-        </Specimen>
-        <Specimen label={`variant="orange" · on navy`} surface="navy">
-          <div className="max-w-3xl">
-            <SearchField items={searchItems} variant="orange" id="showcase-search-orange" />
-          </div>
-        </Specimen>
-      </Section>
-
-      {/* BigWordHeader */}
-      <Section
-        id="big-word-header"
-        name="BigWordHeader"
-        props="word, eyebrow?, title, intro?, breadcrumbs?, children?"
-        note="The header at the top of this page is one too. The word is decorative and crops off the bottom-right edge by design. Only the word is clipped, so the search list below can open past the band (try it)."
-      >
-        <div className="-mx-5 md:-mx-10">
-          <BigWordHeader
-            as="h2"
-            word="Ranked."
-            eyebrow="Rankings"
-            title="Every boat product, ranked"
-            intro="Intro text sits in muted-on-navy under the title. Children go under the intro, like this search field."
-          >
-            <div className="max-w-3xl">
-              <SearchField items={searchItems} variant="orange" id="showcase-search-header" />
-            </div>
-          </BigWordHeader>
-        </div>
-      </Section>
-
-      {/* PhotoPlaceholder */}
-      <Section
-        id="photo-placeholder"
-        name="PhotoPlaceholder"
-        props={`shot: string, aspect?: string, compact?, decorative?, className?`}
-        note="Used everywhere a photo would go until the real photo exists. Never stock or AI images."
-      >
-        <div className="grid grid-cols-2 gap-4 md:grid-cols-4">
-          <Specimen label={`aspect="4/3" (default)`} className="col-span-2">
-            <PhotoPlaceholder shot="Battery on the dock, side view" />
-          </Specimen>
-          <Specimen label={`aspect="1/1"`}>
-            <PhotoPlaceholder shot="Product on studio grey" aspect="1/1" />
-          </Specimen>
-          <Specimen label="compact (thumbnails)">
-            <PhotoPlaceholder shot="Thumbnail" aspect="1/1" compact className="max-w-[7.5rem]" />
-          </Specimen>
-          <Specimen label={`aspect="16/9"`} className="col-span-2">
-            <PhotoPlaceholder shot="Installer at work in the cockpit" aspect="16/9" />
-          </Specimen>
-          <Specimen label={`aspect="21/9"`} className="col-span-2">
-            <PhotoPlaceholder shot="Wide shot of the boat at the marina, bow to stern" aspect="21/9" />
-          </Specimen>
-        </div>
-      </Section>
-
-      {/* EmptyState */}
-      <Section id="empty-state" name="EmptyState" props="title, body, action?: {label, href}, eyebrow?">
-        <div className="grid gap-6 lg:grid-cols-2">
-          <EmptyState
-            title="Not ranked yet"
-            body="We haven't finished testing this category. Products show here with a score once they've been through the tests."
-            action={{ label: "How we rank", href: "/how-we-rank" }}
+        <Demo label="grid, 3 columns" className="max-w-[36rem]">
+          <Ledger
+            items={[
+              { label: "Score", value: <Score score={sampleTested.score as number} /> },
+              { label: "Tested", value: formatDate(sampleTested.testedOn as string) },
+              { label: "Capacity", value: "Sample value" },
+            ]}
           />
-          <EmptyState
-            eyebrow="Find a pro"
-            title="No pros listed yet"
-            body="We're adding South Florida detailers and installers as we confirm them. Run a shop or a mobile service?"
-            action={{ label: "List your shop", href: "/list-your-shop" }}
+        </Demo>
+        <Demo label="grid, gap lg, last column right-aligned (featured card)" className="max-w-[48rem]">
+          <Ledger
+            gap="lg"
+            alignLastRight
+            items={[
+              { label: "Tested on", value: "Sample boat" },
+              { label: "Water", value: "Sample value" },
+              { label: "Runtime", value: "Sample value" },
+            ]}
           />
+        </Demo>
+        <Demo label="inline (post meta line)" className="max-w-[720px]">
+          <Ledger
+            variant="inline"
+            items={[
+              { label: "Boat", value: "Sample boat" },
+              { label: "Water", value: "Sample water" },
+              { label: "Length of test", value: "Sample length" },
+            ]}
+          />
+        </Demo>
+        <Demo label="dark" dark className="max-w-[36rem] bg-navy p-lg">
+          <Ledger
+            tone="dark"
+            items={[
+              { label: "Score", value: <Score score={sampleTested2.score as number} tone="dark" /> },
+              { label: "Tested", value: formatDate(sampleTested2.testedOn as string) },
+            ]}
+          />
+        </Demo>
+      </Section>
+
+      {/* ShortAnswer */}
+      <Section id="short-answer" name="ShortAnswer" sample note="The stone box with the orange top border from the post export.">
+        <div className="max-w-[720px]">
+          <ShortAnswer action={{ href: "/components#short-answer" }}>
+            Sample short answer. One or two sentences that answer the question, written from a real test.
+          </ShortAnswer>
         </div>
+        <Demo label="Without a button" className="max-w-[720px]">
+          <ShortAnswer>Sample short answer with no ranking to link to yet.</ShortAnswer>
+        </Demo>
       </Section>
 
       {/* Prose */}
       <Section
         id="prose"
-        name="Prose"
-        props="children"
-        note="Typography for MDX bodies. Styles live in the Prose section of globals.css (.bfb-prose)."
+        name="Prose + PhotoPair"
+        sample
+        note="Article typography of the post export (h2 Barlow Condensed 32px, 19px body, figure with hairline caption) and the DAY 1 / DAY 180 side-by-side figure."
       >
-        <Specimen label="Sample MDX body">
+        <div className="mx-auto w-full max-w-[720px]">
           <Prose>
+            <h2>Sample section heading</h2>
             <p>
-              Sample body paragraph at 18px with a 1.65 line height. Links look like{" "}
-              <a href="#prose">this link to a ranking</a>, and <strong>bold text</strong> stays navy. This text is
-              placeholder copy to check the type, not a real Field Study.
+              Sample paragraph. This is the body text of a Field Study at 19px with a line height of 1.55, wide enough to read on
+              the dock. It runs long enough to wrap a few times so the measure is easy to judge.
             </p>
-            <h2>A section heading</h2>
-            <p>Paragraph after a heading. Headings are display caps with tight leading.</p>
+            <p>
+              A second sample paragraph with a <a href="/components#prose">sample link</a> and <strong>some bold text</strong>.
+            </p>
+            <h2>Second sample heading</h2>
+            <p>Sample paragraph before the figure.</p>
+            <PhotoPair
+              left={{ label: "Day 1", alt: "Sample left photo", shot: "Sample shot: panel on day one" }}
+              right={{ label: "Day 180", alt: "Sample right photo", shot: "Sample shot: the same panel later" }}
+              caption="Sample caption. Left: what the first photo shows. Right: what the second photo shows."
+            />
+            <p>Sample paragraph after the figure.</p>
             <ul>
-              <li>Square orange markers on bulleted lists</li>
-              <li>Second item, long enough to wrap onto another line on a phone so the indent can be checked</li>
-              <li>Third item</li>
+              <li>Sample list item one</li>
+              <li>Sample list item two</li>
             </ul>
-            <h3>A smaller heading</h3>
-            <ol>
-              <li>Numbered step one</li>
-              <li>Numbered step two</li>
-              <li>Numbered step three</li>
-            </ol>
-            <blockquote>
-              <p>A pull quote in display type, with an orange rule on the left.</p>
-            </blockquote>
-            <table>
-              <thead>
-                <tr>
-                  <th>Criterion</th>
-                  <th>Weight</th>
-                  <th>What we check</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr>
-                  <td>Sample criterion</td>
-                  <td>Sample</td>
-                  <td>Hairline-ruled rows, tabular figures</td>
-                </tr>
-                <tr>
-                  <td>Another criterion</td>
-                  <td>Sample</td>
-                  <td>Cells wrap on narrow screens</td>
-                </tr>
-              </tbody>
-            </table>
-            <hr />
-            <p>
-              Inline <code>code</code> and a closing paragraph.
-            </p>
           </Prose>
-        </Specimen>
+        </div>
+      </Section>
+
+      {/* ProblemList */}
+      <Section
+        id="problem-list"
+        name="ProblemList"
+        sample
+        note="“Something wrong on board?” rows from rankings.html: headline rows on navy-border hairlines with orange arrows."
+        bleed={
+          <div className="bg-navy py-2xl lg:py-3xl">
+            <div className="page-container grid grid-cols-1 items-start gap-lg lg:grid-cols-12">
+              <SectionHeader tone="dark" eyebrow="Start with a problem" title="Something wrong on board?" className="lg:col-span-5" />
+              <ProblemList items={sampleProblems} className="lg:col-span-6 lg:col-start-7" />
+            </div>
+          </div>
+        }
+      />
+
+      {/* SectionHeader */}
+      <Section
+        id="section-header"
+        name="SectionHeader"
+        note="Title left, accent-ink link or a note right (index.html), the display variant with a title link (the Featured List header), and the dark variant."
+      >
+        <SectionHeader title="Top rankings" action={{ label: "See all categories", href: "/rankings" }} />
+        <SectionHeader title="Detailers near you" aside="Listed by hand. No one pays for placement." />
+        <SectionHeader size="display" eyebrow="Label caps eyebrow" title="Featured List" titleHref="/components#section-header" />
+        <div className="bg-navy p-lg">
+          <SectionHeader tone="dark" eyebrow="Start with a problem" title="Something wrong on board?" action={{ label: "See all", href: "/components" }} />
+        </div>
+      </Section>
+
+      {/* Breadcrumbs */}
+      <Section id="breadcrumbs" name="Breadcrumbs" note="As in the navy headers: navy-muted, links turn white on hover, “›” between items. Light tone for white pages.">
+        <div className="bg-navy p-lg">
+          <Breadcrumbs items={[{ label: "Rankings", href: "/rankings" }, { label: "01 Batteries and power" }]} />
+        </div>
+        <Breadcrumbs
+          tone="light"
+          items={[{ label: "Rankings", href: "/rankings" }, { label: "Batteries and power", href: "/rankings/batteries-and-power" }, { label: "Lithium batteries" }]}
+        />
+      </Section>
+
+      {/* Buttons */}
+      <Section
+        id="buttons"
+        name="Button"
+        note="4px radius, Barlow 600. navy (“See the full ranking”), accent (“Search”, “Find a pro”), outline (“Call”). Sizes: sm 44px (cards), md 48px (default; the search button), lg 52px (the exports' big calls to action)."
+      >
+        {(["md", "lg", "sm"] as const).map((size) => (
+          <Demo key={size} label={size === "md" ? 'size="md" (default)' : `size="${size}"`}>
+            <div className="flex flex-wrap items-center gap-md">
+              <Button variant="navy" size={size} href="/components#buttons">
+                See the full ranking
+              </Button>
+              <Button variant="accent" size={size} href="/components#buttons">
+                Find a pro
+              </Button>
+              <Button variant="outline" size={size}>
+                Call
+              </Button>
+              <Button variant="navy" size={size} disabled>
+                Disabled
+              </Button>
+            </div>
+          </Demo>
+        ))}
+        <div className="flex flex-wrap items-center gap-md bg-navy p-lg">
+          <Button variant="accent" href="/components#buttons">
+            Find a detailer
+          </Button>
+          <Button variant="outline-dark" href="/components#buttons">
+            Outline on navy
+          </Button>
+        </div>
+      </Section>
+
+      {/* EmptyState */}
+      <Section id="empty-state" name="EmptyState" note="Honest empty states with one next step. Light (fog card) and dark (on navy).">
+        <EmptyState
+          eyebrow="Detailers near you"
+          title="No pros listed in this area yet"
+          body="We add detailers and installers by hand after checking them. If you run a shop or a mobile service in South Florida, you can ask to be listed."
+          action={{ label: "List your shop", href: "/list-your-shop" }}
+        />
+        <div className="bg-navy p-lg">
+          <EmptyState
+            tone="dark"
+            eyebrow="Not yet ranked"
+            title="No products tested in this category yet"
+            body="A product gets a score only after we test it. This ranking fills in as tests finish."
+            action={{ label: "How we rank", href: "/how-we-rank" }}
+          />
+        </div>
+      </Section>
+
+      {/* Photo */}
+      <Section
+        id="photo"
+        name="Photo + PhotoPlaceholder"
+        note="Studio grey block with a small camera icon, “Photo to come” and the planned shot, until the real photo is in /public/photos. Compact (icon only) for thumbnails; decorative hides it from screen readers."
+      >
+        <div className="grid grid-cols-1 gap-lg sm:grid-cols-3">
+          <Demo label="Photo, no src (4:3)">
+            <Photo src={null} alt="" shot="Battery bank installed in a center console" />
+          </Demo>
+          <Demo label="PhotoPlaceholder 16:10">
+            <PhotoPlaceholder shot="Detailer polishing a hull at the dock" aspect="16/10" />
+          </Demo>
+          <Demo label="compact thumbnails">
+            <div className="flex items-center gap-md">
+              <div className="h-[72px] w-24">
+                <PhotoPlaceholder compact decorative shot="" aspect="none" />
+              </div>
+              <div className="h-32 w-44">
+                <PhotoPlaceholder compact decorative shot="" aspect="none" />
+              </div>
+            </div>
+          </Demo>
+        </div>
       </Section>
 
       {/* SignupForm */}
       <Section
         id="signup-form"
         name="SignupForm"
-        props={`tone?: "light" | "dark", id?, buttonLabel?`}
         note={
           <>
-            Posts to Formspree. Until <code className="font-mono text-[13px] text-navy">NEXT_PUBLIC_FORMSPREE_SIGNUP_ID</code> is
-            set it says signup isn&rsquo;t connected and sends nothing.
+            Client component. Posts to Formspree with forms.signup from src/lib/site.ts. Until NEXT_PUBLIC_FORMSPREE_SIGNUP_ID is
+            set it says it isn&rsquo;t connected and sends nothing; it never fakes success. Currently:{" "}
+            <span className="font-semibold text-ink">{process.env.NEXT_PUBLIC_FORMSPREE_SIGNUP_ID ? "connected" : "not connected"}</span>.
           </>
         }
-      >
-        <div className="grid gap-6 lg:grid-cols-2">
-          <Specimen label="Light" surface="white">
-            <SignupForm id="showcase-signup-light" />
-          </Specimen>
-          <Specimen label="Dark" surface="navy">
-            <SignupForm tone="dark" id="showcase-signup-dark" />
-          </Specimen>
-        </div>
-      </Section>
+        bleed={
+          <>
+            <div className="bg-navy py-2xl">
+              <div className="page-container grid grid-cols-1 items-center gap-lg lg:grid-cols-12">
+                <h3 className="font-headline text-headline-lg text-paper lg:col-span-6 max-sm:text-[36px]">One Field Study a week.</h3>
+                <SignupForm className="lg:col-span-6" id="demo-signup-dark" />
+              </div>
+            </div>
+            <div className="page-container">
+              <p className="mb-md font-label text-label-caps uppercase text-ink-muted">tone=&quot;light&quot; align=&quot;start&quot;</p>
+              <div className="max-w-[36rem]">
+                <SignupForm tone="light" align="start" id="demo-signup-light" />
+              </div>
+            </div>
+          </>
+        }
+      />
 
       {/* BootStripe + JsonLd */}
       <Section
         id="boot-stripe"
         name="BootStripe + JsonLd"
-        props="BootStripe: className? · JsonLd: data: object"
-        note="The 4px orange line under every navy header and on top of every footer. JsonLd renders a script tag for search engines (this page has one; view the page source)."
+        note="The 4px orange stripe under every navy header and on top of the footer. JsonLd renders structured data (a WebPage is on this page; view source)."
       >
-        <Specimen label="Under a navy band">
-          <div className="bg-navy px-6 py-10">
-            <p className="font-display text-[2rem] font-bold uppercase leading-none text-white">Navy header band</p>
-          </div>
+        <div className="bg-navy">
+          <div className="h-2xl" />
           <BootStripe />
-        </Specimen>
+        </div>
+        <JsonLd
+          data={{
+            "@context": "https://schema.org",
+            "@type": "WebPage",
+            name: "Components",
+            description: "Check page for the shared components.",
+            isPartOf: { "@type": "WebSite", name: site.name, url: site.url },
+          }}
+        />
       </Section>
+
+      <p className="page-container pb-2xl font-body text-[13px] text-ink-muted">
+        {sampleProducts.length} sample products, {samplePosts.length} sample posts and {samplePros.length} sample pros on this page:{" "}
+        {SAMPLE_NOTE.toLowerCase()}.
+      </p>
     </>
   );
 }

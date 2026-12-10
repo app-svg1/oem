@@ -2,114 +2,239 @@ import Link from "next/link";
 import type { ReactNode } from "react";
 import { pad2 } from "@/lib/format";
 import type { Product } from "@/lib/types";
-import { Badge } from "./Badge";
 import { cx } from "./cx";
-import { ArrowRight } from "./icons";
+import { Arrow } from "./icons";
 import { Photo } from "./Photo";
+import { PhotoPlaceholder } from "./PhotoPlaceholder";
 import { Score } from "./Score";
+import { testedScore } from "./tested";
+
+/** List wrapper for RankRows and ProductRankRows: hairlines between rows and under the last one. */
+export function RankList({ children, label, className }: { children: ReactNode; label?: string; className?: string }) {
+  return (
+    <ol aria-label={label} className={cx("divide-y divide-hairline border-b border-hairline", className)}>
+      {children}
+    </ol>
+  );
+}
+
+/* ------------------------------------------------------------------------------------------------
+ * RankRow: one category in a department (design/batteries-and-power.html)
+ * ---------------------------------------------------------------------------------------------- */
 
 export type RankRowProps = {
-  /** Position in the ranking (1 = best). Ignored unless the product has a tested score. */
-  rank?: number;
-  product: Product;
-  /** Usually `/products/${product.slug}`. */
-  href: string;
+  /** The category's position in the department, shown as "01". Not a product rank. */
+  number: number;
+  category: { name: string; description?: string; href: string };
+  /** The category's #1 product. Ignored unless it has a tested score. */
+  topPick?: Product;
+  /** How many products in the category have a tested score (getRankedProducts().length). Shown only with a tested pick. */
+  rankedCount: number;
+  /** The export's first row: taller, bigger photo, description line, accent number and "#1 Pick". */
+  large?: boolean;
+  /** Second line of the pick slot while nothing is tested. Default "No product tested yet". */
+  pendingText?: string;
 };
 
 /**
- * One product in a ranking: rank number, square product photo on studio grey,
- * brand + name, "#1 pick" on rank 1, and the score out of 10.
- * Products without a tested score get no rank, no number and no #1 badge:
- * they show "Not yet ranked" instead.
+ * Category row from the department export: big number, category name (+ description on the
+ * large row), #1 pick with photo, "x.x / 10" and "N ranked", accent arrow; fog on hover.
+ * Until a product in the category has a tested score, the pick slot shows a studio block,
+ * "Not yet ranked" and pendingText, and no score, count or "#1" appears.
  */
-export function RankRow({ rank, product, href }: RankRowProps) {
-  // Content is untyped JSON: a missing or non-numeric score counts as untested, never as a number.
-  const score = typeof product.score === "number" && Number.isFinite(product.score) ? product.score : null;
-  const tested = score !== null;
-  const showRank = tested && typeof rank === "number" && rank >= 1;
-  const isTop = showRank && rank === 1;
+export function RankRow({ number, category, topPick, rankedCount, large = false, pendingText = "No product tested yet" }: RankRowProps) {
+  const score = testedScore(topPick);
+  const pick = score !== null ? topPick : undefined;
+  const thumb = large ? "h-[72px] w-24 lg:h-32 lg:w-44" : "h-[72px] w-24";
 
   return (
-    <li className="@container border-t border-hairline">
+    <li>
       <Link
-        href={href}
+        href={category.href}
         className={cx(
-          "group grid grid-cols-[2.25rem_4.5rem_minmax(0,1fr)] items-center gap-x-4 py-5",
-          "@2xl:grid-cols-[4.5rem_6.5rem_minmax(0,1fr)_auto_2.5rem] @2xl:gap-x-6 @2xl:py-6",
-          "@4xl:grid-cols-[5.5rem_7.5rem_minmax(0,1fr)_auto_2.5rem] @4xl:gap-x-8",
+          "group -mx-sm grid grid-cols-[40px_minmax(0,1fr)] items-center gap-x-md gap-y-md px-sm transition-colors duration-150 ease-out hover:bg-fog",
+          "lg:grid-cols-12 lg:gap-lg",
+          large ? "py-lg lg:py-xl" : "py-lg",
         )}
       >
-        {/* Rank (tested products only) */}
-        <span className="self-start @2xl:self-center">
-          {showRank ? (
-            <span
-              className={cx(
-                "nums block font-display text-[2rem] font-bold leading-[0.8] tracking-[-0.02em] transition-colors duration-150 group-hover:text-orange-text",
-                "@2xl:text-[3.75rem] @4xl:text-[4.5rem]",
-                isTop ? "text-orange-text" : "text-navy",
-              )}
-            >
-              <span className="sr-only">Rank </span>
-              {pad2(rank)}
-            </span>
-          ) : (
-            <span aria-hidden="true" className="mt-3 block h-0.5 w-5 bg-hairline @2xl:mt-0 @2xl:w-8" />
-          )}
-        </span>
-
-        {/* Photo (decorative: the link text already names the product) */}
-        <Photo
-          decorative
-          src={product.photo}
-          alt={product.photoAlt ?? `${product.brand} ${product.name}`}
-          shot={`${product.name}, studio shot`}
-          aspect="1/1"
-          fit="contain"
-          sizes="120px"
-          compact
-        />
-
-        {/* Name, brand, badges; score sits here on phones */}
-        <span className="min-w-0">
-          <span className="label block truncate text-muted">{product.brand}</span>
-          <span className="mt-1.5 block font-display text-[1.375rem] font-bold uppercase leading-[0.95] text-navy text-balance @2xl:text-[1.875rem]">
-            {product.name}
-          </span>
-          {tested && product.verdict && (
-            <span className="mt-2 hidden text-[15px] leading-snug text-muted text-pretty @2xl:line-clamp-2">
-              {product.verdict}
-            </span>
-          )}
-          <span className="mt-3 flex flex-wrap items-center gap-x-3 gap-y-2 @2xl:mt-2.5">
-            {tested ? (
-              <>
-                {isTop && <Badge tone="top" />}
-                <Score score={score} size="sm" className="@2xl:hidden" />
-              </>
-            ) : (
-              <Badge tone="pending" />
+        {/* Number + category */}
+        <div className="col-span-2 flex min-w-0 items-center gap-md lg:col-span-5 lg:gap-lg">
+          <span
+            className={cx(
+              "w-10 shrink-0 font-headline text-[32px] leading-none font-bold tabular-nums lg:w-12 lg:text-[40px]",
+              large ? "text-accent-ink" : "text-ink-muted",
             )}
+          >
+            {pad2(number)}
           </span>
-        </span>
+          <div className="flex min-w-0 flex-1 flex-col gap-xs">
+            <h3 className="font-headline text-[24px] leading-tight font-bold text-ink lg:text-[28px]">{category.name}</h3>
+            {large && category.description && (
+              <p className="font-body text-body-md text-pretty text-ink-muted">{category.description}</p>
+            )}
+          </div>
+          <Arrow className="self-center font-body text-body-lg text-accent-ink lg:hidden" />
+        </div>
 
-        {/* Score column on wide layouts */}
-        <span className="hidden @2xl:block @2xl:text-right">
-          {tested && <Score score={score} size="lg" />}
-        </span>
+        {/* #1 pick, or the honest empty slot */}
+        <div className="col-start-2 flex min-w-0 items-center gap-md lg:col-span-4 lg:col-start-auto">
+          {pick ? (
+            <>
+              <div className={cx("shrink-0", thumb)}>
+                <Photo
+                  decorative
+                  src={pick.photo}
+                  alt={pick.photoAlt ?? pick.name}
+                  shot={`${pick.name}, studio shot`}
+                  aspect="none"
+                  compact
+                  sizes={large ? "176px" : "96px"}
+                />
+              </div>
+              <div className="flex min-w-0 flex-col gap-xs">
+                <span
+                  className={cx(
+                    "font-label text-label-caps uppercase",
+                    // Deeper orange on the fog hover: 12px accent-ink is only 4.2:1 on fog.
+                    large ? "text-accent-ink group-hover:text-accent-ink-deep" : "text-ink-muted",
+                  )}
+                >
+                  #1 Pick
+                </span>
+                <span className="font-body text-body-md font-semibold text-ink">{pick.name}</span>
+              </div>
+            </>
+          ) : (
+            <>
+              <div className={cx("shrink-0", thumb)}>
+                <PhotoPlaceholder decorative compact shot="" aspect="none" />
+              </div>
+              <div className="flex min-w-0 flex-col gap-xs">
+                <span className="font-label text-label-caps uppercase text-ink-muted">Not yet ranked</span>
+                <span className="font-body text-body-md text-ink-muted">{pendingText}</span>
+              </div>
+            </>
+          )}
+        </div>
 
-        <span className="hidden h-10 w-10 items-center justify-center justify-self-end text-navy transition-[color,transform] duration-150 group-hover:translate-x-1 group-hover:text-orange-text @2xl:flex">
-          <ArrowRight size={24} />
-        </span>
+        {/* Score + count + arrow */}
+        <div
+          className={cx(
+            "col-start-2 items-center gap-xl lg:col-span-3 lg:col-start-auto lg:flex lg:justify-end",
+            pick ? "flex justify-start" : "hidden",
+          )}
+        >
+          {pick && score !== null && (
+            <div className="flex items-baseline gap-md lg:flex-col lg:items-end lg:gap-xs lg:text-right">
+              <Score score={score} />
+              {Number.isFinite(rankedCount) && rankedCount > 0 && (
+                <span className="font-label text-label-caps uppercase tabular-nums text-ink-muted">{rankedCount} ranked</span>
+              )}
+            </div>
+          )}
+          <Arrow className="hidden font-body text-body-lg text-accent-ink lg:inline-block" />
+        </div>
       </Link>
     </li>
   );
 }
 
-/** The list wrapper for RankRows: hairline between rows and under the last one. */
-export function RankList({ children, label, className }: { children: ReactNode; label?: string; className?: string }) {
+/* ------------------------------------------------------------------------------------------------
+ * ProductRankRow: one product inside a category ranking (no Stitch design yet; same language)
+ * ---------------------------------------------------------------------------------------------- */
+
+export type ProductRankRowProps = {
+  product: Product;
+  /** Position in the ranking (1 = best). Shown only if the product has a tested score. */
+  rank?: number;
+  /** Usually `/products/${product.slug}`. */
+  href: string;
+  /** Bigger photo, as the department export's first row. Default: true for a tested rank 1. */
+  large?: boolean;
+};
+
+/**
+ * Product row for a category ranking page: rank number, photo, brand + name, "#1 pick" only for
+ * a tested rank 1, "x.x / 10" and the verdict. A product without a tested score gets no number,
+ * no score and no "#1": it shows "Not yet ranked" instead.
+ */
+export function ProductRankRow({ product, rank, href, large }: ProductRankRowProps) {
+  const score = testedScore(product);
+  const tested = score !== null;
+  const showRank = tested && typeof rank === "number" && Number.isInteger(rank) && rank >= 1;
+  const isTop = showRank && rank === 1;
+  const big = large ?? isTop;
+  const thumb = big ? "h-[72px] w-24 lg:h-32 lg:w-44" : "h-[72px] w-24";
+
   return (
-    <ol aria-label={label} className={cx("border-b border-hairline", className)}>
-      {children}
-    </ol>
+    <li>
+      <Link
+        href={href}
+        className={cx(
+          "group -mx-sm grid grid-cols-[40px_minmax(0,1fr)] items-center gap-x-md gap-y-md px-sm transition-colors duration-150 ease-out hover:bg-fog",
+          "lg:grid-cols-12 lg:gap-lg",
+          big ? "py-lg lg:py-xl" : "py-lg",
+        )}
+      >
+        <div className="col-span-2 flex min-w-0 items-center gap-md lg:col-span-6 lg:gap-lg">
+          <span className="w-10 shrink-0 lg:w-12">
+            {showRank ? (
+              <span
+                className={cx(
+                  "block font-headline text-[32px] leading-none font-bold tabular-nums lg:text-[40px]",
+                  isTop ? "text-accent-ink" : "text-ink-muted",
+                )}
+              >
+                <span className="sr-only">Rank </span>
+                {pad2(rank)}
+              </span>
+            ) : (
+              <span aria-hidden="true" className="block h-0.5 w-6 bg-hairline" />
+            )}
+          </span>
+          <div className={cx("shrink-0", thumb)}>
+            <Photo
+              decorative
+              src={product.photo}
+              alt={product.photoAlt ?? product.name}
+              shot={`${product.name}, studio shot`}
+              aspect="none"
+              compact
+              sizes={big ? "176px" : "96px"}
+            />
+          </div>
+          <div className="flex min-w-0 flex-1 flex-col gap-xs">
+            <span className="font-label text-label-caps uppercase text-ink-muted">
+              {isTop && (
+                <>
+                  <span className="text-accent-ink group-hover:text-accent-ink-deep">#1 Pick</span>
+                  <span aria-hidden="true"> · </span>
+                </>
+              )}
+              {product.brand}
+            </span>
+            <h3 className="font-headline text-[22px] leading-tight font-bold text-ink lg:text-[28px]">{product.name}</h3>
+          </div>
+          <Arrow className="hidden self-center font-body text-body-lg text-accent-ink max-lg:inline-block" />
+        </div>
+
+        <div className="col-start-2 min-w-0 lg:col-span-4 lg:col-start-auto">
+          {tested && product.verdict ? (
+            <p className="font-body text-body-md text-pretty text-ink-muted">{product.verdict}</p>
+          ) : !tested ? (
+            <p className="font-body text-body-md text-ink-muted">Not tested yet, so it has no score or rank.</p>
+          ) : null}
+        </div>
+
+        <div className="col-start-2 flex items-center justify-start gap-xl lg:col-span-2 lg:col-start-auto lg:justify-end">
+          {tested ? (
+            <Score score={score} />
+          ) : (
+            <span className="font-label text-label-caps uppercase text-ink-muted">Not yet ranked</span>
+          )}
+          <Arrow className="hidden font-body text-body-lg text-accent-ink lg:inline-block" />
+        </div>
+      </Link>
+    </li>
   );
 }

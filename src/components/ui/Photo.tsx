@@ -8,18 +8,20 @@ export type PhotoProps = {
   alt: string;
   /** Planned shot, shown on the placeholder while there is no photo. */
   shot: string;
-  /** CSS aspect ratio, e.g. "4/3" (default) or "1/1". "none" fills the parent. */
+  /** CSS aspect ratio, e.g. "4/3" (default) or "16/10". "none" fills the parent (give the parent a size). */
   aspect?: string;
-  /** next/image sizes hint, e.g. "(min-width: 768px) 33vw, 100vw". */
+  /** next/image sizes hint, e.g. "(min-width: 1024px) 25vw, 50vw". */
   sizes?: string;
   /** "cover" crops to fill (default); "contain" fits a product on the studio backdrop. */
   fit?: "cover" | "contain";
-  /** Placeholder shows the icon only (small thumbnails). */
+  /** Placeholder shows the camera icon only (small thumbnails). */
   compact?: boolean;
-  /** Load immediately (above-the-fold images). */
+  /** Load immediately, at high priority (the above-the-fold image, e.g. a lead card or hero). */
   eager?: boolean;
   /** Empty alt and a hidden placeholder, e.g. inside a link whose text already names the thing. */
   decorative?: boolean;
+  /** Scale 2% when the surrounding `group` is hovered, as the export cards do. */
+  zoomOnHover?: boolean;
   className?: string;
 };
 
@@ -34,6 +36,7 @@ export function Photo({
   compact = false,
   eager = false,
   decorative = false,
+  zoomOnHover = false,
   className,
 }: PhotoProps) {
   if (!src)
@@ -50,7 +53,11 @@ export function Photo({
         fill
         sizes={sizes}
         loading={eager ? "eager" : undefined}
-        className={fit === "contain" ? "object-contain p-[8%]" : "object-cover"}
+        fetchPriority={eager ? "high" : undefined}
+        className={cx(
+          fit === "contain" ? "object-contain p-[8%]" : "object-cover",
+          zoomOnHover && "transition-transform duration-150 ease-out group-hover:scale-[1.02]",
+        )}
       />
     </div>
   );

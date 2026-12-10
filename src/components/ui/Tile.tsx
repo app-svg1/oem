@@ -1,95 +1,57 @@
 import Link from "next/link";
-import type { ReactNode } from "react";
+import { Children, type ReactNode } from "react";
+import { plural } from "@/lib/format";
 import { cx } from "./cx";
-import { ArrowRight } from "./icons";
+import { Photo } from "./Photo";
 
-export type TileSize = "sm" | "md" | "lg" | "wide" | "tall";
-
-/**
- * Spans in the 12-column desktop grid (lg+): lg = 8×2, md = 4×2, sm = 4×1, wide = 8×1, tall = 4×2.
- * Tablets get 2 columns (lg and wide span both); phones get 1.
- */
-const spanClasses: Record<TileSize, string> = {
-  lg: "sm:col-span-2 lg:col-span-8 lg:row-span-2",
-  md: "lg:col-span-4 lg:row-span-2",
-  sm: "lg:col-span-4 lg:row-span-1",
-  wide: "sm:col-span-2 lg:col-span-8 lg:row-span-1",
-  tall: "lg:col-span-4 lg:row-span-2",
-};
-
-const titleClasses: Record<TileSize, string> = {
-  lg: "text-[2.25rem] sm:text-[3rem] lg:text-[4.25rem]",
-  md: "text-[2.25rem] lg:text-[2.75rem]",
-  tall: "text-[2.25rem] lg:text-[2.75rem]",
-  wide: "text-[2.25rem] sm:text-[2.5rem] lg:text-[3rem]",
-  sm: "text-[2rem] lg:text-[2.125rem]",
-};
-
-/** 12-column grid of uneven tiles on desktop, 2 columns on tablets, single column on phones. */
+/** The home page's "Top rankings" row: four cards on desktop, two on tablets, one on phones. Renders a list. */
 export function TileGrid({ children, className }: { children: ReactNode; className?: string }) {
   return (
-    <ul
-      className={cx(
-        "grid grid-cols-1 gap-3 sm:grid-flow-row-dense sm:grid-cols-2 md:gap-4 lg:grid-cols-12 lg:auto-rows-[minmax(12.5rem,auto)]",
-        className,
-      )}
-    >
-      {children}
+    <ul className={cx("grid grid-cols-1 items-stretch gap-md min-[480px]:grid-cols-2 lg:grid-cols-4 lg:gap-lg", className)}>
+      {Children.map(children, (child) => (child ? <li className="flex">{child}</li> : null))}
     </ul>
   );
 }
 
 export type TileProps = {
   href: string;
-  eyebrow?: ReactNode;
-  title: ReactNode;
-  body?: ReactNode;
-  /** Optional small line at the bottom-left, e.g. "5 categories". */
-  meta?: ReactNode;
-  /** Default "sm". */
-  size?: TileSize;
-  className?: string;
+  /** Category name, e.g. "Lithium batteries". */
+  title: string;
+  /** One line, e.g. the category description. */
+  description?: string;
+  /** Photo path under /public, or null until photographed. */
+  photo?: string | null;
+  /** Planned shot for the placeholder, e.g. "Battery bank installed in a console". */
+  shot: string;
+  /**
+   * Products in the category with a tested score. The meta line reads "N products ranked",
+   * or "Not yet ranked" at 0: it can't show a number that isn't real.
+   */
+  rankedCount: number;
 };
 
 /**
- * Stone tile, 10px radius, eyebrow + display title + body, arrow bottom-right. The whole tile is the link.
- * Hover moves the arrow and turns it orange; the stone stays put (a darker stone dropped the muted text below 4.5:1).
+ * "Top rankings" card from the home export: photo on top, white card with hairline border
+ * and 10px radius, title (Barlow 600, 20px), description (13px ink-muted), accent-ink meta line.
+ * The navy border on hover is from the export. The whole card is the link.
  */
-export function Tile({ href, eyebrow, title, body, meta, size = "sm", className }: TileProps) {
-  const big = size === "lg";
+export function Tile({ href, title, description, photo, shot, rankedCount }: TileProps) {
+  const ranked = Number.isFinite(rankedCount) && rankedCount > 0;
   return (
-    <li className={cx("flex", spanClasses[size], className)}>
       <Link
         href={href}
-        className={cx(
-          "group relative flex w-full flex-col justify-between gap-8 overflow-hidden rounded-tile bg-stone p-6 md:p-8",
-          big ? "min-h-[18rem]" : "min-h-[11rem]",
-        )}
+        className="group flex h-full w-full flex-col overflow-hidden rounded-md border border-hairline bg-paper shadow-xs transition-colors duration-150 ease-out hover:border-navy"
       >
-        <div>
-          {eyebrow && <p className="label mb-3 text-orange-text">{eyebrow}</p>}
-          <h3
-            className={cx(
-              "font-display font-bold uppercase leading-[0.92] tracking-[-0.01em] break-words text-navy text-balance",
-              titleClasses[size],
-            )}
-          >
-            {title}
-          </h3>
-          {body && (
-            <p className={cx("mt-3 max-w-md leading-relaxed text-muted text-pretty", big ? "text-lg" : "text-[15px]")}>
-              {body}
-            </p>
-          )}
-        </div>
-        <div className="flex items-end justify-between gap-4">
-          <span className="nums label text-muted">{meta}</span>
-          <ArrowRight
-            size={28}
-            className="shrink-0 text-navy transition-[color,transform] duration-200 group-hover:translate-x-1 group-hover:text-orange-text"
-          />
+        <Photo decorative src={photo} alt="" shot={shot} aspect="4/3" sizes="(min-width: 1024px) 25vw, (min-width: 480px) 50vw, 100vw" />
+        <div className="flex flex-1 flex-col justify-between gap-md p-md sm:p-lg">
+          <div className="flex flex-col gap-xs">
+            <h3 className="font-body text-[20px] leading-[26px] font-semibold text-ink">{title}</h3>
+            {description && <p className="font-body text-[13px] leading-[18px] text-ink-muted">{description}</p>}
+          </div>
+          <p className="font-label text-[13px] leading-[18px] font-semibold tabular-nums text-accent-ink">
+            {ranked ? `${plural(rankedCount, "product")} ranked` : "Not yet ranked"}
+          </p>
         </div>
       </Link>
-    </li>
   );
 }

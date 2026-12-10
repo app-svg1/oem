@@ -1,68 +1,102 @@
-import type { ReactNode } from "react";
+import type { CSSProperties, ReactNode } from "react";
 import { BootStripe } from "@/components/site/BootStripe";
 import { Breadcrumbs, type BreadcrumbItem } from "./Breadcrumbs";
 import { cx } from "./cx";
-import { Eyebrow } from "./Eyebrow";
 
 export type BigWordHeaderProps = {
-  /** The huge cropped word, e.g. "Ranked." or a department's bigWord ("Power."). Decorative. */
+  /** The huge cropped word: "Ranked.", a department's bigWord ("Power."), "Best.". Decorative. */
   word: string;
-  eyebrow?: ReactNode;
-  title: ReactNode;
-  intro?: ReactNode;
-  /** Optional trail shown above the eyebrow. */
+  /** Small accent number above the word, e.g. "01" (department number). */
+  number?: ReactNode;
+  /** Trail above the band, e.g. Rankings › 01 Batteries and power. */
   breadcrumbs?: BreadcrumbItem[];
-  /** Extra content under the intro, e.g. a SearchField. */
+  /** Right column headline (headline-lg), e.g. "Batteries and power". */
+  title: ReactNode;
+  /** Right column intro (body-lg, navy-muted). */
+  intro?: ReactNode;
+  /** Label-caps line under everything, e.g. "5 rankings · 0 products tested". Use real counts only. */
+  meta?: ReactNode;
+  /** Goes between the intro and the meta line, e.g. a SearchField. */
   children?: ReactNode;
-  /** Heading level for the title. Default "h1". */
-  as?: "h1" | "h2";
+  /** Heading level for the title. Default "h1" (the big word is decorative, so the title is the page heading). */
+  as?: "h1" | "h2" | "p";
   className?: string;
 };
 
+/** Advance widths (em) of Barlow Condensed 700 at -0.025em tracking, measured in the browser. */
+const charWidths: Record<string, number> = {
+  a: 0.421, b: 0.42, c: 0.409, d: 0.42, e: 0.411, f: 0.273, g: 0.416, h: 0.422, i: 0.194, j: 0.192, k: 0.424,
+  l: 0.184, m: 0.65, n: 0.422, o: 0.417, p: 0.423, q: 0.423, r: 0.299, s: 0.378, t: 0.266, u: 0.422, v: 0.416,
+  w: 0.593, x: 0.414, y: 0.403, z: 0.348, A: 0.47, B: 0.442, C: 0.439, D: 0.448, E: 0.413, F: 0.396, G: 0.442,
+  H: 0.455, I: 0.205, J: 0.427, K: 0.466, L: 0.401, M: 0.523, N: 0.489, O: 0.448, P: 0.44, Q: 0.436, R: 0.446,
+  S: 0.419, T: 0.443, U: 0.454, V: 0.463, W: 0.664, X: 0.45, Y: 0.449, Z: 0.387, ".": 0.198, ",": 0.186,
+  "'": 0.145, "&": 0.578, "-": 0.306, "!": 0.254, "?": 0.412, " ": 0.15,
+};
+
+/** Visible width of the word in em: its advance width minus the 0.157em cropped off the left edge. */
+function visibleWidthEm(word: string): number {
+  let w = 0;
+  for (const ch of word) w += charWidths[ch] ?? (/\d/.test(ch) ? 0.415 : 0.43);
+  return Math.max(1, Math.round((w - 0.157) * 1000) / 1000);
+}
+
 /**
- * Navy header band with a huge word in display caps bleeding off the bottom-right edge
- * (cropped by overflow-hidden), title and intro in white above it, boot stripe at the bottom.
- * Only the word's layer clips, so a SearchField passed as children can open its list
- * past the bottom of the band (the header sits above the page content that follows).
+ * Navy band from the Rankings hub, department and featured list exports: the 280px cropped word
+ * at left (bleeding off the left edge and cut off by the bottom of the band, over the boot stripe),
+ * an accent number above it, and the title, intro and meta in the right half. Boot stripe at the bottom.
+ *
+ * Size: 280px on desktop unless the word is too long for the left half (then it shrinks to fit,
+ * so it never runs under the title). Phones: the columns stack (text first, word last) and the
+ * word scales to the screen width, still cropped by the bottom edge. Only the word is clipped,
+ * so a search list can open below the band.
  */
 export function BigWordHeader({
   word,
-  eyebrow,
+  number,
+  breadcrumbs,
   title,
   intro,
-  breadcrumbs,
+  meta,
   children,
   as: Heading = "h1",
   className,
 }: BigWordHeaderProps) {
+  const hasCrumbs = Boolean(breadcrumbs && breadcrumbs.length > 0);
   return (
-    <header className={cx("relative z-20 bg-navy text-white", className)}>
-      <div className="relative isolate">
-        <div aria-hidden="true" className="pointer-events-none absolute inset-0 z-0 overflow-hidden select-none">
+    <section className={cx("relative z-20 overflow-x-clip bg-navy text-paper", className)}>
+      {hasCrumbs && (
+        <div className="page-container pt-lg">
+          <Breadcrumbs items={breadcrumbs!} tone="dark" />
+        </div>
+      )}
+
+      <div
+        className={cx(
+          "page-container grid grid-cols-1 gap-x-lg pb-0 lg:grid-cols-12 lg:items-end",
+          hasCrumbs ? "pt-xl" : "pt-2xl lg:pt-3xl",
+        )}
+      >
+        {/* Right half on desktop; first on phones. Sits above the word where the two meet. */}
+        <div className="relative z-10 flex flex-col gap-md pb-xl lg:order-2 lg:col-span-6 lg:pb-3xl">
+          <Heading className="font-headline text-headline-lg text-balance text-paper max-sm:text-[36px]">{title}</Heading>
+          {intro && <p className="max-w-prose font-body text-body-lg text-pretty text-navy-muted max-sm:text-[17px]">{intro}</p>}
+          {children && <div className="pt-sm">{children}</div>}
+          {meta && <p className="pt-xs font-label text-label-caps uppercase tabular-nums text-navy-muted">{meta}</p>}
+        </div>
+
+        {/* Left half on desktop; last on phones so the bottom edge crops it. */}
+        <div aria-hidden="true" className="relative flex flex-col gap-xs select-none lg:order-1 lg:col-span-6">
+          {number && <span className="font-headline text-headline-md tabular-nums text-accent">{number}</span>}
           <span
-            className="absolute right-[-0.03em] bottom-0 translate-y-[24%] font-display font-bold whitespace-nowrap uppercase leading-[0.8] tracking-[-0.02em] text-white/[0.09]"
-            style={{ fontSize: "clamp(7rem, 24vw, 22rem)" }}
+            className="bfb-big-word block font-display font-bold whitespace-nowrap text-paper"
+            style={{ "--bw-w": visibleWidthEm(word) } as CSSProperties}
           >
             {word}
           </span>
         </div>
-        <div className="site-container relative z-10 pt-12 pb-[clamp(6.5rem,15vw,13.5rem)] md:pt-16 lg:pt-20">
-          {breadcrumbs && breadcrumbs.length > 0 && <Breadcrumbs items={breadcrumbs} tone="dark" className="mb-8 md:mb-10" />}
-          {eyebrow && (
-            <Eyebrow tone="dark" className="mb-5">
-              {eyebrow}
-            </Eyebrow>
-          )}
-          <Heading className="max-w-4xl font-display text-[3.25rem] font-bold uppercase leading-[0.9] tracking-[-0.015em] break-words text-white text-balance sm:text-[4rem] md:text-[5rem] lg:text-[6rem]">
-            {title}
-          </Heading>
-          {intro && (
-            <div className="mt-5 max-w-2xl text-lg leading-relaxed text-muted-on-navy text-pretty md:mt-6 md:text-xl">{intro}</div>
-          )}
-          {children && <div className="mt-8 md:mt-10">{children}</div>}
-        </div>
       </div>
+
       <BootStripe />
-    </header>
+    </section>
   );
 }

@@ -1,45 +1,73 @@
 import type { ReactNode } from "react";
 import { cx } from "./cx";
-import type { Tone } from "./Eyebrow";
 
 export type LedgerItem = { label: string; value: ReactNode };
 
 export type LedgerProps = {
   items: LedgerItem[];
-  /** Columns on wide layouts. Phones show 1 (columns=1) or 2. Default 2. */
-  columns?: 1 | 2 | 3 | 4;
-  /** Surface it sits on. Default "light". */
-  tone?: Tone;
+  /**
+   * "grid" (default): label-caps labels over data values, on a hairline, as in the featured list
+   * (SCORE / TESTED ON / RUNTIME). "inline": one label-caps line of values joined by " · " on a
+   * hairline, as the post's "24FT CENTER CONSOLE · SALTWATER · 182 DAYS" line (labels stay for
+   * screen readers).
+   */
+  variant?: "grid" | "inline";
+  /** Grid columns. Default: the number of items, up to 4 (phones show at most 2 when there are 4). */
+  columns?: 2 | 3 | 4;
+  /** Right-align the last column, as the featured card does with RUNTIME. */
+  alignLastRight?: boolean;
+  /** Gap between columns: "md" (16px, featured spread) or "lg" (24px, featured card). Default "md". */
+  gap?: "md" | "lg";
+  /** "dark" on navy. Default "light". */
+  tone?: "light" | "dark";
   className?: string;
 };
 
-const columnClasses: Record<NonNullable<LedgerProps["columns"]>, string> = {
-  1: "grid-cols-1",
+const columnClasses = {
   2: "grid-cols-2",
-  3: "grid-cols-2 @2xl:grid-cols-3",
-  4: "grid-cols-2 @2xl:grid-cols-4",
-};
+  3: "grid-cols-3",
+  4: "grid-cols-2 sm:grid-cols-4",
+} as const;
 
-/** Small all-caps labels over values, each pair on a hairline. Values use tabular figures. */
-export function Ledger({ items, columns = 2, tone = "light", className }: LedgerProps) {
+/** Small all-caps labels and values on hairlines. Values use tabular figures. */
+export function Ledger({
+  items,
+  variant = "grid",
+  columns,
+  alignLastRight = false,
+  gap = "md",
+  tone = "light",
+  className,
+}: LedgerProps) {
   const dark = tone === "dark";
-  return (
-    <div className={cx("@container", className)}>
-      <dl className={cx("grid gap-x-6 @2xl:gap-x-10", columnClasses[columns])}>
+  const rule = dark ? "border-navy-border" : "border-hairline";
+  const muted = dark ? "text-navy-muted" : "text-ink-muted";
+
+  if (variant === "inline") {
+    return (
+      <dl className={cx("flex flex-wrap border-t pt-sm font-label text-label-caps uppercase tabular-nums", rule, muted, className)}>
         {items.map((item, i) => (
-          <div key={`${item.label}-${i}`} className={cx("min-w-0 border-t pt-3 pb-5", dark ? "border-white/15" : "border-hairline")}>
-            <dt className={cx("label", dark ? "text-muted-on-navy" : "text-muted")}>{item.label}</dt>
-            <dd
-              className={cx(
-                "nums mt-2 text-base font-semibold leading-snug break-words @md:text-lg",
-                dark ? "text-white" : "text-navy",
-              )}
-            >
+          <div key={`${item.label}-${i}`} className="inline-flex">
+            <dt className="sr-only">{item.label}</dt>
+            <dd>
+              {i > 0 && <span aria-hidden="true">&nbsp;·&nbsp;</span>}
               {item.value}
             </dd>
           </div>
         ))}
       </dl>
-    </div>
+    );
+  }
+
+  const cols = columns ?? (Math.min(Math.max(items.length, 2), 4) as 2 | 3 | 4);
+  return (
+    <dl className={cx("grid border-t pt-md", rule, columnClasses[cols], gap === "lg" ? "gap-lg" : "gap-md", className)}>
+      {items.map((item, i) => (
+        <div key={`${item.label}-${i}`} className={cx("min-w-0", alignLastRight && i === items.length - 1 && "text-right")}>
+          <dt className={cx("font-label text-label-caps uppercase", muted)}>{item.label}</dt>
+          <dd className={cx("font-data text-data tabular-nums break-words", dark ? "text-paper" : "text-ink")}>{item.value}</dd>
+        </div>
+      ))}
+    </dl>
   );
 }

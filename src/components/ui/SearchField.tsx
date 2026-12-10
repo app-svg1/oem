@@ -3,7 +3,7 @@
 import { useRouter } from "next/navigation";
 import { useEffect, useId, useMemo, useRef, useState, type FormEvent, type KeyboardEvent } from "react";
 import { cx } from "./cx";
-import { SearchIcon } from "./icons";
+import { LocationIcon, SearchIcon } from "./icons";
 
 /** One thing the search can jump to. Build the list on the server with buildSearchItems() from "@/lib/search". */
 export type SearchItem = {
@@ -16,12 +16,21 @@ export type SearchItem = {
 
 export type SearchFieldProps = {
   items: SearchItem[];
-  /** Color of the attached button. "navy" on light backgrounds, "orange" on navy. Default "navy". */
-  variant?: "navy" | "orange";
+  /**
+   * "home": the home hero field. Search icon + "What do you need?" input, divider, location icon +
+   * ZIP input, navy "Find the best" button. A ZIP on its own goes to /find-a-pro?zip=….
+   * "rankings": the Rankings hub field. Search icon + input + orange "Search" button.
+   * Default "rankings".
+   */
+  variant?: "home" | "rankings";
   placeholder?: string;
-  /** id for the input (the list and options derive theirs from it). */
+  /** Button text. Default "Find the best" (home) or "Search" (rankings). */
+  buttonLabel?: string;
+  /** Prefills the query, e.g. from ?q= on the rankings page. */
+  defaultQuery?: string;
+  /** id for the query input (the list and options derive theirs from it). */
   id?: string;
-  /** Accessible name for the field. Default "Search boat products". */
+  /** Accessible name for the query input. Default: the placeholder's question. */
   label?: string;
   /** Most matches shown at once. Default 8. */
   maxResults?: number;
@@ -39,7 +48,7 @@ function normalize(s: string): string {
   return s
     .toLowerCase()
     .normalize("NFD")
-    .replace(/[\u0300-\u036f]/g, "") // strip accents (combining marks)
+    .replace(/[̀-ͯ]/g, "") // strip accents (combining marks)
     .replace(/&/g, " and ")
     .replace(/[^a-z0-9.]+/g, " ")
     .trim();
@@ -65,37 +74,51 @@ function rank(entry: Indexed, query: string, tokens: string[]): number | null {
   return 2;
 }
 
+/** Field + button classes from the exports. */
+const inputClasses =
+  "h-full w-full min-w-0 border-0 bg-transparent p-0 font-body text-ink placeholder:text-ink-muted focus-visible:shadow-none focus-visible:outline-none";
+
 /**
- * White 64px search field with the button attached at the right, and a typeahead list of
- * matching departments, rankings and products. Accessible combobox: arrow keys move,
- * Enter opens the highlighted match (or the first one), Escape closes the list.
+ * White 64px search field (10px radius) with the button attached, and a typeahead list of matching
+ * departments, rankings and products. Accessible combobox: arrow keys move through the list, Enter
+ * opens the highlighted match (or the first one), Escape closes the list (or clears the field).
+ * Enter with no match goes to /rankings?q=<query>. Without JavaScript the form submits to /rankings.
  */
 export function SearchField({
   items,
-  variant = "navy",
-  placeholder = "Search batteries, wax, radios…",
+  variant = "rankings",
+  placeholder,
+  buttonLabel,
+  defaultQuery = "",
   id,
-  label = "Search boat products",
+  label,
   maxResults = 8,
   className,
 }: SearchFieldProps) {
+  const home = variant === "home";
   const router = useRouter();
   const autoId = useId();
   const inputId = id ?? `search-${autoId.replace(/[^a-zA-Z0-9_-]/g, "")}`;
+  const zipId = `${inputId}-zip`;
   const listId = `${inputId}-list`;
   const optionId = (i: number) => `${inputId}-opt-${i}`;
+  const placeholderText =
+    placeholder ?? (home ? "What do you need? e.g. bilge pump, boat wash, batteries" : "Search a product, your boat or a problem");
+  const inputLabel = label ?? (home ? "What do you need?" : "Search a product, your boat or a problem");
 
-  const [query, setQuery] = useState("");
+  const [query, setQuery] = useState(defaultQuery);
+  const [zip, setZip] = useState("");
   const [open, setOpen] = useState(false);
   const [active, setActive] = useState(-1);
+  const inputRef = useRef<HTMLInputElement>(null);
   const listRef = useRef<HTMLUListElement>(null);
 
   const index = useMemo<Indexed[]>(
     () =>
       items.map((item) => {
-        const label = normalize(item.label);
-        const labelWords = label.split(" ");
-        return { item, label, labelWords, allWords: [...labelWords, ...normalize(item.sublabel ?? "").split(" ")] };
+        const itemLabel = normalize(item.label);
+        const labelWords = itemLabel.split(" ");
+        return { item, label: itemLabel, labelWords, allWords: [...labelWords, ...normalize(item.sublabel ?? "").split(" ")] };
       }),
     [items],
   );
@@ -123,14 +146,17 @@ export function SearchField({
   // Keep the highlighted option in view when moving with the arrow keys.
   useEffect(() => {
     if (active < 0 || !listRef.current) return;
-    const el = listRef.current.querySelector<HTMLElement>(`[data-index="${active}"]`);
-    el?.scrollIntoView({ block: "nearest" });
+    listRef.current.querySelector<HTMLElement>(`[data-index="${active}"]`)?.scrollIntoView({ block: "nearest" });
   }, [active]);
 
-  function go(item: SearchItem) {
+  function close() {
     setOpen(false);
     setActive(-1);
-    router.push(item.href);
+  }
+
+  function go(href: string) {
+    close();
+    router.push(href);
   }
 
   function onKeyDown(e: KeyboardEvent<HTMLInputElement>) {
@@ -155,104 +181,146 @@ export function SearchField({
       case "Escape":
         if (showList) {
           e.preventDefault();
-          setOpen(false);
-          setActive(-1);
+          close();
         } else if (query) {
           e.preventDefault();
           setQuery("");
         }
         break;
       case "Tab":
-        setOpen(false);
-        setActive(-1);
+        close();
         break;
     }
   }
 
   function onSubmit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
-    const target = results[active >= 0 && active < results.length ? active : 0];
-    if (target) go(target);
-    else if (q) setOpen(true);
+    const typed = query.trim();
+    const zipValue = zip.trim();
+    if (q) {
+      const target = results[active >= 0 && active < results.length ? active : 0];
+      go(target ? target.href : `/rankings?q=${encodeURIComponent(typed)}`);
+    } else if (home && zipValue) {
+      go(`/find-a-pro?zip=${encodeURIComponent(zipValue)}`);
+    } else {
+      inputRef.current?.focus();
+    }
   }
+
+  const queryInput = (
+    <input
+      ref={inputRef}
+      id={inputId}
+      name="q"
+      type="text"
+      inputMode="search"
+      enterKeyHint="search"
+      autoComplete="off"
+      autoCorrect="off"
+      spellCheck={false}
+      role="combobox"
+      aria-autocomplete="list"
+      aria-expanded={expanded}
+      aria-controls={listId}
+      aria-activedescendant={expanded && active >= 0 ? optionId(active) : undefined}
+      placeholder={placeholderText}
+      value={query}
+      onChange={(e) => {
+        setQuery(e.target.value);
+        setOpen(true);
+        setActive(-1);
+      }}
+      onFocus={() => setOpen(true)}
+      onKeyDown={onKeyDown}
+      // 16px on phones: iOS zooms the page into any input set smaller than 16px.
+      className={cx(inputClasses, home ? "text-[16px] leading-[22px] md:text-[15px]" : "text-body-md")}
+    />
+  );
+
+  // Focus ring on the whole field rather than on the bare input: the site's ring (orange outline
+  // with a navy inner edge, see globals.css), so it shows on navy and on white.
+  const fieldFocus =
+    "has-[input:focus-visible]:outline-2 has-[input:focus-visible]:outline-offset-2 has-[input:focus-visible]:outline-accent has-[input:focus-visible]:shadow-[0_0_0_2px_var(--color-navy)]";
 
   return (
     <form
       role="search"
+      action="/rankings"
+      method="get"
       onSubmit={onSubmit}
       onBlur={(e) => {
-        if (!e.currentTarget.contains(e.relatedTarget as Node | null)) {
-          setOpen(false);
-          setActive(-1);
-        }
+        if (!e.currentTarget.contains(e.relatedTarget as Node | null)) close();
       }}
       className={cx("relative w-full", className)}
     >
-      <label htmlFor={inputId} className="sr-only">
-        {label}
-      </label>
-      <div
-        className={cx(
-          "flex h-16 w-full items-stretch rounded-tile shadow-[0_1px_2px_rgba(12,30,36,0.06)]",
-          // Focus ring on the whole field: orange outline with a navy inner edge (visible on white and on navy).
-          "has-[input:focus]:outline-2 has-[input:focus]:outline-offset-2 has-[input:focus]:outline-orange has-[input:focus]:shadow-[0_0_0_2px_var(--color-navy)]",
-        )}
-      >
-        <input
-          id={inputId}
-          type="text"
-          inputMode="search"
-          enterKeyHint="search"
-          autoComplete="off"
-          autoCorrect="off"
-          spellCheck={false}
-          role="combobox"
-          aria-autocomplete="list"
-          aria-expanded={expanded}
-          aria-controls={listId}
-          aria-activedescendant={expanded && active >= 0 ? optionId(active) : undefined}
-          placeholder={placeholder}
-          value={query}
-          onChange={(e) => {
-            setQuery(e.target.value);
-            setOpen(true);
-            setActive(-1);
-          }}
-          onFocus={() => setOpen(true)}
-          onKeyDown={onKeyDown}
+      {home ? (
+        // design/index.html: bg-light-surface rounded-md p-sm shadow-sm border grid grid-cols-[1fr_160px_auto] gap-sm
+        <div
           className={cx(
-            "min-w-0 flex-1 rounded-l-tile bg-white pr-3 pl-4 text-base text-navy placeholder:text-muted focus-visible:shadow-none focus-visible:outline-none sm:pl-5 md:pl-6 md:text-lg",
-            variant === "navy" && "border border-r-0 border-hairline",
-          )}
-        />
-        <button
-          type="submit"
-          aria-label="Search"
-          className={cx(
-            "flex min-w-16 shrink-0 items-center justify-center gap-2.5 rounded-r-tile px-5 text-base font-semibold transition-colors duration-150 sm:px-7",
-            "focus-visible:shadow-none focus-visible:-outline-offset-4",
-            variant === "orange"
-              ? "bg-orange text-navy hover:bg-[#ff6a31] focus-visible:outline-navy"
-              : "bg-navy text-white hover:bg-navy-2",
+            "grid grid-cols-[minmax(0,1fr)_auto] items-center gap-x-sm rounded-md border border-hairline bg-paper p-[7px] shadow-xs md:h-16 md:grid-cols-[minmax(0,1fr)_160px_auto]",
+            fieldFocus,
           )}
         >
-          <SearchIcon size={20} />
-          <span aria-hidden="true" className="hidden sm:inline">
-            Search
-          </span>
-        </button>
-      </div>
+          <div className="col-span-2 flex h-12 items-center gap-sm border-b border-hairline px-md md:col-span-1 md:h-auto md:border-r md:border-b-0 md:py-sm">
+            <SearchIcon size={20} className="shrink-0 text-ink-muted" />
+            <label htmlFor={inputId} className="sr-only">
+              {inputLabel}
+            </label>
+            <div className="h-full flex-1 md:h-[22px]">{queryInput}</div>
+          </div>
+          <div className="flex h-12 items-center gap-sm px-md md:h-auto md:py-sm">
+            <LocationIcon size={20} className="shrink-0 text-ink-muted" />
+            <label htmlFor={zipId} className="sr-only">
+              ZIP code
+            </label>
+            <input
+              id={zipId}
+              name="zip"
+              type="text"
+              inputMode="numeric"
+              autoComplete="postal-code"
+              maxLength={10}
+              placeholder="ZIP code"
+              value={zip}
+              onChange={(e) => setZip(e.target.value)}
+              onFocus={close}
+              className={cx(inputClasses, "h-full text-[16px] leading-[22px] md:h-[22px] md:text-[15px]")}
+            />
+          </div>
+          <button
+            type="submit"
+            className="inline-flex h-12 items-center justify-center rounded-sm bg-navy px-lg font-label text-[15px] leading-5 font-semibold whitespace-nowrap text-paper transition-colors duration-150 ease-out hover:bg-navy-surface"
+          >
+            {buttonLabel ?? "Find the best"}
+          </button>
+        </div>
+      ) : (
+        // design/rankings.html: flex items-center h-[64px] bg-paper rounded-md pl-lg pr-sm gap-md
+        <div className={cx("flex h-16 items-center gap-sm rounded-md bg-paper pr-sm pl-md sm:gap-md sm:pl-lg", fieldFocus)}>
+          <SearchIcon size={20} className="shrink-0 text-ink-muted" />
+          <label htmlFor={inputId} className="sr-only">
+            {inputLabel}
+          </label>
+          <div className="h-full flex-1">{queryInput}</div>
+          <button
+            type="submit"
+            className="h-12 shrink-0 rounded-sm bg-accent px-md font-body text-body-md font-semibold text-on-accent transition-colors duration-150 ease-out hover:bg-fog sm:px-lg"
+          >
+            {buttonLabel ?? "Search"}
+          </button>
+        </div>
+      )}
 
       <div
         hidden={!showList}
-        className="absolute inset-x-0 top-full z-40 mt-2 overflow-hidden rounded-tile border border-hairline bg-white text-left shadow-[0_24px_48px_-16px_rgba(12,30,36,0.35)]"
+        className="absolute inset-x-0 top-full z-40 mt-sm overflow-hidden rounded-md border border-hairline bg-paper text-left shadow-[0_24px_48px_-16px_rgba(12,30,36,0.35)]"
       >
         <ul
           ref={listRef}
           id={listId}
           role="listbox"
-          aria-label={label}
-          className={cx("max-h-[22rem] overflow-y-auto py-2", results.length === 0 && "hidden")}
+          aria-label={inputLabel}
+          className={cx("max-h-[22rem] overflow-y-auto py-sm", results.length === 0 && "hidden")}
         >
           {results.map((item, i) => (
             <li
@@ -263,28 +331,30 @@ export function SearchField({
               aria-selected={i === active}
               onMouseDown={(e) => e.preventDefault()}
               onMouseMove={() => active !== i && setActive(i)}
-              onClick={() => go(item)}
+              onClick={() => go(item.href)}
               className={cx(
-                "relative flex cursor-pointer items-center gap-4 px-5 py-3",
-                i === active ? "bg-fog" : "bg-white",
+                "relative flex min-h-12 cursor-pointer items-center gap-md px-lg py-sm",
+                i === active ? "bg-fog" : "bg-paper",
               )}
             >
               <span
                 aria-hidden="true"
-                className={cx("absolute inset-y-2 left-0 w-[3px] bg-orange", i === active ? "opacity-100" : "opacity-0")}
+                className={cx("absolute inset-y-sm left-0 w-xs bg-accent", i === active ? "opacity-100" : "opacity-0")}
               />
               <span className="min-w-0 flex-1">
-                <span className="block truncate font-semibold text-navy">{item.label}</span>
-                {item.sublabel && <span className="block truncate text-sm text-muted">{item.sublabel}</span>}
+                <span className="block truncate font-body text-body-md font-semibold text-ink">{item.label}</span>
+                {item.sublabel && (
+                  <span className="block truncate font-body text-[13px] leading-[18px] text-ink-muted">{item.sublabel}</span>
+                )}
               </span>
-              <span className="label shrink-0 text-muted">{kindLabels[item.kind]}</span>
+              <span className="shrink-0 font-label text-label-caps uppercase text-ink-muted">{kindLabels[item.kind]}</span>
             </li>
           ))}
         </ul>
         {results.length === 0 && (
-          <p className="px-5 py-4 text-[15px] text-muted">
-            No matches for <span className="font-semibold text-navy">“{query.trim()}”</span>. Try a product type, like
-            “batteries” or “wax”.
+          <p className="px-lg py-md font-body text-body-md text-ink-muted">
+            No match for <span className="font-semibold text-ink">&ldquo;{query.trim()}&rdquo;</span>. Press Enter to search all
+            rankings, or try a product type, like &ldquo;batteries&rdquo; or &ldquo;wax&rdquo;.
           </p>
         )}
       </div>

@@ -141,3 +141,160 @@
     padding-inline: var(--spacing-xl);
   }
 }
+
+/* =============================================================================
+ * Shared UI components (src/components/ui)
+ * ========================================================================== */
+
+/*
+ * BigWordHeader's cropped word. Stitch (at 1440px): font-size 280px; line-height .78;
+ * margin-left -116px; margin-bottom -44px, inside an overflow-hidden navy band.
+ * Here the left crop stays 0.157em past the page edge (Stitch: 116px - 72px container edge
+ * = 44px) and clip-path cuts the letters off at the bottom of the band, over the 4px boot
+ * stripe, without clipping anything else in the band (a search list can open below it).
+ * Size: 280px on desktop, but never wider than the left half (long words like "Navigate."
+ * shrink instead of running under the title); on phones the word fills the width.
+ * --bw-w is the word's visible width in em (its width minus the 0.157em crop), set by the component.
+ */
+.bfb-big-word {
+  font-size: min(180px, calc((100vw - 24px) / var(--bw-w, 2.6)));
+  line-height: 0.78;
+  letter-spacing: -0.025em;
+  margin-bottom: -0.157em;
+  margin-left: calc(-20px - 0.157em);
+  clip-path: inset(-1em -100vw calc(0.157em - 4px) -100vw);
+}
+@media (min-width: 768px) {
+  .bfb-big-word {
+    font-size: min(220px, calc((100vw - 48px) / var(--bw-w, 2.6)));
+    margin-left: calc(-40px - 0.157em);
+  }
+}
+@media (min-width: 1024px) {
+  .bfb-big-word {
+    /* Left half = page edge to the right column's start: container edge + half the content width
+       + half the 24px column gap. "Ranked." and "Power." get the full 280px at 1440, as in Stitch. */
+    font-size: min(280px, calc((max(40px, (100vw - 1296px) / 2) + (min(100vw, 1376px) - 80px) / 2 + 12px) / var(--bw-w, 2.6)));
+    margin-left: calc(-1 * max(40px, (100vw - 1296px) / 2) - 0.157em);
+  }
+}
+
+/* =============================================================================
+ * Prose: article typography from design/field-study-ceramic-coatings.html
+ * h2 Barlow Condensed 700 32px/1.05; p body-lg (19px/1.55); 16px between blocks
+ * (flex-col gap-md); 64px before each h2 (sections are gap-2xl apart); figures with
+ * a hairline caption (body-md ink-muted). Used by <Prose> around MDX bodies.
+ * ========================================================================== */
+.bfb-prose {
+  color: var(--color-ink);
+  font-family: var(--font-body);
+  font-size: var(--text-body-lg);
+  line-height: var(--text-body-lg--line-height);
+}
+.bfb-prose > * + * {
+  margin-top: var(--spacing-md);
+}
+.bfb-prose > h2 {
+  font-family: var(--font-headline);
+  font-weight: 700;
+  font-size: 28px;
+  line-height: 1.05;
+  color: var(--color-ink);
+  text-wrap: balance;
+}
+.bfb-prose > * + h2 {
+  margin-top: var(--spacing-xl);
+}
+.bfb-prose > h3 {
+  font-family: var(--font-headline);
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 1.1;
+}
+.bfb-prose > * + h3 {
+  margin-top: var(--spacing-lg);
+}
+.bfb-prose p,
+.bfb-prose li {
+  text-wrap: pretty;
+}
+.bfb-prose a {
+  color: var(--color-accent-ink);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1px;
+}
+.bfb-prose a:hover {
+  color: var(--color-ink);
+}
+.bfb-prose strong {
+  font-weight: 600;
+}
+.bfb-prose ul,
+.bfb-prose ol {
+  padding-left: 1.25em;
+}
+.bfb-prose ul {
+  list-style: disc;
+}
+.bfb-prose ol {
+  list-style: decimal;
+}
+.bfb-prose li + li {
+  margin-top: var(--spacing-xs);
+}
+.bfb-prose li::marker {
+  color: var(--color-accent-ink);
+  font-variant-numeric: tabular-nums;
+}
+.bfb-prose blockquote {
+  border-left: 4px solid var(--color-accent);
+  padding-left: var(--spacing-lg);
+  font-weight: 500;
+}
+.bfb-prose figure {
+  margin-block: calc(var(--spacing-md) + var(--spacing-sm)) var(--spacing-sm);
+}
+.bfb-prose figcaption {
+  margin-top: var(--spacing-sm);
+  border-top: 1px solid var(--color-hairline);
+  padding-top: var(--spacing-sm);
+  font-size: var(--text-body-md);
+  line-height: var(--text-body-md--line-height);
+  color: var(--color-ink-muted);
+}
+.bfb-prose hr {
+  border: 0;
+  border-top: 1px solid var(--color-hairline);
+  margin-block: var(--spacing-xl);
+}
+.bfb-prose table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--text-body-md);
+  font-variant-numeric: tabular-nums;
+}
+.bfb-prose th {
+  text-align: left;
+  font-family: var(--font-label);
+  font-size: var(--text-label-caps);
+  letter-spacing: var(--text-label-caps--letter-spacing);
+  font-weight: 600;
+  text-transform: uppercase;
+  color: var(--color-ink-muted);
+  padding: 0 var(--spacing-md) var(--spacing-sm) 0;
+  border-bottom: 1px solid var(--color-hairline);
+}
+.bfb-prose td {
+  padding: var(--spacing-md) var(--spacing-md) var(--spacing-md) 0;
+  border-bottom: 1px solid var(--color-hairline);
+  vertical-align: baseline;
+}
+@media (min-width: 640px) {
+  .bfb-prose > h2 {
+    font-size: 32px;
+  }
+  .bfb-prose > * + h2 {
+    margin-top: var(--spacing-2xl);
+  }
+}

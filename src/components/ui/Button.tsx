@@ -1,32 +1,34 @@
 import Link from "next/link";
 import type { AnchorHTMLAttributes, ButtonHTMLAttributes, ReactNode } from "react";
 import { cx, isExternalHref, isPlainHref } from "./cx";
-import { ArrowRight } from "./icons";
 
-export type ButtonVariant = "primary" | "navy" | "outline" | "outline-light";
-export type ButtonSize = "md" | "lg";
+/**
+ * navy    — "See the full ranking", "Request a quote" (white text on navy)
+ * accent  — "Search", "Find a pro", "Sign up" (navy text on orange)
+ * outline — "Call" on the detailer cards (hairline border on white)
+ * outline-dark — the same on navy bands
+ */
+export type ButtonVariant = "navy" | "accent" | "outline" | "outline-dark";
+/** sm 44px (card buttons), md 48px (the search button), lg 52px (the exports' calls to action). */
+export type ButtonSize = "sm" | "md" | "lg";
 
 const variantClasses: Record<ButtonVariant, string> = {
-  // Orange bg, navy text. The main call to action.
-  primary: "bg-orange text-navy hover:bg-[#ff6a31] active:bg-[#f26229]",
-  // Navy bg, white text. For light backgrounds.
-  navy: "bg-navy text-white hover:bg-navy-2",
-  // Navy outline on light backgrounds.
-  outline: "border border-navy/25 bg-transparent text-navy hover:border-navy hover:bg-navy hover:text-white",
-  // White outline on navy.
-  "outline-light": "border border-white/35 bg-transparent text-white hover:border-orange hover:text-orange",
+  navy: "bg-navy text-paper hover:bg-navy-surface",
+  accent: "bg-accent text-on-accent hover:bg-fog",
+  outline: "border border-hairline bg-paper text-ink hover:bg-fog",
+  "outline-dark": "border border-navy-border bg-transparent text-paper hover:bg-navy-surface",
 };
 
 const sizeClasses: Record<ButtonSize, string> = {
-  md: "min-h-11 px-5 text-[15px]",
-  lg: "min-h-14 px-7 text-base",
+  sm: "h-11 px-md font-label text-[13px] leading-[18px] font-semibold",
+  md: "h-12 px-lg font-body text-body-md font-semibold",
+  lg: "h-[52px] px-lg font-body text-body-md font-semibold",
 };
 
 /** Class names for the button look, for elements that can't use <Button> directly. */
-export function buttonClasses(variant: ButtonVariant = "primary", size: ButtonSize = "md", className?: string): string {
+export function buttonClasses(variant: ButtonVariant = "navy", size: ButtonSize = "md", className?: string): string {
   return cx(
-    "inline-flex items-center justify-center gap-2 rounded-button font-sans font-semibold leading-none tracking-[0.01em]",
-    "transition-colors duration-150 select-none",
+    "inline-flex shrink-0 items-center justify-center gap-sm whitespace-nowrap rounded-sm transition-colors duration-150 ease-out select-none",
     "disabled:pointer-events-none disabled:opacity-50 aria-disabled:pointer-events-none aria-disabled:opacity-50",
     variantClasses[variant],
     sizeClasses[size],
@@ -35,12 +37,10 @@ export function buttonClasses(variant: ButtonVariant = "primary", size: ButtonSi
 }
 
 type CommonProps = {
-  /** Default "primary". */
+  /** Default "navy". */
   variant?: ButtonVariant;
-  /** Default "md" (44px tall). "lg" is 56px. */
+  /** Default "md" (48px). Use "lg" (52px) for the exports' big calls to action. */
   size?: ButtonSize;
-  /** Adds a → arrow after the label. */
-  arrow?: boolean;
   className?: string;
   children: ReactNode;
 };
@@ -62,19 +62,9 @@ function isLink(rest: LinkRest | ButtonRest): rest is LinkRest {
   return typeof rest.href === "string";
 }
 
-/**
- * Button, or a link that looks like one. 4px radius, 600 weight.
- * primary = orange bg + navy text; navy = navy bg + white text;
- * outline = navy outline (light backgrounds); outline-light = white outline (navy backgrounds).
- */
-export function Button({ variant = "primary", size = "md", arrow = false, className, children, ...rest }: ButtonProps) {
+/** Button, or a link that looks like one. 4px radius, Barlow 600, from the Stitch exports. */
+export function Button({ variant = "navy", size = "md", className, children, ...rest }: ButtonProps) {
   const classes = buttonClasses(variant, size, className);
-  const content = (
-    <>
-      {children}
-      {arrow && <ArrowRight size={size === "lg" ? 20 : 18} className="-mr-0.5 shrink-0" />}
-    </>
-  );
 
   if (isLink(rest)) {
     const { href, ...anchorProps } = rest;
@@ -88,13 +78,13 @@ export function Button({ variant = "primary", size = "md", arrow = false, classN
           rel={external ? "noopener noreferrer" : undefined}
           {...anchorProps}
         >
-          {content}
+          {children}
         </a>
       );
     }
     return (
       <Link href={href} className={classes} {...anchorProps}>
-        {content}
+        {children}
       </Link>
     );
   }
@@ -102,7 +92,7 @@ export function Button({ variant = "primary", size = "md", arrow = false, classN
   const { type = "button", ...buttonProps } = rest;
   return (
     <button type={type} className={classes} {...buttonProps}>
-      {content}
+      {children}
     </button>
   );
 }

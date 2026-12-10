@@ -1,19 +1,27 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
 import { cx } from "./cx";
-import { Eyebrow, type Tone } from "./Eyebrow";
-import { ArrowRight } from "./icons";
+import { Arrow } from "./icons";
 
 export type SectionAction = { label: string; href: string };
 
 export type SectionHeaderProps = {
-  eyebrow?: ReactNode;
   title: ReactNode;
-  intro?: ReactNode;
-  /** "See all →" style link. Right-aligned on wide layouts, under the intro on phones. */
+  /** Label-caps line above the title, e.g. "Start with a problem". */
+  eyebrow?: ReactNode;
+  /** Accent-ink link at the right, e.g. { label: "See all categories", href: "/rankings" } (gets " →"). */
   action?: SectionAction;
-  /** Surface it sits on. Default "light". */
-  tone?: Tone;
+  /** Text at the right instead of a link, e.g. "Listed by hand. No one pays for placement." */
+  aside?: ReactNode;
+  /**
+   * "headline" (default): headline-lg title, as "Top rankings" / "Detailers near you".
+   * "display": display-lg title, as "Featured List →" on the Rankings hub (pair with titleHref).
+   */
+  size?: "headline" | "display";
+  /** Makes the title a link with an accent "→" after it (the Featured List header). */
+  titleHref?: string;
+  /** "dark" on navy bands. Default "light". */
+  tone?: "light" | "dark";
   /** Heading level. Default "h2". */
   as?: "h1" | "h2" | "h3";
   /** id for the heading, e.g. for aria-labelledby on the section. */
@@ -21,55 +29,71 @@ export type SectionHeaderProps = {
   className?: string;
 };
 
-/** Display title left, optional "See all →" link right on wide layouts, stacked on phones. */
+/**
+ * Section title at left with a link or note at right (baseline-aligned), from the home and
+ * Rankings hub exports. Wraps under the title on phones.
+ */
 export function SectionHeader({
-  eyebrow,
   title,
-  intro,
+  eyebrow,
   action,
+  aside,
+  size = "headline",
+  titleHref,
   tone = "light",
   as: Heading = "h2",
   id,
   className,
 }: SectionHeaderProps) {
   const dark = tone === "dark";
+  const display = size === "display";
+  const titleClasses = cx(
+    display ? "font-display text-display-lg max-sm:text-[52px]" : "font-headline text-headline-lg max-sm:text-[36px]",
+    "text-balance",
+    dark ? "text-paper" : "text-ink",
+  );
+
   return (
-    <div className={cx("@container", className)}>
-      <div className="flex flex-col gap-6 @3xl:flex-row @3xl:items-end @3xl:justify-between @3xl:gap-12">
-        <div className="max-w-3xl">
-          {eyebrow && (
-            <Eyebrow tone={tone} className="mb-4">
-              {eyebrow}
-            </Eyebrow>
-          )}
-          <Heading
-            id={id}
+    <div className={cx("flex flex-wrap items-baseline justify-between gap-x-lg gap-y-sm", className)}>
+      <div className="min-w-0">
+        {eyebrow && (
+          <span
             className={cx(
-              "font-display text-[2.5rem] font-bold uppercase leading-[0.92] tracking-[-0.01em] text-balance @3xl:text-[3.5rem] @5xl:text-[4rem]",
-              dark ? "text-white" : "text-navy",
+              "block font-label text-label-caps uppercase",
+              display ? "mb-xs" : "mb-md",
+              dark ? "text-navy-muted" : "text-ink-muted",
             )}
           >
+            {eyebrow}
+          </span>
+        )}
+        {titleHref ? (
+          <Link href={titleHref} className="group inline-flex items-baseline gap-md">
+            <Heading id={id} className={cx(titleClasses, "transition-colors duration-150 ease-out group-hover:text-accent-ink")}>
+              {title}
+            </Heading>
+            <Arrow className="font-headline text-headline-lg text-accent-ink" />
+          </Link>
+        ) : (
+          <Heading id={id} className={titleClasses}>
             {title}
           </Heading>
-          {intro && (
-            <div className={cx("mt-4 max-w-2xl text-lg leading-relaxed text-pretty", dark ? "text-muted-on-navy" : "text-muted")}>
-              {intro}
-            </div>
-          )}
-        </div>
-        {action && (
-          <Link
-            href={action.href}
-            className={cx(
-              "group inline-flex min-h-11 shrink-0 items-center gap-2 self-start text-[15px] font-semibold @3xl:self-auto @3xl:pb-1",
-              dark ? "text-white hover:text-orange" : "text-navy hover:text-orange-text",
-            )}
-          >
-            <span className="border-b-2 border-orange pb-0.5">{action.label}</span>
-            <ArrowRight size={18} className="transition-transform duration-150 group-hover:translate-x-1" />
-          </Link>
         )}
       </div>
+
+      {action && (
+        <Link
+          href={action.href}
+          className={cx(
+            "group inline-flex min-h-11 items-center gap-xs font-label text-[15px] leading-5 font-semibold hover:underline",
+            dark ? "text-accent" : "text-accent-ink",
+          )}
+        >
+          {action.label}
+          <Arrow />
+        </Link>
+      )}
+      {!action && aside && <div className={cx("font-body text-body-md", dark ? "text-navy-muted" : "text-ink-muted")}>{aside}</div>}
     </div>
   );
 }

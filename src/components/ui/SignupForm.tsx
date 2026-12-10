@@ -9,21 +9,33 @@ import { CheckIcon } from "./icons";
 type Status = "idle" | "submitting" | "success" | "error";
 
 export type SignupFormProps = {
-  /** Surface it sits on. "dark" = on navy (orange button). Default "light" (navy button). */
+  /** Surface it sits on. "dark" = the navy email band (orange button). Default "dark". */
   tone?: "light" | "dark";
   /** id for the email input. */
   id?: string;
   /** Default "Sign up". */
   buttonLabel?: string;
+  /** Default "you@example.com". */
+  placeholder?: string;
+  /** "end" (default) pushes the field to the right on wide screens, as in the export's band. */
+  align?: "start" | "end";
   className?: string;
 };
 
 /**
- * Email signup. Posts to Formspree using forms.signup from src/lib/site.ts
- * (NEXT_PUBLIC_FORMSPREE_SIGNUP_ID). Until that's set it says signup isn't connected
- * yet and sends nothing; it never shows a success it didn't get.
+ * Email signup from the Field Studies export's navy band: 52px white input and attached-looking
+ * orange "Sign up" button, both 4px radius. Posts to Formspree using forms.signup from
+ * src/lib/site.ts (NEXT_PUBLIC_FORMSPREE_SIGNUP_ID). Until that is set it says signup isn't
+ * connected yet and sends nothing; it never shows a success it didn't get.
  */
-export function SignupForm({ tone = "light", id, buttonLabel = "Sign up", className }: SignupFormProps) {
+export function SignupForm({
+  tone = "dark",
+  id,
+  buttonLabel = "Sign up",
+  placeholder = "you@example.com",
+  align = "end",
+  className,
+}: SignupFormProps) {
   const autoId = useId();
   const inputId = id ?? `signup-${autoId.replace(/[^a-zA-Z0-9_-]/g, "")}`;
   const noteId = `${inputId}-note`;
@@ -39,7 +51,7 @@ export function SignupForm({ tone = "light", id, buttonLabel = "Sign up", classN
     if (!connected) {
       // No form ID yet: say so plainly instead of pretending it worked.
       setStatus("error");
-      setError("Nothing was sent: email signup isn\u2019t connected yet.");
+      setError("Nothing was sent: email signup isn’t connected yet.");
       return;
     }
     if (status === "submitting") return;
@@ -69,76 +81,68 @@ export function SignupForm({ tone = "light", id, buttonLabel = "Sign up", classN
       setError(messages.length ? messages.join(" ") : "Something went wrong. Please try again.");
       setStatus("error");
     } catch {
-      setError("Couldn't reach the signup service. Check your connection and try again.");
+      setError("Couldn’t reach the signup service. Check your connection and try again.");
       setStatus("error");
     }
   }
 
   if (status === "success") {
     return (
-      <div role="status" className={cx("flex items-start gap-3", className)}>
+      <div role="status" className={cx("flex items-center gap-md", className)}>
         <span
           aria-hidden="true"
           className={cx(
-            "mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center",
-            dark ? "bg-orange text-navy" : "bg-navy text-white",
+            "flex h-8 w-8 shrink-0 items-center justify-center rounded-sm",
+            dark ? "bg-accent text-on-accent" : "bg-navy text-paper",
           )}
         >
-          <CheckIcon size={16} />
+          <CheckIcon size={20} />
         </span>
-        <div>
-          <p className={cx("font-display text-2xl font-bold uppercase leading-none", dark ? "text-white" : "text-navy")}>
-            You&rsquo;re on the list.
-          </p>
-          <p className={cx("mt-1.5 text-[15px]", dark ? "text-muted-on-navy" : "text-muted")}>
-            Thanks for signing up.
-          </p>
-        </div>
+        <p className={cx("font-body text-body-md", dark ? "text-paper" : "text-ink")}>
+          You&rsquo;re on the list. Thanks for signing up.
+        </p>
       </div>
     );
   }
 
+  const note = error || (connected ? "" : "Email signup isn’t connected yet, so this form can’t send anything.");
+
   return (
     <form onSubmit={onSubmit} aria-busy={status === "submitting"} className={cx("w-full", className)}>
-      <div className="min-w-0">
-        <label htmlFor={inputId} className={cx("label mb-2.5 block", dark ? "text-muted-on-navy" : "text-muted")}>
+      <div className={cx("flex w-full items-center gap-sm", align === "end" && "sm:justify-end")}>
+        <label htmlFor={inputId} className="sr-only">
           Email address
         </label>
-        <div className="flex w-full gap-2">
-          <input
-            id={inputId}
-            type="email"
-            name="email"
-            required
-            autoComplete="email"
-            inputMode="email"
-            placeholder="you@example.com"
-            aria-describedby={noteId}
-            className={cx(
-              "h-12 min-w-0 flex-1 border bg-white px-4 text-base text-navy placeholder:text-muted md:h-14",
-              dark ? "border-white" : "border-hairline hover:border-navy/40",
-            )}
-          />
-          {/* Formspree honeypot: people never see or fill this. */}
-          <input type="text" name="_gotcha" tabIndex={-1} autoComplete="off" aria-hidden="true" className="hidden" />
-          <button
-            type="submit"
-            className={buttonClasses(dark ? "primary" : "navy", "md", "h-12 shrink-0 md:h-14 md:px-7")}
-          >
-            {status === "submitting" ? "Signing up…" : buttonLabel}
-          </button>
-        </div>
+        <input
+          id={inputId}
+          type="email"
+          name="email"
+          required
+          autoComplete="email"
+          inputMode="email"
+          placeholder={placeholder}
+          aria-describedby={note ? noteId : undefined}
+          className={cx(
+            "h-[52px] w-full min-w-0 flex-1 rounded-sm bg-paper px-md font-body text-body-md text-ink placeholder:text-ink-muted sm:max-w-[360px]",
+            dark ? "border-0" : "border border-hairline",
+          )}
+        />
+        {/* Formspree honeypot: people never see or fill this. */}
+        <input type="text" name="_gotcha" tabIndex={-1} autoComplete="off" aria-hidden="true" className="hidden" />
+        <button type="submit" className={buttonClasses(dark ? "accent" : "navy", "lg")}>
+          {status === "submitting" ? "Signing up…" : buttonLabel}
+        </button>
       </div>
-
       <p
         id={noteId}
         aria-live="polite"
         className={cx(
-          "mt-3 min-h-5 text-sm",
-          error ? cx("font-semibold", dark ? "text-orange" : "text-orange-text") : dark ? "text-muted-on-navy" : "text-muted",
+          "mt-sm min-h-5 font-body text-[13px] leading-5",
+          align === "end" && "sm:text-right",
+          error ? (dark ? "font-semibold text-accent" : "font-semibold text-accent-ink") : dark ? "text-navy-muted" : "text-ink-muted",
         )}
       >
-        {error || (connected ? "" : "Email signup isn\u2019t connected yet, so this form can\u2019t send anything.")}
+        {note}
       </p>
     </form>
   );
