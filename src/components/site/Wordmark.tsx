@@ -1,15 +1,10 @@
 import Link from "next/link";
 
-/** Text wordmark until a logo exists. Swap the inner text for an <svg> logo later. */
-export function Wordmark({ tone = "light", className = "" }: { tone?: "light" | "dark"; className?: string }) {
-  const color = tone === "light" ? "text-white" : "text-navy";
+/** "Best for Boats" in the headline face, as in the Stitch nav and footer. */
+export function Wordmark({ className = "" }: { className?: string }) {
   return (
-    <Link
-      href="/"
-      className={`font-display text-2xl font-bold uppercase leading-none tracking-tight ${color} ${className}`}
-      aria-label="Best for Boats, home"
-    >
-      Best for Boats<span className="text-orange">.</span>
+    <Link href="/" className={`shrink-0 font-headline text-headline-md tracking-tight text-ink ${className}`}>
+      Best for Boats
     </Link>
   );
 }

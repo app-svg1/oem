@@ -1,0 +1,342 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Field Studies — Best for Boats</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'navy': '#0C1E24',
+        'navy-deep': '#081519',
+        'navy-surface': '#132A31',
+        'navy-border': '#22404A',
+        'navy-muted': '#A9BCC1',
+        'paper': '#FFFFFF',
+        'stone': '#ECEBE6',
+        'fog': '#F4F6F7',
+        'studio': '#D9DCDA',
+        'ink': '#0C1E24',
+        'ink-muted': '#4A5A60',
+        'hairline': '#DCE1E3',
+        'accent': '#FF7F4D',
+        'accent-ink': '#C45326',
+        'on-accent': '#0C1E24',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '4px',
+        'md': '10px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '40px',
+        '2xl': '64px',
+        '3xl': '104px',
+        '4xl': '168px',
+      },
+      fontFamily: {
+        'display': ['"Barlow Condensed"', 'sans-serif'],
+        'headline': ['"Barlow Condensed"', 'sans-serif'],
+        'statement': ['"Barlow"', 'sans-serif'],
+        'body': ['"Barlow"', 'sans-serif'],
+        'label': ['"Barlow"', 'sans-serif'],
+        'data': ['"Barlow"', 'sans-serif'],
+        'rank': ['"Barlow Condensed"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-xxl': ['176px', { lineHeight: '0.86', letterSpacing: '-3px', fontWeight: '700' }],
+        'display-xl': ['112px', { lineHeight: '0.9', letterSpacing: '-2px', fontWeight: '700' }],
+        'display-lg': ['72px', { lineHeight: '0.95', letterSpacing: '-1px', fontWeight: '700' }],
+        'headline-lg': ['44px', { lineHeight: '1', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-md': ['30px', { lineHeight: '1.05', fontWeight: '700' }],
+        'statement': ['32px', { lineHeight: '1.25', letterSpacing: '-0.4px', fontWeight: '500' }],
+        'body-lg': ['19px', { lineHeight: '1.55', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '1.5', fontWeight: '400' }],
+        'label-caps': ['12px', { lineHeight: '1.3', letterSpacing: '1.6px', fontWeight: '600' }],
+        'data': ['16px', { lineHeight: '1.3', fontWeight: '500' }],
+        'rank-numeral': ['96px', { lineHeight: '0.85', fontWeight: '700' }],
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700&amp;family=Barlow:wght@400;500;600&amp;display=swap" rel="stylesheet">
+</head>
+<body class="bg-paper text-ink font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- 1. Flat White Navigation -->
+    <header class="bg-paper border-b border-hairline">
+      <div class="max-w-[1376px] mx-auto px-xl h-[72px] flex items-center justify-between gap-lg">
+        <a href="index.html" class="font-headline text-headline-md text-ink tracking-tight shrink-0">
+          <span data-design-text-token="headline-md">Best for Boats</span>
+        </a>
+
+        <nav aria-label="Primary" class="flex items-center gap-xl">
+          <a href="rankings.html" class="font-body text-body-md font-normal text-ink-muted hover:text-ink transition-colors duration-150 ease-out py-sm">
+            <span data-design-text-token="body-md">Rankings</span>
+          </a>
+          <a href="coming-soon.html#find-a-pro" class="font-body text-body-md font-normal text-ink-muted hover:text-ink transition-colors duration-150 ease-out py-sm">
+            <span data-design-text-token="body-md">Find a pro</span>
+          </a>
+          <a href="field-studies.html" aria-current="page" class="font-body text-body-md font-medium text-ink py-sm border-b-2 border-accent">
+            <span data-design-text-token="body-md">Field Studies</span>
+          </a>
+          <a href="coming-soon.html#how-we-rank" class="font-body text-body-md font-normal text-ink-muted hover:text-ink transition-colors duration-150 ease-out py-sm">
+            <span data-design-text-token="body-md">How we rank</span>
+          </a>
+        </nav>
+
+        <a href="coming-soon.html#list-your-shop" class="font-body text-body-md font-medium text-accent-ink hover:text-ink transition-colors duration-150 ease-out shrink-0">
+          <span data-design-text-token="body-md">List your shop</span>
+        </a>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- 2. Full-Bleed Candid Masthead + 4px Orange Boot Stripe -->
+      <section class="relative bg-navy text-paper overflow-hidden">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrDnVn0dv2bJe618aKdy6JhiGyJubhK8_VzP45r6iKM4a6j0ewAXFOAlhQVcsFkuoGsiDSfL2goHrbFTDGMvmuY-3GhsPpfzUBG06xpA_Hq9Qpcq6-gQLyVwtAGuZV_BE_hpWHwMHhMbwJttkCx1de6IXpp6KR2e7ea846TWozanhcKj3OsO-ZbcNYdsfnKmiw627tqxm9oj3wC8_EVH-7u3At_GVZf_JD5O1kKwTPZt4gOS4E0vPyfR4YKzJ0gd-qFx7w" alt="Marine detailer polishing a center console hull at golden hour in a marina" class="absolute inset-0 w-full h-full object-cover object-center">
+        <div class="absolute inset-0 bg-navy/60" aria-hidden="true"></div>
+
+        <div class="relative z-10 max-w-[1376px] mx-auto px-xl pt-2xl pb-xl min-h-[600px] flex flex-col justify-between gap-2xl">
+          <div>
+            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" class="font-display font-bold text-paper select-none leading-none tracking-tight" style="font-size: 224px; line-height: 0.84; letter-spacing: -4px;">Field Studies</h1>
+          </div>
+
+          <div class="grid grid-cols-12 gap-lg items-end border-t border-paper/30 pt-lg">
+            <div class="col-span-7">
+              <a href="field-study-ceramic-coatings.html" class="group block">
+                <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-paper text-balance group-hover:text-accent transition-colors duration-150 ease-out">4 ceramic coatings, 6 months, one winner.</h2>
+              </a>
+            </div>
+            <div class="col-span-5 text-right">
+              <div class="inline-block border-t border-b border-paper/40 py-sm">
+                <p class="font-label font-semibold uppercase text-paper tabular-nums" style="font-size: 13px; line-height: 1.3; letter-spacing: 1.6px;">TESTED · CERAMIC COATINGS · [DATE]</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4px Orange Boot Stripe -->
+        <div data-component-id="boot-stripe" data-component-type="divider" data-component-variant="boot-stripe" class="relative z-10 w-full h-xs bg-accent" aria-hidden="true"></div>
+      </section>
+
+      <!-- 3. Slim White Filter Chips Row -->
+      <section class="bg-paper border-b border-hairline">
+        <div class="max-w-[1376px] mx-auto px-xl py-md flex items-center gap-sm flex-wrap" role="tablist" aria-label="Filter Field Studies">
+          <button type="button" data-filter="all" aria-selected="true" class="filter-chip h-[32px] px-md rounded-full bg-navy text-paper font-label text-label-caps uppercase transition-colors duration-150 ease-out">All</button>
+          <button type="button" data-filter="tested" aria-selected="false" class="filter-chip h-[32px] px-md rounded-full bg-fog text-ink hover:bg-stone font-label text-label-caps uppercase transition-colors duration-150 ease-out">Tested</button>
+          <button type="button" data-filter="tips" aria-selected="false" class="filter-chip h-[32px] px-md rounded-full bg-fog text-ink hover:bg-stone font-label text-label-caps uppercase transition-colors duration-150 ease-out">Tips</button>
+          <button type="button" data-filter="batteries" aria-selected="false" class="filter-chip h-[32px] px-md rounded-full bg-fog text-ink hover:bg-stone font-label text-label-caps uppercase transition-colors duration-150 ease-out">Batteries</button>
+          <button type="button" data-filter="boat-care" aria-selected="false" class="filter-chip h-[32px] px-md rounded-full bg-fog text-ink hover:bg-stone font-label text-label-caps uppercase transition-colors duration-150 ease-out">Boat care</button>
+          <button type="button" data-filter="electronics" aria-selected="false" class="filter-chip h-[32px] px-md rounded-full bg-fog text-ink hover:bg-stone font-label text-label-caps uppercase transition-colors duration-150 ease-out">Electronics</button>
+          <button type="button" data-filter="safety" aria-selected="false" class="filter-chip h-[32px] px-md rounded-full bg-fog text-ink hover:bg-stone font-label text-label-caps uppercase transition-colors duration-150 ease-out">Safety</button>
+        </div>
+      </section>
+
+      <!-- 4. Uneven Photo-First Feed -->
+      <section class="bg-paper py-2xl">
+        <div class="max-w-[1376px] mx-auto px-xl flex flex-col gap-2xl">
+
+          <!-- Lead Large Post -->
+          <article id="study-zincs" data-tags="tested boat-care safety" class="study-card border-b border-hairline pb-xl">
+            <a href="coming-soon.html#field-study" class="group block">
+              <div class="bg-studio overflow-hidden aspect-[21/9] w-full">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBsiphKaaq4Jqih0sWF5Sd1kFOxFdFhnVJWf-cPfbQdPzgIo2_RY6SfvaiPoI5yfnKndQYup5q9MS72HAUKxllAMFjVk64KE6UjHpQquEH4Y2k4aDnFjJ5swV8u9kyRfy9PlZ1eNaKSASszMh59gO3igSJpnlAb80J6QrFnHCt_PqGhdOTlk-SndkwqGTfE5gcF_E61K_oCfv69X7QXpPHSmIBqhMfIXuMewbiIf45uflOuxlyTtVDFDEKj" alt="Corroded sacrificial zinc anode and clean new anode side by side on an outboard lower unit" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-150 ease-out">
+              </div>
+              <div class="grid grid-cols-12 gap-lg items-baseline pt-md">
+                <div class="col-span-9 flex flex-col gap-xs">
+                  <span data-design-text-token="label-caps" class="font-label text-label-caps uppercase text-accent-ink">TESTED</span>
+                  <h2 data-design-text-token="display-lg" class="font-display text-display-lg text-ink text-balance group-hover:text-accent-ink transition-colors duration-150 ease-out">How fast zincs really wear in Biscayne Bay.</h2>
+                </div>
+                <div class="col-span-3 text-right">
+                  <span data-design-text-token="data" class="font-data text-data text-ink-muted tabular-nums">2 min</span>
+                </div>
+              </div>
+            </a>
+          </article>
+
+          <!-- Row 1: One Wide Post (6 cols) + Two Narrow Posts (3 + 3 cols) -->
+          <div class="grid grid-cols-12 gap-lg items-start border-b border-hairline pb-2xl">
+            <!-- Wide Post -->
+            <article data-tags="tested batteries" class="study-card col-span-6">
+              <a href="coming-soon.html#field-study" class="group block">
+                <div class="bg-studio overflow-hidden aspect-[16/10] w-full">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrB1dAyaNuaMssq4z8fceOauhUFfvvEyfnI8NF5bYk6K8waOXqFRQMhwP908Mpi6YGsNmxD3ZG1-coDIRQyHl5rzKXikImKLgHDc9fsgs-T-63JDfJBhnpzjmoeW-oT3lx5r3nswWiF65TpKIoNCQn2Xz_P6nvnbmswzkCnlyk9pGVKCjTuyBi7hCiUYYxE0M5o9kbbwmduCtcXNgwMSmFSzxjuLeKMKdxfeox7DaWgKr4_nA7pW0Zh2DqocQcFmgH0" alt="Marine technician wiring a lithium house battery bank inside a console" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-150 ease-out">
+                </div>
+                <div class="flex items-baseline justify-between gap-md pt-md">
+                  <span data-design-text-token="label-caps" class="font-label text-label-caps uppercase text-accent-ink">TESTED</span>
+                  <span data-design-text-token="data" class="font-data text-data text-ink-muted tabular-nums">2 min</span>
+                </div>
+                <h3 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-ink text-balance pt-xs group-hover:text-accent-ink transition-colors duration-150 ease-out">100Ah lithium vs. dual AGM in real bilge heat</h3>
+              </a>
+            </article>
+
+            <!-- Narrow Post 1 -->
+            <article data-tags="tips electronics" class="study-card col-span-3">
+              <a href="coming-soon.html#field-study" class="group block">
+                <div class="bg-studio overflow-hidden aspect-[4/5] w-full">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrB8Oq9hYW64Enu5lpOxKNd1BroZmhKVREI8jGbjcFS7FfWldcsgno1ZoSOsV4D8l3wR91pRhSmyjyTyIEnN6EedO5l503BjzX35dqpHVqt-JRozmAGBkVThv-UzGKqjyW-xBEaUjn-VV4KoGe3EYHbknBvogI_yJ0bmROKL5LK_8O2mdllgalWwrtJ_vgp0gMagORoD2fzAtzO995c4zPi9ZWy-zn2PCkm9S1SiAYOZACPE6O5J3xFWdjJbkgfCAMs" alt="Boat helm with marine chartplotter and sonar display underway" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-150 ease-out">
+                </div>
+                <div class="flex items-baseline justify-between gap-md pt-md">
+                  <span data-design-text-token="label-caps" class="font-label text-label-caps uppercase text-accent-ink">TIP</span>
+                  <span data-design-text-token="data" class="font-data text-data text-ink-muted tabular-nums">2 min</span>
+                </div>
+                <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-ink text-balance pt-xs group-hover:text-accent-ink transition-colors duration-150 ease-out">Calibrating transducer angle before spring run</h3>
+              </a>
+            </article>
+
+            <!-- Narrow Post 2 -->
+            <article data-tags="tips electronics safety" class="study-card col-span-3">
+              <a href="coming-soon.html#field-study" class="group block">
+                <div class="bg-studio overflow-hidden aspect-[4/5] w-full">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrC53MJqS47HkC4juFwCdZnoZrWb-q-bAn9X3318vLeqoWMSlqCD0lKHOuN686IoRRdqFXAr1Sqwva9_1hp6f8_uaQt6SNfMtyyPXL5DLsSgx4buTPPjOixnzE9GTJnM2GQiekoKI1ztrW59WLzpe3plEL6ObxXae54W0GclIsTLWFs5hAd651Glg9NqvWazaiPYe8wEUhfrvEURok7A5EtY3q9lA81m_CsU_fsRJq2kZduSGNI-Ov_Zu6Sfm0GIJy72pw" alt="Hands tightening a stainless VHF antenna ratchet mount on a T-top" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-150 ease-out">
+                </div>
+                <div class="flex items-baseline justify-between gap-md pt-md">
+                  <span data-design-text-token="label-caps" class="font-label text-label-caps uppercase text-accent-ink">TIP</span>
+                  <span data-design-text-token="data" class="font-data text-data text-ink-muted tabular-nums">2 min</span>
+                </div>
+                <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-ink text-balance pt-xs group-hover:text-accent-ink transition-colors duration-150 ease-out">Why coax connectors fail after two seasons</h3>
+              </a>
+            </article>
+          </div>
+
+          <!-- Row 2: Two Narrow Posts (3 + 3 cols) + One Wide Post (6 cols) -->
+          <div class="grid grid-cols-12 gap-lg items-start">
+            <!-- Narrow Post 3 -->
+            <article data-tags="tested safety" class="study-card col-span-3">
+              <a href="coming-soon.html#field-study" class="group block">
+                <div class="bg-studio overflow-hidden aspect-[4/5] w-full">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrAQmkIRY89gWd7XfHRGNphK4XmUAZ_antF8dlrWIP-3f93zXTgWq01jZiLiwVMcctlQbhlONhmY78tQkMR7k5dHSBXW9Y5ePszUb51eq4aM4t6sy5qPubmeSAiiGrWJHdOmbhFaIMH4QsTv6rZ5-dNLqfRLnIbIV8TwMxsb355qFMepgU971SYefg5YzXGeaN0Z_Ik1G1FB4LkAmxN4OjSNxzuBHJzOUTHNNHBD42GfC2bk6ACA__HLZu82aRxwFKI" alt="Close-up of marine bilge pump wiring and hose clamps" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-150 ease-out">
+                </div>
+                <div class="flex items-baseline justify-between gap-md pt-md">
+                  <span data-design-text-token="label-caps" class="font-label text-label-caps uppercase text-accent-ink">TESTED</span>
+                  <span data-design-text-token="data" class="font-data text-data text-ink-muted tabular-nums">2 min</span>
+                </div>
+                <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-ink text-balance pt-xs group-hover:text-accent-ink transition-colors duration-150 ease-out">Three float switches after 500 bilge cycles</h3>
+              </a>
+            </article>
+
+            <!-- Narrow Post 4 -->
+            <article data-tags="tips safety" class="study-card col-span-3">
+              <a href="coming-soon.html#field-study" class="group block">
+                <div class="bg-studio overflow-hidden aspect-[4/5] w-full">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrAHlUwXeYfrBUrCrfMIbOu7NyJW8Msbw6wwqIJBmkeGY_hqwvEevQ8T3NmeHHOCksoOA_rPzHkpv5rRj2NusNT5kCdkxnCATbh3DxKZG9elvHFolWtQ6AzH2vfugw0HAsMNcuxoeZFndG6_4BRPenEWF52h39cMmD9xTlX6OOcEo7tuLyOW7YaCrbNbYkz6luevr83gdWEuXkLARHSn0zZtjYrCbFq5blNlmPenH3GqkZ_RvU8seAJ3ZyGv2QHoRvcY" alt="Offshore ditch bag, EPIRB beacon, and inflatable life vests on deck" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-150 ease-out">
+                </div>
+                <div class="flex items-baseline justify-between gap-md pt-md">
+                  <span data-design-text-token="label-caps" class="font-label text-label-caps uppercase text-accent-ink">TIP</span>
+                  <span data-design-text-token="data" class="font-data text-data text-ink-muted tabular-nums">2 min</span>
+                </div>
+                <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-ink text-balance pt-xs group-hover:text-accent-ink transition-colors duration-150 ease-out">What actually belongs in an offshore ditch bag</h3>
+              </a>
+            </article>
+
+            <!-- Wide Post 2 -->
+            <article data-tags="tested batteries" class="study-card col-span-6">
+              <a href="coming-soon.html#field-study" class="group block">
+                <div class="bg-studio overflow-hidden aspect-[16/10] w-full">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrC1THnfl7AL8jUO09NGm1_8MV3ZsF0W_pTcLReV5UNaHQxN2B94qg_2O35fS4CRa7WCOwT7gx9Gle-kEpviSv8YISbA4AM2_vWsBd3A-cltihmabijQASk2BWaeLDR70NWL0sIKwD14ixPtq4Fu46UtJliyZWwOriNAxegnoi-qh80RjVU5ZjKWjRIxhlruIajj4wNGh67LsYTUNcLNARg8Ilav5qMcdlGnBLPcbaphsZtcZrNCTWxKIMqVazcN" alt="Saltwater rigging and marine hardware tested at the dock" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-150 ease-out">
+                </div>
+                <div class="flex items-baseline justify-between gap-md pt-md">
+                  <span data-design-text-token="label-caps" class="font-label text-label-caps uppercase text-accent-ink">TESTED</span>
+                  <span data-design-text-token="data" class="font-data text-data text-ink-muted tabular-nums">2 min</span>
+                </div>
+                <h3 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-ink text-balance pt-xs group-hover:text-accent-ink transition-colors duration-150 ease-out">Saltwater corrosion on tinned vs. bare battery lugs</h3>
+              </a>
+            </article>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- 5. Slim Navy Email Band -->
+      <section class="bg-navy text-paper py-2xl">
+        <div class="max-w-[1376px] mx-auto px-xl grid grid-cols-12 gap-lg items-center">
+          <div class="col-span-6">
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-paper">One Field Study a week.</h2>
+          </div>
+          <form class="col-span-6 flex items-center gap-sm justify-end" onsubmit="return false;">
+            <label for="weekly-email" class="sr-only">Email address</label>
+            <input id="weekly-email" type="email" placeholder="you@boatyard.com" class="w-full max-w-[360px] h-[52px] px-md bg-paper text-ink placeholder:text-ink-muted rounded-sm border-0 font-body text-body-md focus:ring-2 focus:ring-accent">
+            <button type="submit" data-component-id="button-primary-on-dark" data-component-type="button" data-component-variant="primary-on-dark" class="h-[52px] px-lg bg-accent text-on-accent rounded-sm font-body text-body-md font-semibold shrink-0 hover:bg-fog transition-colors duration-150 ease-out">
+              <span data-design-text-token="body-md">Sign up</span>
+            </button>
+          </form>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- 6. Footer with 4px Orange Boot Stripe on Top -->
+    <footer class="bg-paper">
+      <div data-component-id="boot-stripe-footer" data-component-type="divider" data-component-variant="boot-stripe" class="w-full h-xs bg-accent" aria-hidden="true"></div>
+      <div class="max-w-[1376px] mx-auto px-xl py-xl flex items-center justify-between gap-lg">
+        <span data-design-text-token="headline-md" class="font-headline text-headline-md text-ink">Best for Boats</span>
+        <nav aria-label="Footer" class="flex items-center gap-xl">
+          <a href="rankings.html" class="font-body text-body-md text-ink-muted hover:text-ink transition-colors duration-150 ease-out">Rankings</a>
+          <a href="coming-soon.html#find-a-pro" class="font-body text-body-md text-ink-muted hover:text-ink transition-colors duration-150 ease-out">Find a pro</a>
+          <a href="field-studies.html" class="font-body text-body-md text-ink hover:text-ink transition-colors duration-150 ease-out">Field Studies</a>
+          <a href="coming-soon.html#how-we-rank" class="font-body text-body-md text-ink-muted hover:text-ink transition-colors duration-150 ease-out">How we rank</a>
+          <a href="coming-soon.html#list-your-shop" class="font-body text-body-md text-accent-ink hover:text-ink transition-colors duration-150 ease-out">List your shop</a>
+        </nav>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      const chips = Array.from(document.querySelectorAll('.filter-chip'));
+      const cards = Array.from(document.querySelectorAll('.study-card'));
+
+      chips.forEach((chip) => {
+        chip.addEventListener('click', () => {
+          const filter = chip.dataset.filter;
+          chips.forEach((c) => {
+            const active = c === chip;
+            c.setAttribute('aria-selected', active ? 'true' : 'false');
+            c.classList.toggle('bg-navy', active);
+            c.classList.toggle('text-paper', active);
+            c.classList.toggle('bg-fog', !active);
+            c.classList.toggle('text-ink', !active);
+          });
+
+          cards.forEach((card) => {
+            const tags = (card.dataset.tags || '').split(' ');
+            const show = filter === 'all' || tags.includes(filter);
+            card.classList.toggle('hidden', !show);
+          });
+        });
+      });
+    })();
+  </script>
+
+
+<script>
+{
+  const blank = 'data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==';
+  const swap = img => {
+    if (img.dataset.fallback) return;
+    img.dataset.fallback = '1';
+    img.src = blank;
+    img.style.background = '#D9DCDA';
+  };
+  for (const img of document.querySelectorAll('img')) {
+    if (img.complete && img.naturalWidth === 0) swap(img);
+    else img.addEventListener('error', () => swap(img));
+  }
+  for (const f of document.querySelectorAll('form')) f.addEventListener('submit', e => e.preventDefault());
+}
+</script>
+</body></html>

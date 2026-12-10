@@ -1,0 +1,584 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Featured List — Ultimate Showdown — Best for Boats</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'navy': '#0C1E24',
+        'navy-deep': '#081519',
+        'navy-surface': '#132A31',
+        'navy-border': '#22404A',
+        'navy-muted': '#A9BCC1',
+        'paper': '#FFFFFF',
+        'stone': '#ECEBE6',
+        'fog': '#F4F6F7',
+        'studio': '#D9DCDA',
+        'ink': '#0C1E24',
+        'ink-muted': '#4A5A60',
+        'hairline': '#DCE1E3',
+        'accent': '#FF7F4D',
+        'accent-ink': '#C45326',
+        'on-accent': '#0C1E24',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '4px',
+        'md': '10px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '40px',
+        '2xl': '64px',
+        '3xl': '104px',
+        '4xl': '168px',
+      },
+      fontFamily: {
+        'display': ['"Barlow Condensed"', 'sans-serif'],
+        'headline': ['"Barlow Condensed"', 'sans-serif'],
+        'statement': ['"Barlow"', 'sans-serif'],
+        'body': ['"Barlow"', 'sans-serif'],
+        'label': ['"Barlow"', 'sans-serif'],
+        'data': ['"Barlow"', 'sans-serif'],
+        'rank': ['"Barlow Condensed"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-xxl': ['176px', { lineHeight: '0.86', letterSpacing: '-3px', fontWeight: '700' }],
+        'display-xl': ['112px', { lineHeight: '0.9', letterSpacing: '-2px', fontWeight: '700' }],
+        'display-lg': ['72px', { lineHeight: '0.95', letterSpacing: '-1px', fontWeight: '700' }],
+        'headline-lg': ['44px', { lineHeight: '1', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-md': ['30px', { lineHeight: '1.05', fontWeight: '700' }],
+        'statement': ['32px', { lineHeight: '1.25', letterSpacing: '-0.4px', fontWeight: '500' }],
+        'body-lg': ['19px', { lineHeight: '1.55', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '1.5', fontWeight: '400' }],
+        'label-caps': ['12px', { lineHeight: '1.3', letterSpacing: '1.6px', fontWeight: '600' }],
+        'data': ['16px', { lineHeight: '1.3', fontWeight: '500' }],
+        'rank-numeral': ['96px', { lineHeight: '0.85', fontWeight: '700' }],
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700&amp;family=Barlow:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    html { scroll-behavior: smooth; }
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    .winner-spread { scroll-margin-top: 56px; }
+    .winner-numeral { will-change: transform; transition: transform 180ms cubic-bezier(0.22, 1, 0.36, 1); }
+    .winner-stage img { will-change: transform; }
+  </style>
+</head>
+<body class="bg-paper text-ink font-body antialiased">
+  <div class="flex flex-col">
+
+    <!-- 1. Navigation (exact match to Rankings Hub) -->
+    <header class="bg-paper border-b border-hairline">
+      <div class="max-w-[1376px] mx-auto px-xl h-[72px] flex items-center justify-between gap-lg">
+        <a href="index.html" class="font-headline text-headline-md text-ink tracking-tight shrink-0">
+          <span data-design-text-token="headline-md">Best for Boats</span>
+        </a>
+
+        <nav aria-label="Primary" class="flex items-center gap-xl">
+          <a href="rankings.html" aria-current="page" class="font-body text-body-md font-medium text-ink py-sm border-b-2 border-accent">
+            <span data-design-text-token="body-md">Rankings</span>
+          </a>
+          <a href="coming-soon.html#find-a-pro" class="font-body text-body-md text-ink-muted hover:text-ink transition-colors duration-150 ease-out py-sm">
+            <span data-design-text-token="body-md">Find a pro</span>
+          </a>
+          <a href="field-studies.html" class="font-body text-body-md text-ink-muted hover:text-ink transition-colors duration-150 ease-out py-sm">
+            <span data-design-text-token="body-md">Field Studies</span>
+          </a>
+          <a href="coming-soon.html#how-we-rank" class="font-body text-body-md text-ink-muted hover:text-ink transition-colors duration-150 ease-out py-sm">
+            <span data-design-text-token="body-md">How we rank</span>
+          </a>
+        </nav>
+
+        <a href="coming-soon.html#list-your-shop" class="font-body text-body-md font-medium text-accent-ink hover:text-ink transition-colors duration-150 ease-out shrink-0">
+          <span data-design-text-token="body-md">List your shop</span>
+        </a>
+      </div>
+    </header>
+
+    <main>
+
+      <!-- 2. Navy Header with 280px Cropped "Best." & 4px Orange Boot Stripe -->
+      <section class="bg-navy text-paper relative overflow-hidden">
+        <div class="max-w-[1376px] mx-auto px-xl pt-lg">
+          <nav aria-label="Breadcrumb" class="flex items-center gap-sm font-body text-body-md text-navy-muted">
+            <a href="rankings.html" class="hover:text-paper transition-colors duration-150 ease-out">Rankings</a>
+            <span aria-hidden="true">›</span>
+            <span>Featured List</span>
+          </nav>
+        </div>
+
+        <div class="max-w-[1376px] mx-auto px-xl pt-xl pb-0 grid grid-cols-12 gap-lg items-end">
+          <div class="col-span-6 relative flex flex-col gap-xs">
+            <span data-design-text-token="headline-md" class="font-headline text-headline-md text-accent tabular-nums">#1</span>
+            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" class="font-display font-bold text-paper select-none leading-none tracking-tight" style="font-size: 280px; margin-left: -116px; margin-bottom: -44px; line-height: 0.78;">Best.</h1>
+          </div>
+
+          <div class="col-span-6 pb-3xl flex flex-col gap-md">
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-paper">The Ultimate Showdown</h2>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-navy-muted max-w-prose text-pretty">Only the single highest-scoring winner from each category. No runner-ups, no filler.</p>
+            <p data-design-text-token="label-caps" class="font-label text-label-caps uppercase text-navy-muted tabular-nums pt-xs">9 CATEGORIES · 9 #1 WINNERS · UPDATED [DATE]</p>
+          </div>
+        </div>
+
+        <!-- 4px Orange Boot Stripe -->
+        <div data-component-id="boot-stripe" data-component-type="divider" data-component-variant="boot-stripe" class="w-full h-xs bg-accent" aria-hidden="true"></div>
+      </section>
+
+      <!-- Sticky Scroll Progress & Winner Jump Rail -->
+      <div id="showdown-rail" class="sticky top-0 z-30 bg-paper/95 backdrop-blur-sm border-b border-hairline">
+        <div class="max-w-[1376px] mx-auto px-xl h-[52px] flex items-center justify-between gap-lg">
+          <div class="flex items-center gap-xs overflow-x-auto" role="navigation" aria-label="Winner jump links">
+            <a href="#winner-01" data-jump="winner-01" class="jump-pill px-sm py-xs font-data text-data tabular-nums bg-navy text-paper rounded-sm transition-colors duration-150">01</a>
+            <a href="#winner-02" data-jump="winner-02" class="jump-pill px-sm py-xs font-data text-data tabular-nums text-ink-muted hover:text-ink rounded-sm transition-colors duration-150">02</a>
+            <a href="#winner-03" data-jump="winner-03" class="jump-pill px-sm py-xs font-data text-data tabular-nums text-ink-muted hover:text-ink rounded-sm transition-colors duration-150">03</a>
+            <a href="#winner-04" data-jump="winner-04" class="jump-pill px-sm py-xs font-data text-data tabular-nums text-ink-muted hover:text-ink rounded-sm transition-colors duration-150">04</a>
+            <a href="#winner-05" data-jump="winner-05" class="jump-pill px-sm py-xs font-data text-data tabular-nums text-ink-muted hover:text-ink rounded-sm transition-colors duration-150">05</a>
+            <a href="#winner-06" data-jump="winner-06" class="jump-pill px-sm py-xs font-data text-data tabular-nums text-ink-muted hover:text-ink rounded-sm transition-colors duration-150">06</a>
+            <a href="#winner-07" data-jump="winner-07" class="jump-pill px-sm py-xs font-data text-data tabular-nums text-ink-muted hover:text-ink rounded-sm transition-colors duration-150">07</a>
+            <a href="#winner-09" data-jump="winner-09" class="jump-pill px-sm py-xs font-data text-data tabular-nums text-ink-muted hover:text-ink rounded-sm transition-colors duration-150">09</a>
+            <a href="#winner-13" data-jump="winner-13" class="jump-pill px-sm py-xs font-data text-data tabular-nums text-ink-muted hover:text-ink rounded-sm transition-colors duration-150">13</a>
+          </div>
+          <div class="hidden sm:flex items-center gap-md shrink-0">
+            <span id="rail-active-label" data-design-text-token="label-caps" class="font-label text-label-caps uppercase text-ink-muted tabular-nums">01 / 09 · LITHIUM BATTERIES</span>
+          </div>
+        </div>
+        <div class="w-full h-xs bg-hairline">
+          <div id="scroll-progress-bar" class="h-full bg-accent transition-[width] duration-75 ease-out" style="width: 11%;"></div>
+        </div>
+      </div>
+
+      <!-- Winner 01: Lithium batteries (Paper · Text Left / Stage Right) -->
+      <section id="winner-01" data-title="01 / 09 · LITHIUM BATTERIES" class="winner-spread bg-paper py-3xl">
+        <div class="max-w-[1376px] mx-auto px-xl grid grid-cols-12 gap-2xl items-center">
+          <div class="col-span-5 flex flex-col gap-lg">
+            <div class="flex items-baseline justify-between gap-md">
+              <span class="winner-numeral font-display font-bold text-accent-ink tabular-nums leading-none" style="font-size: 128px;">01</span>
+              <span data-design-text-token="label-caps" class="font-label text-label-caps uppercase text-ink-muted">Batteries &amp; Power</span>
+            </div>
+
+            <div>
+              <h2 data-design-text-token="display-lg" class="font-display text-display-lg text-ink">Lithium batteries</h2>
+              <p data-design-text-token="headline-md" class="font-headline text-headline-md text-ink mt-xs">[Product name]</p>
+            </div>
+
+            <dl class="border-t border-hairline pt-md grid grid-cols-3 gap-md">
+              <div>
+                <dt data-design-text-token="label-caps" class="font-label text-label-caps uppercase text-ink-muted">Score</dt>
+                <dd data-design-text-token="data" class="font-data text-data text-ink tabular-nums">[0.0] / 10</dd>
+              </div>
+              <div>
+                <dt data-design-text-token="label-caps" class="font-label text-label-caps uppercase text-ink-muted">Tested On</dt>
+                <dd data-design-text-token="data" class="font-data text-data text-ink">24ft CC</dd>
+              </div>
+              <div>
+                <dt data-design-text-token="label-caps" class="font-label text-label-caps uppercase text-ink-muted">Runtime</dt>
+                <dd data-design-text-token="data" class="font-data text-data text-ink tabular-nums">[000] hrs</dd>
+              </div>
+            </dl>
+          </div>
+
+          <a href="#winner-01" class="winner-stage col-span-7 bg-studio overflow-hidden aspect-[16/10] group block">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBs-Co8IABzTZ7kkscnHGrrl-um_rdXWqUb4FAJuTYVDiGxnaH_lWptGtOd9q6S-psVFTgw55s9PTSFVCCxbhkSWluiLePo-ITm18bPKiTF7p_gqOjUm-iY2gs88OuaQimhoyaCSRbncUUdoV-B5MS1YENY7mdwx5el6Wh1ePxn_bDNWzD8eLTk4_Co65OgxVZsUX_0O1E5FUxjJTRbwu-gB4eT1Umv6d-J_f3AQZITzkoTrV7Pwakk73fkss-ly_0" alt="Winner 01 Lithium battery on studio ground" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-150 ease-out">
+          </a>
+        </div>
+      </section>
+
+      <!-- Winner 02: Starting batteries (Stone · Stage Left / Text Right) -->
+      <section id="winner-02" data-title="02 / 09 · STARTING BATTERIES" class="winner-spread bg-stone py-3xl">
+        <div class="max-w-[1376px] mx-auto px-xl grid grid-cols-12 gap-2xl items-center">
+          <a href="#winner-02" class="winner-stage col-span-7 bg-studio overflow-hidden aspect-[16/10] group block">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBNqmif4kvtb1kEy15SDySJjNghsNIQTBaK_ibGhGCdoqAJ_XyDvaA2PQKv7QD2AyMqcrfOoVMgzGWU9g_WVYVr4yJu3Ds3v-wIPj6Efc0J7IQ1GiXGZVMJhQ8RnnR4lNa5FqdCzBerMkPPb-doSQUNUQ6_-9zilfn_yGvTvQ0eex-hGNGEiWLkrEQMUGQM2gBYqcY8uaHI0k4roKUMJ73q0T_rMgPiM8oO7fosPUbimZmgnliiHXLDqdnoxnGF6jJp" alt="Winner 02 Starting battery on studio ground" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-150 ease-out">
+          </a>
+
+          <div class="col-span-5 flex flex-col gap-lg">
+            <div class="flex items-baseline justify-between gap-md">
+              <span class="winner-numeral font-display font-bold text-ink tabular-nums leading-none" style="font-size: 128px;">02</span>
+              <span data-design-text-token="label-caps" class="font-label text-label-caps uppercase text-ink-muted">Cranking Power</span>
+            </div>
+
+            <div>
+              <h2 data-design-text-token="display-lg" class="font-display text-display-lg text-ink">Starting batteries</h2>
+              <p data-design-text-token="headline-md" class="font-headline text-headline-md text-ink mt-xs">[Product name]</p>
+            </div>
+
+            <dl class="border-t border-hairline pt-md grid grid-cols-3 gap-md">
+              <div>
+                <dt data-design-text-token="label-caps" class="font-label text-label-caps uppercase text-ink-muted">Score</dt>
+                <dd data-design-text-token="data" class="font-data text-data text-ink tabular-nums">[0.0] / 10</dd>
+              </div>
+              <div>
+                <dt data-design-text-token="label-caps" class="font-label text-label-caps uppercase text-ink-muted">Crank</dt>
+                <dd data-design-text-token="data" class="font-data text-data text-ink tabular-nums">[0000] CCA</dd>
+              </div>
+              <div>
+                <dt data-design-text-token="label-caps" class="font-label text-label-caps uppercase text-ink-muted">Water</dt>
+                <dd data-design-text-token="data" class="font-data text-data text-ink">Saltwater</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </section>
+
+      <!-- Winner 03: Battery chargers (Paper · Text Left / Stage Right) -->
+      <section id="winner-03" data-title="03 / 09 · BATTERY CHARGERS" class="winner-spread bg-paper py-3xl">
+        <div class="max-w-[1376px] mx-auto px-xl grid grid-cols-12 gap-2xl items-center">
+          <div class="col-span-5 flex flex-col gap-lg">
+            <div class="flex items-baseline justify-between gap-md">
+              <span class="winner-numeral font-display font-bold text-accent-ink tabular-nums leading-none" style="font-size: 128px;">03</span>
+              <span data-design-text-token="label-caps" class="font-label text-label-caps uppercase text-ink-muted">Onboard Charging</span>
+            </div>
+
+            <div>
+              <h2 data-design-text-token="display-lg" class="font-display text-display-lg text-ink">Battery chargers</h2>
+              <p data-design-text-token="headline-md" class="font-headline text-headline-md text-ink mt-xs">[Product name]</p>
+            </div>
+
+            <dl class="border-t border-hairline pt-md grid grid-cols-3 gap-md">
+              <div>
+                <dt data-design-text-token="label-caps" class="font-label text-label-caps uppercase text-ink-muted">Score</dt>
+                <dd data-design-text-token="data" class="font-data text-data text-ink tabular-nums">[0.0] / 10</dd>
+              </div>
+              <div>
+                <dt data-design-text-token="label-caps" class="font-label text-label-caps uppercase text-ink-muted">Output</dt>
+                <dd data-design-text-token="data" class="font-data text-data text-ink tabular-nums">[00]A · 3-Bank</dd>
+              </div>
+              <div>
+                <dt data-design-text-token="label-caps" class="font-label text-label-caps uppercase text-ink-muted">Ingress</dt>
+                <dd data-design-text-token="data" class="font-data text-data text-ink">IP68</dd>
+              </div>
+            </dl>
+          </div>
+
+          <a href="#winner-03" class="winner-stage col-span-7 bg-studio overflow-hidden aspect-[16/10] group block">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCHmX4ZIIJGzjF5SooBTsvRw1Ql_Za9lKO4ehYMslbvXXzkCV36bP0eaSE13x7hQsTZKnQNr731iicPA7mk2exW9z-Lg8Pgz32XJiJw7A5gAQPCgs5Ra366Vo-BrhNwH368y8o8OVJJTcABQCVBLF3itCP_ltmIDl3-QpNkaGOjUkgLziOgbwfaXEDvtrjsofK2d0qeNA5CFIPZAqURrjLqLQHC4eB-LhAgFEORdE3Ni5EkcF4LwZzLPic_7pvNfD8" alt="Winner 03 Marine battery charger on studio ground" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-150 ease-out">
+          </a>
+        </div>
+      </section>
+
+      <!-- Winner 04: Chartplotters (Stone · Stage Left / Text Right) -->
+      <section id="winner-04" data-title="04 / 09 · CHARTPLOTTERS" class="winner-spread bg-stone py-3xl">
+        <div class="max-w-[1376px] mx-auto px-xl grid grid-cols-12 gap-2xl items-center">
+          <a href="#winner-04" class="winner-stage col-span-7 bg-studio overflow-hidden aspect-[16/10] group block">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCVnkOzqvBq5fELgjTFKtXMq5Y6LcwS65FnUPSR-xi0zKtmz_1bFQwBpnB9Kt9ZdF0suq9L7TEkqLyz0mBWigQLRI4gyXXJsI49VHK735zplEkJ7rFHcT0oydY8W6hMZ01G4aGsvzu9oukYGDOK3TRwtVtE-YVH6wLjpqPluV3vlyRL8heiQxbfb5vDAMqCoL6LchXp4IPdScRb6eRhMHRxMrdR8ZrRJnP4nqN2R8exYrRLvD0_-eWNSn_C6A" alt="Winner 04 Marine chartplotter on studio ground" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-150 ease-out">
+          </a>
+
+          <div class="col-span-5 flex flex-col gap-lg">
+            <div class="flex items-baseline justify-between gap-md">
+              <span class="winner-numeral font-display font-bold text-ink tabular-nums leading-none" style="font-size: 128px;">04</span>
+              <span data-design-text-token="label-caps" class="font-label text-label-caps uppercase text-ink-muted">Electronics &amp; Navigation</span>
+            </div>
+
+            <div>
+              <h2 data-design-text-token="display-lg" class="font-display text-display-lg text-ink">Chartplotters</h2>
+              <p data-design-text-token="headline-md" class="font-headline text-headline-md text-ink mt-xs">[Product name]</p>
+            </div>
+
+            <dl class="border-t border-hairline pt-md grid grid-cols-3 gap-md">
+              <div>
+                <dt data-design-text-token="label-caps" class="font-label text-label-caps uppercase text-ink-muted">Score</dt>
+                <dd data-design-text-token="data" class="font-data text-data text-ink tabular-nums">[0.0] / 10</dd>
+              </div>
+              <div>
+                <dt data-design-text-token="label-caps" class="font-label text-label-caps uppercase text-ink-muted">Screen</dt>
+                <dd data-design-text-token="data" class="font-data text-data text-ink">12-in IPS</dd>
+              </div>
+              <div>
+                <dt data-design-text-token="label-caps" class="font-label text-label-caps uppercase text-ink-muted">Water</dt>
+                <dd data-design-text-token="data" class="font-data text-data text-ink">Offshore</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </section>
+
+      <!-- Winner 05: Fixed-mount VHF (Paper · Text Left / Stage Right) -->
+      <section id="winner-05" data-title="05 / 09 · FIXED-MOUNT VHF" class="winner-spread bg-paper py-3xl">
+        <div class="max-w-[1376px] mx-auto px-xl grid grid-cols-12 gap-2xl items-center">
+          <div class="col-span-5 flex flex-col gap-lg">
+            <div class="flex items-baseline justify-between gap-md">
+              <span class="winner-numeral font-display font-bold text-accent-ink tabular-nums leading-none" style="font-size: 128px;">05</span>
+              <span data-design-text-token="label-caps" class="font-label text-label-caps uppercase text-ink-muted">Communication &amp; Antennas</span>
+            </div>
+
+            <div>
+              <h2 data-design-text-token="display-lg" class="font-display text-display-lg text-ink">Fixed-mount VHF</h2>
+              <p data-design-text-token="headline-md" class="font-headline text-headline-md text-ink mt-xs">[Product name]</p>
+            </div>
+
+            <dl class="border-t border-hairline pt-md grid grid-cols-3 gap-md">
+              <div>
+                <dt data-design-text-token="label-caps" class="font-label text-label-caps uppercase text-ink-muted">Score</dt>
+                <dd data-design-text-token="data" class="font-data text-data text-ink tabular-nums">[0.0] / 10</dd>
+              </div>
+              <div>
+                <dt data-design-text-token="label-caps" class="font-label text-label-caps uppercase text-ink-muted">Power</dt>
+                <dd data-design-text-token="data" class="font-data text-data text-ink tabular-nums">25W / 1W</dd>
+              </div>
+              <div>
+                <dt data-design-text-token="label-caps" class="font-label text-label-caps uppercase text-ink-muted">DSC</dt>
+                <dd data-design-text-token="data" class="font-data text-data text-ink">Class D</dd>
+              </div>
+            </dl>
+          </div>
+
+          <a href="#winner-05" class="winner-stage col-span-7 bg-studio overflow-hidden aspect-[16/10] group block">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDfzfGqZJ0C7GVnr3Iw3RELa13ib5Tn17WrX86n8JrU0opJM-bfTaibEB1CnQ7vs8zrrq85pEopziNg5fhbSpYd2UmejUuI9atCC5ghGpXq48RtlFS9Wh9YINj9X9S9mN3skeM49RgaJQMyuNldFOo9UjmfkhZe6gltG9Dko083spQpoVIipoyurHzzvf0e-Nht76E2WopOf4b2TlEP88oj-JMR6nDPBga40PwvqgCFy-1CzdSx8l7tWg" alt="Winner 05 Fixed-mount VHF radio on studio ground" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-150 ease-out">
+          </a>
+        </div>
+      </section>
+
+      <!-- Winner 06: Battery switches (Stone · Stage Left / Text Right) -->
+      <section id="winner-06" data-title="06 / 09 · BATTERY SWITCHES" class="winner-spread bg-stone py-3xl">
+        <div class="max-w-[1376px] mx-auto px-xl grid grid-cols-12 gap-2xl items-center">
+          <a href="#winner-06" class="winner-stage col-span-7 bg-studio overflow-hidden aspect-[16/10] group block">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAPxwYcE4KKxNvzVioZn4rLy1vK-iDP3HzV2g5m9rVgH7xdsHsywkVQ0_-bakk1U-ExU0q2lVuZT7V4xCfSTmj2x-gFertaQiImll1I59yzEhLL-d-HExePmjJGQqBHv6u5Ge1gr4ZAT_b83H9rskKn2iVkdVM0G4XJ7Rg8edZxTs_FOzFUUw4ucfdT0RiiTaCoJ3jinQb-E2YfX5aCxsqCM4IL2Ll1hmD-l9IeGYg5QMd3FynGGLDYgKVkkBkjZA" alt="Winner 06 Marine battery switch on studio ground" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-150 ease-out">
+          </a>
+
+          <div class="col-span-5 flex flex-col gap-lg">
+            <div class="flex items-baseline justify-between gap-md">
+              <span class="winner-numeral font-display font-bold text-ink tabular-nums leading-none" style="font-size: 128px;">06</span>
+              <span data-design-text-token="label-caps" class="font-label text-label-caps uppercase text-ink-muted">Electrical &amp; Wiring</span>
+            </div>
+
+            <div>
+              <h2 data-design-text-token="display-lg" class="font-display text-display-lg text-ink">Battery switches</h2>
+              <p data-design-text-token="headline-md" class="font-headline text-headline-md text-ink mt-xs">[Product name]</p>
+            </div>
+
+            <dl class="border-t border-hairline pt-md grid grid-cols-3 gap-md">
+              <div>
+                <dt data-design-text-token="label-caps" class="font-label text-label-caps uppercase text-ink-muted">Score</dt>
+                <dd data-design-text-token="data" class="font-data text-data text-ink tabular-nums">[0.0] / 10</dd>
+              </div>
+              <div>
+                <dt data-design-text-token="label-caps" class="font-label text-label-caps uppercase text-ink-muted">Cont. Load</dt>
+                <dd data-design-text-token="data" class="font-data text-data text-ink tabular-nums">[000]A</dd>
+              </div>
+              <div>
+                <dt data-design-text-token="label-caps" class="font-label text-label-caps uppercase text-ink-muted">Studs</dt>
+                <dd data-design-text-token="data" class="font-data text-data text-ink">Tin-Copper</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </section>
+
+      <!-- Winner 07: Solar panels (Paper · Text Left / Stage Right) -->
+      <section id="winner-07" data-title="07 / 09 · SOLAR PANELS" class="winner-spread bg-paper py-3xl">
+        <div class="max-w-[1376px] mx-auto px-xl grid grid-cols-12 gap-2xl items-center">
+          <div class="col-span-5 flex flex-col gap-lg">
+            <div class="flex items-baseline justify-between gap-md">
+              <span class="winner-numeral font-display font-bold text-accent-ink tabular-nums leading-none" style="font-size: 128px;">07</span>
+              <span data-design-text-token="label-caps" class="font-label text-label-caps uppercase text-ink-muted">Off-Grid Solar</span>
+            </div>
+
+            <div>
+              <h2 data-design-text-token="display-lg" class="font-display text-display-lg text-ink">Solar panels</h2>
+              <p data-design-text-token="headline-md" class="font-headline text-headline-md text-ink mt-xs">[Product name]</p>
+            </div>
+
+            <dl class="border-t border-hairline pt-md grid grid-cols-3 gap-md">
+              <div>
+                <dt data-design-text-token="label-caps" class="font-label text-label-caps uppercase text-ink-muted">Score</dt>
+                <dd data-design-text-token="data" class="font-data text-data text-ink tabular-nums">[0.0] / 10</dd>
+              </div>
+              <div>
+                <dt data-design-text-token="label-caps" class="font-label text-label-caps uppercase text-ink-muted">Output</dt>
+                <dd data-design-text-token="data" class="font-data text-data text-ink tabular-nums">[000]W</dd>
+              </div>
+              <div>
+                <dt data-design-text-token="label-caps" class="font-label text-label-caps uppercase text-ink-muted">Cell</dt>
+                <dd data-design-text-token="data" class="font-data text-data text-ink">Mono ETFE</dd>
+              </div>
+            </dl>
+          </div>
+
+          <a href="#winner-07" class="winner-stage col-span-7 bg-studio overflow-hidden aspect-[16/10] group block">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAHe4tBEhesXIObDqmGzXoOX2RyD2N7_0Lt5ql7SflybM8xPRN3aceE7EShVwS0CpXB0dGMwO0iM7BWiUsMvXSaJJOtv9miX0oyEVeEZqpKY2Rdze8Ehib2715Sp49WM_xRO3owhESey-x7xkRmSV5QEsgdCAsCglBibZFKar6pTMvSMmN8Ch4a0vyH9DiUmBzE7SbL-ekCVPUTs6FZHskxDoJIUqMgoe-r8S4EFzCkv64hsp4lYi1lrU78nA" alt="Winner 07 Marine solar panel on studio ground" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-150 ease-out">
+          </a>
+        </div>
+      </section>
+
+      <!-- Winner 09: Bilge pumps (Stone · Stage Left / Text Right) -->
+      <section id="winner-09" data-title="09 / 09 · BILGE PUMPS" class="winner-spread bg-stone py-3xl">
+        <div class="max-w-[1376px] mx-auto px-xl grid grid-cols-12 gap-2xl items-center">
+          <a href="#winner-09" class="winner-stage col-span-7 bg-studio overflow-hidden aspect-[16/10] group block">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCHJFGES7dDQFJFQpYQG-7--y-B9B_Ah6u-7iaA0AALt5G7jNqSA81DopL10viAUKMdhMJ6R01E_PP7q1tQxPWDHDGlGEgX890m-U1vNOytZZm4lYeqQH2PnrcUgYNfhV8MhUv7x2BuqoIgoq93OcLYVYCRCYXuSJN9Ojna-GuPP90pTbAqarXgtj2r5AF0rwXyTm1QoU9IFhdpXyDygawtTPtRkoJFaeqaQPfiBglIUtn-4MxQPny4l0E" alt="Winner 09 Marine bilge pump on studio ground" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-150 ease-out">
+          </a>
+
+          <div class="col-span-5 flex flex-col gap-lg">
+            <div class="flex items-baseline justify-between gap-md">
+              <span class="winner-numeral font-display font-bold text-ink tabular-nums leading-none" style="font-size: 128px;">09</span>
+              <span data-design-text-token="label-caps" class="font-label text-label-caps uppercase text-ink-muted">Plumbing &amp; Water</span>
+            </div>
+
+            <div>
+              <h2 data-design-text-token="display-lg" class="font-display text-display-lg text-ink">Bilge pumps</h2>
+              <p data-design-text-token="headline-md" class="font-headline text-headline-md text-ink mt-xs">[Product name]</p>
+            </div>
+
+            <dl class="border-t border-hairline pt-md grid grid-cols-3 gap-md">
+              <div>
+                <dt data-design-text-token="label-caps" class="font-label text-label-caps uppercase text-ink-muted">Score</dt>
+                <dd data-design-text-token="data" class="font-data text-data text-ink tabular-nums">[0.0] / 10</dd>
+              </div>
+              <div>
+                <dt data-design-text-token="label-caps" class="font-label text-label-caps uppercase text-ink-muted">Flow</dt>
+                <dd data-design-text-token="data" class="font-data text-data text-ink tabular-nums">[0000] GPH</dd>
+              </div>
+              <div>
+                <dt data-design-text-token="label-caps" class="font-label text-label-caps uppercase text-ink-muted">Switch</dt>
+                <dd data-design-text-token="data" class="font-data text-data text-ink">Solid-State</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </section>
+
+      <!-- Winner 13: Ceramic coatings (Paper · Text Left / Stage Right) -->
+      <section id="winner-13" data-title="13 / 09 · CERAMIC COATINGS" class="winner-spread bg-paper py-3xl">
+        <div class="max-w-[1376px] mx-auto px-xl grid grid-cols-12 gap-2xl items-center">
+          <div class="col-span-5 flex flex-col gap-lg">
+            <div class="flex items-baseline justify-between gap-md">
+              <span class="winner-numeral font-display font-bold text-accent-ink tabular-nums leading-none" style="font-size: 128px;">13</span>
+              <span data-design-text-token="label-caps" class="font-label text-label-caps uppercase text-ink-muted">Boat Care &amp; Cleaning</span>
+            </div>
+
+            <div>
+              <h2 data-design-text-token="display-lg" class="font-display text-display-lg text-ink">Ceramic coatings</h2>
+              <p data-design-text-token="headline-md" class="font-headline text-headline-md text-ink mt-xs">[Product name]</p>
+            </div>
+
+            <dl class="border-t border-hairline pt-md grid grid-cols-3 gap-md">
+              <div>
+                <dt data-design-text-token="label-caps" class="font-label text-label-caps uppercase text-ink-muted">Score</dt>
+                <dd data-design-text-token="data" class="font-data text-data text-ink tabular-nums">[0.0] / 10</dd>
+              </div>
+              <div>
+                <dt data-design-text-token="label-caps" class="font-label text-label-caps uppercase text-ink-muted">UV Hold</dt>
+                <dd data-design-text-token="data" class="font-data text-data text-ink tabular-nums">[00] mos</dd>
+              </div>
+              <div>
+                <dt data-design-text-token="label-caps" class="font-label text-label-caps uppercase text-ink-muted">Surface</dt>
+                <dd data-design-text-token="data" class="font-data text-data text-ink">Gelcoat</dd>
+              </div>
+            </dl>
+          </div>
+
+          <a href="#winner-13" class="winner-stage col-span-7 bg-studio overflow-hidden aspect-[16/10] group block">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDsEwbNQt2hBvNYibkWSLFv_3yA_TmJTY7be7j72SO2trm6eAu259qpNd6wtKXkdQMrDkkq04y3smFk9yEoVSmb5b0ZRRn6AInIHdu1LnzAWJOY8EDbGqYJDkx83gJ_0UG42VqQcPJHn4TnjJSixiFYImZCGOLzNtbaFO_Ms5x-lOymd6d_UUtpWIrCEsBQscsKdA0iqBEUT4bjC_Rrj4TWSN8VLGes6GIo_n2-TqiOE46h-amqVfxqlLR1TJ8Gcg" alt="Winner 13 Ceramic hull coating on studio ground" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-150 ease-out">
+          </a>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer with 4px Orange Boot Stripe -->
+    <footer class="bg-paper">
+      <div data-component-id="boot-stripe-footer" data-component-type="divider" data-component-variant="boot-stripe" class="w-full h-xs bg-accent" aria-hidden="true"></div>
+      <div class="max-w-[1376px] mx-auto px-xl py-xl flex items-center justify-between gap-lg">
+        <span data-design-text-token="headline-md" class="font-headline text-headline-md text-ink">Best for Boats</span>
+        <nav aria-label="Footer" class="flex items-center gap-xl">
+          <a href="rankings.html" class="font-body text-body-md text-ink-muted hover:text-ink transition-colors duration-150 ease-out">Rankings</a>
+          <a href="coming-soon.html#find-a-pro" class="font-body text-body-md text-ink-muted hover:text-ink transition-colors duration-150 ease-out">Find a pro</a>
+          <a href="field-studies.html" class="font-body text-body-md text-ink-muted hover:text-ink transition-colors duration-150 ease-out">Field Studies</a>
+          <a href="coming-soon.html#how-we-rank" class="font-body text-body-md text-ink-muted hover:text-ink transition-colors duration-150 ease-out">How we rank</a>
+          <a href="coming-soon.html#list-your-shop" class="font-body text-body-md text-accent-ink hover:text-ink transition-colors duration-150 ease-out">List your shop</a>
+        </nav>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      const progressBar = document.getElementById('scroll-progress-bar');
+      const activeLabel = document.getElementById('rail-active-label');
+      const spreads = Array.from(document.querySelectorAll('.winner-spread'));
+      const pills = Array.from(document.querySelectorAll('.jump-pill'));
+
+      function setActivePill(id, title) {
+        pills.forEach((pill) => {
+          const isMatch = pill.dataset.jump === id;
+          pill.classList.toggle('bg-navy', isMatch);
+          pill.classList.toggle('text-paper', isMatch);
+          pill.classList.toggle('text-ink-muted', !isMatch);
+        });
+        if (activeLabel && title) {
+          activeLabel.textContent = title;
+        }
+      }
+
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              setActivePill(entry.target.id, entry.target.dataset.title);
+            }
+          });
+        },
+        { rootMargin: '-35% 0px -45% 0px', threshold: 0.01 }
+      );
+
+      spreads.forEach((section) => observer.observe(section));
+
+      let ticking = false;
+      function onScroll() {
+        if (ticking) return;
+        ticking = true;
+        requestAnimationFrame(() => {
+          const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+          const pct = docHeight > 0 ? Math.min(100, Math.max(8, (window.scrollY / docHeight) * 100)) : 11;
+          if (progressBar) {
+            progressBar.style.width = pct.toFixed(1) + '%';
+          }
+
+          const vh = window.innerHeight;
+          spreads.forEach((section) => {
+            const rect = section.getBoundingClientRect();
+            const centerOffset = (rect.top + rect.height / 2 - vh / 2) / vh;
+            const numeral = section.querySelector('.winner-numeral');
+            if (numeral && Math.abs(centerOffset) < 1.5) {
+              numeral.style.transform = `translateY(${(centerOffset * -18).toFixed(1)}px)`;
+            }
+          });
+          ticking = false;
+        });
+      }
+
+      window.addEventListener('scroll', onScroll, { passive: true });
+    })();
+  </script>
+
+<script>
+{
+  const blank = 'data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==';
+  const swap = img => {
+    if (img.dataset.fallback) return;
+    img.dataset.fallback = '1';
+    img.src = blank;
+    img.style.background = '#D9DCDA';
+  };
+  for (const img of document.querySelectorAll('img')) {
+    if (img.complete && img.naturalWidth === 0) swap(img);
+    else img.addEventListener('error', () => swap(img));
+  }
+  for (const f of document.querySelectorAll('form')) f.addEventListener('submit', e => e.preventDefault());
+}
+</script>
+</body></html>

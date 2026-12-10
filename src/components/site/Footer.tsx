@@ -1,36 +1,37 @@
 import Link from "next/link";
-import { listYourShop, mainNav, site } from "@/lib/site";
+import { listYourShop, mainNav } from "@/lib/site";
 import { BootStripe } from "./BootStripe";
 import { Wordmark } from "./Wordmark";
 
-const footerLinks = [...mainNav, listYourShop, { label: "Featured list", href: "/rankings/featured" }];
-
-/** Footer: orange boot stripe on top, wordmark, one row of links. */
+/** Footer from the Stitch pages: orange boot stripe on top, wordmark, one row of links. */
 export function Footer() {
   return (
-    <footer className="mt-auto bg-navy text-white">
+    <footer className="mt-auto bg-paper">
       <BootStripe />
-      <div className="site-container flex flex-col gap-8 py-10 md:flex-row md:items-center md:justify-between md:py-12">
-        <div className="flex flex-col gap-2">
-          <Wordmark />
-          <p className="text-sm text-muted-on-navy">{site.tagline}</p>
-        </div>
+      <div className="page-container flex flex-col gap-lg py-xl md:flex-row md:items-center md:justify-between">
+        <Wordmark />
         <nav aria-label="Footer">
-          <ul className="flex flex-wrap gap-x-6 gap-y-3 text-sm font-semibold">
-            {footerLinks.map((item) => (
+          <ul className="flex flex-wrap items-center gap-x-xl gap-y-sm">
+            {mainNav.map((item) => (
               <li key={item.href}>
-                <Link href={item.href} className="text-white/80 transition-colors hover:text-orange">
+                <Link
+                  href={item.href}
+                  className="inline-flex min-h-11 items-center font-body text-body-md text-ink-muted transition-colors duration-150 ease-out hover:text-ink"
+                >
                   {item.label}
                 </Link>
               </li>
             ))}
+            <li>
+              <Link
+                href={listYourShop.href}
+                className="inline-flex min-h-11 items-center font-body text-body-md text-accent-ink transition-colors duration-150 ease-out hover:text-ink"
+              >
+                {listYourShop.label}
+              </Link>
+            </li>
           </ul>
         </nav>
-      </div>
-      <div className="border-t border-white/10">
-        <p className="site-container py-5 text-xs text-muted-on-navy">
-          Free and independent. No brand pays for placement. Made in {site.region}.
-        </p>
       </div>
     </footer>
   );

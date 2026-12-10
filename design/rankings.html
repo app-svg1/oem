@@ -1,0 +1,637 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rankings — Best for Boats</title>
+<meta name="claude:search" content="Rankings hub for Best for Boats, an independent site that ranks boat products and links to local installers. Visitors browse 22 numbered product departments, most-read rankings and common boat problems. Navy and orange editorial design with condensed headlines, like a marine field manual's table of contents.">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'navy': '#0C1E24',
+        'navy-deep': '#081519',
+        'navy-surface': '#132A31',
+        'navy-border': '#22404A',
+        'navy-muted': '#A9BCC1',
+        'paper': '#FFFFFF',
+        'stone': '#ECEBE6',
+        'fog': '#F4F6F7',
+        'studio': '#D9DCDA',
+        'ink': '#0C1E24',
+        'ink-muted': '#4A5A60',
+        'hairline': '#DCE1E3',
+        'accent': '#FF7F4D',
+        'accent-ink': '#C45326',
+        'on-accent': '#0C1E24',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '4px',
+        'md': '10px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '40px',
+        '2xl': '64px',
+        '3xl': '104px',
+        '4xl': '168px',
+      },
+      fontFamily: {
+        'display': ['"Barlow Condensed"', 'sans-serif'],
+        'headline': ['"Barlow Condensed"', 'sans-serif'],
+        'statement': ['"Barlow"', 'sans-serif'],
+        'body': ['"Barlow"', 'sans-serif'],
+        'label': ['"Barlow"', 'sans-serif'],
+        'data': ['"Barlow"', 'sans-serif'],
+        'rank': ['"Barlow Condensed"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-xxl': ['176px', { lineHeight: '0.86', letterSpacing: '-3px', fontWeight: '700' }],
+        'display-xl': ['112px', { lineHeight: '0.9', letterSpacing: '-2px', fontWeight: '700' }],
+        'display-lg': ['72px', { lineHeight: '0.95', letterSpacing: '-1px', fontWeight: '700' }],
+        'headline-lg': ['44px', { lineHeight: '1', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-md': ['30px', { lineHeight: '1.05', fontWeight: '700' }],
+        'statement': ['32px', { lineHeight: '1.25', letterSpacing: '-0.4px', fontWeight: '500' }],
+        'body-lg': ['19px', { lineHeight: '1.55', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '1.5', fontWeight: '400' }],
+        'label-caps': ['12px', { lineHeight: '1.3', letterSpacing: '1.6px', fontWeight: '600' }],
+        'data': ['16px', { lineHeight: '1.3', fontWeight: '500' }],
+        'rank-numeral': ['96px', { lineHeight: '0.85', fontWeight: '700' }],
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700&amp;family=Barlow:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-paper text-ink font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- 1. Navigation -->
+    <header class="bg-paper border-b border-hairline">
+      <div class="max-w-[1376px] mx-auto px-xl h-[72px] flex items-center justify-between gap-lg">
+        <a href="index.html" class="font-headline text-headline-md text-ink tracking-tight shrink-0">
+          <span data-design-text-token="headline-md">Best for Boats</span>
+        </a>
+
+        <nav aria-label="Primary" class="flex items-center gap-xl">
+          <a href="rankings.html" aria-current="page" class="font-body text-body-md font-medium text-ink py-sm border-b-2 border-accent">
+            <span data-design-text-token="body-md">Rankings</span>
+          </a>
+          <a href="coming-soon.html#find-a-pro" class="font-body text-body-md text-ink-muted hover:text-ink transition-colors duration-150 ease-out py-sm">
+            <span data-design-text-token="body-md">Find a pro</span>
+          </a>
+          <a href="field-studies.html" class="font-body text-body-md text-ink-muted hover:text-ink transition-colors duration-150 ease-out py-sm">
+            <span data-design-text-token="body-md">Field Studies</span>
+          </a>
+          <a href="coming-soon.html#how-we-rank" class="font-body text-body-md text-ink-muted hover:text-ink transition-colors duration-150 ease-out py-sm">
+            <span data-design-text-token="body-md">How we rank</span>
+          </a>
+        </nav>
+
+        <a href="coming-soon.html#list-your-shop" class="font-body text-body-md font-medium text-accent-ink hover:text-ink transition-colors duration-150 ease-out shrink-0">
+          <span data-design-text-token="body-md">List your shop</span>
+        </a>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- 2. Navy Full-Width Header with 280px Cropped Oversized Word & Right-Half Search -->
+      <section class="bg-navy text-paper relative overflow-hidden">
+        <div class="max-w-[1376px] mx-auto px-xl pt-3xl pb-0 grid grid-cols-12 gap-lg items-end">
+          <div class="col-span-6 relative">
+            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" class="font-display font-bold text-paper select-none leading-none tracking-tight" style="font-size: 280px; margin-left: -116px; margin-bottom: -44px; line-height: 0.78;">Ranked.</h1>
+          </div>
+
+          <div class="col-span-6 pb-3xl flex flex-col gap-lg">
+            <p data-design-text-token="headline-lg" class="font-headline text-headline-lg text-paper text-balance">Every product that goes on a boat, ranked by the same rules.</p>
+
+            <!-- Search Field (64px tall, 10px radius, attached orange button) -->
+            <div data-component-id="input-field-search" data-component-type="input-field" data-component-variant="search" class="flex items-center h-[64px] bg-paper rounded-md pl-lg pr-sm gap-md">
+              <span class="material-symbols-outlined text-[20px] text-ink-muted shrink-0" aria-hidden="true">search</span>
+              <input type="search" placeholder="Search a product, your boat or a problem" aria-label="Search a product, your boat or a problem" class="w-full bg-transparent border-0 p-0 font-body text-body-md text-ink placeholder:text-ink-muted focus:ring-0">
+              <button type="button" class="h-[48px] px-lg bg-accent text-on-accent rounded-sm font-body text-body-md font-semibold shrink-0 transition-colors duration-150 ease-out hover:bg-fog">
+                <span data-design-text-token="body-md">Search</span>
+              </button>
+            </div>
+
+            <p data-design-text-token="label-caps" class="font-label text-label-caps uppercase text-navy-muted tabular-nums">22 DEPARTMENTS · [000] RANKED LISTS · UPDATED [DATE]</p>
+          </div>
+        </div>
+
+        <!-- 4px Orange Boot Stripe -->
+        <div data-component-id="boot-stripe" data-component-type="divider" data-component-variant="boot-stripe" class="w-full h-xs bg-accent" aria-hidden="true"></div>
+      </section>
+
+      <!-- 3. The Index (White, Pure Typographic Chapter Index) -->
+      <section class="bg-paper py-2xl">
+        <div class="max-w-[1376px] mx-auto px-xl flex flex-col gap-2xl">
+
+          <div class="grid grid-cols-12 gap-lg items-baseline border-b border-hairline pb-md">
+            <div class="col-span-6">
+              <span data-design-text-token="label-caps" class="font-label text-label-caps uppercase text-ink-muted">Department Index · 01 — 22</span>
+            </div>
+            <div class="col-span-6 text-right">
+              <span data-design-text-token="label-caps" class="font-label text-label-caps uppercase text-ink-muted">Field Manual Contents</span>
+            </div>
+          </div>
+
+          <!-- Chapter I: Power, Helm & Electronics (01–06) -->
+          <div class="grid grid-cols-12 gap-x-2xl gap-y-md items-start">
+            <div class="col-span-4 bg-stone border-t border-hairline p-lg relative overflow-hidden min-h-[240px] flex flex-col justify-between">
+              <svg viewBox="0 0 320 240" fill="none" class="absolute inset-0 w-full h-full pointer-events-none opacity-[0.09]" aria-hidden="true">
+                <circle cx="280" cy="200" r="90" stroke="#0C1E24" stroke-width="1"></circle>
+                <circle cx="280" cy="200" r="150" stroke="#0C1E24" stroke-width="1"></circle>
+                <circle cx="280" cy="200" r="210" stroke="#0C1E24" stroke-width="1"></circle>
+                <line x1="280" y1="0" x2="280" y2="240" stroke="#0C1E24" stroke-width="1"></line>
+                <line x1="0" y1="200" x2="320" y2="200" stroke="#0C1E24" stroke-width="1"></line>
+              </svg>
+              <span class="font-display font-bold text-ink opacity-[0.06] select-none pointer-events-none absolute -right-3 -bottom-8 leading-none" style="font-size: 168px;" aria-hidden="true">01</span>
+              <div class="relative z-10 flex flex-col gap-xs">
+                <span data-design-text-token="label-caps" class="font-label text-label-caps uppercase text-ink-muted tabular-nums">Section 01–06</span>
+                <h2 data-design-text-token="display-lg" class="font-display text-display-lg text-ink text-balance">Power, Helm &amp; Electronics</h2>
+              </div>
+              <span data-design-text-token="label-caps" class="relative z-10 font-label text-label-caps uppercase text-ink-muted">6 Departments</span>
+            </div>
+
+            <div class="col-span-8 border-t border-hairline divide-y divide-hairline">
+              <a href="batteries-and-power.html" class="group py-sm px-sm -mx-sm flex items-center justify-between gap-md hover:bg-fog transition-colors duration-150 ease-out">
+                <div class="flex items-center gap-lg min-w-0">
+                  <span class="font-headline text-[32px] leading-none font-bold text-accent-ink tabular-nums w-10 shrink-0">01</span>
+                  <div class="min-w-0">
+                    <h3 class="font-headline text-[26px] leading-tight font-bold text-ink">Batteries and power</h3>
+                    <p data-design-text-token="body-md" class="font-body text-body-md text-ink-muted">Lithium house banks, AGM cranking, shore chargers</p>
+                  </div>
+                </div>
+              </a>
+
+              <a href="coming-soon.html#department" class="group py-sm px-sm -mx-sm flex items-center justify-between gap-md hover:bg-fog transition-colors duration-150 ease-out">
+                <div class="flex items-center gap-lg min-w-0">
+                  <span class="font-headline text-[32px] leading-none font-bold text-ink-muted tabular-nums w-10 shrink-0">02</span>
+                  <div class="min-w-0">
+                    <h3 class="font-headline text-[26px] leading-tight font-bold text-ink">Electrical and wiring</h3>
+                    <p data-design-text-token="body-md" class="font-body text-body-md text-ink-muted">Tinned copper cable, busbars, breaker panels</p>
+                  </div>
+                </div>
+              </a>
+
+              <a href="coming-soon.html#department" class="group py-sm px-sm -mx-sm flex items-center justify-between gap-md hover:bg-fog transition-colors duration-150 ease-out">
+                <div class="flex items-center gap-lg min-w-0">
+                  <span class="font-headline text-[32px] leading-none font-bold text-ink-muted tabular-nums w-10 shrink-0">03</span>
+                  <div class="min-w-0">
+                    <h3 class="font-headline text-[26px] leading-tight font-bold text-ink">Lighting</h3>
+                    <p data-design-text-token="body-md" class="font-body text-body-md text-ink-muted">LED nav lights, deck floodlights, underwater</p>
+                  </div>
+                </div>
+              </a>
+
+              <a href="coming-soon.html#department" class="group py-sm px-sm -mx-sm flex items-center justify-between gap-md hover:bg-fog transition-colors duration-150 ease-out">
+                <div class="flex items-center gap-lg min-w-0">
+                  <span class="font-headline text-[32px] leading-none font-bold text-ink-muted tabular-nums w-10 shrink-0">04</span>
+                  <div class="min-w-0">
+                    <h3 class="font-headline text-[26px] leading-tight font-bold text-ink">Electronics and navigation</h3>
+                    <p data-design-text-token="body-md" class="font-body text-body-md text-ink-muted">Chartplotters, solid-state radar, transducers</p>
+                  </div>
+                </div>
+              </a>
+
+              <a href="coming-soon.html#department" class="group py-sm px-sm -mx-sm flex items-center justify-between gap-md hover:bg-fog transition-colors duration-150 ease-out">
+                <div class="flex items-center gap-lg min-w-0">
+                  <span class="font-headline text-[32px] leading-none font-bold text-ink-muted tabular-nums w-10 shrink-0">05</span>
+                  <div class="min-w-0">
+                    <h3 class="font-headline text-[26px] leading-tight font-bold text-ink">Communication and antennas</h3>
+                    <p data-design-text-token="body-md" class="font-body text-body-md text-ink-muted">Fixed VHF, AIS transceivers, fiberglass whips</p>
+                  </div>
+                </div>
+              </a>
+
+              <a href="coming-soon.html#department" class="group py-sm px-sm -mx-sm flex items-center justify-between gap-md hover:bg-fog transition-colors duration-150 ease-out">
+                <div class="flex items-center gap-lg min-w-0">
+                  <span class="font-headline text-[32px] leading-none font-bold text-ink-muted tabular-nums w-10 shrink-0">06</span>
+                  <div class="min-w-0">
+                    <h3 class="font-headline text-[26px] leading-tight font-bold text-ink">Audio</h3>
+                    <p data-design-text-token="body-md" class="font-body text-body-md text-ink-muted">Marine head units, coaxial speakers, Class-D amps</p>
+                  </div>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <!-- Chapter II: Mechanical, Water & Safety (07–11) -->
+          <div class="grid grid-cols-12 gap-x-2xl gap-y-md items-start">
+            <div class="col-span-4 bg-stone border-t border-hairline p-lg relative overflow-hidden min-h-[240px] flex flex-col justify-between">
+              <svg viewBox="0 0 320 240" fill="none" class="absolute inset-0 w-full h-full pointer-events-none opacity-[0.09]" aria-hidden="true">
+                <line x1="0" y1="60" x2="320" y2="60" stroke="#0C1E24" stroke-width="1"></line>
+                <line x1="0" y1="120" x2="320" y2="120" stroke="#0C1E24" stroke-width="1"></line>
+                <line x1="0" y1="180" x2="320" y2="180" stroke="#0C1E24" stroke-width="1"></line>
+                <line x1="80" y1="0" x2="80" y2="240" stroke="#0C1E24" stroke-width="1"></line>
+                <line x1="160" y1="0" x2="160" y2="240" stroke="#0C1E24" stroke-width="1"></line>
+                <line x1="240" y1="0" x2="240" y2="240" stroke="#0C1E24" stroke-width="1"></line>
+                <line x1="160" y1="240" x2="320" y2="80" stroke="#0C1E24" stroke-width="1"></line>
+              </svg>
+              <span class="font-display font-bold text-ink opacity-[0.06] select-none pointer-events-none absolute -right-3 -bottom-8 leading-none" style="font-size: 168px;" aria-hidden="true">02</span>
+              <div class="relative z-10 flex flex-col gap-xs">
+                <span data-design-text-token="label-caps" class="font-label text-label-caps uppercase text-ink-muted tabular-nums">Section 07–11</span>
+                <h2 data-design-text-token="display-lg" class="font-display text-display-lg text-ink text-balance">Mechanical, Water &amp; Safety</h2>
+              </div>
+              <span data-design-text-token="label-caps" class="relative z-10 font-label text-label-caps uppercase text-ink-muted">5 Departments</span>
+            </div>
+
+            <div class="col-span-8 border-t border-hairline divide-y divide-hairline">
+              <a href="coming-soon.html#department" class="group py-sm px-sm -mx-sm flex items-center justify-between gap-md hover:bg-fog transition-colors duration-150 ease-out">
+                <div class="flex items-center gap-lg min-w-0">
+                  <span class="font-headline text-[32px] leading-none font-bold text-ink-muted tabular-nums w-10 shrink-0">07</span>
+                  <div class="min-w-0">
+                    <h3 class="font-headline text-[26px] leading-tight font-bold text-ink">Engines and propulsion</h3>
+                    <p data-design-text-token="body-md" class="font-body text-body-md text-ink-muted">Outboards, stainless props, fuel-water separators</p>
+                  </div>
+                </div>
+              </a>
+
+              <a href="coming-soon.html#department" class="group py-sm px-sm -mx-sm flex items-center justify-between gap-md hover:bg-fog transition-colors duration-150 ease-out">
+                <div class="flex items-center gap-lg min-w-0">
+                  <span class="font-headline text-[32px] leading-none font-bold text-ink-muted tabular-nums w-10 shrink-0">08</span>
+                  <div class="min-w-0">
+                    <h3 class="font-headline text-[26px] leading-tight font-bold text-ink">Steering controls and trim</h3>
+                    <p data-design-text-token="body-md" class="font-body text-body-md text-ink-muted">Hydraulic helms, electric trim tabs, jack plates</p>
+                  </div>
+                </div>
+              </a>
+
+              <a href="coming-soon.html#department" class="group py-sm px-sm -mx-sm flex items-center justify-between gap-md hover:bg-fog transition-colors duration-150 ease-out">
+                <div class="flex items-center gap-lg min-w-0">
+                  <span class="font-headline text-[32px] leading-none font-bold text-ink-muted tabular-nums w-10 shrink-0">09</span>
+                  <div class="min-w-0">
+                    <h3 class="font-headline text-[26px] leading-tight font-bold text-ink">Plumbing and water systems</h3>
+                    <p data-design-text-token="body-md" class="font-body text-body-md text-ink-muted">Bilge pumps, raw-water washdowns, float switches</p>
+                  </div>
+                </div>
+              </a>
+
+              <a href="coming-soon.html#department" class="group py-sm px-sm -mx-sm flex items-center justify-between gap-md hover:bg-fog transition-colors duration-150 ease-out">
+                <div class="flex items-center gap-lg min-w-0">
+                  <span class="font-headline text-[32px] leading-none font-bold text-ink-muted tabular-nums w-10 shrink-0">10</span>
+                  <div class="min-w-0">
+                    <h3 class="font-headline text-[26px] leading-tight font-bold text-ink">Safety</h3>
+                    <p data-design-text-token="body-md" class="font-body text-body-md text-ink-muted">Inflatable PFDs, EPIRBs, offshore first-aid kits</p>
+                  </div>
+                </div>
+              </a>
+
+              <a href="coming-soon.html#department" class="group py-sm px-sm -mx-sm flex items-center justify-between gap-md hover:bg-fog transition-colors duration-150 ease-out">
+                <div class="flex items-center gap-lg min-w-0">
+                  <span class="font-headline text-[32px] leading-none font-bold text-ink-muted tabular-nums w-10 shrink-0">11</span>
+                  <div class="min-w-0">
+                    <h3 class="font-headline text-[26px] leading-tight font-bold text-ink">Anchoring and docking</h3>
+                    <p data-design-text-token="body-md" class="font-body text-body-md text-ink-muted">Windlasses, double-braid dock lines, fenders</p>
+                  </div>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <!-- Chapter III: Hull, Deck & Care (12–16) -->
+          <div class="grid grid-cols-12 gap-x-2xl gap-y-md items-start">
+            <div class="col-span-4 bg-stone border-t border-hairline p-lg relative overflow-hidden min-h-[240px] flex flex-col justify-between">
+              <svg viewBox="0 0 320 240" fill="none" class="absolute inset-0 w-full h-full pointer-events-none opacity-[0.09]" aria-hidden="true">
+                <path d="M0 118 Q160 144 320 112" stroke="#0C1E24" stroke-width="1"></path>
+                <path d="M0 142 Q160 166 320 136" stroke="#0C1E24" stroke-width="1"></path>
+                <path d="M0 166 Q160 188 320 160" stroke="#0C1E24" stroke-width="1"></path>
+                <line x1="0" y1="192" x2="320" y2="192" stroke="#0C1E24" stroke-width="1"></line>
+                <line x1="0" y1="214" x2="320" y2="214" stroke="#0C1E24" stroke-width="1"></line>
+              </svg>
+              <span class="font-display font-bold text-ink opacity-[0.06] select-none pointer-events-none absolute -right-3 -bottom-8 leading-none" style="font-size: 168px;" aria-hidden="true">03</span>
+              <div class="relative z-10 flex flex-col gap-xs">
+                <span data-design-text-token="label-caps" class="font-label text-label-caps uppercase text-ink-muted tabular-nums">Section 12–16</span>
+                <h2 data-design-text-token="display-lg" class="font-display text-display-lg text-ink text-balance">Hull, Deck &amp; Care</h2>
+              </div>
+              <span data-design-text-token="label-caps" class="relative z-10 font-label text-label-caps uppercase text-ink-muted">5 Departments</span>
+            </div>
+
+            <div class="col-span-8 border-t border-hairline divide-y divide-hairline">
+              <a href="coming-soon.html#department" class="group py-sm px-sm -mx-sm flex items-center justify-between gap-md hover:bg-fog transition-colors duration-150 ease-out">
+                <div class="flex items-center gap-lg min-w-0">
+                  <span class="font-headline text-[32px] leading-none font-bold text-ink-muted tabular-nums w-10 shrink-0">12</span>
+                  <div class="min-w-0">
+                    <h3 class="font-headline text-[26px] leading-tight font-bold text-ink">Deck and hull hardware</h3>
+                    <p data-design-text-token="body-md" class="font-body text-body-md text-ink-muted">316 stainless cleats, rod holders, deck hatches</p>
+                  </div>
+                </div>
+              </a>
+
+              <a href="coming-soon.html#department" class="group py-sm px-sm -mx-sm flex items-center justify-between gap-md hover:bg-fog transition-colors duration-150 ease-out">
+                <div class="flex items-center gap-lg min-w-0">
+                  <span class="font-headline text-[32px] leading-none font-bold text-ink-muted tabular-nums w-10 shrink-0">13</span>
+                  <div class="min-w-0">
+                    <h3 class="font-headline text-[26px] leading-tight font-bold text-ink">Boat care and cleaning</h3>
+                    <p data-design-text-token="body-md" class="font-body text-body-md text-ink-muted">Ceramic hull coatings, non-skid cleaners, brushes</p>
+                  </div>
+                </div>
+              </a>
+
+              <a href="coming-soon.html#department" class="group py-sm px-sm -mx-sm flex items-center justify-between gap-md hover:bg-fog transition-colors duration-150 ease-out">
+                <div class="flex items-center gap-lg min-w-0">
+                  <span class="font-headline text-[32px] leading-none font-bold text-ink-muted tabular-nums w-10 shrink-0">14</span>
+                  <div class="min-w-0">
+                    <h3 class="font-headline text-[26px] leading-tight font-bold text-ink">Hull paint repair and corrosion</h3>
+                    <p data-design-text-token="body-md" class="font-body text-body-md text-ink-muted">Ablative bottom paint, epoxy barrier coats, zincs</p>
+                  </div>
+                </div>
+              </a>
+
+              <a href="coming-soon.html#department" class="group py-sm px-sm -mx-sm flex items-center justify-between gap-md hover:bg-fog transition-colors duration-150 ease-out">
+                <div class="flex items-center gap-lg min-w-0">
+                  <span class="font-headline text-[32px] leading-none font-bold text-ink-muted tabular-nums w-10 shrink-0">15</span>
+                  <div class="min-w-0">
+                    <h3 class="font-headline text-[26px] leading-tight font-bold text-ink">Seating covers and canvas</h3>
+                    <p data-design-text-token="body-md" class="font-body text-body-md text-ink-muted">Helm chairs, solution-dyed covers, T-top shades</p>
+                  </div>
+                </div>
+              </a>
+
+              <a href="coming-soon.html#department" class="group py-sm px-sm -mx-sm flex items-center justify-between gap-md hover:bg-fog transition-colors duration-150 ease-out">
+                <div class="flex items-center gap-lg min-w-0">
+                  <span class="font-headline text-[32px] leading-none font-bold text-ink-muted tabular-nums w-10 shrink-0">16</span>
+                  <div class="min-w-0">
+                    <h3 class="font-headline text-[26px] leading-tight font-bold text-ink">Galley cabin and comfort</h3>
+                    <p data-design-text-token="body-md" class="font-body text-body-md text-ink-muted">12V DC fridges, marine heads, cabin fans</p>
+                  </div>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <!-- Chapter IV: On the Water & Storage (17–22) -->
+          <div class="grid grid-cols-12 gap-x-2xl gap-y-md items-start">
+            <div class="col-span-4 bg-stone border-t border-hairline p-lg relative overflow-hidden min-h-[240px] flex flex-col justify-between">
+              <svg viewBox="0 0 320 240" fill="none" class="absolute inset-0 w-full h-full pointer-events-none opacity-[0.09]" aria-hidden="true">
+                <circle cx="40" cy="220" r="180" stroke="#0C1E24" stroke-width="1"></circle>
+                <circle cx="40" cy="220" r="140" stroke="#0C1E24" stroke-width="1"></circle>
+                <line x1="40" y1="220" x2="220" y2="220" stroke="#0C1E24" stroke-width="1"></line>
+                <line x1="40" y1="220" x2="40" y2="40" stroke="#0C1E24" stroke-width="1"></line>
+                <line x1="40" y1="220" x2="180" y2="80" stroke="#0C1E24" stroke-width="1"></line>
+                <line x1="40" y1="220" x2="210" y2="145" stroke="#0C1E24" stroke-width="1"></line>
+                <line x1="40" y1="220" x2="115" y2="50" stroke="#0C1E24" stroke-width="1"></line>
+              </svg>
+              <span class="font-display font-bold text-ink opacity-[0.06] select-none pointer-events-none absolute -right-3 -bottom-8 leading-none" style="font-size: 168px;" aria-hidden="true">04</span>
+              <div class="relative z-10 flex flex-col gap-xs">
+                <span data-design-text-token="label-caps" class="font-label text-label-caps uppercase text-ink-muted tabular-nums">Section 17–22</span>
+                <h2 data-design-text-token="display-lg" class="font-display text-display-lg text-ink text-balance">On the Water &amp; Storage</h2>
+              </div>
+              <span data-design-text-token="label-caps" class="relative z-10 font-label text-label-caps uppercase text-ink-muted">6 Departments</span>
+            </div>
+
+            <div class="col-span-8 border-t border-hairline divide-y divide-hairline">
+              <a href="coming-soon.html#department" class="group py-sm px-sm -mx-sm flex items-center justify-between gap-md hover:bg-fog transition-colors duration-150 ease-out">
+                <div class="flex items-center gap-lg min-w-0">
+                  <span class="font-headline text-[32px] leading-none font-bold text-ink-muted tabular-nums w-10 shrink-0">17</span>
+                  <div class="min-w-0">
+                    <h3 class="font-headline text-[26px] leading-tight font-bold text-ink">Fishing</h3>
+                    <p data-design-text-token="body-md" class="font-body text-body-md text-ink-muted">Spot-lock trolling motors, livewell pumps, outriggers</p>
+                  </div>
+                </div>
+              </a>
+
+              <a href="coming-soon.html#department" class="group py-sm px-sm -mx-sm flex items-center justify-between gap-md hover:bg-fog transition-colors duration-150 ease-out">
+                <div class="flex items-center gap-lg min-w-0">
+                  <span class="font-headline text-[32px] leading-none font-bold text-ink-muted tabular-nums w-10 shrink-0">18</span>
+                  <div class="min-w-0">
+                    <h3 class="font-headline text-[26px] leading-tight font-bold text-ink">Watersports and paddling</h3>
+                    <p data-design-text-token="body-md" class="font-body text-body-md text-ink-muted">Inflatable SUPs, towable harnesses, wake racks</p>
+                  </div>
+                </div>
+              </a>
+
+              <a href="coming-soon.html#department" class="group py-sm px-sm -mx-sm flex items-center justify-between gap-md hover:bg-fog transition-colors duration-150 ease-out">
+                <div class="flex items-center gap-lg min-w-0">
+                  <span class="font-headline text-[32px] leading-none font-bold text-ink-muted tabular-nums w-10 shrink-0">19</span>
+                  <div class="min-w-0">
+                    <h3 class="font-headline text-[26px] leading-tight font-bold text-ink">Trailering</h3>
+                    <p data-design-text-token="body-md" class="font-body text-body-md text-ink-muted">Submersible LED kits, torsion axles, bow winches</p>
+                  </div>
+                </div>
+              </a>
+
+              <a href="coming-soon.html#department" class="group py-sm px-sm -mx-sm flex items-center justify-between gap-md hover:bg-fog transition-colors duration-150 ease-out">
+                <div class="flex items-center gap-lg min-w-0">
+                  <span class="font-headline text-[32px] leading-none font-bold text-ink-muted tabular-nums w-10 shrink-0">20</span>
+                  <div class="min-w-0">
+                    <h3 class="font-headline text-[26px] leading-tight font-bold text-ink">Winterization and storage</h3>
+                    <p data-design-text-token="body-md" class="font-body text-body-md text-ink-muted">Bilge heaters, moisture absorbers, engine fogging</p>
+                  </div>
+                </div>
+              </a>
+
+              <a href="coming-soon.html#department" class="group py-sm px-sm -mx-sm flex items-center justify-between gap-md hover:bg-fog transition-colors duration-150 ease-out">
+                <div class="flex items-center gap-lg min-w-0">
+                  <span class="font-headline text-[32px] leading-none font-bold text-ink-muted tabular-nums w-10 shrink-0">21</span>
+                  <div class="min-w-0">
+                    <h3 class="font-headline text-[26px] leading-tight font-bold text-ink">Sailing and rigging</h3>
+                    <p data-design-text-token="body-md" class="font-body text-body-md text-ink-muted">Dyneema halyards, self-tailing winches, blocks</p>
+                  </div>
+                </div>
+              </a>
+
+              <a href="coming-soon.html#department" class="group py-sm px-sm -mx-sm flex items-center justify-between gap-md hover:bg-fog transition-colors duration-150 ease-out">
+                <div class="flex items-center gap-lg min-w-0">
+                  <span class="font-headline text-[32px] leading-none font-bold text-ink-muted tabular-nums w-10 shrink-0">22</span>
+                  <div class="min-w-0">
+                    <h3 class="font-headline text-[26px] leading-tight font-bold text-ink">Apparel and personal gear</h3>
+                    <p data-design-text-token="body-md" class="font-body text-body-md text-ink-muted">Offshore foul-weather bibs, deck boots, polarized</p>
+                  </div>
+                </div>
+              </a>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- 4. One-Sentence Section (Stone, Very Tall Padding, Right Half Only) -->
+      
+
+      <!-- 5. Featured List (Stone Ground Break, Bold Display Header, Uneven Grid: 8 Columns + 4 Columns Stacked) -->
+      <section class="bg-stone border-t border-hairline py-3xl">
+        <div class="max-w-[1376px] mx-auto px-xl">
+          <div class="grid grid-cols-12 gap-lg mb-xl pb-lg border-b border-hairline items-end">
+            <div class="col-span-7">
+              <span data-design-text-token="label-caps" class="block font-label text-label-caps uppercase text-ink-muted mb-xs">Best across all 22 departments</span>
+              <a href="featured-list.html" class="group inline-flex items-baseline gap-md">
+                <h2 data-design-text-token="display-lg" class="font-display text-display-lg text-ink group-hover:text-accent-ink transition-colors duration-150 ease-out">Featured List</h2>
+                <span class="font-headline text-headline-lg text-accent-ink group-hover:translate-x-1 transition-transform duration-150 ease-out" aria-hidden="true">→</span>
+              </a>
+            </div>
+            <div class="col-span-5 text-right flex flex-col items-end gap-xs">
+              <span data-design-text-token="label-caps" class="font-label text-label-caps uppercase text-ink-muted">Updated this week</span>
+              <a href="featured-list.html" class="font-body text-body-md font-semibold text-ink hover:text-accent-ink transition-colors duration-150 ease-out">
+                <span data-design-text-token="body-md">View all #1 picks →</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-12 gap-lg items-stretch">
+            <!-- Wide Tile (8 Columns): Lithium batteries -->
+            <a href="coming-soon.html#ranking" data-component-id="card-tile-wide" data-component-type="card" data-component-variant="interactive" class="col-span-8 bg-paper border border-hairline rounded-md p-[28px] flex flex-col justify-between gap-lg group hover:bg-fog transition-colors duration-150 ease-out">
+              <div class="flex items-baseline justify-between gap-md">
+                <span data-design-text-token="label-caps" class="font-label text-label-caps uppercase text-ink-muted">01 · Batteries and power</span>
+                <span data-design-text-token="data" class="font-data text-data text-ink-muted tabular-nums">[00] Products tested</span>
+              </div>
+
+              <div class="bg-studio rounded-none overflow-hidden aspect-[16/9] w-full">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBs-Co8IABzTZ7kkscnHGrrl-um_rdXWqUb4FAJuTYVDiGxnaH_lWptGtOd9q6S-psVFTgw55s9PTSFVCCxbhkSWluiLePo-ITm18bPKiTF7p_gqOjUm-iY2gs88OuaQimhoyaCSRbncUUdoV-B5MS1YENY7mdwx5el6Wh1ePxn_bDNWzD8eLTk4_Co65OgxVZsUX_0O1E5FUxjJTRbwu-gB4eT1Umv6d-J_f3AQZITzkoTrV7Pwakk73fkss-ly_0" alt="Dakota Lithium 12V 100Ah battery on studio ground" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-150 ease-out">
+              </div>
+
+              <div class="flex flex-col gap-md">
+                <div class="flex items-center justify-between gap-lg">
+                  <h3 data-design-text-token="display-lg" class="font-display text-display-lg text-ink">Lithium batteries</h3>
+                  <div class="text-right shrink-0">
+                    <span class="block font-body text-body-md font-medium text-ink">#1 Dakota Lithium 12V 100Ah</span>
+                    <span data-design-text-token="data" class="font-data text-data text-ink tabular-nums">[00].[0] / 10</span>
+                  </div>
+                </div>
+
+                <dl class="border-t border-hairline pt-md grid grid-cols-3 gap-lg">
+                  <div>
+                    <dt data-design-text-token="label-caps" class="font-label text-label-caps uppercase text-ink-muted">Tested on</dt>
+                    <dd data-design-text-token="data" class="font-data text-data text-ink tabular-nums">24ft Center Console</dd>
+                  </div>
+                  <div>
+                    <dt data-design-text-token="label-caps" class="font-label text-label-caps uppercase text-ink-muted">Water</dt>
+                    <dd data-design-text-token="data" class="font-data text-data text-ink">Saltwater</dd>
+                  </div>
+                  <div class="text-right">
+                    <dt data-design-text-token="label-caps" class="font-label text-label-caps uppercase text-ink-muted">Runtime</dt>
+                    <dd data-design-text-token="data" class="font-data text-data text-ink tabular-nums">[000] hrs</dd>
+                  </div>
+                </dl>
+              </div>
+            </a>
+
+            <!-- Two Narrow Stacked Tiles (4 Columns): Bilge pumps & Ceramic coatings -->
+            <div class="col-span-4 flex flex-col gap-lg">
+              <a href="coming-soon.html#ranking" data-component-id="card-tile-narrow" data-component-type="card" data-component-variant="interactive" class="flex-1 bg-paper border border-hairline rounded-md p-[28px] flex flex-col justify-between gap-md group hover:bg-fog transition-colors duration-150 ease-out">
+                <div class="flex items-start justify-between gap-md">
+                  <span data-design-text-token="rank-numeral" class="font-rank text-rank-numeral text-accent-ink tabular-nums leading-none">01</span>
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrCHJFGES7dDQFJFQpYQG-7--y-B9B_Ah6u-7iaA0AALt5G7jNqSA81DopL10viAUKMdhMJ6R01E_PP7q1tQxPWDHDGlGEgX890m-U1vNOytZZm4lYeqQH2PnrcUgYNfhV8MhUv7x2BuqoIgoq93OcLYVYCRCYXuSJN9Ojna-GuPP90pTbAqarXgtj2r5AF0rwXyTm1QoU9IFhdpXyDygawtTPtRkoJFaeqaQPfiBglIUtn-4MxQPny4l0E" alt="Rule-Mate bilge pump" class="w-24 h-20 object-cover bg-studio">
+                </div>
+                <div>
+                  <span data-design-text-token="label-caps" class="block font-label text-label-caps uppercase text-ink-muted mb-xs">Plumbing and water</span>
+                  <h3 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-ink mb-sm">Bilge pumps</h3>
+                  <div class="flex items-baseline justify-between gap-md border-t border-hairline pt-sm">
+                    <span data-design-text-token="body-md" class="font-body text-body-md text-ink">#1 Rule-Mate 1100</span>
+                    <span data-design-text-token="data" class="font-data text-data text-ink tabular-nums">[00].[0] / 10</span>
+                  </div>
+                </div>
+              </a>
+
+              <a href="coming-soon.html#ranking" data-component-id="card-tile-narrow" data-component-type="card" data-component-variant="interactive" class="flex-1 bg-paper border border-hairline rounded-md p-[28px] flex flex-col justify-between gap-md group hover:bg-fog transition-colors duration-150 ease-out">
+                <div class="flex items-start justify-between gap-md">
+                  <span data-design-text-token="rank-numeral" class="font-rank text-rank-numeral text-accent-ink tabular-nums leading-none">01</span>
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrDsEwbNQt2hBvNYibkWSLFv_3yA_TmJTY7be7j72SO2trm6eAu259qpNd6wtKXkdQMrDkkq04y3smFk9yEoVSmb5b0ZRRn6AInIHdu1LnzAWJOY8EDbGqYJDkx83gJ_0UG42VqQcPJHn4TnjJSixiFYImZCGOLzNtbaFO_Ms5x-lOymd6d_UUtpWIrCEsBQscsKdA0iqBEUT4bjC_Rrj4TWSN8VLGes6GIo_n2-TqiOE46h-amqVfxqlLR1TJ8Gcg" alt="Ceramic hull coating" class="w-24 h-20 object-cover bg-studio">
+                </div>
+                <div>
+                  <span data-design-text-token="label-caps" class="block font-label text-label-caps uppercase text-ink-muted mb-xs">Boat care and cleaning</span>
+                  <h3 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-ink mb-sm">Ceramic coatings</h3>
+                  <div class="flex items-baseline justify-between gap-md border-t border-hairline pt-sm">
+                    <span data-design-text-token="body-md" class="font-body text-body-md text-ink">#1 Glidecoat Marine</span>
+                    <span data-design-text-token="data" class="font-data text-data text-ink tabular-nums">[00].[0] / 10</span>
+                  </div>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. Start with a Problem (Navy, Left Headline + Right Hairline-Separated Rows) -->
+      <section class="bg-navy text-paper py-3xl">
+        <div class="max-w-[1376px] mx-auto px-xl grid grid-cols-12 gap-lg items-start">
+          <div class="col-span-5 flex flex-col gap-md">
+            <span data-design-text-token="label-caps" class="font-label text-label-caps uppercase text-navy-muted">Start with a problem</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-paper text-balance">Something wrong on board?</h2>
+          </div>
+
+          <div class="col-span-6 col-start-7 border-t border-navy-border divide-y divide-navy-border">
+            <a href="coming-soon.html#answer" class="py-lg flex items-center justify-between gap-lg group hover:bg-navy-surface px-sm -mx-sm transition-colors duration-150 ease-out">
+              <span data-design-text-token="headline-md" class="font-headline text-headline-md text-paper">My battery keeps dying</span>
+              <span class="font-body text-body-lg text-accent group-hover:translate-x-1 transition-transform duration-150 ease-out" aria-hidden="true">→</span>
+            </a>
+
+            <a href="coming-soon.html#answer" class="py-lg flex items-center justify-between gap-lg group hover:bg-navy-surface px-sm -mx-sm transition-colors duration-150 ease-out">
+              <span data-design-text-token="headline-md" class="font-headline text-headline-md text-paper">My hull looks chalky</span>
+              <span class="font-body text-body-lg text-accent group-hover:translate-x-1 transition-transform duration-150 ease-out" aria-hidden="true">→</span>
+            </a>
+
+            <a href="coming-soon.html#answer" class="py-lg flex items-center justify-between gap-lg group hover:bg-navy-surface px-sm -mx-sm transition-colors duration-150 ease-out">
+              <span data-design-text-token="headline-md" class="font-headline text-headline-md text-paper">My bilge pump won&#39;t shut off</span>
+              <span class="font-body text-body-lg text-accent group-hover:translate-x-1 transition-transform duration-150 ease-out" aria-hidden="true">→</span>
+            </a>
+
+            <a href="coming-soon.html#answer" class="py-lg flex items-center justify-between gap-lg group hover:bg-navy-surface px-sm -mx-sm transition-colors duration-150 ease-out">
+              <span data-design-text-token="headline-md" class="font-headline text-headline-md text-paper">My shore power plug is melting</span>
+              <span class="font-body text-body-lg text-accent group-hover:translate-x-1 transition-transform duration-150 ease-out" aria-hidden="true">→</span>
+            </a>
+
+            <a href="coming-soon.html#answer" class="py-lg flex items-center justify-between gap-lg group hover:bg-navy-surface px-sm -mx-sm transition-colors duration-150 ease-out">
+              <span data-design-text-token="headline-md" class="font-headline text-headline-md text-paper">My zincs wear out fast</span>
+              <span class="font-body text-body-lg text-accent group-hover:translate-x-1 transition-transform duration-150 ease-out" aria-hidden="true">→</span>
+            </a>
+
+            <a href="coming-soon.html#answer" class="py-lg flex items-center justify-between gap-lg group hover:bg-navy-surface px-sm -mx-sm transition-colors duration-150 ease-out">
+              <span data-design-text-token="headline-md" class="font-headline text-headline-md text-paper">My vinyl is cracking</span>
+              <span class="font-body text-body-lg text-accent group-hover:translate-x-1 transition-transform duration-150 ease-out" aria-hidden="true">→</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. Recently Updated (White, Dense Ledger Table of 8 Rows) -->
+      
+
+    </main>
+
+    <!-- 8. Footer -->
+    <footer class="bg-paper border-t border-hairline">
+      <div class="max-w-[1376px] mx-auto px-xl py-xl flex items-center justify-between gap-lg">
+        <span data-design-text-token="headline-md" class="font-headline text-headline-md text-ink">Best for Boats</span>
+        <nav aria-label="Footer" class="flex items-center gap-xl">
+          <a href="rankings.html" class="font-body text-body-md text-ink-muted hover:text-ink transition-colors duration-150 ease-out">Rankings</a>
+          <a href="coming-soon.html#find-a-pro" class="font-body text-body-md text-ink-muted hover:text-ink transition-colors duration-150 ease-out">Find a pro</a>
+          <a href="field-studies.html" class="font-body text-body-md text-ink-muted hover:text-ink transition-colors duration-150 ease-out">Field Studies</a>
+          <a href="coming-soon.html#how-we-rank" class="font-body text-body-md text-ink-muted hover:text-ink transition-colors duration-150 ease-out">How we rank</a>
+          <a href="coming-soon.html#list-your-shop" class="font-body text-body-md text-accent-ink hover:text-ink transition-colors duration-150 ease-out">List your shop</a>
+        </nav>
+      </div>
+    </footer>
+
+  </div>
+
+
+<script>
+{
+  const blank = 'data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==';
+  const swap = img => {
+    if (img.dataset.fallback) return;
+    img.dataset.fallback = '1';
+    img.src = blank;
+    img.style.background = '#D9DCDA';
+  };
+  for (const img of document.querySelectorAll('img')) {
+    if (img.complete && img.naturalWidth === 0) swap(img);
+    else img.addEventListener('error', () => swap(img));
+  }
+  for (const f of document.querySelectorAll('form')) f.addEventListener('submit', e => e.preventDefault());
+}
+</script>
+</body></html>

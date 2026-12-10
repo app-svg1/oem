@@ -1,0 +1,709 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Best for Boats — Independent Marine Gear Rankings &amp; Local Pros</title>
+<meta name="claude:search" content="Clickable prototype of Best for Boats, an independent site that ranks boat products and links boat owners to local detailers and installers. The home page has a search card, an interactive boat diagram of where each product goes, top rankings and local pros, linked to the rankings, department and Field Studies pages. Navy, white and orange marketplace design with condensed headlines.">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#FF7F4D',
+        'on-accent': '#0C1E24',
+        'accent-link': '#C45326',
+        'accent-tint': '#FFEDE7',
+        'navy': '#0C1E24',
+        'on-navy': '#FFFFFF',
+        'navy-surface': '#162B33',
+        'navy-muted': '#9CAEB6',
+        'navy-border': '#223339',
+        'light-primary': '#0C1E24',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#223339',
+        'light-on-primary-container': '#FFFFFF',
+        'light-surface': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F8FAFB',
+        'light-surface-container': '#F4F6F7',
+        'light-surface-container-high': '#ECEEEF',
+        'light-on-surface': '#0C1E24',
+        'light-on-surface-variant': '#42484A',
+        'light-outline': '#73787A',
+        'light-outline-variant': '#DFE3E6',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+        '2xl': '48px',
+        '3xl': '64px',
+        'section': '80px',
+      },
+      fontFamily: {
+        'display': ['"Barlow Condensed"', 'sans-serif'],
+        'headline': ['"Barlow Condensed"', 'sans-serif'],
+        'title': ['"Barlow"', 'sans-serif'],
+        'body': ['"Barlow"', 'sans-serif'],
+        'label': ['"Barlow"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '60px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['40px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['28px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['17px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700&amp;family=Barlow:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- 1. Navigation -->
+  <header class="w-full bg-light-surface border-b border-light-outline-variant">
+    <div class="max-w-[1200px] mx-auto px-lg h-16 flex items-center justify-between">
+      <div class="flex items-center gap-2xl">
+        <a href="index.html" class="font-headline text-headline-md text-light-on-surface tracking-tight">
+          <span data-design-text-token="headline-md">Best for Boats</span>
+        </a>
+        <nav aria-label="Primary" class="flex items-center gap-xl">
+          <a href="rankings.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Rankings</span>
+          </a>
+          <a href="coming-soon.html#find-a-pro" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Find a pro</span>
+          </a>
+          <a href="field-studies.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Field Studies</span>
+          </a>
+          <a href="coming-soon.html#how-we-rank" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">How we rank</span>
+          </a>
+        </nav>
+      </div>
+      <a href="coming-soon.html#list-your-shop" class="font-label text-label-lg text-accent-link hover:underline">
+        <span data-design-text-token="label-lg">List your shop</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="flex-1">
+
+    <!-- 2. Hero -->
+    <section class="relative w-full overflow-hidden bg-navy">
+      <img src="https://lh3.googleusercontent.com/aida/ALJJyrB4JiMh-mmVAbl57QuSwz-QVxTejzOyY9E7MLOwbdpakMhXtnMj_F58XEgaQ4UtxHE8py6Q-gJVxt5rwVNFoIZWmGKzpwBj50U8xXPW6KI3H9YS3yTF1XpOEpLR2rcXxbr1yXBCWjIkTAibzfpHSGUNxsTCMTHajikRvE67uOPotoe9DTYNdui03igJjmw0ua1N4gFP9NYL5V9sAEX3byp7zIbgvyeyHBUL8E671CrHYRWIasZHRAUAMhifUA" alt="Clean center console boat cruising on calm coastal water in natural daylight" class="absolute inset-0 w-full h-full object-cover object-center">
+      <!-- Flat uniform scrim (no gradients) for reliable text contrast -->
+      <div class="absolute inset-0 bg-navy/55" aria-hidden="true"></div>
+
+      <div class="relative z-10 max-w-[1200px] mx-auto px-lg py-3xl">
+        <div class="max-w-[760px] flex flex-col gap-lg">
+          <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-headline text-display-lg text-on-navy text-balance">The right gear for your boat. The right pro to install it.</h1>
+
+          <!-- Dominant Search Card -->
+          <form action="#top-rankings" class="bg-light-surface rounded-md p-sm shadow-sm border border-light-outline-variant grid grid-cols-[1fr_160px_auto] gap-sm items-center">
+            <div class="flex items-center gap-sm px-md py-sm border-r border-light-outline-variant">
+              <span class="material-symbols-outlined text-title-lg text-light-on-surface-variant shrink-0" aria-hidden="true">search</span>
+              <label for="search-gear" class="sr-only">What do you need?</label>
+              <input id="search-gear" type="text" placeholder="What do you need? e.g. bilge pump, boat wash, batteries" class="w-full border-0 bg-transparent p-0 font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:ring-0">
+            </div>
+
+            <div class="flex items-center gap-sm px-md py-sm">
+              <span class="material-symbols-outlined text-title-lg text-light-on-surface-variant shrink-0" aria-hidden="true">location_on</span>
+              <label for="search-zip" class="sr-only">ZIP code</label>
+              <input id="search-zip" type="text" inputmode="numeric" maxlength="10" placeholder="ZIP code" class="w-full border-0 bg-transparent p-0 font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:ring-0">
+            </div>
+
+            <!-- COMPONENT: button-primary -->
+            <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="inline-flex items-center justify-center rounded bg-light-primary text-light-on-primary px-lg py-md font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change ease-state-change whitespace-nowrap">
+              <span data-design-text-token="label-lg">Find the best</span>
+            </button>
+          </form>
+
+          <!-- Trust Line & Thin Stat Row -->
+          <div class="flex flex-col gap-md">
+            <p class="inline-flex items-center gap-sm font-body text-body-md text-on-navy">
+              <span class="material-symbols-outlined text-title-md text-on-navy" aria-hidden="true">lock</span>
+              <span data-design-text-token="body-md">Free. No login. No paid rankings.</span>
+            </p>
+
+            <div class="pt-md border-t border-on-navy/25 flex items-center gap-md font-body text-body-md text-on-navy tabular-nums">
+              <span data-design-text-token="body-md"><strong class="font-semibold">48</strong> categories ranked</span>
+              <span aria-hidden="true">·</span>
+              <span data-design-text-token="body-md"><strong class="font-semibold">540</strong> products tested</span>
+              <span aria-hidden="true">·</span>
+              <span data-design-text-token="body-md"><strong class="font-semibold">1,280</strong> local pros</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Interactive Boat Diagram Section -->
+    <section id="boat-diagram" class="w-full bg-navy text-on-navy py-section">
+      <div class="max-w-[1200px] mx-auto px-lg">
+        <div class="mb-xl">
+          <h2 class="font-headline text-headline-lg text-on-navy">
+            <span data-design-text-token="headline-lg">Find it by where it goes on the boat</span>
+          </h2>
+        </div>
+
+        <!-- Boat Profile Diagram with 15 Numbered Hotspots & Leader Lines -->
+        <div class="relative w-full aspect-[16/9] mb-2xl select-none" id="boat-hotspot-stage">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrB68UbI-7_oSndBav-5hOi4Mkyjv-uEZOnQ662vbtz3Id_7N3SXzVpGJQEGJO0ZOiLpgKzp3Y66OMbVdfqvkkoOaAca4-wCkUYlL30VWgXTMlNz8F1u1NbHLe_knCeSRpF0z6ZUbScWvMa8v9NofFxFBWj_EzAtu9e7vuAr_NfnS8FDG-fopLk6dnkJ1-1e02qxPP7xMlTlMCrJ2YxuKWW0m14i_TpMUsNp7WvvvjDBHFbfnsolvfrGg9OV" alt="Side-profile photograph of a center console boat with outboard motor and T-top" class="w-full h-full object-cover rounded">
+
+          <!-- Thin White Leader Lines & Boat Dots (1000 x 562.5 coordinate space) -->
+          <svg viewBox="0 0 1000 562.5" class="absolute inset-0 w-full h-full pointer-events-none" aria-hidden="true">
+            <!-- Top row (left to right) -->
+            <!-- 7 Fenders -->
+            <line x1="115" y1="130" x2="180" y2="276" stroke="#FFFFFF" stroke-width="1.25" stroke-opacity="0.85"></line>
+            <circle cx="180" cy="276" r="3.5" fill="#FFFFFF"></circle>
+            <!-- 13 Teak and brightwork -->
+            <line x1="235" y1="100" x2="292" y2="294" stroke="#FFFFFF" stroke-width="1.25" stroke-opacity="0.85"></line>
+            <circle cx="292" cy="294" r="3.5" fill="#FFFFFF"></circle>
+            <!-- 14 Life jackets -->
+            <line x1="355" y1="85" x2="415" y2="282" stroke="#FFFFFF" stroke-width="1.25" stroke-opacity="0.85"></line>
+            <circle cx="415" cy="282" r="3.5" fill="#FFFFFF"></circle>
+            <!-- 8 Amplifier -->
+            <line x1="450" y1="70" x2="472" y2="246" stroke="#FFFFFF" stroke-width="1.25" stroke-opacity="0.85"></line>
+            <circle cx="472" cy="246" r="3.5" fill="#FFFFFF"></circle>
+            <!-- 9 Speakers -->
+            <line x1="545" y1="65" x2="520" y2="165" stroke="#FFFFFF" stroke-width="1.25" stroke-opacity="0.85"></line>
+            <circle cx="520" cy="165" r="3.5" fill="#FFFFFF"></circle>
+            <!-- 10 VHF antenna -->
+            <line x1="655" y1="70" x2="630" y2="128" stroke="#FFFFFF" stroke-width="1.25" stroke-opacity="0.85"></line>
+            <circle cx="630" cy="128" r="3.5" fill="#FFFFFF"></circle>
+            <!-- 6 Shore power -->
+            <line x1="780" y1="115" x2="754" y2="298" stroke="#FFFFFF" stroke-width="1.25" stroke-opacity="0.85"></line>
+            <circle cx="754" cy="298" r="3.5" fill="#FFFFFF"></circle>
+
+            <!-- Bottom row (left to right) -->
+            <!-- 15 Hull and gelcoat -->
+            <line x1="150" y1="485" x2="230" y2="385" stroke="#FFFFFF" stroke-width="1.25" stroke-opacity="0.85"></line>
+            <circle cx="230" cy="385" r="3.5" fill="#FFFFFF"></circle>
+            <!-- 11 Marine toilet -->
+            <line x1="330" y1="495" x2="445" y2="352" stroke="#FFFFFF" stroke-width="1.25" stroke-opacity="0.85"></line>
+            <circle cx="445" cy="352" r="3.5" fill="#FFFFFF"></circle>
+            <!-- 12 Lithium battery -->
+            <line x1="485" y1="500" x2="595" y2="345" stroke="#FFFFFF" stroke-width="1.25" stroke-opacity="0.85"></line>
+            <circle cx="595" cy="345" r="3.5" fill="#FFFFFF"></circle>
+            <!-- 4 Bilge pump -->
+            <line x1="605" y1="500" x2="710" y2="410" stroke="#FFFFFF" stroke-width="1.25" stroke-opacity="0.85"></line>
+            <circle cx="710" cy="410" r="3.5" fill="#FFFFFF"></circle>
+            <!-- 5 Livewell and washdown -->
+            <line x1="715" y1="495" x2="788" y2="404" stroke="#FFFFFF" stroke-width="1.25" stroke-opacity="0.85"></line>
+            <circle cx="788" cy="404" r="3.5" fill="#FFFFFF"></circle>
+            <!-- 3 Trim tabs -->
+            <line x1="815" y1="485" x2="798" y2="432" stroke="#FFFFFF" stroke-width="1.25" stroke-opacity="0.85"></line>
+            <circle cx="798" cy="432" r="3.5" fill="#FFFFFF"></circle>
+            <!-- 2 Anodes -->
+            <line x1="895" y1="480" x2="892" y2="416" stroke="#FFFFFF" stroke-width="1.25" stroke-opacity="0.85"></line>
+            <circle cx="892" cy="416" r="3.5" fill="#FFFFFF"></circle>
+            <!-- 1 Propeller -->
+            <line x1="955" y1="435" x2="924" y2="424" stroke="#FFFFFF" stroke-width="1.25" stroke-opacity="0.85"></line>
+            <circle cx="924" cy="424" r="3.5" fill="#FFFFFF"></circle>
+          </svg>
+
+          <!-- 15 Numbered Orange Hotspot Circles -->
+          <button type="button" data-hotspot="7" aria-label="7 Fenders" style="left: 11.5%; top: 23.1%;" class="hotspot-dot absolute -translate-x-1/2 -translate-y-1/2 w-7 h-7 rounded-full bg-accent text-on-accent font-label text-label-sm flex items-center justify-center transition-colors duration-state-change cursor-pointer">7</button>
+          <button type="button" data-hotspot="13" aria-label="13 Teak and brightwork" style="left: 23.5%; top: 17.8%;" class="hotspot-dot absolute -translate-x-1/2 -translate-y-1/2 w-7 h-7 rounded-full bg-accent text-on-accent font-label text-label-sm flex items-center justify-center transition-colors duration-state-change cursor-pointer">13</button>
+          <button type="button" data-hotspot="14" aria-label="14 Life jackets" style="left: 35.5%; top: 15.1%;" class="hotspot-dot absolute -translate-x-1/2 -translate-y-1/2 w-7 h-7 rounded-full bg-accent text-on-accent font-label text-label-sm flex items-center justify-center transition-colors duration-state-change cursor-pointer">14</button>
+          <button type="button" data-hotspot="8" aria-label="8 Amplifier" style="left: 45.0%; top: 12.4%;" class="hotspot-dot absolute -translate-x-1/2 -translate-y-1/2 w-7 h-7 rounded-full bg-accent text-on-accent font-label text-label-sm flex items-center justify-center transition-colors duration-state-change cursor-pointer">8</button>
+          <button type="button" data-hotspot="9" aria-label="9 Speakers" style="left: 54.5%; top: 11.6%;" class="hotspot-dot absolute -translate-x-1/2 -translate-y-1/2 w-7 h-7 rounded-full bg-accent text-on-accent font-label text-label-sm flex items-center justify-center transition-colors duration-state-change cursor-pointer">9</button>
+          <button type="button" data-hotspot="10" aria-label="10 VHF antenna" style="left: 65.5%; top: 12.4%;" class="hotspot-dot absolute -translate-x-1/2 -translate-y-1/2 w-7 h-7 rounded-full bg-accent text-on-accent font-label text-label-sm flex items-center justify-center transition-colors duration-state-change cursor-pointer">10</button>
+          <button type="button" data-hotspot="6" aria-label="6 Shore power" style="left: 78.0%; top: 20.4%;" class="hotspot-dot absolute -translate-x-1/2 -translate-y-1/2 w-7 h-7 rounded-full bg-accent text-on-accent font-label text-label-sm flex items-center justify-center transition-colors duration-state-change cursor-pointer">6</button>
+
+          <button type="button" data-hotspot="15" aria-label="15 Hull and gelcoat" style="left: 15.0%; top: 86.2%;" class="hotspot-dot absolute -translate-x-1/2 -translate-y-1/2 w-7 h-7 rounded-full bg-accent text-on-accent font-label text-label-sm flex items-center justify-center transition-colors duration-state-change cursor-pointer">15</button>
+          <button type="button" data-hotspot="11" aria-label="11 Marine toilet" style="left: 33.0%; top: 88.0%;" class="hotspot-dot absolute -translate-x-1/2 -translate-y-1/2 w-7 h-7 rounded-full bg-accent text-on-accent font-label text-label-sm flex items-center justify-center transition-colors duration-state-change cursor-pointer">11</button>
+          <button type="button" data-hotspot="12" aria-label="12 Lithium battery" style="left: 48.5%; top: 88.9%;" class="hotspot-dot absolute -translate-x-1/2 -translate-y-1/2 w-7 h-7 rounded-full bg-accent text-on-accent font-label text-label-sm flex items-center justify-center transition-colors duration-state-change cursor-pointer">12</button>
+          <button type="button" data-hotspot="4" aria-label="4 Bilge pump" style="left: 60.5%; top: 88.9%;" class="hotspot-dot absolute -translate-x-1/2 -translate-y-1/2 w-7 h-7 rounded-full bg-accent text-on-accent font-label text-label-sm flex items-center justify-center transition-colors duration-state-change cursor-pointer">4</button>
+          <button type="button" data-hotspot="5" aria-label="5 Livewell and washdown" style="left: 71.5%; top: 88.0%;" class="hotspot-dot absolute -translate-x-1/2 -translate-y-1/2 w-7 h-7 rounded-full bg-accent text-on-accent font-label text-label-sm flex items-center justify-center transition-colors duration-state-change cursor-pointer">5</button>
+          <button type="button" data-hotspot="3" aria-label="3 Trim tabs" style="left: 81.5%; top: 86.2%;" class="hotspot-dot absolute -translate-x-1/2 -translate-y-1/2 w-7 h-7 rounded-full bg-accent text-on-accent font-label text-label-sm flex items-center justify-center transition-colors duration-state-change cursor-pointer">3</button>
+          <button type="button" data-hotspot="2" aria-label="2 Anodes" style="left: 89.5%; top: 85.3%;" class="hotspot-dot absolute -translate-x-1/2 -translate-y-1/2 w-7 h-7 rounded-full bg-accent text-on-accent font-label text-label-sm flex items-center justify-center transition-colors duration-state-change cursor-pointer">2</button>
+          <button type="button" data-hotspot="1" aria-label="1 Propeller" style="left: 95.5%; top: 77.3%;" class="hotspot-dot absolute -translate-x-1/2 -translate-y-1/2 w-7 h-7 rounded-full bg-accent text-on-accent font-label text-label-sm flex items-center justify-center transition-colors duration-state-change cursor-pointer">1</button>
+        </div>
+
+        <!-- 3-Column by 5-Row Directory List -->
+        <div class="grid grid-cols-3 gap-x-xl">
+          <a href="coming-soon.html#ranking" data-hotspot-row="1" class="hotspot-row flex items-start gap-md py-md px-sm border-b border-navy-border rounded-sm transition-colors duration-state-change">
+            <span class="w-6 h-6 rounded-full bg-accent text-on-accent font-label text-label-sm flex items-center justify-center shrink-0 mt-xs">1</span>
+            <span class="flex flex-col">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-navy-muted">Propeller</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-on-navy">aluminum or stainless, pitch and diameter</span>
+            </span>
+          </a>
+
+          <a href="coming-soon.html#ranking" data-hotspot-row="6" class="hotspot-row flex items-start gap-md py-md px-sm border-b border-navy-border rounded-sm transition-colors duration-state-change">
+            <span class="w-6 h-6 rounded-full bg-accent text-on-accent font-label text-label-sm flex items-center justify-center shrink-0 mt-xs">6</span>
+            <span class="flex flex-col">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-navy-muted">Shore power</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-on-navy">30 or 50 amp, and why plugs overheat</span>
+            </span>
+          </a>
+
+          <a href="coming-soon.html#ranking" data-hotspot-row="11" class="hotspot-row flex items-start gap-md py-md px-sm border-b border-navy-border rounded-sm transition-colors duration-state-change">
+            <span class="w-6 h-6 rounded-full bg-accent text-on-accent font-label text-label-sm flex items-center justify-center shrink-0 mt-xs">11</span>
+            <span class="flex flex-col">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-navy-muted">Marine toilet</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-on-navy">manual, electric or macerating</span>
+            </span>
+          </a>
+
+          <a href="coming-soon.html#ranking" data-hotspot-row="2" class="hotspot-row flex items-start gap-md py-md px-sm border-b border-navy-border rounded-sm transition-colors duration-state-change">
+            <span class="w-6 h-6 rounded-full bg-accent text-on-accent font-label text-label-sm flex items-center justify-center shrink-0 mt-xs">2</span>
+            <span class="flex flex-col">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-navy-muted">Anodes</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-on-navy">zinc, aluminum or magnesium by water</span>
+            </span>
+          </a>
+
+          <a href="coming-soon.html#ranking" data-hotspot-row="7" class="hotspot-row flex items-start gap-md py-md px-sm border-b border-navy-border rounded-sm transition-colors duration-state-change">
+            <span class="w-6 h-6 rounded-full bg-accent text-on-accent font-label text-label-sm flex items-center justify-center shrink-0 mt-xs">7</span>
+            <span class="flex flex-col">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-navy-muted">Fenders</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-on-navy">what size and how many</span>
+            </span>
+          </a>
+
+          <a href="batteries-and-power.html" data-hotspot-row="12" class="hotspot-row flex items-start gap-md py-md px-sm border-b border-navy-border rounded-sm transition-colors duration-state-change">
+            <span class="w-6 h-6 rounded-full bg-accent text-on-accent font-label text-label-sm flex items-center justify-center shrink-0 mt-xs">12</span>
+            <span class="flex flex-col">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-navy-muted">Lithium battery</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-on-navy">how many amp-hours you need</span>
+            </span>
+          </a>
+
+          <a href="coming-soon.html#ranking" data-hotspot-row="3" class="hotspot-row flex items-start gap-md py-md px-sm border-b border-navy-border rounded-sm transition-colors duration-state-change">
+            <span class="w-6 h-6 rounded-full bg-accent text-on-accent font-label text-label-sm flex items-center justify-center shrink-0 mt-xs">3</span>
+            <span class="flex flex-col">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-navy-muted">Trim tabs</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-on-navy">size, and hydraulic or electric</span>
+            </span>
+          </a>
+
+          <a href="batteries-and-power.html" data-hotspot-row="8" class="hotspot-row flex items-start gap-md py-md px-sm border-b border-navy-border rounded-sm transition-colors duration-state-change">
+            <span class="w-6 h-6 rounded-full bg-accent text-on-accent font-label text-label-sm flex items-center justify-center shrink-0 mt-xs">8</span>
+            <span class="flex flex-col">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-navy-muted">Amplifier</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-on-navy">watts, and what it draws from the battery</span>
+            </span>
+          </a>
+
+          <a href="coming-soon.html#ranking" data-hotspot-row="13" class="hotspot-row flex items-start gap-md py-md px-sm border-b border-navy-border rounded-sm transition-colors duration-state-change">
+            <span class="w-6 h-6 rounded-full bg-accent text-on-accent font-label text-label-sm flex items-center justify-center shrink-0 mt-xs">13</span>
+            <span class="flex flex-col">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-navy-muted">Teak and brightwork</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-on-navy">marine varnish</span>
+            </span>
+          </a>
+
+          <a href="coming-soon.html#ranking" data-hotspot-row="4" class="hotspot-row flex items-start gap-md py-md px-sm border-b border-navy-border rounded-sm transition-colors duration-state-change">
+            <span class="w-6 h-6 rounded-full bg-accent text-on-accent font-label text-label-sm flex items-center justify-center shrink-0 mt-xs">4</span>
+            <span class="flex flex-col">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-navy-muted">Bilge pump</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-on-navy">what size, automatic or manual</span>
+            </span>
+          </a>
+
+          <a href="coming-soon.html#ranking" data-hotspot-row="9" class="hotspot-row flex items-start gap-md py-md px-sm border-b border-navy-border rounded-sm transition-colors duration-state-change">
+            <span class="w-6 h-6 rounded-full bg-accent text-on-accent font-label text-label-sm flex items-center justify-center shrink-0 mt-xs">9</span>
+            <span class="flex flex-col">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-navy-muted">Speakers</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-on-navy">what marine-rated really means</span>
+            </span>
+          </a>
+
+          <a href="coming-soon.html#ranking" data-hotspot-row="14" class="hotspot-row flex items-start gap-md py-md px-sm border-b border-navy-border rounded-sm transition-colors duration-state-change">
+            <span class="w-6 h-6 rounded-full bg-accent text-on-accent font-label text-label-sm flex items-center justify-center shrink-0 mt-xs">14</span>
+            <span class="flex flex-col">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-navy-muted">Life jackets</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-on-navy">inflatable or foam, and the new labels</span>
+            </span>
+          </a>
+
+          <a href="coming-soon.html#ranking" data-hotspot-row="5" class="hotspot-row flex items-start gap-md py-md px-sm border-b border-navy-border rounded-sm transition-colors duration-state-change">
+            <span class="w-6 h-6 rounded-full bg-accent text-on-accent font-label text-label-sm flex items-center justify-center shrink-0 mt-xs">5</span>
+            <span class="flex flex-col">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-navy-muted">Livewell and washdown</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-on-navy">sizing each pump</span>
+            </span>
+          </a>
+
+          <a href="coming-soon.html#ranking" data-hotspot-row="10" class="hotspot-row flex items-start gap-md py-md px-sm border-b border-navy-border rounded-sm transition-colors duration-state-change">
+            <span class="w-6 h-6 rounded-full bg-accent text-on-accent font-label text-label-sm flex items-center justify-center shrink-0 mt-xs">10</span>
+            <span class="flex flex-col">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-navy-muted">VHF antenna</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-on-navy">choosing an antenna and mount</span>
+            </span>
+          </a>
+
+          <a href="coming-soon.html#ranking" data-hotspot-row="15" class="hotspot-row flex items-start gap-md py-md px-sm border-b border-navy-border rounded-sm transition-colors duration-state-change">
+            <span class="w-6 h-6 rounded-full bg-accent text-on-accent font-label text-label-sm flex items-center justify-center shrink-0 mt-xs">15</span>
+            <span class="flex flex-col">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-navy-muted">Hull and gelcoat</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-on-navy">boat soap, polish and compound, ceramic coating</span>
+            </span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Top Rankings -->
+    <section id="top-rankings" class="w-full bg-light-surface py-section">
+      <div class="max-w-[1200px] mx-auto px-lg">
+        <div class="flex items-baseline justify-between mb-xl">
+          <h2 class="font-headline text-headline-lg text-light-on-surface">
+            <span data-design-text-token="headline-lg">Top rankings</span>
+          </h2>
+          <a href="rankings.html" class="font-label text-label-lg text-accent-link hover:underline">
+            <span data-design-text-token="label-lg">See all categories →</span>
+          </a>
+        </div>
+
+        <div class="grid grid-cols-4 gap-lg items-stretch">
+          <!-- COMPONENT: card-interactive -->
+          <a href="batteries-and-power.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full rounded-md border border-light-outline-variant bg-light-surface overflow-hidden shadow-sm hover:border-light-primary transition-colors duration-state-change ease-state-change flex flex-col">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDMY7DujwKpk4C3v0uL9KlOBJTRKslLJDfgyoHGF-Xhb2uFqgMHYK578mZcXONzG20SMU3pQGQUWTpFKozRcdi-hK8IViAUDZrdg5gG1bT09CMXpekvgxZiif8wSbQqimNQUTZcTT3fdWZbL7n52lfI5QHG9lP6xOFfyhLeFoaJ4Na-LNo7AznXRLbww0d0U1QIxHFeHf4cDagqYDAbyw9N7Kby7rn4cD5C6flQecKMzFgvKvo_Cw" alt="Marine lithium battery bank installed in a boat compartment" class="w-full aspect-[4/3] object-cover">
+            <div class="p-lg flex-1 flex flex-col justify-between gap-md">
+              <header class="flex flex-col gap-xs">
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Batteries</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">LiFePO4 and AGM house banks tested for cycle life.</p>
+              </header>
+              <p data-design-text-token="label-md" class="font-label text-label-md text-accent-link tabular-nums">12 products ranked</p>
+            </div>
+          </a>
+
+          <!-- COMPONENT: card-interactive -->
+          <a href="coming-soon.html#ranking" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full rounded-md border border-light-outline-variant bg-light-surface overflow-hidden shadow-sm hover:border-light-primary transition-colors duration-state-change ease-state-change flex flex-col">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAGxkInUlFOixG-PM_bpyoOjGK8Fpm1-4_k4IlA-m7wTGS-_UQFo0OGxpvI3foZlBDBG4866uSMX-oxWqzBISzPt5iDS-ZTbGVp61HEqMawjxggM1RPmlLMcafB-NM2PEF4D9TJN983iRzOOUhqWQfB2TiVDUXkd678JKSiREIBn-W-wHnYpeDDnoq66scCOpQ1Sm8AdPkzPyOWMnUNStTo08ZMLEoe4kbzDD1a-1V8sDkWfUmaDVDDMw" alt="Marine bilge pump and automatic float switch in a clean bilge" class="w-full aspect-[4/3] object-cover">
+            <div class="p-lg flex-1 flex flex-col justify-between gap-md">
+              <header class="flex flex-col gap-xs">
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Bilge pumps</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Submersible GPH flow and float switch reliability.</p>
+              </header>
+              <p data-design-text-token="label-md" class="font-label text-label-md text-accent-link tabular-nums">12 products ranked</p>
+            </div>
+          </a>
+
+          <!-- COMPONENT: card-interactive -->
+          <a href="coming-soon.html#ranking" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full rounded-md border border-light-outline-variant bg-light-surface overflow-hidden shadow-sm hover:border-light-primary transition-colors duration-state-change ease-state-change flex flex-col">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrARn0eyGvqfvRuz44RXzYVZxH4VA6i1oQn_yaK5nw9q7hO7dlaZUW8zwYB0RXJyTGYHmZoj7aSJ-k09H8EIFnG3g9z2oEA9Znsi1qcgNYp7f738tM3QnMwxW_81kxjSW8TisfH2e4AbxcQIoXZ-8P-a6rp_4nzXstUN-5Wlc1VvFXkiYXqUJcJ-xGSLijfna8phx8t0bwbHWh6TFZvikJPDd09cWVedIkdjeNeXYxsF0OAyngc1Pw" alt="Washing a white fiberglass boat hull at a sunlit marina" class="w-full aspect-[4/3] object-cover">
+            <div class="p-lg flex-1 flex flex-col justify-between gap-md">
+              <header class="flex flex-col gap-xs">
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Boat wash and wax</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Gelcoat-safe soaps, polishes, and UV sealants.</p>
+              </header>
+              <p data-design-text-token="label-md" class="font-label text-label-md text-accent-link tabular-nums">12 products ranked</p>
+            </div>
+          </a>
+
+          <!-- COMPONENT: card-interactive -->
+          <a href="coming-soon.html#ranking" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full rounded-md border border-light-outline-variant bg-light-surface overflow-hidden shadow-sm hover:border-light-primary transition-colors duration-state-change ease-state-change flex flex-col">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDHMuVdGsrsgfBeZwaOJeO0Iv1-qjEUhtnaMiXB1z-GjGGLc-lVKX79-wtTCfpE22YCnD3pTHYIdWqATL6mCiHq53Ro1GnO3NNFNaoUAHBm0faQYb5u63TOWnhujBn7JHG3UvtJc-UBv1bsMFj3m4iZnI49Tns_JF_dWez5FuRjeqUDEL56-uEwtu4__rL6OsH_s_t_63-d8AYAIKVNHcLRGn79X5EuyS3za7fC0CM5ym7U" alt="Sacrificial zinc anode mounted on an outboard lower unit" class="w-full aspect-[4/3] object-cover">
+            <div class="p-lg flex-1 flex flex-col justify-between gap-md">
+              <header class="flex flex-col gap-xs">
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Anodes</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Zinc, aluminum, and magnesium alloys by water type.</p>
+              </header>
+              <p data-design-text-token="label-md" class="font-label text-label-md text-accent-link tabular-nums">12 products ranked</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Detailers Near You -->
+    <section id="detailers" class="w-full bg-light-surface-container py-section">
+      <div class="max-w-[1200px] mx-auto px-lg">
+        <div class="flex items-baseline justify-between mb-xl">
+          <h2 class="font-headline text-headline-lg text-light-on-surface">
+            <span data-design-text-token="headline-lg">Detailers near you</span>
+          </h2>
+          <p class="font-body text-body-md text-light-on-surface-variant">
+            <span data-design-text-token="body-md">Listed by hand. No one pays for placement.</span>
+          </p>
+        </div>
+
+        <div class="grid grid-cols-3 gap-lg items-stretch">
+          <!-- Detailer Card 1 -->
+          <!-- COMPONENT: card-action -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full rounded-md border border-light-outline-variant bg-light-surface overflow-hidden shadow-sm flex flex-col">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrApbSHIdMge44bZSMvek5vyZNzyqV-PN-VSrIncoG3ShidweOXM0EVWPdBETp7VektzjeolKxtHz6Fsyr2I0SqLpAZKRKVch2uBMNJoNjIRTw_2Imd903Upb5Qdrrnlt8PS1RgfanZRslZjVFi8AKgaLvc2VEgyVgfYs22FP89fBGXwnV8W6mSEy-LxVitfQrU_NMZsvK2dUJJ2mlkA0wKNvgOQ22ARm8HGHHpGAeI7sHrBatO3NBsj" alt="Marine detailer polishing a white center console boat hull" class="w-full aspect-[4/3] object-cover">
+            <div class="p-lg flex flex-col gap-md flex-1 justify-between">
+              <div class="flex flex-col gap-sm">
+                <header class="flex items-start justify-between gap-sm">
+                  <div>
+                    <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Harborline Gelcoat &amp; Detail</h3>
+                    <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Annapolis, MD</p>
+                  </div>
+                  <div class="inline-flex items-center gap-xs font-label text-label-md text-light-on-surface tabular-nums shrink-0">
+                    <span class="material-symbols-outlined text-title-md text-accent" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                    <span data-design-text-token="label-md">4.9 <span class="text-light-on-surface-variant font-normal">(42)</span></span>
+                  </div>
+                </header>
+
+                <div class="flex flex-wrap gap-sm pt-xs">
+                  <!-- COMPONENT: chip-action -->
+                  <span data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="inline-flex items-center rounded-full bg-light-surface-container px-md py-xs font-label text-label-sm text-light-on-surface-variant border border-light-outline-variant">
+                    <span data-design-text-token="label-sm">Ceramic coating</span>
+                  </span>
+                  <span data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="inline-flex items-center rounded-full bg-light-surface-container px-md py-xs font-label text-label-sm text-light-on-surface-variant border border-light-outline-variant">
+                    <span data-design-text-token="label-sm">Hull compounding</span>
+                  </span>
+                </div>
+              </div>
+
+              <footer class="pt-sm grid grid-cols-2 gap-sm">
+                <!-- COMPONENT: button-secondary -->
+                <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center justify-center rounded border border-light-outline-variant bg-light-surface text-light-on-surface px-md py-sm font-label text-label-md hover:bg-light-surface-container transition-colors duration-state-change">
+                  <span data-design-text-token="label-md">Call</span>
+                </button>
+                <!-- COMPONENT: button-primary -->
+                <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="inline-flex items-center justify-center rounded bg-light-primary text-light-on-primary px-md py-sm font-label text-label-md hover:bg-light-primary-container transition-colors duration-state-change">
+                  <span data-design-text-token="label-md">Request a quote</span>
+                </button>
+              </footer>
+            </div>
+          </article>
+
+          <!-- Detailer Card 2 -->
+          <!-- COMPONENT: card-action -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full rounded-md border border-light-outline-variant bg-light-surface overflow-hidden shadow-sm flex flex-col">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrD-4rqecYsQWwkHTTMf0aWQSBH52p74YB-3LurUyShDZZPnrcPYPLzXtmKfx2FSJJ9zgIJuvfhFpVnoVsM0tMOFRNNnKr_dd1nUiezElggYGKevGQFq8d9cHXs1CY34EmJySWUigM4_4qzLyyRgFpCToqPsZEBydTU-O-eXJbsrxIr2zyloMJX-e0rE25zP1a02xtAvZolygbBtXL7qR-Lvw2IsBiKyiWZXXZxaM57GelgMj3ZpYx2o" alt="Marine technician installing a helm electronics panel and wiring" class="w-full aspect-[4/3] object-cover">
+            <div class="p-lg flex flex-col gap-md flex-1 justify-between">
+              <div class="flex flex-col gap-sm">
+                <header class="flex items-start justify-between gap-sm">
+                  <div>
+                    <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Bayside Marine Rigging</h3>
+                    <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Sarasota, FL</p>
+                  </div>
+                  <div class="inline-flex items-center gap-xs font-label text-label-md text-light-on-surface tabular-nums shrink-0">
+                    <span class="material-symbols-outlined text-title-md text-accent" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                    <span data-design-text-token="label-md">4.8 <span class="text-light-on-surface-variant font-normal">(67)</span></span>
+                  </div>
+                </header>
+
+                <div class="flex flex-wrap gap-sm pt-xs">
+                  <span data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="inline-flex items-center rounded-full bg-light-surface-container px-md py-xs font-label text-label-sm text-light-on-surface-variant border border-light-outline-variant">
+                    <span data-design-text-token="label-sm">Lithium batteries</span>
+                  </span>
+                  <span data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="inline-flex items-center rounded-full bg-light-surface-container px-md py-xs font-label text-label-sm text-light-on-surface-variant border border-light-outline-variant">
+                    <span data-design-text-token="label-sm">Bilge &amp; pumps</span>
+                  </span>
+                </div>
+              </div>
+
+              <footer class="pt-sm grid grid-cols-2 gap-sm">
+                <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center justify-center rounded border border-light-outline-variant bg-light-surface text-light-on-surface px-md py-sm font-label text-label-md hover:bg-light-surface-container transition-colors duration-state-change">
+                  <span data-design-text-token="label-md">Call</span>
+                </button>
+                <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="inline-flex items-center justify-center rounded bg-light-primary text-light-on-primary px-md py-sm font-label text-label-md hover:bg-light-primary-container transition-colors duration-state-change">
+                  <span data-design-text-token="label-md">Request a quote</span>
+                </button>
+              </footer>
+            </div>
+          </article>
+
+          <!-- Detailer Card 3 -->
+          <!-- COMPONENT: card-action -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full rounded-md border border-light-outline-variant bg-light-surface overflow-hidden shadow-sm flex flex-col">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBuFnWT595rvQ0jVVUsm1VsqUma5j90i0yW7ZZDMclhEmQroRH81nO0SxymEQrCfGvtG5b-BtHE0AQGGes1ORhWIWSbbZb1BuPzOxBO_gK6-uD02YJTR2Ck6YeMQfthSQJmbO7pSGgNKfsXJ7-4eJ8hJqn_kRIvbcJibBdzA_FZQdFgP0p__Z7T_iQHhnDeHSiO4H77ZlZY_uVwQgYZyV2FN22JmSAslvSv2JvAU4A5sRO2aYupP4k" alt="Freshly varnished teak trim and stainless steel cleats on a boat deck" class="w-full aspect-[4/3] object-cover">
+            <div class="p-lg flex flex-col gap-md flex-1 justify-between">
+              <div class="flex flex-col gap-sm">
+                <header class="flex items-start justify-between gap-sm">
+                  <div>
+                    <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Saltwater Brightwork Co.</h3>
+                    <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Newport, RI</p>
+                  </div>
+                  <div class="inline-flex items-center gap-xs font-label text-label-md text-light-on-surface tabular-nums shrink-0">
+                    <span class="material-symbols-outlined text-title-md text-accent" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                    <span data-design-text-token="label-md">5.0 <span class="text-light-on-surface-variant font-normal">(29)</span></span>
+                  </div>
+                </header>
+
+                <div class="flex flex-wrap gap-sm pt-xs">
+                  <span data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="inline-flex items-center rounded-full bg-light-surface-container px-md py-xs font-label text-label-sm text-light-on-surface-variant border border-light-outline-variant">
+                    <span data-design-text-token="label-sm">Teak varnish</span>
+                  </span>
+                  <span data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="inline-flex items-center rounded-full bg-light-surface-container px-md py-xs font-label text-label-sm text-light-on-surface-variant border border-light-outline-variant">
+                    <span data-design-text-token="label-sm">Wash &amp; wax</span>
+                  </span>
+                </div>
+              </div>
+
+              <footer class="pt-sm grid grid-cols-2 gap-sm">
+                <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center justify-center rounded border border-light-outline-variant bg-light-surface text-light-on-surface px-md py-sm font-label text-label-md hover:bg-light-surface-container transition-colors duration-state-change">
+                  <span data-design-text-token="label-md">Call</span>
+                </button>
+                <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="inline-flex items-center justify-center rounded bg-light-primary text-light-on-primary px-md py-sm font-label text-label-md hover:bg-light-primary-container transition-colors duration-state-change">
+                  <span data-design-text-token="label-md">Request a quote</span>
+                </button>
+              </footer>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. How We Rank -->
+    <section id="how-we-rank" class="w-full bg-light-surface py-section">
+      <div class="max-w-[1200px] mx-auto px-lg">
+        <div class="flex items-baseline justify-between mb-xl">
+          <h2 class="font-headline text-headline-lg text-light-on-surface">
+            <span data-design-text-token="headline-lg">How we rank</span>
+          </h2>
+          <a href="coming-soon.html#how-we-rank" class="font-label text-label-lg text-accent-link hover:underline">
+            <span data-design-text-token="label-lg">Read the methodology →</span>
+          </a>
+        </div>
+
+        <div class="grid grid-cols-3 gap-xl pt-lg border-t border-light-outline-variant">
+          <div class="flex flex-col gap-sm">
+            <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Published criteria</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              Every category starts with a public scoring sheet—output, corrosion resistance, serviceability, and real cost per season—before we test a single unit.
+            </p>
+          </div>
+
+          <div class="flex flex-col gap-sm">
+            <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Hands-on testing</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              We buy gear at retail, install it on working boats, and measure draw, flow, and UV wear over full saltwater and freshwater seasons.
+            </p>
+          </div>
+
+          <div class="flex flex-col gap-sm">
+            <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">No payment buys a rank</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              No manufacturer sponsorships, no affiliate-driven order, and no paid shop placements. Local pros are listed and verified by hand.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 7. Footer -->
+  <footer class="w-full bg-light-surface-container border-t border-light-outline-variant">
+    <div class="max-w-[1200px] mx-auto px-lg py-lg flex items-center justify-between">
+      <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Best for Boats</span>
+      <nav aria-label="Footer" class="flex items-center gap-xl">
+        <a href="rankings.html" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-on-surface">Rankings</a>
+        <a href="#boat-diagram" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-on-surface">Boat diagram</a>
+        <a href="coming-soon.html#find-a-pro" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-on-surface">Find a pro</a>
+        <a href="coming-soon.html#how-we-rank" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-on-surface">Methodology</a>
+        <a href="coming-soon.html#list-your-shop" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-on-surface">List your shop</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var dots = document.querySelectorAll('.hotspot-dot');
+      var rows = document.querySelectorAll('.hotspot-row');
+
+      function setActive(id, active) {
+        dots.forEach(function (dot) {
+          if (dot.getAttribute('data-hotspot') === id) {
+            if (active) {
+              dot.classList.remove('bg-accent', 'text-on-accent');
+              dot.classList.add('bg-on-navy', 'text-navy');
+            } else {
+              dot.classList.remove('bg-on-navy', 'text-navy');
+              dot.classList.add('bg-accent', 'text-on-accent');
+            }
+          }
+        });
+        rows.forEach(function (row) {
+          if (row.getAttribute('data-hotspot-row') === id) {
+            if (active) {
+              row.classList.add('bg-navy-surface');
+            } else {
+              row.classList.remove('bg-navy-surface');
+            }
+          }
+        });
+      }
+
+      dots.forEach(function (dot) {
+        var id = dot.getAttribute('data-hotspot');
+        dot.addEventListener('mouseenter', function () { setActive(id, true); });
+        dot.addEventListener('mouseleave', function () { setActive(id, false); });
+        dot.addEventListener('focus', function () { setActive(id, true); });
+        dot.addEventListener('blur', function () { setActive(id, false); });
+      });
+
+      rows.forEach(function (row) {
+        var id = row.getAttribute('data-hotspot-row');
+        row.addEventListener('mouseenter', function () { setActive(id, true); });
+        row.addEventListener('mouseleave', function () { setActive(id, false); });
+        row.addEventListener('focus', function () { setActive(id, true); });
+        row.addEventListener('blur', function () { setActive(id, false); });
+      });
+    })();
+  </script>
+
+
+<script>
+{
+  const blank = 'data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==';
+  const swap = img => {
+    if (img.dataset.fallback) return;
+    img.dataset.fallback = '1';
+    img.src = blank;
+    img.style.background = '#2A4A53';
+  };
+  for (const img of document.querySelectorAll('img')) {
+    if (img.complete && img.naturalWidth === 0) swap(img);
+    else img.addEventListener('error', () => swap(img));
+  }
+  for (const f of document.querySelectorAll('form')) f.addEventListener('submit', e => { e.preventDefault(); location.href = 'rankings.html'; });
+}
+</script>
+</body></html>

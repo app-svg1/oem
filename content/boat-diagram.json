@@ -1,21 +1,156 @@
 {
   "photo": null,
-  "photoAlt": "Side view of a center console boat with numbered parts",
+  "photoAlt": "Side view of a center console boat with 15 numbered parts",
   "hotspots": [
-    { "number": 1, "label": "Navigation lights", "category": "navigation-lights", "x": 47, "y": 12 },
-    { "number": 2, "label": "VHF antenna", "category": "vhf-antennas", "x": 38, "y": 8 },
-    { "number": 3, "label": "Tower speakers", "category": "tower-speakers", "x": 56, "y": 24 },
-    { "number": 4, "label": "Chartplotter", "category": "chartplotters", "x": 47, "y": 42 },
-    { "number": 5, "label": "VHF radio", "category": "vhf-radios", "x": 52, "y": 47 },
-    { "number": 6, "label": "Helm seat", "category": "helm-seats", "x": 60, "y": 50 },
-    { "number": 7, "label": "Lithium battery", "category": "lithium-batteries", "x": 48, "y": 60 },
-    { "number": 8, "label": "Outboard motor", "category": "outboard-motors", "x": 88, "y": 45 },
-    { "number": 9, "label": "Propeller", "category": "propellers", "x": 90, "y": 80 },
-    { "number": 10, "label": "Trim tabs", "category": "trim-tabs", "x": 81, "y": 72 },
-    { "number": 11, "label": "Bilge pump", "category": "bilge-pumps", "x": 74, "y": 68 },
-    { "number": 12, "label": "Livewell pump", "category": "livewell-pumps", "x": 68, "y": 58 },
-    { "number": 13, "label": "Hull coating", "category": "ceramic-coatings", "x": 32, "y": 66 },
-    { "number": 14, "label": "Anchor", "category": "anchors", "x": 10, "y": 52 },
-    { "number": 15, "label": "Fenders", "category": "fenders", "x": 24, "y": 58 }
+    {
+      "number": 1,
+      "label": "Propeller",
+      "blurb": "aluminum or stainless, pitch and diameter",
+      "category": "propellers",
+      "x": 95.5,
+      "y": 77.3,
+      "tx": 92.4,
+      "ty": 75.4
+    },
+    {
+      "number": 2,
+      "label": "Anodes",
+      "blurb": "zinc, aluminum or magnesium by water",
+      "category": "anodes",
+      "x": 89.5,
+      "y": 85.3,
+      "tx": 89.2,
+      "ty": 74.0
+    },
+    {
+      "number": 3,
+      "label": "Trim tabs",
+      "blurb": "size, and hydraulic or electric",
+      "category": "trim-tabs",
+      "x": 81.5,
+      "y": 86.2,
+      "tx": 79.8,
+      "ty": 76.8
+    },
+    {
+      "number": 4,
+      "label": "Bilge pump",
+      "blurb": "what size, automatic or manual",
+      "category": "bilge-pumps",
+      "x": 60.5,
+      "y": 88.9,
+      "tx": 71.0,
+      "ty": 72.9
+    },
+    {
+      "number": 5,
+      "label": "Livewell and washdown",
+      "blurb": "sizing each pump",
+      "category": "livewell-pumps",
+      "x": 71.5,
+      "y": 88.0,
+      "tx": 78.8,
+      "ty": 71.8
+    },
+    {
+      "number": 6,
+      "label": "Shore power",
+      "blurb": "30 or 50 amp, and why plugs overheat",
+      "category": "shore-power-cords",
+      "x": 78.0,
+      "y": 20.4,
+      "tx": 75.4,
+      "ty": 53.0
+    },
+    {
+      "number": 7,
+      "label": "Fenders",
+      "blurb": "what size and how many",
+      "category": "fenders",
+      "x": 11.5,
+      "y": 23.1,
+      "tx": 18.0,
+      "ty": 49.1
+    },
+    {
+      "number": 8,
+      "label": "Amplifier",
+      "blurb": "watts, and what it draws from the battery",
+      "category": "marine-amplifiers",
+      "x": 45.0,
+      "y": 12.4,
+      "tx": 47.2,
+      "ty": 43.7
+    },
+    {
+      "number": 9,
+      "label": "Speakers",
+      "blurb": "what marine-rated really means",
+      "category": "marine-speakers",
+      "x": 54.5,
+      "y": 11.6,
+      "tx": 52.0,
+      "ty": 29.3
+    },
+    {
+      "number": 10,
+      "label": "VHF antenna",
+      "blurb": "choosing an antenna and mount",
+      "category": "vhf-antennas",
+      "x": 65.5,
+      "y": 12.4,
+      "tx": 63.0,
+      "ty": 22.8
+    },
+    {
+      "number": 11,
+      "label": "Marine toilet",
+      "blurb": "manual, electric or macerating",
+      "category": "marine-toilets",
+      "x": 33.0,
+      "y": 88.0,
+      "tx": 44.5,
+      "ty": 62.6
+    },
+    {
+      "number": 12,
+      "label": "Lithium battery",
+      "blurb": "how many amp-hours you need",
+      "category": "lithium-batteries",
+      "x": 48.5,
+      "y": 88.9,
+      "tx": 59.5,
+      "ty": 61.3
+    },
+    {
+      "number": 13,
+      "label": "Teak and brightwork",
+      "blurb": "marine varnish",
+      "category": "marine-varnish",
+      "x": 23.5,
+      "y": 17.8,
+      "tx": 29.2,
+      "ty": 52.3
+    },
+    {
+      "number": 14,
+      "label": "Life jackets",
+      "blurb": "inflatable or foam, and the new labels",
+      "category": "life-jackets",
+      "x": 35.5,
+      "y": 15.1,
+      "tx": 41.5,
+      "ty": 50.1
+    },
+    {
+      "number": 15,
+      "label": "Hull and gelcoat",
+      "blurb": "boat soap, polish and compound, ceramic coating",
+      "category": "gelcoat-compounds",
+      "x": 15.0,
+      "y": 86.2,
+      "tx": 23.0,
+      "ty": 68.4
+    }
   ]
 }

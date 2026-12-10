@@ -4,30 +4,29 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
 import { listYourShop, mainNav } from "@/lib/site";
-import { BootStripe } from "./BootStripe";
 import { Wordmark } from "./Wordmark";
 
 function isActive(pathname: string, href: string): boolean {
-  if (href === "/rankings") return pathname === "/rankings" || pathname.startsWith("/rankings/") || pathname.startsWith("/products/");
-  if (href === "/find-a-pro") return pathname === "/find-a-pro" || pathname.startsWith("/pros/");
+  if (href === "/rankings") return pathname.startsWith("/rankings") || pathname.startsWith("/products/");
+  if (href === "/find-a-pro") return pathname.startsWith("/find-a-pro") || pathname.startsWith("/pros/");
   return pathname === href || pathname.startsWith(`${href}/`);
 }
 
 /**
- * Site navigation: navy bar, links left-to-right, "List your shop" at right,
- * active item underlined in orange, boot stripe underneath.
- * On phones the links fold into a menu button.
+ * Navigation from the Stitch pages: white bar, hairline under it, wordmark left,
+ * four links (active one in ink with an orange underline), "List your shop" at right.
+ * Phones get a menu button (the Stitch pages are desktop only).
  */
 export function Nav() {
   const pathname = usePathname() || "/";
   const [open, setOpen] = useState(false);
 
   return (
-    <header className="sticky top-0 z-50 bg-navy text-white">
-      <div className="site-container flex h-16 items-center justify-between gap-6 md:h-[72px]">
+    <header className="sticky top-0 z-50 border-b border-hairline bg-paper">
+      <div className="page-container flex h-16 items-center justify-between gap-lg md:h-[72px]">
         <Wordmark />
 
-        <nav aria-label="Main" className="hidden h-full items-stretch gap-8 lg:flex">
+        <nav aria-label="Primary" className="hidden items-center gap-xl lg:flex">
           {mainNav.map((item) => {
             const active = isActive(pathname, item.href);
             return (
@@ -35,27 +34,28 @@ export function Nav() {
                 key={item.href}
                 href={item.href}
                 aria-current={active ? "page" : undefined}
-                className={`relative flex items-center text-[15px] font-semibold tracking-wide transition-colors hover:text-orange ${
-                  active ? "text-white" : "text-white/80"
-                }`}
+                className={
+                  active
+                    ? "border-b-2 border-accent py-sm font-body text-body-md font-medium text-ink"
+                    : "border-b-2 border-transparent py-sm font-body text-body-md text-ink-muted transition-colors duration-150 ease-out hover:text-ink"
+                }
               >
                 {item.label}
-                {active && <span aria-hidden="true" className="absolute inset-x-0 bottom-0 h-[3px] bg-orange" />}
               </Link>
             );
           })}
         </nav>
 
-        <div className="flex items-center gap-3">
+        <div className="flex items-center gap-md">
           <Link
             href={listYourShop.href}
-            className="hidden rounded-[4px] border border-white/30 px-4 py-2 text-sm font-semibold transition-colors hover:border-orange hover:text-orange sm:inline-flex"
+            className="hidden shrink-0 font-body text-body-md font-medium text-accent-ink transition-colors duration-150 ease-out hover:text-ink sm:inline"
           >
             {listYourShop.label}
           </Link>
           <button
             type="button"
-            className="inline-flex h-11 w-11 items-center justify-center rounded-[4px] border border-white/30 lg:hidden"
+            className="inline-flex h-11 w-11 items-center justify-center rounded-sm border border-hairline text-ink lg:hidden"
             aria-expanded={open}
             aria-controls="mobile-menu"
             aria-label={open ? "Close menu" : "Open menu"}
@@ -69,22 +69,25 @@ export function Nav() {
       </div>
 
       {open && (
-        <nav id="mobile-menu" aria-label="Main" className="border-t border-white/10 lg:hidden">
-          <ul className="site-container py-2">
+        <nav id="mobile-menu" aria-label="Primary" className="border-t border-hairline bg-paper lg:hidden">
+          <ul className="page-container py-sm">
             {[...mainNav, listYourShop].map((item) => {
               const active = isActive(pathname, item.href);
+              const isShop = item.href === listYourShop.href;
               return (
-                <li key={item.href} className="border-b border-white/10 last:border-b-0">
+                <li key={item.href} className="border-b border-hairline last:border-b-0">
                   <Link
                     href={item.href}
                     aria-current={active ? "page" : undefined}
                     onClick={() => setOpen(false)}
-                    className={`flex items-center justify-between py-4 font-display text-2xl font-bold uppercase ${
-                      active ? "text-orange" : "text-white"
+                    className={`flex min-h-12 items-center justify-between py-md font-headline text-headline-md ${
+                      isShop ? "text-accent-ink" : "text-ink"
                     }`}
                   >
-                    {item.label}
-                    <span aria-hidden="true">→</span>
+                    <span className={active ? "border-b-2 border-accent" : ""}>{item.label}</span>
+                    <span aria-hidden="true" className="font-body text-body-md text-ink-muted">
+                      →
+                    </span>
                   </Link>
                 </li>
               );
@@ -92,8 +95,6 @@ export function Nav() {
           </ul>
         </nav>
       )}
-
-      <BootStripe />
     </header>
   );
 }

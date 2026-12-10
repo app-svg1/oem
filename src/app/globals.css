@@ -1,35 +1,102 @@
 @import "tailwindcss";
 
 /*
- * Best for Boats design tokens (from the build plan's DESIGN.md summary).
- * When the Stitch exports and DESIGN.md are added to /design, check these
- * values against them; every component reads from here.
+ * Best for Boats theme: copied from the Tailwind config in the Stitch exports
+ * (design/*.html), so class names in the exports work unchanged here
+ * (bg-navy, text-ink-muted, px-xl, rounded-md, text-display-lg, font-headline...).
  */
 @theme {
   /* Colors */
   --color-navy: #0c1e24;
-  --color-navy-2: #16303a; /* slightly lifted navy for hover/dividers on navy */
-  --color-orange: #ff7f4d; /* accent: stripes, buttons, hotspots */
-  --color-orange-text: #c45326; /* orange used for text on light backgrounds */
-  --color-orange-text-deep: #ad4921; /* orange text on the stone/fog tints (#c45326 is only 3.8:1 on stone, 4.2:1 on fog) */
-  --color-stone: #ecebe6; /* tiles */
-  --color-fog: #f4f6f7; /* light section backgrounds */
-  --color-studio: #d9dcda; /* studio grey: product photo backdrop */
-  --color-hairline: #dce1e3; /* rules and borders */
-  --color-ink: #0c1e24; /* body text = navy */
-  --color-muted: #5b6b70; /* secondary text on light backgrounds */
-  --color-muted-on-navy: #a9b6ba; /* secondary text on navy */
+  --color-navy-deep: #081519;
+  --color-navy-surface: #132a31;
+  --color-navy-border: #22404a;
+  --color-navy-muted: #a9bcc1;
+  --color-paper: #ffffff;
+  --color-stone: #ecebe6;
+  --color-fog: #f4f6f7;
+  --color-studio: #d9dcda;
+  --color-ink: #0c1e24;
+  --color-ink-muted: #4a5a60;
+  --color-hairline: #dce1e3;
+  --color-accent: #ff7f4d;
+  --color-accent-ink: #c45326;
+  --color-on-accent: #0c1e24;
+  /* Not in Stitch: accent-ink is 3.8:1 on stone; this darker shade keeps small orange text readable on stone/fog. */
+  --color-accent-ink-deep: #ad4921;
 
-  /* Type */
-  --font-display: var(--font-barlow-condensed), "Arial Narrow", Arial, sans-serif;
-  --font-sans: var(--font-barlow), Arial, Helvetica, sans-serif;
+  /* Radius: mostly square. 4px buttons, 10px tiles and search, pills for chips/badges/hotspots. */
+  --radius-none: 0px;
+  --radius-sm: 4px;
+  --radius-md: 10px;
+  --radius-full: 9999px;
 
-  /* Shape: mostly square */
-  --radius-tile: 10px; /* tiles and the search field */
-  --radius-button: 4px; /* buttons */
+  /* Spacing scale from Stitch (p-md, gap-xl, py-3xl...) */
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --spacing-xl: 40px;
+  --spacing-2xl: 64px;
+  --spacing-3xl: 104px;
+  --spacing-4xl: 168px;
 
-  /* Layout */
-  --container-site: 1280px;
+  /* Fonts (next/font variables are set on <html> in layout.tsx) */
+  --font-display: var(--font-barlow-condensed), "Barlow Condensed", sans-serif;
+  --font-headline: var(--font-barlow-condensed), "Barlow Condensed", sans-serif;
+  --font-rank: var(--font-barlow-condensed), "Barlow Condensed", sans-serif;
+  --font-statement: var(--font-barlow), "Barlow", sans-serif;
+  --font-body: var(--font-barlow), "Barlow", sans-serif;
+  --font-label: var(--font-barlow), "Barlow", sans-serif;
+  --font-data: var(--font-barlow), "Barlow", sans-serif;
+  --font-sans: var(--font-barlow), "Barlow", sans-serif;
+
+  /* Type scale from Stitch */
+  --text-display-xxl: 176px;
+  --text-display-xxl--line-height: 0.86;
+  --text-display-xxl--letter-spacing: -3px;
+  --text-display-xxl--font-weight: 700;
+  --text-display-xl: 112px;
+  --text-display-xl--line-height: 0.9;
+  --text-display-xl--letter-spacing: -2px;
+  --text-display-xl--font-weight: 700;
+  --text-display-lg: 72px;
+  --text-display-lg--line-height: 0.95;
+  --text-display-lg--letter-spacing: -1px;
+  --text-display-lg--font-weight: 700;
+  --text-headline-lg: 44px;
+  --text-headline-lg--line-height: 1;
+  --text-headline-lg--letter-spacing: -0.5px;
+  --text-headline-lg--font-weight: 700;
+  --text-headline-md: 30px;
+  --text-headline-md--line-height: 1.05;
+  --text-headline-md--font-weight: 700;
+  --text-statement: 32px;
+  --text-statement--line-height: 1.25;
+  --text-statement--letter-spacing: -0.4px;
+  --text-statement--font-weight: 500;
+  --text-body-lg: 19px;
+  --text-body-lg--line-height: 1.55;
+  --text-body-lg--font-weight: 400;
+  --text-body-md: 16px;
+  --text-body-md--line-height: 1.5;
+  --text-body-md--font-weight: 400;
+  --text-label-caps: 12px;
+  --text-label-caps--line-height: 1.3;
+  --text-label-caps--letter-spacing: 1.6px;
+  --text-label-caps--font-weight: 600;
+  --text-label-sm: 11px;
+  --text-label-sm--line-height: 1.2;
+  --text-label-sm--font-weight: 600;
+  --text-data: 16px;
+  --text-data--line-height: 1.3;
+  --text-data--font-weight: 500;
+  --text-rank-numeral: 96px;
+  --text-rank-numeral--line-height: 0.85;
+  --text-rank-numeral--font-weight: 700;
+
+  /* Page width used by every Stitch section: max-w-[1376px] */
+  --container-page: 1376px;
 }
 
 @layer base {
@@ -38,259 +105,39 @@
   }
 
   body {
-    background: #ffffff;
+    background: var(--color-paper);
     color: var(--color-ink);
-    font-family: var(--font-sans);
+    font-family: var(--font-body);
   }
 
-  h1,
-  h2,
-  h3,
-  h4 {
-    font-family: var(--font-display);
-    font-weight: 700;
-    letter-spacing: -0.01em;
-    line-height: 0.95;
-  }
-
-  /* Orange ring with a navy inner edge: the orange alone is only 2.5:1 on white,
-     the navy edge carries it on light surfaces and the orange on navy. */
+  /* Visible focus on white and navy: orange outline with a navy inner edge. */
   :focus-visible {
-    outline: 2px solid var(--color-orange);
+    outline: 2px solid var(--color-accent);
     outline-offset: 2px;
     box-shadow: 0 0 0 2px var(--color-navy);
   }
 
   ::selection {
-    background: var(--color-orange);
+    background: var(--color-accent);
     color: var(--color-navy);
   }
 }
 
+/* Small orange text on the stone/fog tints uses the deeper shade for contrast. */
+:where(.bg-stone, .bg-fog) .text-accent-ink {
+  color: var(--color-accent-ink-deep);
+}
+
 /*
- * Small orange text (eyebrows, badges, meta) on the stone and fog tints switches to the
- * deeper orange so it keeps 4.5:1. :where() keeps the specificity of a single class, and
- * this sits after the generated utilities, so hover/focus colors still win.
+ * Page container: Stitch uses max-w-[1376px] mx-auto px-xl (40px).
+ * Phones get 20px side padding, since the Stitch pages are desktop only.
  */
-@layer utilities {
-  :where(.bg-stone, .bg-fog) .text-orange-text {
-    color: var(--color-orange-text-deep);
-  }
-}
-
-/* Tabular figures for every score and count. */
-@utility nums {
-  font-variant-numeric: tabular-nums lining-nums;
-}
-
-/* Small all-caps label used by the ledger, eyebrows and meta lines. */
-@utility label {
-  font-family: var(--font-sans);
-  font-size: 0.75rem;
-  font-weight: 600;
-  letter-spacing: 0.12em;
-  line-height: 1.2;
-  text-transform: uppercase;
-}
-
-/* Centered page container with side padding that tightens on phones. */
-@utility site-container {
+@utility page-container {
   width: 100%;
-  max-width: var(--container-site);
+  max-width: var(--container-page);
   margin-inline: auto;
-  padding-inline: 1.25rem;
+  padding-inline: 20px;
   @media (min-width: 768px) {
-    padding-inline: 2.5rem;
-  }
-}
-
-/* Prose
- * Typography for MDX bodies, used by <Prose> (src/components/ui/Prose.tsx).
- * 18px/1.65 body, display caps h2/h3, orange-text links, hairline-ruled tables,
- * orange list markers. In the components layer so utilities (e.g. max-w-none) win.
- */
-@layer components {
-  .bfb-prose {
-    max-width: 42rem;
-    font-size: 1.125rem;
-    line-height: 1.65;
-    color: var(--color-ink);
-    overflow-wrap: break-word;
-
-    & > :first-child {
-      margin-top: 0;
-    }
-    & > :last-child {
-      margin-bottom: 0;
-    }
-
-    & p,
-    & ul,
-    & ol,
-    & blockquote,
-    & figure,
-    & table,
-    & pre {
-      margin-block: 0 1.25em;
-    }
-
-    & h2,
-    & h3,
-    & h4 {
-      font-family: var(--font-display);
-      font-weight: 700;
-      text-transform: uppercase;
-      color: var(--color-navy);
-      text-wrap: balance;
-      scroll-margin-top: 6rem;
-    }
-    & h2 {
-      margin: 2.25em 0 0.6em;
-      font-size: 2rem;
-      line-height: 0.95;
-      letter-spacing: -0.01em;
-      @media (min-width: 768px) {
-        font-size: 2.5rem;
-      }
-    }
-    & h3 {
-      margin: 1.75em 0 0.5em;
-      font-size: 1.5rem;
-      line-height: 1;
-      @media (min-width: 768px) {
-        font-size: 1.75rem;
-      }
-    }
-    & h4 {
-      margin: 1.5em 0 0.4em;
-      font-family: var(--font-sans);
-      font-size: 0.75rem;
-      font-weight: 600;
-      letter-spacing: 0.12em;
-      line-height: 1.2;
-    }
-    & h2 + *,
-    & h3 + *,
-    & h4 + * {
-      margin-top: 0;
-    }
-
-    & a {
-      color: var(--color-orange-text);
-      font-weight: 600;
-      text-decoration-line: underline;
-      text-decoration-thickness: 1px;
-      text-underline-offset: 0.2em;
-      transition: color 150ms, text-decoration-color 150ms;
-    }
-    & a:hover {
-      color: var(--color-navy);
-      text-decoration-color: var(--color-orange);
-    }
-
-    & strong {
-      font-weight: 700;
-      color: var(--color-navy);
-    }
-
-    & ul,
-    & ol {
-      padding-left: 1.4em;
-    }
-    & ul {
-      list-style-type: square;
-    }
-    & ol {
-      list-style-type: decimal;
-    }
-    & li {
-      margin-block: 0.4em;
-      padding-left: 0.25em;
-    }
-    & li::marker {
-      color: var(--color-orange);
-    }
-    & ol > li::marker {
-      color: var(--color-orange-text);
-      font-family: var(--font-display);
-      font-weight: 700;
-      font-variant-numeric: tabular-nums;
-    }
-
-    & blockquote {
-      border-left: 3px solid var(--color-orange);
-      padding: 0.1em 0 0.1em 1.25em;
-      font-family: var(--font-display);
-      font-size: 1.5em;
-      font-weight: 600;
-      line-height: 1.15;
-      color: var(--color-navy);
-      text-wrap: balance;
-    }
-    & blockquote p {
-      margin-bottom: 0.5em;
-    }
-
-    & hr {
-      margin-block: 2.5em;
-      border: 0;
-      border-top: 1px solid var(--color-hairline);
-    }
-
-    /* Cells wrap on phones. For very wide tables, wrap them in <div className="overflow-x-auto">. */
-    & table {
-      width: 100%;
-      border-collapse: collapse;
-      font-size: 0.9375rem;
-      line-height: 1.4;
-      font-variant-numeric: tabular-nums lining-nums;
-    }
-    & th {
-      padding: 0 1em 0.6em 0;
-      border-bottom: 1px solid var(--color-navy);
-      text-align: left;
-      vertical-align: bottom;
-      font-size: 0.75rem;
-      font-weight: 600;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      color: var(--color-muted);
-      white-space: nowrap;
-    }
-    & td {
-      padding: 0.75em 1em 0.75em 0;
-      border-bottom: 1px solid var(--color-hairline);
-      vertical-align: top;
-    }
-
-    & code {
-      font-size: 0.875em;
-      background: var(--color-fog);
-      border: 1px solid var(--color-hairline);
-      padding: 0.1em 0.35em;
-    }
-    & pre {
-      overflow-x: auto;
-      background: var(--color-fog);
-      border: 1px solid var(--color-hairline);
-      padding: 1em 1.25em;
-      font-size: 0.875rem;
-      line-height: 1.5;
-    }
-    & pre code {
-      background: none;
-      border: 0;
-      padding: 0;
-    }
-
-    & img {
-      max-width: 100%;
-      height: auto;
-    }
-    & figcaption {
-      margin-top: 0.6em;
-      font-size: 0.875rem;
-      color: var(--color-muted);
-    }
+    padding-inline: var(--spacing-xl);
   }
 }

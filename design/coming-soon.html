@@ -1,0 +1,167 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Not designed yet — Best for Boats</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'navy': '#0C1E24',
+        'navy-deep': '#081519',
+        'navy-surface': '#132A31',
+        'navy-border': '#22404A',
+        'navy-muted': '#A9BCC1',
+        'paper': '#FFFFFF',
+        'stone': '#ECEBE6',
+        'fog': '#F4F6F7',
+        'studio': '#D9DCDA',
+        'ink': '#0C1E24',
+        'ink-muted': '#4A5A60',
+        'hairline': '#DCE1E3',
+        'accent': '#FF7F4D',
+        'accent-ink': '#C45326',
+        'on-accent': '#0C1E24',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '4px',
+        'md': '10px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '40px',
+        '2xl': '64px',
+        '3xl': '104px',
+        '4xl': '168px',
+      },
+      fontFamily: {
+        'display': ['"Barlow Condensed"', 'sans-serif'],
+        'headline': ['"Barlow Condensed"', 'sans-serif'],
+        'statement': ['"Barlow"', 'sans-serif'],
+        'body': ['"Barlow"', 'sans-serif'],
+        'label': ['"Barlow"', 'sans-serif'],
+        'data': ['"Barlow"', 'sans-serif'],
+        'rank': ['"Barlow Condensed"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-xxl': ['176px', { lineHeight: '0.86', letterSpacing: '-3px', fontWeight: '700' }],
+        'display-xl': ['112px', { lineHeight: '0.9', letterSpacing: '-2px', fontWeight: '700' }],
+        'display-lg': ['72px', { lineHeight: '0.95', letterSpacing: '-1px', fontWeight: '700' }],
+        'headline-lg': ['44px', { lineHeight: '1', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-md': ['30px', { lineHeight: '1.05', fontWeight: '700' }],
+        'statement': ['32px', { lineHeight: '1.25', letterSpacing: '-0.4px', fontWeight: '500' }],
+        'body-lg': ['19px', { lineHeight: '1.55', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '1.5', fontWeight: '400' }],
+        'label-caps': ['12px', { lineHeight: '1.3', letterSpacing: '1.6px', fontWeight: '600' }],
+        'data': ['16px', { lineHeight: '1.3', fontWeight: '500' }],
+        'rank-numeral': ['96px', { lineHeight: '0.85', fontWeight: '700' }],
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700&amp;family=Barlow:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-paper text-ink font-body antialiased">
+<div class="flex flex-col">
+<header class="bg-paper border-b border-hairline">
+      <div class="max-w-[1376px] mx-auto px-xl h-[72px] flex items-center justify-between gap-lg">
+        <a href="index.html" class="font-headline text-headline-md text-ink tracking-tight shrink-0">
+          <span data-design-text-token="headline-md">Best for Boats</span>
+        </a>
+
+        <nav aria-label="Primary" class="flex items-center gap-xl">
+          <a href="rankings.html" class="font-body text-body-md text-ink-muted hover:text-ink transition-colors duration-150 ease-out py-sm">
+            <span data-design-text-token="body-md">Rankings</span>
+          </a>
+          <a href="coming-soon.html#find-a-pro" class="font-body text-body-md text-ink-muted hover:text-ink transition-colors duration-150 ease-out py-sm">
+            <span data-design-text-token="body-md">Find a pro</span>
+          </a>
+          <a href="field-studies.html" class="font-body text-body-md text-ink-muted hover:text-ink transition-colors duration-150 ease-out py-sm">
+            <span data-design-text-token="body-md">Field Studies</span>
+          </a>
+          <a href="coming-soon.html#how-we-rank" class="font-body text-body-md text-ink-muted hover:text-ink transition-colors duration-150 ease-out py-sm">
+            <span data-design-text-token="body-md">How we rank</span>
+          </a>
+        </nav>
+
+        <a href="coming-soon.html#list-your-shop" class="font-body text-body-md font-medium text-accent-ink hover:text-ink transition-colors duration-150 ease-out shrink-0">
+          <span data-design-text-token="body-md">List your shop</span>
+        </a>
+      </div>
+    </header>
+<main>
+  <section class="bg-navy text-paper relative overflow-hidden">
+    <div class="max-w-[1376px] mx-auto px-xl pt-2xl pb-0 grid grid-cols-12 gap-lg items-end">
+      <div class="col-span-12 md:col-span-6">
+        <span class="font-label text-[12px] tracking-[1.6px] uppercase text-accent">Prototype</span>
+        <div class="font-display text-[200px] leading-[0.8] tracking-[-3px] text-paper translate-y-[28px] -ml-[8px]">Soon.</div>
+      </div>
+      <div class="col-span-12 md:col-span-6 pb-2xl">
+        <h1 id="soon-title" class="font-headline text-headline-lg text-paper">This page</h1>
+        <p id="soon-text" class="font-body text-[19px] leading-[1.55] text-navy-muted mt-md max-w-[520px]">It isn't designed yet. It's part of the plan for the site.</p>
+      </div>
+    </div>
+    <div class="w-full h-xs bg-accent" aria-hidden="true"></div>
+  </section>
+  <section class="bg-paper">
+    <div class="max-w-[1376px] mx-auto px-xl py-2xl grid grid-cols-12 gap-lg">
+      <p class="col-span-12 md:col-span-5 font-label text-[12px] tracking-[1.6px] uppercase text-ink-muted">Designed so far</p>
+      <nav class="col-span-12 md:col-span-7 flex flex-col">
+        <a href="index.html" class="flex justify-between items-center py-md border-t border-hairline font-headline text-headline-md text-ink hover:text-accent-ink">Home <span class="text-accent">→</span></a>
+        <a href="rankings.html" class="flex justify-between items-center py-md border-t border-hairline font-headline text-headline-md text-ink hover:text-accent-ink">Rankings <span class="text-accent">→</span></a>
+        <a href="batteries-and-power.html" class="flex justify-between items-center py-md border-t border-hairline font-headline text-headline-md text-ink hover:text-accent-ink">01 Batteries and power <span class="text-accent">→</span></a>
+        <a href="featured-list.html" class="flex justify-between items-center py-md border-t border-hairline font-headline text-headline-md text-ink hover:text-accent-ink">Featured list <span class="text-accent">→</span></a>
+        <a href="field-studies.html" class="flex justify-between items-center py-md border-t border-hairline font-headline text-headline-md text-ink hover:text-accent-ink">Field Studies <span class="text-accent">→</span></a>
+        <a href="field-study-ceramic-coatings.html" class="flex justify-between items-center py-md border-t border-b border-hairline font-headline text-headline-md text-ink hover:text-accent-ink">Field Study: 4 ceramic coatings <span class="text-accent">→</span></a>
+      </nav>
+    </div>
+  </section>
+</main>
+<footer class="bg-paper">
+      <div data-component-id="boot-stripe-footer" data-component-type="divider" data-component-variant="boot-stripe" class="w-full h-xs bg-accent" aria-hidden="true"></div>
+      <div class="max-w-[1376px] mx-auto px-xl py-xl flex items-center justify-between gap-lg">
+        <span data-design-text-token="headline-md" class="font-headline text-headline-md text-ink">Best for Boats</span>
+        <nav aria-label="Footer" class="flex items-center gap-xl">
+          <a href="rankings.html" class="font-body text-body-md text-ink-muted hover:text-ink transition-colors duration-150 ease-out">Rankings</a>
+          <a href="coming-soon.html#find-a-pro" class="font-body text-body-md text-ink-muted hover:text-ink transition-colors duration-150 ease-out">Find a pro</a>
+          <a href="field-studies.html" class="font-body text-body-md text-ink-muted hover:text-ink transition-colors duration-150 ease-out">Field Studies</a>
+          <a href="coming-soon.html#how-we-rank" class="font-body text-body-md text-ink-muted hover:text-ink transition-colors duration-150 ease-out">How we rank</a>
+          <a href="coming-soon.html#list-your-shop" class="font-body text-body-md text-accent-ink hover:text-ink transition-colors duration-150 ease-out">List your shop</a>
+        </nav>
+      </div>
+    </footer>
+</div>
+<script>
+{
+  const pages = {
+    'find-a-pro': ['Find a pro', 'The detailer and installer directory, starting with South Florida detailers.'],
+    'how-we-rank': ['How we rank', 'The published criteria and weights behind every ranking.'],
+    'list-your-shop': ['List your shop', 'Where detailers submit or claim a free listing.'],
+    'department': ['This department', 'Only 01 Batteries and power is designed so far. The other departments use the same layout.'],
+    'ranking': ['This ranking', 'The full ranked list for one category, such as Lithium batteries, is the next page to design.'],
+    'field-study': ['This Field Study', 'Only the ceramic coatings study is designed so far. Every post uses the same layout.'],
+    'answer': ['This answer', 'Problem pages, such as "My battery keeps dying", go straight to the fix.'],
+  };
+  const show = () => {
+    const p = pages[location.hash.slice(1)];
+    document.getElementById('soon-title').textContent = p ? p[0] : 'This page';
+    document.getElementById('soon-text').textContent = (p ? p[1] + ' ' : '') + "It isn't designed yet.";
+  };
+  show();
+  addEventListener('hashchange', show);
+}
+</script>
+
+</body></html>

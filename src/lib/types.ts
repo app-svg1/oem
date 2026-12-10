@@ -131,11 +131,16 @@ export type Author = {
 export type Hotspot = {
   number: number;
   label: string;
+  /** Short line under the label in the list, e.g. "what size and how many". */
+  blurb: string;
   /** Category slug the hotspot links to. */
   category: string;
-  /** Position on the diagram, in percent of width/height. */
+  /** Position of the numbered dot, in percent of the diagram's width/height. */
   x: number;
   y: number;
+  /** Point on the boat the leader line runs to, in percent of width/height. */
+  tx: number;
+  ty: number;
 };
 
 export type BoatDiagram = {

@@ -1,0 +1,331 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>01 Batteries and power — Best for Boats</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'navy': '#0C1E24',
+        'navy-deep': '#081519',
+        'navy-surface': '#132A31',
+        'navy-border': '#22404A',
+        'navy-muted': '#A9BCC1',
+        'paper': '#FFFFFF',
+        'stone': '#ECEBE6',
+        'fog': '#F4F6F7',
+        'studio': '#D9DCDA',
+        'ink': '#0C1E24',
+        'ink-muted': '#4A5A60',
+        'hairline': '#DCE1E3',
+        'accent': '#FF7F4D',
+        'accent-ink': '#C45326',
+        'on-accent': '#0C1E24',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '4px',
+        'md': '10px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '40px',
+        '2xl': '64px',
+        '3xl': '104px',
+        '4xl': '168px',
+      },
+      fontFamily: {
+        'display': ['"Barlow Condensed"', 'sans-serif'],
+        'headline': ['"Barlow Condensed"', 'sans-serif'],
+        'statement': ['"Barlow"', 'sans-serif'],
+        'body': ['"Barlow"', 'sans-serif'],
+        'label': ['"Barlow"', 'sans-serif'],
+        'data': ['"Barlow"', 'sans-serif'],
+        'rank': ['"Barlow Condensed"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-xxl': ['176px', { lineHeight: '0.86', letterSpacing: '-3px', fontWeight: '700' }],
+        'display-xl': ['112px', { lineHeight: '0.9', letterSpacing: '-2px', fontWeight: '700' }],
+        'display-lg': ['72px', { lineHeight: '0.95', letterSpacing: '-1px', fontWeight: '700' }],
+        'headline-lg': ['44px', { lineHeight: '1', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-md': ['30px', { lineHeight: '1.05', fontWeight: '700' }],
+        'statement': ['32px', { lineHeight: '1.25', letterSpacing: '-0.4px', fontWeight: '500' }],
+        'body-lg': ['19px', { lineHeight: '1.55', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '1.5', fontWeight: '400' }],
+        'label-caps': ['12px', { lineHeight: '1.3', letterSpacing: '1.6px', fontWeight: '600' }],
+        'data': ['16px', { lineHeight: '1.3', fontWeight: '500' }],
+        'rank-numeral': ['96px', { lineHeight: '0.85', fontWeight: '700' }],
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700&amp;family=Barlow:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-paper text-ink font-body antialiased">
+  <div class="flex flex-col">
+
+    <!-- 1. Navigation (exact match to Rankings Hub) -->
+    <header class="bg-paper border-b border-hairline">
+      <div class="max-w-[1376px] mx-auto px-xl h-[72px] flex items-center justify-between gap-lg">
+        <a href="index.html" class="font-headline text-headline-md text-ink tracking-tight shrink-0">
+          <span data-design-text-token="headline-md">Best for Boats</span>
+        </a>
+
+        <nav aria-label="Primary" class="flex items-center gap-xl">
+          <a href="rankings.html" aria-current="page" class="font-body text-body-md font-medium text-ink py-sm border-b-2 border-accent">
+            <span data-design-text-token="body-md">Rankings</span>
+          </a>
+          <a href="coming-soon.html#find-a-pro" class="font-body text-body-md text-ink-muted hover:text-ink transition-colors duration-150 ease-out py-sm">
+            <span data-design-text-token="body-md">Find a pro</span>
+          </a>
+          <a href="field-studies.html" class="font-body text-body-md text-ink-muted hover:text-ink transition-colors duration-150 ease-out py-sm">
+            <span data-design-text-token="body-md">Field Studies</span>
+          </a>
+          <a href="coming-soon.html#how-we-rank" class="font-body text-body-md text-ink-muted hover:text-ink transition-colors duration-150 ease-out py-sm">
+            <span data-design-text-token="body-md">How we rank</span>
+          </a>
+        </nav>
+
+        <a href="coming-soon.html#list-your-shop" class="font-body text-body-md font-medium text-accent-ink hover:text-ink transition-colors duration-150 ease-out shrink-0">
+          <span data-design-text-token="body-md">List your shop</span>
+        </a>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- 2. Navy Header with Breadcrumb, 280px Cropped "Power.", and Right-Half Summary -->
+      <section class="bg-navy text-paper relative overflow-hidden">
+        <div class="max-w-[1376px] mx-auto px-xl pt-lg">
+          <nav aria-label="Breadcrumb" class="flex items-center gap-sm font-body text-body-md text-navy-muted">
+            <a href="rankings.html" class="hover:text-paper transition-colors duration-150 ease-out">Rankings</a>
+            <span aria-hidden="true">›</span>
+            <span>01 Batteries and power</span>
+          </nav>
+        </div>
+
+        <div class="max-w-[1376px] mx-auto px-xl pt-xl pb-0 grid grid-cols-12 gap-lg items-end">
+          <div class="col-span-6 relative flex flex-col gap-xs">
+            <span data-design-text-token="headline-md" class="font-headline text-headline-md text-accent tabular-nums">01</span>
+            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" class="font-display font-bold text-paper select-none leading-none tracking-tight" style="font-size: 280px; margin-left: -116px; margin-bottom: -44px; line-height: 0.78;">Power.</h1>
+          </div>
+
+          <div class="col-span-6 pb-3xl flex flex-col gap-md">
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-paper">Batteries and power</h2>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-navy-muted max-w-prose text-pretty">Most boats under 30 feet need one starting battery and one house battery. Here are the best of each.</p>
+            <p data-design-text-token="label-caps" class="font-label text-label-caps uppercase text-navy-muted tabular-nums pt-xs">5 RANKINGS · [000] PRODUCTS TESTED · UPDATED [DATE]</p>
+          </div>
+        </div>
+
+        <!-- 4px Orange Boot Stripe -->
+        <div data-component-id="boot-stripe" data-component-type="divider" data-component-variant="boot-stripe" class="w-full h-xs bg-accent" aria-hidden="true"></div>
+      </section>
+
+
+      <!-- 4. The Rankings (White, 5 Hairline-Separated Rows Matching Hub Index) -->
+      <section class="bg-paper py-2xl">
+        <div class="max-w-[1376px] mx-auto px-xl flex flex-col gap-lg">
+
+          <div class="grid grid-cols-12 gap-lg items-baseline border-b border-hairline pb-md">
+            <div class="col-span-6">
+              <span data-design-text-token="label-caps" class="font-label text-label-caps uppercase text-ink-muted">Department 01 · Ranked Lists</span>
+            </div>
+            <div class="col-span-6 text-right">
+              <span data-design-text-token="label-caps" class="font-label text-label-caps uppercase text-ink-muted">#1 Pick &amp; Overall Score</span>
+            </div>
+          </div>
+
+          <div class="border-b border-hairline divide-y divide-hairline">
+
+            <!-- 01 Lithium batteries (taller featured row, larger studio photo, verdict line) -->
+            <a href="coming-soon.html#ranking" class="group py-xl px-sm -mx-sm grid grid-cols-12 gap-lg items-center hover:bg-fog transition-colors duration-150 ease-out">
+              <div class="col-span-5 flex items-center gap-lg min-w-0">
+                <span class="font-headline text-[40px] leading-none font-bold text-accent-ink tabular-nums w-12 shrink-0">01</span>
+                <div class="min-w-0 flex flex-col gap-xs">
+                  <h3 class="font-headline text-[28px] leading-tight font-bold text-ink">Lithium batteries</h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-ink-muted text-pretty">Best overall 100Ah house bank for center consoles and bay boats after [00] days of salt-air cycling.</p>
+                </div>
+              </div>
+
+              <div class="col-span-4 flex items-center gap-md min-w-0">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDzqzEaRAnPowWjbJvuaV9g_6UebRLnaen_b5vR8sm4FPHU5y0JDMbRWuCIAxloJOWy6F6w8qMgTwRONNvg_dUJnAC2WDQhalFhoYzS_bul9t495lj2X_n5oV90ej5Mj0gg0Ql4oYTee5wpU8E8qD76VLVGLXBsxf3cXc4OpnSByqaAdnfnGTPAS24p3JBs4yacp5Q9Ft1J6cBZLqneYNP_NIucg6Z1tS5TpHAds5lPg9Unvc7iGbBxgRDx7YEmGgo" alt="Dakota Lithium 12V 100Ah battery" class="w-44 h-32 object-cover bg-studio shrink-0">
+                <div class="min-w-0 flex flex-col gap-xs">
+                  <span data-design-text-token="label-caps" class="font-label text-label-caps uppercase text-accent-ink">#1 Pick</span>
+                  <span data-design-text-token="body-md" class="font-body text-body-md font-semibold text-ink">[Product name]</span>
+                </div>
+              </div>
+
+              <div class="col-span-3 flex items-center justify-end gap-xl">
+                <div class="text-right flex flex-col gap-xs">
+                  <span data-design-text-token="data" class="font-data text-data text-ink tabular-nums">[0.0] / 10</span>
+                  <span data-design-text-token="label-caps" class="font-label text-label-caps uppercase text-ink-muted tabular-nums">[0] ranked</span>
+                </div>
+                <span class="font-body text-body-lg text-accent-ink group-hover:translate-x-1 transition-transform duration-150 ease-out shrink-0" aria-hidden="true">→</span>
+              </div>
+            </a>
+
+            <!-- 02 Starting batteries -->
+            <a href="coming-soon.html#ranking" class="group py-lg px-sm -mx-sm grid grid-cols-12 gap-lg items-center hover:bg-fog transition-colors duration-150 ease-out">
+              <div class="col-span-5 flex items-center gap-lg min-w-0">
+                <span class="font-headline text-[40px] leading-none font-bold text-ink-muted tabular-nums w-12 shrink-0">02</span>
+                <h3 class="font-headline text-[28px] leading-tight font-bold text-ink">Starting batteries</h3>
+              </div>
+
+              <div class="col-span-4 flex items-center gap-md min-w-0">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDPptJ5rgoU5yhN0HM2zGHbcj4XzJP2IuxnRkPYZI8lGVI36GgFHyHAelIG6b8xhr71oDtgXUDxqMMjNQsted0Jy1MjXfDB_Q7LKF65B1lITd5gafJfx6MEoQY2vL-BfLkPYIfQRd7XnTZqU95tvhSDxhcgYQk63Ywzq2LKySeBT5PxZvPkZul3vws7j5P4nRqUFLAJ4cRW_uS2pYi74ou2LWYCs4PDRt9iGtwdxosBIkhY4tTg4zekaxko43sW8EY3" alt="Odyssey Marine Extreme 34M starting battery" class="w-24 h-[72px] object-cover bg-studio shrink-0">
+                <div class="min-w-0 flex flex-col gap-xs">
+                  <span data-design-text-token="label-caps" class="font-label text-label-caps uppercase text-ink-muted">#1 Pick</span>
+                  <span data-design-text-token="body-md" class="font-body text-body-md font-semibold text-ink">[Product name]</span>
+                </div>
+              </div>
+
+              <div class="col-span-3 flex items-center justify-end gap-xl">
+                <div class="text-right flex flex-col gap-xs">
+                  <span data-design-text-token="data" class="font-data text-data text-ink tabular-nums">[0.0] / 10</span>
+                  <span data-design-text-token="label-caps" class="font-label text-label-caps uppercase text-ink-muted tabular-nums">[0] ranked</span>
+                </div>
+                <span class="font-body text-body-lg text-accent-ink group-hover:translate-x-1 transition-transform duration-150 ease-out shrink-0" aria-hidden="true">→</span>
+              </div>
+            </a>
+
+            <!-- 03 Battery chargers -->
+            <a href="coming-soon.html#ranking" class="group py-lg px-sm -mx-sm grid grid-cols-12 gap-lg items-center hover:bg-fog transition-colors duration-150 ease-out">
+              <div class="col-span-5 flex items-center gap-lg min-w-0">
+                <span class="font-headline text-[40px] leading-none font-bold text-ink-muted tabular-nums w-12 shrink-0">03</span>
+                <h3 class="font-headline text-[28px] leading-tight font-bold text-ink">Battery chargers</h3>
+              </div>
+
+              <div class="col-span-4 flex items-center gap-md min-w-0">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDts7huo2RDaQHo8Nr4Tb7Qx9NV67QYEqwW-rBt29yPETl_whBwkF8GVShR6VyDQNRffK0wXtPJ0hQ9Bi1Hkz4NIjamwYAmUgNHL65_eftFiCju2DlgmI-g2m-jz9c49R_AgplbHLLCJkZ3nxx8SlcS8zRys4X4mD6NjLI0y02m6KYqg4cZtQFlEi0xRqUV-kAUWHbKLN8FtASIsmgpHyVbmCM4LIJvXFcoFFy-hUr5EHVeOAG-x64lCptz7kqFNUs" alt="NOCO GeniusPro 10x3 marine charger" class="w-24 h-[72px] object-cover bg-studio shrink-0">
+                <div class="min-w-0 flex flex-col gap-xs">
+                  <span data-design-text-token="label-caps" class="font-label text-label-caps uppercase text-ink-muted">#1 Pick</span>
+                  <span data-design-text-token="body-md" class="font-body text-body-md font-semibold text-ink">[Product name]</span>
+                </div>
+              </div>
+
+              <div class="col-span-3 flex items-center justify-end gap-xl">
+                <div class="text-right flex flex-col gap-xs">
+                  <span data-design-text-token="data" class="font-data text-data text-ink tabular-nums">[0.0] / 10</span>
+                  <span data-design-text-token="label-caps" class="font-label text-label-caps uppercase text-ink-muted tabular-nums">[0] ranked</span>
+                </div>
+                <span class="font-body text-body-lg text-accent-ink group-hover:translate-x-1 transition-transform duration-150 ease-out shrink-0" aria-hidden="true">→</span>
+              </div>
+            </a>
+
+            <!-- 04 Battery switches -->
+            <a href="coming-soon.html#ranking" class="group py-lg px-sm -mx-sm grid grid-cols-12 gap-lg items-center hover:bg-fog transition-colors duration-150 ease-out">
+              <div class="col-span-5 flex items-center gap-lg min-w-0">
+                <span class="font-headline text-[40px] leading-none font-bold text-ink-muted tabular-nums w-12 shrink-0">04</span>
+                <h3 class="font-headline text-[28px] leading-tight font-bold text-ink">Battery switches</h3>
+              </div>
+
+              <div class="col-span-4 flex items-center gap-md min-w-0">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBtWr9cXcmcqLl9UycZe2vxpt3GEXD-h7sPUpCepD6gO6OLR_3l6fyaCvHX_uuVP5qb6zlh-ZaCwGHLn0raNcaknQ5m3wwIiT1j9pd3TiLA-iet6PrgiBiLm_g6wn4i8QpLR1CFYQHcVPu8X5CYd92SKgvL_bMyf2H-eDrNyqjYtNNJT2goNZcMxPpSbGTDWMUxdNc5-SA89zVDj3fOX3l0G-HN53h48IBuBDbLh3Fl_JxSUUM9Fj2efup-i1dwgg" alt="Blue Sea Systems e-Series 5511e battery switch" class="w-24 h-[72px] object-cover bg-studio shrink-0">
+                <div class="min-w-0 flex flex-col gap-xs">
+                  <span data-design-text-token="label-caps" class="font-label text-label-caps uppercase text-ink-muted">#1 Pick</span>
+                  <span data-design-text-token="body-md" class="font-body text-body-md font-semibold text-ink">[Product name]</span>
+                </div>
+              </div>
+
+              <div class="col-span-3 flex items-center justify-end gap-xl">
+                <div class="text-right flex flex-col gap-xs">
+                  <span data-design-text-token="data" class="font-data text-data text-ink tabular-nums">[0.0] / 10</span>
+                  <span data-design-text-token="label-caps" class="font-label text-label-caps uppercase text-ink-muted tabular-nums">[0] ranked</span>
+                </div>
+                <span class="font-body text-body-lg text-accent-ink group-hover:translate-x-1 transition-transform duration-150 ease-out shrink-0" aria-hidden="true">→</span>
+              </div>
+            </a>
+
+            <!-- 05 Solar panels -->
+            <a href="coming-soon.html#ranking" class="group py-lg px-sm -mx-sm grid grid-cols-12 gap-lg items-center hover:bg-fog transition-colors duration-150 ease-out">
+              <div class="col-span-5 flex items-center gap-lg min-w-0">
+                <span class="font-headline text-[40px] leading-none font-bold text-ink-muted tabular-nums w-12 shrink-0">05</span>
+                <h3 class="font-headline text-[28px] leading-tight font-bold text-ink">Solar panels</h3>
+              </div>
+
+              <div class="col-span-4 flex items-center gap-md min-w-0">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCwkg6Kqb-uY5qzfHSwcv2deVbEuwrWWH-d_2hZi9yQFPpbmjjvysdWrfocspf9GxZOvLtGJRbrtzkmt24hiAzwILPAQFuTniSYbbLa8s7zy8BmDvzkYaw2OnUB5Mp757I4k_mTwSRaWKlf-PUKvrqBZg9OHkAaWcMCedrei2nJoUz-WFFtSbq6uIHtOBqac2c0NfO7mPcwlZ7eG6-kEaPgvSOIleh9kxbH51iC4Ei6y4kMj02CHIhViz7_AA" alt="SunPower 110W Marine Flexible solar panel" class="w-24 h-[72px] object-cover bg-studio shrink-0">
+                <div class="min-w-0 flex flex-col gap-xs">
+                  <span data-design-text-token="label-caps" class="font-label text-label-caps uppercase text-ink-muted">#1 Pick</span>
+                  <span data-design-text-token="body-md" class="font-body text-body-md font-semibold text-ink">[Product name]</span>
+                </div>
+              </div>
+
+              <div class="col-span-3 flex items-center justify-end gap-xl">
+                <div class="text-right flex flex-col gap-xs">
+                  <span data-design-text-token="data" class="font-data text-data text-ink tabular-nums">[0.0] / 10</span>
+                  <span data-design-text-token="label-caps" class="font-label text-label-caps uppercase text-ink-muted tabular-nums">[0] ranked</span>
+                </div>
+                <span class="font-body text-body-lg text-accent-ink group-hover:translate-x-1 transition-transform duration-150 ease-out shrink-0" aria-hidden="true">→</span>
+              </div>
+            </a>
+
+          </div>
+        </div>
+      </section>
+
+
+      <!-- 6. Need it installed? (Navy, Slim Band) -->
+      <section class="bg-navy text-paper py-2xl">
+        <div class="max-w-[1376px] mx-auto px-xl grid grid-cols-12 gap-lg items-center">
+          <div class="col-span-5">
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-paper">Need it installed?</h2>
+          </div>
+
+          <div class="col-span-6 col-start-7 flex items-center justify-between gap-lg">
+            <span data-design-text-token="body-lg" class="font-body text-body-lg text-navy-muted tabular-nums">[00] battery installers in South Florida</span>
+            <a href="coming-soon.html#find-a-pro" data-component-id="button-primary-on-dark" data-component-type="button" data-component-variant="primary" class="h-[52px] px-lg bg-accent text-on-accent rounded-sm font-body text-body-md font-semibold inline-flex items-center justify-center shrink-0 hover:bg-paper transition-colors duration-150 ease-out">
+              <span data-design-text-token="body-md">Find a pro</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- 7. Footer (Orange Boot Stripe along top + exact Rankings Hub footer) -->
+    <footer class="bg-paper">
+      <div data-component-id="boot-stripe-footer" data-component-type="divider" data-component-variant="boot-stripe" class="w-full h-xs bg-accent" aria-hidden="true"></div>
+      <div class="max-w-[1376px] mx-auto px-xl py-xl flex items-center justify-between gap-lg">
+        <span data-design-text-token="headline-md" class="font-headline text-headline-md text-ink">Best for Boats</span>
+        <nav aria-label="Footer" class="flex items-center gap-xl">
+          <a href="rankings.html" class="font-body text-body-md text-ink-muted hover:text-ink transition-colors duration-150 ease-out">Rankings</a>
+          <a href="coming-soon.html#find-a-pro" class="font-body text-body-md text-ink-muted hover:text-ink transition-colors duration-150 ease-out">Find a pro</a>
+          <a href="field-studies.html" class="font-body text-body-md text-ink-muted hover:text-ink transition-colors duration-150 ease-out">Field Studies</a>
+          <a href="coming-soon.html#how-we-rank" class="font-body text-body-md text-ink-muted hover:text-ink transition-colors duration-150 ease-out">How we rank</a>
+          <a href="coming-soon.html#list-your-shop" class="font-body text-body-md text-accent-ink hover:text-ink transition-colors duration-150 ease-out">List your shop</a>
+        </nav>
+      </div>
+    </footer>
+
+  </div>
+
+<script>
+{
+  const blank = 'data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==';
+  const swap = img => {
+    if (img.dataset.fallback) return;
+    img.dataset.fallback = '1';
+    img.src = blank;
+    img.style.background = '#D9DCDA';
+  };
+  for (const img of document.querySelectorAll('img')) {
+    if (img.complete && img.naturalWidth === 0) swap(img);
+    else img.addEventListener('error', () => swap(img));
+  }
+  for (const f of document.querySelectorAll('form')) f.addEventListener('submit', e => e.preventDefault());
+}
+</script>
+</body></html>
