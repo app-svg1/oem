@@ -35,6 +35,8 @@ export type Category = {
   criteria: Criterion[];
   /** ISO date the ranking was last updated, or null if not ranked yet. */
   lastUpdated: string | null;
+  /** Photo of the category on a boat, under /public (used on the home tiles); unset shows the placeholder. */
+  photo?: string;
 };
 
 export type Spec = { label: string; value: string };

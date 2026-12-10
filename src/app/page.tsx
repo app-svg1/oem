@@ -153,7 +153,7 @@ export default function Home() {
               fill
               priority
               sizes="100vw"
-              className="object-cover object-[70%_center] sm:object-center"
+              className="object-cover object-[62%_center] sm:object-[center_60%]"
             />
             <div aria-hidden="true" className="absolute inset-0 bg-navy/55" />
           </>
@@ -222,6 +222,7 @@ export default function Home() {
                 href={categoryHref(c)}
                 title={c.name}
                 description={firstSentence(c.description)}
+                photo={c.photo}
                 shot={`${c.name}, on a boat`}
                 rankedCount={getRankedProducts(c.slug).length}
               />

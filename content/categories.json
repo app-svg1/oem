@@ -36,7 +36,8 @@
         "description": "Price per measured usable amp-hour, plus warranty length and what voids it, such as install location or the charger used."
       }
     ],
-    "lastUpdated": null
+    "lastUpdated": null,
+    "photo": "/photos/categories/lithium-batteries.jpg"
   },
   {
     "name": "Starting batteries",
@@ -1375,7 +1376,8 @@
         "description": "Price per tested gallon per hour at the middle test head height, plus warranty length and terms."
       }
     ],
-    "lastUpdated": null
+    "lastUpdated": null,
+    "photo": "/photos/categories/bilge-pumps.jpg"
   },
   {
     "name": "Float switches",
@@ -2120,7 +2122,8 @@
         "description": "Cost per square foot coated, spread across the months it keeps beading in the durability test."
       }
     ],
-    "lastUpdated": null
+    "lastUpdated": null,
+    "photo": "/photos/categories/ceramic-coatings.jpg"
   },
   {
     "name": "Boat soaps",
@@ -2553,7 +2556,8 @@
         "description": "Price weighed against fabric life in the UV test, plus warranty length and what it covers."
       }
     ],
-    "lastUpdated": null
+    "lastUpdated": null,
+    "photo": "/photos/categories/boat-covers.jpg"
   },
   {
     "name": "Bimini tops",

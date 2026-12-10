@@ -152,7 +152,12 @@ for (const h of diagram.hotspots) if (!catBySlug.has(h.category)) err(`boat-diag
 // Home photos: a path that is set must point at a file in /public.
 const publicDir = path.join(root, "..", "public");
 const home = readJson("home.json");
-for (const [file, photo] of [["home.json heroPhoto", home.heroPhoto], ["boat-diagram.json photo", diagram.photo]]) {
+const photoRefs = [
+  ["home.json heroPhoto", home.heroPhoto],
+  ["boat-diagram.json photo", diagram.photo],
+  ...categories.map((c) => [`categories.json ${c.slug} photo`, c.photo]),
+];
+for (const [file, photo] of photoRefs) {
   if (photo && !fs.existsSync(path.join(publicDir, photo))) err(`${file}: "${photo}" is not in /public`);
 }
 const featured = readJson("featured.json");
