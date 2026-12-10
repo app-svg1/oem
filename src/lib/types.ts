@@ -150,8 +150,15 @@ export type Hotspot = {
   ty: number;
 };
 
+/** content/home.json: the home hero. */
+export type HomeHero = {
+  /** Photo path under /public, e.g. "/photos/home/hero.jpg"; null shows the plain navy hero. */
+  heroPhoto: string | null;
+  heroPhotoAlt: string;
+};
+
 export type BoatDiagram = {
-  /** Photo path under /public once the real photo exists; null shows the drawn placeholder. */
+  /** Photo path under /public, e.g. "/photos/home/boat-side.jpg"; null shows the drawn placeholder. */
   photo: string | null;
   photoAlt: string;
   hotspots: Hotspot[];

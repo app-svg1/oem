@@ -13,6 +13,7 @@ import type {
   FeaturedList,
   FieldStudy,
   FieldStudyFrontmatter,
+  HomeHero,
   Pro,
   Problem,
   Product,
@@ -175,6 +176,10 @@ export function getAuthor(id: string): Author | undefined {
 }
 
 /* Home page and featured list */
+
+export function getHomeHero(): HomeHero {
+  return readJson<HomeHero>("home.json");
+}
 
 export function getBoatDiagram(): BoatDiagram {
   return readJson<BoatDiagram>("boat-diagram.json");

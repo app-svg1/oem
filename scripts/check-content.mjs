@@ -149,6 +149,12 @@ for (const { file, data: p } of readDir("pros")) {
 const diagram = readJson("boat-diagram.json");
 if (diagram.hotspots.length !== 15) warn(`boat-diagram.json has ${diagram.hotspots.length} hotspots (plan says 15).`);
 for (const h of diagram.hotspots) if (!catBySlug.has(h.category)) err(`boat-diagram hotspot ${h.number}: category "${h.category}" does not exist`);
+// Home photos: a path that is set must point at a file in /public.
+const publicDir = path.join(root, "..", "public");
+const home = readJson("home.json");
+for (const [file, photo] of [["home.json heroPhoto", home.heroPhoto], ["boat-diagram.json photo", diagram.photo]]) {
+  if (photo && !fs.existsSync(path.join(publicDir, photo))) err(`${file}: "${photo}" is not in /public`);
+}
 const featured = readJson("featured.json");
 for (const i of featured.items) if (!catBySlug.has(i.category)) err(`featured.json: category "${i.category}" does not exist`);
 const problems = readJson("problems.json");

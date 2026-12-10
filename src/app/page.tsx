@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
+import Image from "next/image";
+import { Fragment } from "react";
 import { BoatDiagram, type DiagramHotspot } from "@/components/home/BoatDiagram";
 import { BoatSilhouette } from "@/components/home/BoatSilhouette";
 import {
-  BootStripe,
   Button,
   JsonLd,
   LockIcon,
@@ -17,8 +18,12 @@ import {
 import {
   categoryHref,
   getBoatDiagram,
+  getCategories,
   getCategory,
+  getDepartments,
   getFeaturedList,
+  getHomeHero,
+  getProducts,
   getPros,
   getRankedProducts,
 } from "@/lib/content";
@@ -71,6 +76,7 @@ const principles = [
 
 export default function Home() {
   const searchItems = buildSearchItems();
+  const hero = getHomeHero();
 
   const diagram = getBoatDiagram();
   const hotspots: DiagramHotspot[] = [...diagram.hotspots]
@@ -95,6 +101,14 @@ export default function Home() {
     .slice(0, TILE_COUNT);
 
   const pros = getPros();
+
+  const testedCount = getProducts().filter((p) => typeof p.score === "number").length;
+  const stats = [
+    { value: getCategories().length, label: "categories" },
+    { value: getDepartments().length, label: "departments" },
+    ...(testedCount > 0 ? [{ value: testedCount, label: "products tested" }] : []),
+    ...(pros.length > 0 ? [{ value: pros.length, label: "local pros" }] : []),
+  ];
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -128,10 +142,24 @@ export default function Home() {
     <>
       <JsonLd data={jsonLd} />
 
-      {/* Hero */}
-      <section aria-labelledby="home-title" className="bg-navy text-paper">
+      {/* Hero: as in the export, the photo fills the section under a flat navy scrim (no gradient),
+          so the white headline and trust line keep their contrast wherever the boat sits. */}
+      <section aria-labelledby="home-title" className="relative overflow-hidden bg-navy text-paper">
+        {hero.heroPhoto ? (
+          <>
+            <Image
+              src={hero.heroPhoto}
+              alt={hero.heroPhotoAlt}
+              fill
+              priority
+              sizes="100vw"
+              className="object-cover object-[70%_center] sm:object-center"
+            />
+            <div aria-hidden="true" className="absolute inset-0 bg-navy/55" />
+          </>
+        ) : null}
         {/* The export's hero padding is 64px (its py-3xl), not the 80px of the sections below. */}
-        <div className="page-container py-xl sm:py-2xl">
+        <div className="page-container relative py-xl sm:py-2xl">
           <div className="flex max-w-[760px] flex-col gap-lg">
             <h1
               id="home-title"
@@ -140,13 +168,25 @@ export default function Home() {
               The right gear for your boat. The right pro to install it.
             </h1>
             <SearchField items={searchItems} variant="home" id="home-search" />
-            <p className="inline-flex items-center gap-sm font-body text-[15px] leading-[22px] text-paper">
-              <LockIcon size={18} className="shrink-0" />
-              Free. No login. No paid rankings.
-            </p>
+            <div className="flex flex-col gap-md">
+              <p className="inline-flex items-center gap-sm font-body text-[15px] leading-[22px] text-paper">
+                <LockIcon size={18} className="shrink-0" />
+                Free. No login. No paid rankings.
+              </p>
+              {/* The export's stat row, with real counts only: tested products and pros appear once there are some. */}
+              <p className="flex flex-wrap items-center gap-x-md gap-y-xs border-t border-paper/25 pt-md font-body text-[15px] leading-[22px] text-paper tabular-nums">
+                {stats.map((s, i) => (
+                  <Fragment key={s.label}>
+                    {i > 0 ? <span aria-hidden="true">·</span> : null}
+                    <span>
+                      <strong className="font-semibold">{s.value.toLocaleString("en-US")}</strong> {s.label}
+                    </span>
+                  </Fragment>
+                ))}
+              </p>
+            </div>
           </div>
         </div>
-        <BootStripe />
       </section>
 
       {/* Boat diagram */}
