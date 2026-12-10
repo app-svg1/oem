@@ -1,0 +1,17 @@
+{
+  "slug": "example-lithium-battery-100ah",
+  "name": "Example 100Ah Lithium Battery",
+  "brand": "Example Brand",
+  "category": "lithium-batteries",
+  "photo": null,
+  "photoAlt": "Example 100Ah lithium battery on a studio grey background",
+  "specs": [
+    { "label": "Capacity", "value": "100Ah" },
+    { "label": "Weight", "value": "26 lb" },
+    { "label": "Group size", "value": "Group 31" }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

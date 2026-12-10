@@ -11,6 +11,7 @@
   --color-navy-2: #16303a; /* slightly lifted navy for hover/dividers on navy */
   --color-orange: #ff7f4d; /* accent: stripes, buttons, hotspots */
   --color-orange-text: #c45326; /* orange used for text on light backgrounds */
+  --color-orange-text-deep: #ad4921; /* orange text on the stone/fog tints (#c45326 is only 3.8:1 on stone, 4.2:1 on fog) */
   --color-stone: #ecebe6; /* tiles */
   --color-fog: #f4f6f7; /* light section backgrounds */
   --color-studio: #d9dcda; /* studio grey: product photo backdrop */
@@ -52,14 +53,28 @@
     line-height: 0.95;
   }
 
+  /* Orange ring with a navy inner edge: the orange alone is only 2.5:1 on white,
+     the navy edge carries it on light surfaces and the orange on navy. */
   :focus-visible {
     outline: 2px solid var(--color-orange);
     outline-offset: 2px;
+    box-shadow: 0 0 0 2px var(--color-navy);
   }
 
   ::selection {
     background: var(--color-orange);
     color: var(--color-navy);
+  }
+}
+
+/*
+ * Small orange text (eyebrows, badges, meta) on the stone and fog tints switches to the
+ * deeper orange so it keeps 4.5:1. :where() keeps the specificity of a single class, and
+ * this sits after the generated utilities, so hover/focus colors still win.
+ */
+@layer utilities {
+  :where(.bg-stone, .bg-fog) .text-orange-text {
+    color: var(--color-orange-text-deep);
   }
 }
 
@@ -86,5 +101,196 @@
   padding-inline: 1.25rem;
   @media (min-width: 768px) {
     padding-inline: 2.5rem;
+  }
+}
+
+/* Prose
+ * Typography for MDX bodies, used by <Prose> (src/components/ui/Prose.tsx).
+ * 18px/1.65 body, display caps h2/h3, orange-text links, hairline-ruled tables,
+ * orange list markers. In the components layer so utilities (e.g. max-w-none) win.
+ */
+@layer components {
+  .bfb-prose {
+    max-width: 42rem;
+    font-size: 1.125rem;
+    line-height: 1.65;
+    color: var(--color-ink);
+    overflow-wrap: break-word;
+
+    & > :first-child {
+      margin-top: 0;
+    }
+    & > :last-child {
+      margin-bottom: 0;
+    }
+
+    & p,
+    & ul,
+    & ol,
+    & blockquote,
+    & figure,
+    & table,
+    & pre {
+      margin-block: 0 1.25em;
+    }
+
+    & h2,
+    & h3,
+    & h4 {
+      font-family: var(--font-display);
+      font-weight: 700;
+      text-transform: uppercase;
+      color: var(--color-navy);
+      text-wrap: balance;
+      scroll-margin-top: 6rem;
+    }
+    & h2 {
+      margin: 2.25em 0 0.6em;
+      font-size: 2rem;
+      line-height: 0.95;
+      letter-spacing: -0.01em;
+      @media (min-width: 768px) {
+        font-size: 2.5rem;
+      }
+    }
+    & h3 {
+      margin: 1.75em 0 0.5em;
+      font-size: 1.5rem;
+      line-height: 1;
+      @media (min-width: 768px) {
+        font-size: 1.75rem;
+      }
+    }
+    & h4 {
+      margin: 1.5em 0 0.4em;
+      font-family: var(--font-sans);
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      line-height: 1.2;
+    }
+    & h2 + *,
+    & h3 + *,
+    & h4 + * {
+      margin-top: 0;
+    }
+
+    & a {
+      color: var(--color-orange-text);
+      font-weight: 600;
+      text-decoration-line: underline;
+      text-decoration-thickness: 1px;
+      text-underline-offset: 0.2em;
+      transition: color 150ms, text-decoration-color 150ms;
+    }
+    & a:hover {
+      color: var(--color-navy);
+      text-decoration-color: var(--color-orange);
+    }
+
+    & strong {
+      font-weight: 700;
+      color: var(--color-navy);
+    }
+
+    & ul,
+    & ol {
+      padding-left: 1.4em;
+    }
+    & ul {
+      list-style-type: square;
+    }
+    & ol {
+      list-style-type: decimal;
+    }
+    & li {
+      margin-block: 0.4em;
+      padding-left: 0.25em;
+    }
+    & li::marker {
+      color: var(--color-orange);
+    }
+    & ol > li::marker {
+      color: var(--color-orange-text);
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+    }
+
+    & blockquote {
+      border-left: 3px solid var(--color-orange);
+      padding: 0.1em 0 0.1em 1.25em;
+      font-family: var(--font-display);
+      font-size: 1.5em;
+      font-weight: 600;
+      line-height: 1.15;
+      color: var(--color-navy);
+      text-wrap: balance;
+    }
+    & blockquote p {
+      margin-bottom: 0.5em;
+    }
+
+    & hr {
+      margin-block: 2.5em;
+      border: 0;
+      border-top: 1px solid var(--color-hairline);
+    }
+
+    /* Cells wrap on phones. For very wide tables, wrap them in <div className="overflow-x-auto">. */
+    & table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.9375rem;
+      line-height: 1.4;
+      font-variant-numeric: tabular-nums lining-nums;
+    }
+    & th {
+      padding: 0 1em 0.6em 0;
+      border-bottom: 1px solid var(--color-navy);
+      text-align: left;
+      vertical-align: bottom;
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--color-muted);
+      white-space: nowrap;
+    }
+    & td {
+      padding: 0.75em 1em 0.75em 0;
+      border-bottom: 1px solid var(--color-hairline);
+      vertical-align: top;
+    }
+
+    & code {
+      font-size: 0.875em;
+      background: var(--color-fog);
+      border: 1px solid var(--color-hairline);
+      padding: 0.1em 0.35em;
+    }
+    & pre {
+      overflow-x: auto;
+      background: var(--color-fog);
+      border: 1px solid var(--color-hairline);
+      padding: 1em 1.25em;
+      font-size: 0.875rem;
+      line-height: 1.5;
+    }
+    & pre code {
+      background: none;
+      border: 0;
+      padding: 0;
+    }
+
+    & img {
+      max-width: 100%;
+      height: auto;
+    }
+    & figcaption {
+      margin-top: 0.6em;
+      font-size: 0.875rem;
+      color: var(--color-muted);
+    }
   }
 }

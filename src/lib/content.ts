@@ -23,13 +23,19 @@ function readJson<T>(relPath: string): T {
   return JSON.parse(fs.readFileSync(path.join(CONTENT_DIR, relPath), "utf8")) as T;
 }
 
+/**
+ * Set CONTENT_INCLUDE_EXAMPLES=1 to include the "_example" files when checking
+ * layouts locally. Never set it on Vercel.
+ */
+const INCLUDE_EXAMPLES = process.env.CONTENT_INCLUDE_EXAMPLES === "1";
+
 /** Reads every *.json in a folder, skipping files that start with "_" (examples, drafts). */
 function readJsonDir<T>(relDir: string): T[] {
   const dir = path.join(CONTENT_DIR, relDir);
   if (!fs.existsSync(dir)) return [];
   return fs
     .readdirSync(dir)
-    .filter((f) => f.endsWith(".json") && !f.startsWith("_"))
+    .filter((f) => f.endsWith(".json") && (INCLUDE_EXAMPLES || !f.startsWith("_")))
     .sort()
     .map((f) => JSON.parse(fs.readFileSync(path.join(dir, f), "utf8")) as T);
 }

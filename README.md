@@ -1,36 +1,45 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Best for Boats
 
-## Getting Started
+The consumer site for Best for Boats: a free, no-login site that ranks boat products and links each one to local South Florida detailers and installers. Built from `docs/build-plan.md`.
 
-First, run the development server:
+- **Stack:** Next.js 16 (App Router, TypeScript), Tailwind CSS v4, Barlow and Barlow Condensed via `next/font`, MDX for Field Studies, JSON content files, Formspree forms, Vercel hosting.
+- **Design rules:** `docs/DESIGN-SYSTEM.md` (tokens live in `src/app/globals.css`, shared parts in `src/components/ui`). Check them at `/components`.
+- **Content:** everything on the site comes from `/content`. See `content/README.md` for how to add products, pros and Field Studies, and the data rules.
+
+## Run it
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+npm run dev          # http://localhost:3000
+npm run check        # content rules + TypeScript + lint
+npm run build        # production build
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+To see how tested products and pro listings look before real ones exist, start the dev server with the example records turned on:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+CONTENT_INCLUDE_EXAMPLES=1 npm run dev
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Settings (Vercel environment variables)
 
-## Learn More
+| Name | What it's for |
+| --- | --- |
+| `NEXT_PUBLIC_SITE_URL` | The live address, e.g. `https://bestforboats.com`. Used for the sitemap and links shared on social media. |
+| `NEXT_PUBLIC_FORMSPREE_SIGNUP_ID` | Formspree form ID for the email signup (the part after `formspree.io/f/`). |
+| `NEXT_PUBLIC_FORMSPREE_SHOP_ID` | Formspree form ID for the List your shop form. |
 
-To learn more about Next.js, take a look at the following resources:
+Until the form IDs are set, both forms say they aren't connected yet instead of pretending to send.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Project layout
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```
+content/            Rankings, products, pros, Field Studies (the site's data)
+design/             Put DESIGN.md and the Stitch exports here (reference only)
+docs/               Build plan and design-system spec
+public/photos/      Your photos
+scripts/            Content checker and screenshot helper
+src/app/            Pages (one folder per route)
+src/components/ui/  Shared components (nav, footer, rows, cards…)
+src/lib/            Content loaders, types and site settings
+```

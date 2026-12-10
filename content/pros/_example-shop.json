@@ -1,0 +1,15 @@
+{
+  "slug": "example-marine-electronics",
+  "businessName": "Example Marine Electronics",
+  "city": "Miami",
+  "serviceArea": ["Miami", "Coconut Grove", "Key Biscayne"],
+  "type": "shop",
+  "services": ["Battery and charger installs", "Chartplotter and radar installs", "VHF installs"],
+  "categories": ["lithium-batteries", "battery-chargers", "chartplotters", "vhf-radios", "vhf-antennas"],
+  "phone": "(305) 555-0100",
+  "email": "hello@example.com",
+  "photos": [],
+  "rating": null,
+  "verifiedDate": null,
+  "description": "EXAMPLE ONLY. Shows how a shop listing looks."
+}

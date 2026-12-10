@@ -1,0 +1,15 @@
+{
+  "slug": "example-marine-detailing",
+  "businessName": "Example Marine Detailing",
+  "city": "Fort Lauderdale",
+  "serviceArea": ["Fort Lauderdale", "Pompano Beach", "Dania Beach"],
+  "type": "mobile",
+  "services": ["Ceramic coating", "Wash and wax", "Oxidation removal"],
+  "categories": ["ceramic-coatings", "boat-wax", "gelcoat-compounds"],
+  "phone": "(954) 555-0100",
+  "website": "https://example.com",
+  "photos": [],
+  "rating": null,
+  "verifiedDate": null,
+  "description": "Mobile detailing at your slip or lift. Ceramic coatings, compounding and regular wash-downs."
+}

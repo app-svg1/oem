@@ -55,7 +55,7 @@ export function Nav() {
           </Link>
           <button
             type="button"
-            className="inline-flex h-10 w-10 items-center justify-center rounded-[4px] border border-white/30 lg:hidden"
+            className="inline-flex h-11 w-11 items-center justify-center rounded-[4px] border border-white/30 lg:hidden"
             aria-expanded={open}
             aria-controls="mobile-menu"
             aria-label={open ? "Close menu" : "Open menu"}

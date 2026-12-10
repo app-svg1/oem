@@ -9,7 +9,8 @@ The build plan says the Stitch designs are the spec. **The Stitch exports and `D
 | navy | `#0C1E24` | `bg-navy` `text-navy` `text-ink` | Headers, bands, footer, body text |
 | navy-2 | `#16303A` | `bg-navy-2` | Hover/divider on navy |
 | orange | `#FF7F4D` | `bg-orange` `border-orange` | Accent: boot stripe, primary buttons, hotspots, active nav underline. Text in orange only on navy. |
-| orange-text | `#C45326` | `text-orange-text` | Orange text on white/stone/fog (accessible contrast) |
+| orange-text | `#C45326` | `text-orange-text` | Orange text on white. Inside `bg-stone`/`bg-fog` it switches to orange-text-deep automatically. |
+| orange-text-deep | `#AD4921` | `text-orange-text-deep` | Orange text on stone/fog tints (4.5:1 contrast) |
 | stone | `#ECEBE6` | `bg-stone` | Tiles |
 | fog | `#F4F6F7` | `bg-fog` | Light section bands |
 | studio | `#D9DCDA` | `bg-studio` | Product photo backdrop and photo placeholders |
@@ -51,14 +52,14 @@ Import from `@/components/ui`. Names and props are the contract the pages use.
 | `SectionHeader` | `eyebrow?`, `title`, `intro?`, `action?: {label, href}` | Display title left, "See all →" link right on desktop, stacked on phones. |
 | `Ledger` | `items: {label, value}[]`, `columns?: 1 \| 2 \| 3 \| 4`, `tone?: "light" \| "dark"` | Small all-caps labels over values, each pair on a hairline (top border). Values in `nums`. |
 | `IndexList` + `IndexRow` | `number`, `title`, `subtitle?`, `meta?` (count or score text), `href` | Big display number (`01`) in a fixed column, name in display caps, subtitle below in muted body, meta right-aligned in `nums`, arrow at far right. Hairline between rows. Whole row is the link; hover turns number and arrow orange. Phones: number shrinks, meta moves under subtitle. |
-| `RankRow` | `rank?`, `product`, `href` | Rank number (display, large), product photo on studio grey (square), name + brand, `#1 pick` badge on rank 1, score big `9.2` with `/10` small. **No rank and no score for untested products:** show `Badge tone="pending"` instead. |
+| `RankList` + `RankRow` | `rank?`, `product`, `href` (rows are `<li>`, wrap in `RankList`) | Rank number (display, large), product photo on studio grey (square), name + brand, `#1 pick` badge on rank 1, score big `9.2` with `/10` small. **No rank and no score for untested products:** show `Badge tone="pending"` instead. |
 | `Score` | `score: number`, `size?` | `9.2` in display bold + `/10` in label type, `nums`. Only ever given a real tested score. |
 | `TileGrid` + `Tile` | `href`, `eyebrow?`, `title`, `body?`, `size: "sm" \| "md" \| "lg" \| "wide" \| "tall"` | Stone bg, 10px radius, uneven sizes in a 12-column grid on desktop (lg = 8 cols × 2 rows, md = 4 × 2, sm = 4 × 1, wide = 8 × 1, tall = 4 × 2), single column on phones. Arrow bottom-right. |
 | `PostCard` | `post` (FieldStudy), `size?` | Photo (or placeholder) on top, TESTED/TIP badge, headline in display caps, meta line `label`: department · N min read. |
 | `ProCard` | `pro` (Pro) | Work photo (or placeholder), business name, city + mobile/shop, rating only if it has a named source, Call (tel:) and Request a quote buttons. |
 | `SearchField` (client) | `items: SearchItem[]`, `variant: "navy" \| "orange"`, `placeholder?`, `id?` | White field, 64px tall, 10px radius, button attached at right (navy or orange). Typeahead list of matching departments/categories under it; Enter opens the first match; arrow keys move. Phones: full width, button stays attached. |
 | `BigWordHeader` | `word`, `eyebrow?`, `title`, `intro?`, `children?` | Navy band. Huge cropped word in display caps (e.g. `Ranked.`, `Power.`) at `clamp(7rem, 24vw, 22rem)`, white at ~8–12% opacity or outlined, bleeding off the bottom/right edge (cropped by `overflow-hidden`). Title/intro sit above it in white. Boot stripe at the bottom edge. |
-| `PhotoPlaceholder` | `shot: string`, `aspect?: string`, `className?` | Studio grey block with a small camera icon and `label` text "Photo to come" plus the planned shot. **Used everywhere a photo would go until real photos exist.** Never use stock or AI images. |
+| `Photo` / `PhotoPlaceholder` | `src?`, `alt`, `shot: string`, `aspect?: string`, `decorative?`, `compact?`, `className?` | Studio grey block with a small camera icon and `label` text "Photo to come" plus the planned shot. **Used everywhere a photo would go until real photos exist.** Never use stock or AI images. |
 | `Breadcrumbs` | `items: {label, href?}[]`, `tone?` | `label` type, `/` separators. |
 | `EmptyState` | `title`, `body`, `action?` | Fog band, hairline border, display title. Used for "not ranked yet", "no pros listed yet". |
 | `Prose` | `children` | Typography for MDX bodies: 18px/1.65 body, display caps h2/h3, orange-text links, hairline-ruled tables, list markers in orange. |

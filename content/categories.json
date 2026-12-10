@@ -3,712 +3,3291 @@
     "name": "Lithium batteries",
     "slug": "lithium-batteries",
     "department": "batteries-and-power",
-    "description": "",
-    "criteria": [],
+    "description": "Lithium (LiFePO4) house and trolling batteries. Usable capacity, protection and heat life matter most.",
+    "criteria": [
+      {
+        "name": "Usable capacity",
+        "weight": 25,
+        "description": "Full charge, then a constant-current bench discharge to the protection cutoff, with the amp-hours delivered compared against the rating."
+      },
+      {
+        "name": "Battery protection",
+        "weight": 20,
+        "description": "Overcharge, over-discharge, short-circuit and overheat faults set up on a fused bench rig to see whether the built-in protection cuts off and recovers cleanly."
+      },
+      {
+        "name": "Heat tolerance",
+        "weight": 15,
+        "description": "Capacity and charge acceptance retested, and terminals checked for corrosion, after weeks in a closed compartment on a South Florida boat in summer."
+      },
+      {
+        "name": "Capacity fade",
+        "weight": 15,
+        "description": "Capacity remeasured after repeated full charge and discharge cycles on an automated rig, to track how fast it drops."
+      },
+      {
+        "name": "Monitoring accuracy",
+        "weight": 10,
+        "description": "State of charge shown by the battery's app or display, if it has one, compared with a calibrated shunt during the capacity test."
+      },
+      {
+        "name": "Value and warranty",
+        "weight": 15,
+        "description": "Price per measured usable amp-hour, plus warranty length and what voids it, such as install location or the charger used."
+      }
+    ],
     "lastUpdated": null
   },
   {
     "name": "AGM batteries",
     "slug": "agm-batteries",
     "department": "batteries-and-power",
-    "description": "",
-    "criteria": [],
+    "description": "Sealed AGM batteries for starting, house and dual-purpose use. Stored energy, cranking and heat life matter.",
+    "criteria": [
+      {
+        "name": "Reserve capacity",
+        "weight": 25,
+        "description": "Minutes to 10.5 volts at a constant 25 amp draw on the bench, compared with the rated reserve capacity."
+      },
+      {
+        "name": "Cranking power",
+        "weight": 20,
+        "description": "Rated marine cranking current drawn for 30 seconds on a load tester from full charge, recording how far voltage sags."
+      },
+      {
+        "name": "Deep-cycle endurance",
+        "weight": 20,
+        "description": "Capacity remeasured after repeated 50 percent discharges on an automated rig, to see how quickly it fades."
+      },
+      {
+        "name": "Heat and self-discharge",
+        "weight": 15,
+        "description": "Resting voltage and capacity tracked while the battery sits unused in a hot console or bilge through a South Florida summer."
+      },
+      {
+        "name": "Value and warranty",
+        "weight": 20,
+        "description": "Price per measured amp-hour, plus full-replacement and prorated warranty terms."
+      }
+    ],
     "lastUpdated": null
   },
   {
     "name": "Battery chargers",
     "slug": "battery-chargers",
     "department": "batteries-and-power",
-    "description": "",
-    "criteria": [],
+    "description": "Onboard chargers that keep banks full at the dock. Correct charge profiles and real output matter most.",
+    "criteria": [
+      {
+        "name": "Charge accuracy",
+        "weight": 25,
+        "description": "Bulk, absorption and float voltages logged on lithium, AGM and flooded settings and compared with each battery type's recommended values."
+      },
+      {
+        "name": "Output and recharge time",
+        "weight": 20,
+        "description": "Timed recharge of a discharged bank on the bench, logging actual output current against the rating."
+      },
+      {
+        "name": "Heat derating",
+        "weight": 15,
+        "description": "Output logged at full load inside a closed compartment on a hot day, to see when and how far it cuts back."
+      },
+      {
+        "name": "Water and corrosion",
+        "weight": 15,
+        "description": "Hose spray test against the stated protection rating, then case, connectors and cables inspected after months of salt air on a South Florida boat."
+      },
+      {
+        "name": "Setup and monitoring",
+        "weight": 10,
+        "description": "How easy it is to pick the battery type, set up multiple banks and read charge status on the unit or app."
+      },
+      {
+        "name": "Value and warranty",
+        "weight": 15,
+        "description": "Price per amp of measured output, plus warranty length and how support answers a warranty question from an ordinary buyer."
+      }
+    ],
     "lastUpdated": null
   },
   {
     "name": "Marine solar panels",
     "slug": "marine-solar-panels",
     "department": "batteries-and-power",
-    "description": "",
-    "criteria": [],
+    "description": "Rigid and flexible panels for T-tops, biminis and cabin tops. Real output on a hot boat matters most.",
+    "criteria": [
+      {
+        "name": "Real-world output",
+        "weight": 35,
+        "description": "Daily energy harvest logged side by side on the same South Florida boat, each on the same controller model, compared per rated watt and per square foot."
+      },
+      {
+        "name": "Partial shade",
+        "weight": 15,
+        "description": "Output measured with the same strip of each panel shaded, as a rail or antenna would, plus a thermal camera check for hot spots."
+      },
+      {
+        "name": "Sun and salt durability",
+        "weight": 20,
+        "description": "Output retested, and surface, frame, junction box and connectors inspected, after months of sun and spray on a South Florida boat."
+      },
+      {
+        "name": "Mounting and build",
+        "weight": 15,
+        "description": "How well it mounts to rails, canvas or curved decks, and whether the cable exit and connectors keep water out."
+      },
+      {
+        "name": "Value and warranty",
+        "weight": 15,
+        "description": "Price per watt of measured output, plus the warranty on power loss and workmanship."
+      }
+    ],
     "lastUpdated": null
   },
   {
     "name": "Inverters",
     "slug": "inverters",
     "department": "batteries-and-power",
-    "description": "",
-    "criteria": [],
+    "description": "Inverters that run AC gear from the battery bank. Steady output, clean power and low idle draw matter most.",
+    "criteria": [
+      {
+        "name": "Sustained output",
+        "weight": 25,
+        "description": "Runs a resistive load at its rated continuous wattage for 1 hour on the bench, logging whether it holds output or shuts down."
+      },
+      {
+        "name": "Surge handling",
+        "weight": 15,
+        "description": "Starts motor loads such as a fridge compressor, blender and power tool, recording any trips or voltage dips."
+      },
+      {
+        "name": "Power quality",
+        "weight": 15,
+        "description": "Output waveform and voltage checked on an oscilloscope at no load, half load and full load."
+      },
+      {
+        "name": "Efficiency and idle draw",
+        "weight": 20,
+        "description": "DC input and AC output measured at several loads, plus the current it draws with nothing plugged in."
+      },
+      {
+        "name": "Heat and corrosion",
+        "weight": 10,
+        "description": "Full-load runs inside a closed, hot compartment, and terminals and fan inspected after months aboard in salt air."
+      },
+      {
+        "name": "Value and warranty",
+        "weight": 15,
+        "description": "Price per watt of measured continuous output, plus warranty length and how support answers a warranty question from an ordinary buyer."
+      }
+    ],
     "lastUpdated": null
   },
   {
     "name": "Chartplotters",
     "slug": "chartplotters",
     "department": "navigation-and-electronics",
-    "description": "",
-    "criteria": [],
+    "description": "Helm displays for charts and routes. Sunlight readability and a fast, simple interface matter most.",
+    "criteria": [
+      {
+        "name": "Sunlight readability",
+        "weight": 25,
+        "description": "Screens compared side by side at the helm in midday South Florida sun, with and without polarized sunglasses, from several angles."
+      },
+      {
+        "name": "Ease of use",
+        "weight": 20,
+        "description": "Timed tasks such as building a route, dropping a waypoint and finding a setting, done with wet hands by testers new to the unit."
+      },
+      {
+        "name": "Speed and accuracy",
+        "weight": 15,
+        "description": "Boot time, chart redraw while zooming and panning, and GPS position checked against a surveyed reference point."
+      },
+      {
+        "name": "Chart detail",
+        "weight": 15,
+        "description": "Built-in and add-on charts compared on the same South Florida channels, flats and markers against what testers find on the water."
+      },
+      {
+        "name": "Durability",
+        "weight": 10,
+        "description": "Spray test against the rated protection, then screen, buttons and connectors inspected after months of sun and spray at an open helm."
+      },
+      {
+        "name": "Value and support",
+        "weight": 15,
+        "description": "Price for the screen size and features, the yearly cost of chart updates, and the maker's record of software updates for older models."
+      }
+    ],
     "lastUpdated": null
   },
   {
     "name": "Fish finders",
     "slug": "fish-finders",
     "department": "navigation-and-electronics",
-    "description": "",
-    "criteria": [],
+    "description": "Sonar units and transducers for finding fish, bait and structure. Clear returns at speed and depth matter.",
+    "criteria": [
+      {
+        "name": "Target clarity",
+        "weight": 25,
+        "description": "Standard 2D sonar returns over the same known wrecks, reefs and bait schools compared side by side, with transducers in the same mounting position."
+      },
+      {
+        "name": "Imaging detail",
+        "weight": 20,
+        "description": "Down and side imaging run over the same marked structure and scored on how clearly the bottom and objects show."
+      },
+      {
+        "name": "Performance at speed",
+        "weight": 15,
+        "description": "Whether bottom tracking holds and the picture stays clean at cruising speed, on the same hull and route."
+      },
+      {
+        "name": "Depth range and accuracy",
+        "weight": 15,
+        "description": "Readings on shallow flats checked against a lead line, and offshore against charted depths, noting how deep each unit keeps the bottom."
+      },
+      {
+        "name": "Ease of use",
+        "weight": 10,
+        "description": "Timed setup of sensitivity, range and display modes, and how readable the screen is in direct sun."
+      },
+      {
+        "name": "Value and warranty",
+        "weight": 15,
+        "description": "Price for the sonar types included, counting the transducer, plus warranty length."
+      }
+    ],
     "lastUpdated": null
   },
   {
     "name": "Marine radar",
     "slug": "marine-radar",
     "department": "navigation-and-electronics",
-    "description": "",
-    "criteria": [],
+    "description": "Dome and open-array radar for seeing boats, land and storms. Target detection and clutter control matter most.",
+    "criteria": [
+      {
+        "name": "Target detection",
+        "weight": 30,
+        "description": "Range at which known targets such as channel markers, small boats and shoreline first appear, logged from the same boat and mount height."
+      },
+      {
+        "name": "Clutter and rain filtering",
+        "weight": 20,
+        "description": "How well small targets stay visible in sea clutter and inside South Florida summer squalls, using auto and manual filters."
+      },
+      {
+        "name": "Separation and short range",
+        "weight": 15,
+        "description": "Whether two close targets show as separate returns, and how near the boat small targets still show, such as markers in a narrow channel."
+      },
+      {
+        "name": "Tracking and alarms",
+        "weight": 10,
+        "description": "Accuracy of target tracking and guard-zone alarms, checked against a cooperating boat on a known course and speed."
+      },
+      {
+        "name": "Power and durability",
+        "weight": 10,
+        "description": "Current draw on standby and transmit, and the dome or array, seals and connectors inspected after months of sun and spray."
+      },
+      {
+        "name": "Value and warranty",
+        "weight": 15,
+        "description": "Price for the measured detection range and features, plus warranty length."
+      }
+    ],
     "lastUpdated": null
   },
   {
     "name": "Autopilots",
     "slug": "autopilots",
     "department": "navigation-and-electronics",
-    "description": "",
-    "criteria": [],
+    "description": "Systems that steer to a heading or route. Course holding in real seas and quick manual override matter most.",
+    "criteria": [
+      {
+        "name": "Course holding",
+        "weight": 30,
+        "description": "Heading error logged over set runs in calm water and in following and quartering seas on the same boat."
+      },
+      {
+        "name": "Route and turn accuracy",
+        "weight": 15,
+        "description": "How closely it follows a set route and makes turns to new headings, compared with the plotted track."
+      },
+      {
+        "name": "Setup and controls",
+        "weight": 15,
+        "description": "Time to calibrate on a new install, and how easy it is to engage, adjust and disengage from the helm."
+      },
+      {
+        "name": "Manual override and alarms",
+        "weight": 15,
+        "description": "How quickly the helmsman can take over by hand, and whether alarms sound for off-course, power loss and sensor faults."
+      },
+      {
+        "name": "Drive durability",
+        "weight": 10,
+        "description": "Current draw and noise logged on runs, and the drive unit and connections inspected after a season in salt air."
+      },
+      {
+        "name": "Value and support",
+        "weight": 15,
+        "description": "Price for the boat size it can steer, counting the drive unit, plus warranty length and access to service in South Florida."
+      }
+    ],
     "lastUpdated": null
   },
   {
     "name": "VHF radios",
     "slug": "vhf-radios",
     "department": "communication",
-    "description": "",
-    "criteria": [],
+    "description": "Fixed-mount VHF radios with DSC for calling other boats and help. Clear audio and dependable DSC matter most.",
+    "criteria": [
+      {
+        "name": "Range and reception",
+        "weight": 20,
+        "description": "Transmit power measured with a wattmeter, and weak-signal reception at set distances from a fixed station, using the same antenna and mount."
+      },
+      {
+        "name": "Audio clarity",
+        "weight": 20,
+        "description": "Speaker loudness and clarity over engine and wind noise at cruising speed, plus mic clarity rated by the receiving station."
+      },
+      {
+        "name": "DSC and GPS",
+        "weight": 20,
+        "description": "DSC test calls and position requests between radios, and whether GPS position and MMSI setup work as described."
+      },
+      {
+        "name": "Ease of use",
+        "weight": 15,
+        "description": "Timed tasks such as going to channel 16, scanning and placing a DSC call, done by testers new to the radio."
+      },
+      {
+        "name": "Water and sun resistance",
+        "weight": 15,
+        "description": "Spray test against the rated protection, and display and buttons inspected after months on an open console in sun and salt."
+      },
+      {
+        "name": "Value and warranty",
+        "weight": 10,
+        "description": "Price for the features, such as built-in GPS, AIS and a remote mic, plus warranty length."
+      }
+    ],
     "lastUpdated": null
   },
   {
     "name": "Handheld VHF radios",
     "slug": "handheld-vhf-radios",
     "department": "communication",
-    "description": "",
-    "criteria": [],
+    "description": "Portable VHF radios for small boats, tenders and backup. Battery life, waterproofing and floating matter most.",
+    "criteria": [
+      {
+        "name": "Range and audio",
+        "weight": 20,
+        "description": "Two-way contact at set distances across open water, plus speaker loudness and clarity over wind and engine noise."
+      },
+      {
+        "name": "Battery life",
+        "weight": 20,
+        "description": "Hours from full charge on a standard 5 percent transmit, 5 percent receive and 90 percent standby cycle until shutdown."
+      },
+      {
+        "name": "Waterproofing and flotation",
+        "weight": 20,
+        "description": "Submersion at the rated depth and time, and whether it floats, stays on and can be spotted after being dropped in the water."
+      },
+      {
+        "name": "DSC and GPS",
+        "weight": 15,
+        "description": "Time to a GPS fix, DSC test calls between radios, and whether the distress button is easy to reach but hard to press by accident."
+      },
+      {
+        "name": "Ease of use",
+        "weight": 10,
+        "description": "Button feel with wet hands, screen readability in sun, and how quickly testers can get to channel 16."
+      },
+      {
+        "name": "Value and warranty",
+        "weight": 15,
+        "description": "Price for the features plus a spare battery, and whether the warranty covers water damage."
+      }
+    ],
     "lastUpdated": null
   },
   {
     "name": "VHF antennas",
     "slug": "vhf-antennas",
     "department": "communication",
-    "description": "",
-    "criteria": [],
+    "description": "Fixed antennas that decide how far a VHF radio reaches. Signal strength and salt durability matter most.",
+    "criteria": [
+      {
+        "name": "Signal performance",
+        "weight": 30,
+        "description": "Received signal strength from fixed stations at set distances in flat water and in chop, using the same radio, cable length and mount height."
+      },
+      {
+        "name": "SWR across the band",
+        "weight": 15,
+        "description": "Standing wave ratio measured across the marine VHF channels with an antenna analyzer, new and after the exposure test."
+      },
+      {
+        "name": "Sun and salt durability",
+        "weight": 25,
+        "description": "Fiberglass, ferrule and connector checked for chalking, cracking and corrosion after months of sun and spray on a South Florida boat."
+      },
+      {
+        "name": "Wind and mount strength",
+        "weight": 15,
+        "description": "How much it whips at cruising speed in chop, and whether the base stays tight after repeated lowering and raising."
+      },
+      {
+        "name": "Value and warranty",
+        "weight": 15,
+        "description": "Price for the length and measured signal, plus warranty length."
+      }
+    ],
     "lastUpdated": null
   },
   {
     "name": "EPIRBs and PLBs",
     "slug": "epirbs-and-plbs",
     "department": "communication",
-    "description": "",
-    "criteria": [],
+    "description": "Satellite beacons that alert rescuers. Only beacons with Cospas-Sarsat and FCC approval qualify to rank.",
+    "criteria": [
+      {
+        "name": "Activation",
+        "weight": 25,
+        "description": "Steps and time to deploy the antenna, reach the activation control with wet hands and run the self-test, always stopping short of a live alert."
+      },
+      {
+        "name": "GPS fix time",
+        "weight": 20,
+        "description": "Time to a position in the beacon's GPS self-test from a cold start on open water, repeated on several units within the maker's self-test limits."
+      },
+      {
+        "name": "Rescue features",
+        "weight": 15,
+        "description": "Return-link confirmation, strobe, and AIS or 121.5 MHz homing confirmed present, and checked in self-test where the beacon allows it."
+      },
+      {
+        "name": "Build and sealing",
+        "weight": 15,
+        "description": "Case, seals, antenna and bracket checked for cracking, UV damage and corrosion after months on a South Florida boat, then self-tested again."
+      },
+      {
+        "name": "Carry, mount and flotation",
+        "weight": 10,
+        "description": "Size, weight, how it attaches to a life jacket or mounts at the helm, and whether it floats, checked only where water can't trigger an alert."
+      },
+      {
+        "name": "Ownership costs",
+        "weight": 15,
+        "description": "Battery replacement interval and cost, release unit service where fitted, warranty, and how simple the required registration is."
+      }
+    ],
     "lastUpdated": null
   },
   {
     "name": "Marine stereos",
     "slug": "marine-stereos",
     "department": "audio",
-    "description": "",
-    "criteria": [],
+    "description": "Head units built to survive spray and sun on an open boat. Weather resistance and steady Bluetooth matter.",
+    "criteria": [
+      {
+        "name": "Sound quality",
+        "weight": 20,
+        "description": "Blind listening tests through the same speakers at set volumes, plus output power measured on the bench."
+      },
+      {
+        "name": "Screen readability",
+        "weight": 15,
+        "description": "Displays compared side by side in midday South Florida sun, with polarized sunglasses and from several angles."
+      },
+      {
+        "name": "Controls and connectivity",
+        "weight": 20,
+        "description": "Bluetooth pairing, range across the boat and dropouts, plus how easy the app, remotes and zone controls are to use."
+      },
+      {
+        "name": "Weather resistance",
+        "weight": 20,
+        "description": "Spray test against the rated protection, and screen, buttons and rear connectors inspected after months on an open console in sun and salt."
+      },
+      {
+        "name": "Battery draw",
+        "weight": 10,
+        "description": "Current drawn at a set volume and when switched off, measured on the bench, since boats often sit for days between trips."
+      },
+      {
+        "name": "Value and warranty",
+        "weight": 15,
+        "description": "Price for features such as zones, inputs and amp outputs, plus warranty length."
+      }
+    ],
     "lastUpdated": null
   },
   {
     "name": "Marine speakers",
     "slug": "marine-speakers",
     "department": "audio",
-    "description": "",
-    "criteria": [],
+    "description": "Speakers for consoles, gunwales and cabins. Clear sound over wind and engine noise and UV life matter most.",
+    "criteria": [
+      {
+        "name": "Sound quality",
+        "weight": 30,
+        "description": "Blind listening tests at set volumes using the same head unit and amp, plus frequency response measured with a calibrated mic."
+      },
+      {
+        "name": "Output over noise",
+        "weight": 20,
+        "description": "Sound level at set input power measured with a meter, and clarity judged underway over engine and wind noise."
+      },
+      {
+        "name": "Sun, salt and water",
+        "weight": 25,
+        "description": "Grilles, cones and surrounds checked for fading, cracking and corrosion after months exposed on a South Florida boat, then sound retested."
+      },
+      {
+        "name": "Fit and install",
+        "weight": 10,
+        "description": "Mounting depth, cutout size and grille and lighting wiring compared against common boat openings."
+      },
+      {
+        "name": "Value and warranty",
+        "weight": 15,
+        "description": "Price per pair for the measured sound and durability, plus warranty length."
+      }
+    ],
     "lastUpdated": null
   },
   {
     "name": "Tower speakers",
     "slug": "tower-speakers",
     "department": "audio",
-    "description": "",
-    "criteria": [],
+    "description": "Tower and T-top speakers that carry sound behind the boat. Output at distance and sun life matter most.",
+    "criteria": [
+      {
+        "name": "Output at distance",
+        "weight": 30,
+        "description": "Sound level measured with a meter at set distances behind the boat, where a rider or swimmer would be, at the same amp power."
+      },
+      {
+        "name": "Sound quality",
+        "weight": 20,
+        "description": "Blind listening tests on board at set volumes, using the same amp and source."
+      },
+      {
+        "name": "Clamp strength",
+        "weight": 15,
+        "description": "Whether clamps hold position and stay tight through runs in chop, and how they fit common tube sizes."
+      },
+      {
+        "name": "Sun and salt durability",
+        "weight": 20,
+        "description": "Housings, grilles, clamps and lights inspected after months exposed on a South Florida boat, then sound retested."
+      },
+      {
+        "name": "Value and warranty",
+        "weight": 15,
+        "description": "Price per pair, counting any clamps or adapters sold separately, plus warranty length."
+      }
+    ],
     "lastUpdated": null
   },
   {
     "name": "Marine amplifiers",
     "slug": "marine-amplifiers",
     "department": "audio",
-    "description": "",
-    "criteria": [],
+    "description": "Amplifiers for boat speakers and subs. Real output, low battery draw and heat handling matter most.",
+    "criteria": [
+      {
+        "name": "Measured power",
+        "weight": 25,
+        "description": "Output per channel measured on the bench at rated impedance and supply voltage, compared with the stated RMS rating."
+      },
+      {
+        "name": "Efficiency and draw",
+        "weight": 20,
+        "description": "Current drawn from the battery at set output levels and at idle, measured on the bench."
+      },
+      {
+        "name": "Heat handling",
+        "weight": 15,
+        "description": "High-volume run inside a closed compartment on a hot day, logging whether it cuts back or shuts down."
+      },
+      {
+        "name": "Noise and distortion",
+        "weight": 15,
+        "description": "Background hiss and distortion measured on the bench, plus blind listening through the same speakers."
+      },
+      {
+        "name": "Corrosion resistance",
+        "weight": 10,
+        "description": "Terminals, board coating and heatsink inspected after months installed on a South Florida boat."
+      },
+      {
+        "name": "Value and warranty",
+        "weight": 15,
+        "description": "Price per measured watt, plus warranty length and how support answers a warranty question from an ordinary buyer."
+      }
+    ],
     "lastUpdated": null
   },
   {
     "name": "Marine subwoofers",
     "slug": "marine-subwoofers",
     "department": "audio",
-    "description": "",
-    "criteria": [],
+    "description": "Subwoofers for bass on a boat, in free air or a box. Real low-end output and cone durability matter most.",
+    "criteria": [
+      {
+        "name": "Low-end output",
+        "weight": 30,
+        "description": "Bass output measured with a calibrated mic at set input power, using the same amp, in the free-air or boxed mounting each maker recommends."
+      },
+      {
+        "name": "Sound quality",
+        "weight": 20,
+        "description": "Blind listening tests for tight, clear bass at set volumes, in the same recommended mountings used for the output test."
+      },
+      {
+        "name": "Power handling",
+        "weight": 15,
+        "description": "Driven at its rated RMS power for 1 hour with a bench test signal, then checked for damage and output loss."
+      },
+      {
+        "name": "Sun and water durability",
+        "weight": 20,
+        "description": "Cone, surround and grille checked for cracking and fading after months on a South Florida boat, then output retested."
+      },
+      {
+        "name": "Value and warranty",
+        "weight": 15,
+        "description": "Price for the measured output, counting any box or grille sold separately, plus warranty length."
+      }
+    ],
     "lastUpdated": null
   },
   {
     "name": "Navigation lights",
     "slug": "navigation-lights",
     "department": "lighting",
-    "description": "",
-    "criteria": [],
+    "description": "Running and anchor lights that show other boats where you are. Visibility and sealed housings matter most.",
+    "criteria": [
+      {
+        "name": "Visibility",
+        "weight": 30,
+        "description": "Only lights certified to Coast Guard rules for the boat's length qualify; each is then viewed at night from set distances against its rated range."
+      },
+      {
+        "name": "Color and cutoff angles",
+        "weight": 15,
+        "description": "Color and the arc where the light shows and cuts off, checked from a second boat circling at a set distance."
+      },
+      {
+        "name": "Sealing and corrosion",
+        "weight": 25,
+        "description": "Housings, lenses and wire entries checked for leaks, fogging and corrosion after months of spray and summer storms on a South Florida boat."
+      },
+      {
+        "name": "UV resistance",
+        "weight": 10,
+        "description": "Lenses and housings checked for yellowing, crazing and fading after the same long-term sun exposure."
+      },
+      {
+        "name": "Radio interference",
+        "weight": 10,
+        "description": "VHF and AIS reception checked with the light on and off on the same boat, since some LED lights add radio noise."
+      },
+      {
+        "name": "Value and warranty",
+        "weight": 10,
+        "description": "Price for the certified range and build, plus warranty length and what it covers."
+      }
+    ],
     "lastUpdated": null
   },
   {
     "name": "Underwater lights",
     "slug": "underwater-lights",
     "department": "lighting",
-    "description": "",
-    "criteria": [],
+    "description": "Through-hull and surface-mount lights under the boat. Brightness in the water and leak-free seals matter most.",
+    "criteria": [
+      {
+        "name": "Output in water",
+        "weight": 30,
+        "description": "Brightness measured with an underwater light meter at set distances, from the same mount on the same hull, in the same water on the same night."
+      },
+      {
+        "name": "Heat management",
+        "weight": 15,
+        "description": "Housing temperature logged while running in water and for short periods out of water, as on a trailered boat."
+      },
+      {
+        "name": "Sealing",
+        "weight": 20,
+        "description": "Submersion checks before install, and inspection for water intrusion after a season in the water."
+      },
+      {
+        "name": "Fouling and corrosion",
+        "weight": 20,
+        "description": "Lens growth, ease of cleaning, and corrosion of housing and fasteners after months in South Florida salt water."
+      },
+      {
+        "name": "Value and warranty",
+        "weight": 15,
+        "description": "Price for the measured output plus the install work, such as a haul-out for through-hull models, and warranty terms."
+      }
+    ],
     "lastUpdated": null
   },
   {
     "name": "Spreader lights",
     "slug": "spreader-lights",
     "department": "lighting",
-    "description": "",
-    "criteria": [],
+    "description": "Deck and T-top floodlights for working at night. Even light without glare and sealed housings matter most.",
+    "criteria": [
+      {
+        "name": "Light output",
+        "weight": 25,
+        "description": "Brightness measured with a light meter at set points on the deck, from the same mount height."
+      },
+      {
+        "name": "Beam spread and glare",
+        "weight": 25,
+        "description": "How evenly the beam covers the deck and how much glare reaches the helm, compared side by side at night."
+      },
+      {
+        "name": "Sealing and corrosion",
+        "weight": 25,
+        "description": "Housings and wire entries checked for leaks, fogging and corrosion after months of spray and storms on a South Florida boat."
+      },
+      {
+        "name": "Power and radio noise",
+        "weight": 10,
+        "description": "Current draw at 12 volts, whether output drops as voltage falls, and VHF reception checked with the light on and off."
+      },
+      {
+        "name": "Value and warranty",
+        "weight": 15,
+        "description": "Price for the measured output and build, plus warranty length."
+      }
+    ],
     "lastUpdated": null
   },
   {
     "name": "Interior LED lights",
     "slug": "interior-led-lights",
     "department": "lighting",
-    "description": "",
-    "criteria": [],
+    "description": "LED cabin, courtesy and accent lights. Good light, low draw and no radio interference matter most.",
+    "criteria": [
+      {
+        "name": "Light quality",
+        "weight": 25,
+        "description": "Brightness and color temperature measured with a meter, and color rendering compared side by side."
+      },
+      {
+        "name": "Power draw",
+        "weight": 15,
+        "description": "Current draw at 12 volts measured on the bench, and whether light stays steady as battery voltage drops."
+      },
+      {
+        "name": "Radio interference",
+        "weight": 20,
+        "description": "VHF, AIS and AM/FM reception checked with the light on and off, since some LED drivers add radio noise."
+      },
+      {
+        "name": "Humidity and corrosion",
+        "weight": 20,
+        "description": "Fixtures and contacts checked for fogging and corrosion after months in a closed, humid cabin in South Florida."
+      },
+      {
+        "name": "Install and dimming",
+        "weight": 10,
+        "description": "Fit in common cutouts, ease of wiring, and whether dimmers and red night modes work without flicker."
+      },
+      {
+        "name": "Value",
+        "weight": 10,
+        "description": "Price per fixture for the measured output and build."
+      }
+    ],
     "lastUpdated": null
   },
   {
     "name": "Anchors",
     "slug": "anchors",
     "department": "anchoring-and-docking",
-    "description": "",
-    "criteria": [],
+    "description": "Anchors for holding a boat in sand, grass and mud. How fast it sets and how well it holds matter most.",
+    "criteria": [
+      {
+        "name": "Setting",
+        "weight": 25,
+        "description": "Distance dragged before it sets, over repeated drops in sand, grass and mud at the same scope, comparing anchors of the same weight."
+      },
+      {
+        "name": "Holding power",
+        "weight": 30,
+        "description": "Peak pull on a load cell as the boat backs down at a set scope in each bottom type, comparing anchors of the same weight."
+      },
+      {
+        "name": "Resetting",
+        "weight": 15,
+        "description": "Whether it resets after a 180-degree pull, like a wind or tide shift, and how far it drags first."
+      },
+      {
+        "name": "Stowing and retrieval",
+        "weight": 10,
+        "description": "How it fits common bow rollers and lockers, and how easily it breaks out and comes up clean."
+      },
+      {
+        "name": "Build and corrosion",
+        "weight": 10,
+        "description": "Coating, welds and shank checked for rust and bending after repeated use in salt water."
+      },
+      {
+        "name": "Value",
+        "weight": 10,
+        "description": "Price for the measured holding at a given anchor weight, plus warranty terms."
+      }
+    ],
     "lastUpdated": null
   },
   {
     "name": "Windlasses",
     "slug": "windlasses",
     "department": "anchoring-and-docking",
-    "description": "",
-    "criteria": [],
+    "description": "Electric windlasses that raise and lower the anchor. Steady pull and a motor that survives the bow matter.",
+    "criteria": [
+      {
+        "name": "Pulling power",
+        "weight": 25,
+        "description": "Line speed and current draw measured while lifting a set load, and the pull at which it stalls or the clutch slips."
+      },
+      {
+        "name": "Rode handling",
+        "weight": 20,
+        "description": "Whether a rope-to-chain rode feeds through the gypsy without slipping or jamming over repeated raise and drop cycles."
+      },
+      {
+        "name": "Water and corrosion",
+        "weight": 20,
+        "description": "Motor, deck seal and housing inspected for water and corrosion after months of spray and washdowns on a South Florida boat."
+      },
+      {
+        "name": "Controls and safety",
+        "weight": 15,
+        "description": "Free-fall, manual recovery, switch and remote response, and how overload protection behaves when the anchor is stuck."
+      },
+      {
+        "name": "Value and warranty",
+        "weight": 20,
+        "description": "Price for the measured pull and the boat size it suits, plus warranty length and whether the motor is covered."
+      }
+    ],
     "lastUpdated": null
   },
   {
     "name": "Shallow-water anchors",
     "slug": "shallow-water-anchors",
     "department": "anchoring-and-docking",
-    "description": "",
-    "criteria": [],
+    "description": "Powered anchors that pin a boat in shallow water. Holding in current and quiet, quick deployment matter most.",
+    "criteria": [
+      {
+        "name": "Holding in current",
+        "weight": 30,
+        "description": "Whether the boat stays put in wind and tidal current on sand, grass and mud flats, with pull measured on a load cell."
+      },
+      {
+        "name": "Speed and noise",
+        "weight": 20,
+        "description": "Time to deploy and retract, and sound measured with a hydrophone beside the hull, since noise spooks fish on shallow flats."
+      },
+      {
+        "name": "Working depth",
+        "weight": 10,
+        "description": "Depth at which it still holds on soft and hard bottoms, checked against the stated maximum."
+      },
+      {
+        "name": "Corrosion and reliability",
+        "weight": 20,
+        "description": "Pumps, motors, seals and brackets inspected after months of salt spray and repeated use on a South Florida boat."
+      },
+      {
+        "name": "Controls",
+        "weight": 5,
+        "description": "Range and response of remotes, helm switches and auto-deploy features."
+      },
+      {
+        "name": "Value and warranty",
+        "weight": 15,
+        "description": "Price for the measured holding and depth, plus warranty length and how support answers a warranty question from an ordinary buyer."
+      }
+    ],
     "lastUpdated": null
   },
   {
     "name": "Dock lines",
     "slug": "dock-lines",
     "department": "anchoring-and-docking",
-    "description": "",
-    "criteria": [],
+    "description": "Lines for tying up and riding out storms. Stretch to absorb surge, chafe resistance and UV life matter most.",
+    "criteria": [
+      {
+        "name": "Shock absorption",
+        "weight": 20,
+        "description": "Stretch measured under set loads on a pull rig, comparing lines of the same diameter, to see how much each cushions surge and wake."
+      },
+      {
+        "name": "Breaking strength",
+        "weight": 15,
+        "description": "Breaking load measured on a pull rig when new, compared with the stated rating, using lines of the same diameter."
+      },
+      {
+        "name": "Chafe resistance",
+        "weight": 20,
+        "description": "Abrasion cycles over a rough chock or piling edge, counted until the cover wears through."
+      },
+      {
+        "name": "Sun and salt durability",
+        "weight": 25,
+        "description": "Breaking load, stiffness and fading rechecked after months tied up in South Florida sun and salt through summer storms."
+      },
+      {
+        "name": "Handling",
+        "weight": 10,
+        "description": "How easily it coils, cleats and unties when wet, and how well the spliced eye holds its shape."
+      },
+      {
+        "name": "Value",
+        "weight": 10,
+        "description": "Price per foot for the measured strength, stretch and durability."
+      }
+    ],
     "lastUpdated": null
   },
   {
     "name": "Fenders",
     "slug": "fenders",
     "department": "anchoring-and-docking",
-    "description": "",
-    "criteria": [],
+    "description": "Fenders that keep the hull off docks, pilings and other boats. Cushioning and UV life matter most.",
+    "criteria": [
+      {
+        "name": "Cushioning",
+        "weight": 25,
+        "description": "Compression and resisting force measured on a press at set loads, compared between fenders of the same size."
+      },
+      {
+        "name": "Air retention",
+        "weight": 15,
+        "description": "For inflatable fenders, pressure checked on a gauge after inflation and again weeks later in summer heat."
+      },
+      {
+        "name": "Abrasion resistance",
+        "weight": 20,
+        "description": "Rubbing cycles against a rough piling or concrete edge, then the skin checked for scuffs and tears."
+      },
+      {
+        "name": "Hull marking",
+        "weight": 10,
+        "description": "Whether the fender leaves black marks or scuffs on white gelcoat after the rubbing test."
+      },
+      {
+        "name": "Sun and salt durability",
+        "weight": 20,
+        "description": "Cracking and fading checked after months hung outside on a South Florida dock, then the eyes pull-tested for tearing."
+      },
+      {
+        "name": "Value",
+        "weight": 10,
+        "description": "Price for the size, measured cushioning and durability."
+      }
+    ],
     "lastUpdated": null
   },
   {
     "name": "Life jackets",
     "slug": "life-jackets",
     "department": "safety-gear",
-    "description": "",
-    "criteria": [],
+    "description": "Foam life jackets for adults and kids. Only Coast Guard approved jackets qualify. Fit and comfort matter.",
+    "criteria": [
+      {
+        "name": "Fit and flotation",
+        "weight": 30,
+        "description": "Whether it stays in place and keeps the mouth clear when testers of several sizes jump into a pool, with kids tested under a lifeguard."
+      },
+      {
+        "name": "Comfort in heat",
+        "weight": 20,
+        "description": "Wear trials on hot South Florida days, rated by testers for heat, chafe and freedom to fish or paddle."
+      },
+      {
+        "name": "Putting it on",
+        "weight": 15,
+        "description": "Time for testers to put it on and fasten it correctly, on deck and while treading water."
+      },
+      {
+        "name": "Durability",
+        "weight": 15,
+        "description": "Fabric, foam, straps and buckles checked after months of sun, salt and use, plus a pull test on straps and buckles."
+      },
+      {
+        "name": "Visibility",
+        "weight": 10,
+        "description": "How easily a wearer is spotted in the water from a boat at set distances, by day and under a spotlight at night."
+      },
+      {
+        "name": "Value",
+        "weight": 10,
+        "description": "Price for the comfort and build, compared within the same approval type and size."
+      }
+    ],
     "lastUpdated": null
   },
   {
     "name": "Inflatable PFDs",
     "slug": "inflatable-pfds",
     "department": "safety-gear",
-    "description": "",
-    "criteria": [],
+    "description": "Belt and vest inflatables for adults who want all-day comfort. Only Coast Guard approved models qualify.",
+    "criteria": [
+      {
+        "name": "Inflation",
+        "weight": 30,
+        "description": "Manual and automatic inflation fired in a pool, timing full inflation and how well each keeps the wearer's face clear, belt packs included."
+      },
+      {
+        "name": "Comfort",
+        "weight": 20,
+        "description": "Wear trials on hot South Florida days while fishing and running the boat, rated for heat, weight and range of motion."
+      },
+      {
+        "name": "False-fire resistance",
+        "weight": 15,
+        "description": "Whether automatic models fire from spray, rain or humidity, and manual models from snagged pull tabs, during months of wear and storage aboard."
+      },
+      {
+        "name": "Rearming and checks",
+        "weight": 15,
+        "description": "Time to rearm after firing, and how clearly the indicator shows whether it is armed and ready."
+      },
+      {
+        "name": "Durability and leaks",
+        "weight": 10,
+        "description": "Cover, closures and bladder checked after months of sun and salt, then orally inflated and left overnight to check for leaks."
+      },
+      {
+        "name": "Value",
+        "weight": 10,
+        "description": "Purchase price plus the cost of rearm kits over several seasons, and warranty terms."
+      }
+    ],
     "lastUpdated": null
   },
   {
     "name": "Fire extinguishers",
     "slug": "fire-extinguishers",
     "department": "safety-gear",
-    "description": "",
-    "criteria": [],
+    "description": "Extinguishers for fuel, engine and electrical fires. Only Coast Guard approved marine-type units qualify.",
+    "criteria": [
+      {
+        "name": "Discharge performance",
+        "weight": 30,
+        "description": "Discharge time and spray range measured, and each unit used on matching controlled test fires at a fire-training site, within the same rating."
+      },
+      {
+        "name": "Ease of use",
+        "weight": 20,
+        "description": "Time for testers new to the unit to pull the pin and discharge, and how readable the gauge is."
+      },
+      {
+        "name": "Mount and corrosion",
+        "weight": 20,
+        "description": "Whether the bracket holds through runs in chop, and cylinder, gauge and valve inspected after months aboard in salt air."
+      },
+      {
+        "name": "Residue and cleanup",
+        "weight": 10,
+        "description": "How much residue the agent leaves and how hard it is to clean off engine and electrical parts after the test fires."
+      },
+      {
+        "name": "Service life and cost",
+        "weight": 20,
+        "description": "Whether it can be recharged or must be replaced, the inspection schedule, and the cost of keeping it legal aboard over its life."
+      }
+    ],
     "lastUpdated": null
   },
   {
     "name": "Throwable devices",
     "slug": "throwable-devices",
     "department": "safety-gear",
-    "description": "",
-    "criteria": [],
+    "description": "Cushions, rings and horseshoe buoys for someone in the water. Only Coast Guard approved throwables qualify.",
+    "criteria": [
+      {
+        "name": "Throwing accuracy",
+        "weight": 30,
+        "description": "Testers throw to a target at set distances from the deck in calm and windy conditions, scoring distance reached and how close it lands."
+      },
+      {
+        "name": "Grab and hold",
+        "weight": 20,
+        "description": "How easily a person in a pool can grab it and hold on while being pulled in on the same line."
+      },
+      {
+        "name": "Readiness",
+        "weight": 15,
+        "description": "Time to pull it from its mount or storage and throw, from a standing start."
+      },
+      {
+        "name": "Visibility",
+        "weight": 15,
+        "description": "How easily it can be seen in the water from the boat at set distances, in chop and glare."
+      },
+      {
+        "name": "Sun and salt durability",
+        "weight": 20,
+        "description": "Cover, foam, straps and grab line checked for fading, cracking and rot after months aboard in South Florida sun."
+      }
+    ],
     "lastUpdated": null
   },
   {
     "name": "Visual distress signals",
     "slug": "visual-distress-signals",
     "department": "safety-gear",
-    "description": "",
-    "criteria": [],
+    "description": "Flares, distress lights and flags that draw rescuers. Only Coast Guard approved signals qualify.",
+    "criteria": [
+      {
+        "name": "Visibility",
+        "weight": 30,
+        "description": "How far away it can be spotted from a second boat in the day or night conditions its approval covers, in announced tests with the Coast Guard notified."
+      },
+      {
+        "name": "Day and night coverage",
+        "weight": 10,
+        "description": "Whether one product meets both the day and night carriage rules on its approval label, or must be paired with another signal."
+      },
+      {
+        "name": "Burn time and reliability",
+        "weight": 20,
+        "description": "Burn or flash time measured, and whether every unit in a batch lights or switches on the first time."
+      },
+      {
+        "name": "Safe, easy use",
+        "weight": 15,
+        "description": "Time for testers new to it to activate with wet hands, and how much heat, dripping slag or glare it puts near the user."
+      },
+      {
+        "name": "Storage life",
+        "weight": 10,
+        "description": "Seals, casings and batteries checked after months stowed in a hot, humid South Florida boat, then retested."
+      },
+      {
+        "name": "Cost to stay legal",
+        "weight": 15,
+        "description": "Purchase price plus replacements at expiry and battery changes over the years it is carried."
+      }
+    ],
     "lastUpdated": null
   },
   {
     "name": "Outboard motors",
     "slug": "outboard-motors",
     "department": "engines-and-propulsion",
-    "description": "",
-    "criteria": [],
+    "description": "Outboards for skiffs, bay boats and center consoles. Running, fuel use and salt durability matter most.",
+    "criteria": [
+      {
+        "name": "Performance",
+        "weight": 25,
+        "description": "Time to plane, top speed and throttle response measured by GPS on the same hull and load, same-horsepower motors on each maker's recommended prop."
+      },
+      {
+        "name": "Fuel economy",
+        "weight": 20,
+        "description": "Fuel flow read from an inline meter at idle, cruise and wide open throttle on the same hull, load and route."
+      },
+      {
+        "name": "Starting and running",
+        "weight": 20,
+        "description": "Every start, stall, alarm and fault code logged over a season of regular South Florida use in summer heat and humidity."
+      },
+      {
+        "name": "Corrosion resistance",
+        "weight": 15,
+        "description": "Lower unit, bracket, cowling latches and hardware inspected for blistering and pitting after months of saltwater use with flushing per the manual."
+      },
+      {
+        "name": "Service and support",
+        "weight": 10,
+        "description": "Time for the same tester to change oil, filters and anodes, plus warranty terms and the number of authorized service dealers in South Florida."
+      },
+      {
+        "name": "Value",
+        "weight": 10,
+        "description": "Purchase price plus the maker's scheduled maintenance cost over the warranty period, compared with the motor's results on the other criteria."
+      }
+    ],
     "lastUpdated": null
   },
   {
     "name": "Propellers",
     "slug": "propellers",
     "department": "engines-and-propulsion",
-    "description": "",
-    "criteria": [],
+    "description": "Props set how a boat gets on plane, holds speed and burns fuel. Fit to your hull and motor matters most.",
+    "criteria": [
+      {
+        "name": "Hole shot",
+        "weight": 25,
+        "description": "Time to plane measured by GPS on the same boat, motor and load, with each prop in the pitch that puts the motor in its recommended wide open RPM range."
+      },
+      {
+        "name": "Top speed",
+        "weight": 20,
+        "description": "GPS top speed at wide open throttle on the same boat and load, with RPM logged to confirm each prop sits in the engine maker's range."
+      },
+      {
+        "name": "Cruise efficiency",
+        "weight": 20,
+        "description": "Fuel flow at a set cruise speed from an inline meter or engine data, run on the same day, route and load for every prop."
+      },
+      {
+        "name": "Grip in turns",
+        "weight": 15,
+        "description": "Ventilation and blowout in tight turns, trimmed up in skinny water and in a following sea, logged as RPM spikes from engine data with the same driver."
+      },
+      {
+        "name": "Durability",
+        "weight": 10,
+        "description": "Blade edges, hub and finish inspected for chips, bends and corrosion after a season of saltwater use on the same boat."
+      },
+      {
+        "name": "Value",
+        "weight": 10,
+        "description": "Price including any hub kit, compared with the speed and fuel changes measured against the boat's original prop."
+      }
+    ],
     "lastUpdated": null
   },
   {
     "name": "Trolling motors",
     "slug": "trolling-motors",
     "department": "engines-and-propulsion",
-    "description": "",
-    "criteria": [],
+    "description": "Electric bow and transom motors for quiet boat control while fishing. Only saltwater-rated models are ranked.",
+    "criteria": [
+      {
+        "name": "Boat control",
+        "weight": 25,
+        "description": "Heading hold and tracking on a set route timed in wind and tide, plus anchor drift logged with a separate GPS on models with GPS anchoring."
+      },
+      {
+        "name": "Thrust and run time",
+        "weight": 25,
+        "description": "Speed held at fixed settings on the same boat and load, and minutes of run time from a full battery bank of the same watt-hour capacity."
+      },
+      {
+        "name": "Saltwater durability",
+        "weight": 20,
+        "description": "Shaft, prop, mount and electronics checked for corrosion and faults after months of saltwater use and rinsing on a South Florida boat."
+      },
+      {
+        "name": "Deploy and stow",
+        "weight": 10,
+        "description": "Time and effort to deploy and stow, timed with several testers, plus how well the mount holds the motor through wakes and chop in transit."
+      },
+      {
+        "name": "Noise",
+        "weight": 10,
+        "description": "Underwater noise at fixed speed settings recorded with a hydrophone at a set distance, since quiet matters when easing up on fish in shallow water."
+      },
+      {
+        "name": "Value and warranty",
+        "weight": 10,
+        "description": "Price of the tested setup, including mount and remote, plus warranty length and whether it covers saltwater use."
+      }
+    ],
     "lastUpdated": null
   },
   {
     "name": "Trim tabs",
     "slug": "trim-tabs",
     "department": "engines-and-propulsion",
-    "description": "",
-    "criteria": [],
+    "description": "Tabs that level the boat, help it onto plane and soften the ride in chop. Response and build quality matter.",
+    "criteria": [
+      {
+        "name": "Running attitude",
+        "weight": 30,
+        "description": "Time to plane, bow rise and list measured with GPS and an inclinometer on the same boat, tabs up and deployed, each set sized per its maker's chart."
+      },
+      {
+        "name": "Actuator speed",
+        "weight": 15,
+        "description": "Time from full up to full down measured with a stopwatch, and how precisely short taps on the switch move the tab."
+      },
+      {
+        "name": "Durability",
+        "weight": 25,
+        "description": "Actuators, plates, hinges and wiring checked for leaks, corrosion, marine growth and failures after months on a South Florida boat kept in salt water."
+      },
+      {
+        "name": "Install and controls",
+        "weight": 15,
+        "description": "Install time and holes needed on a test transom, plus whether the switch shows tab position and can be read in direct sun."
+      },
+      {
+        "name": "Value and warranty",
+        "weight": 15,
+        "description": "Price of a complete kit for the test boat, plus warranty length and how easily replacement actuators and parts can be bought."
+      }
+    ],
     "lastUpdated": null
   },
   {
     "name": "Fuel-water separators",
     "slug": "fuel-water-separators",
     "department": "fuel-systems",
-    "description": "",
-    "criteria": [],
+    "description": "Filters that strip water and dirt from fuel. Only marine units rated to the USCG fire test are ranked.",
+    "criteria": [
+      {
+        "name": "Water separation",
+        "weight": 30,
+        "description": "E10 gasoline dosed with a measured amount of water run through each unit on a bench rig, then any water passing downstream collected and measured."
+      },
+      {
+        "name": "Dirt filtration",
+        "weight": 20,
+        "description": "Fine test dust added to fuel on the bench rig, with particles passing through counted and compared with the element's rated micron size."
+      },
+      {
+        "name": "Flow restriction",
+        "weight": 15,
+        "description": "Pressure drop across the filter measured with gauges at set flow rates, new and again after the dirt test."
+      },
+      {
+        "name": "Servicing",
+        "weight": 15,
+        "description": "Time to drain water and change the element, and how easily the bowl, sight glass or sensor shows water before it reaches the engine."
+      },
+      {
+        "name": "Corrosion resistance",
+        "weight": 10,
+        "description": "Head, bowl and fittings checked for corrosion after months mounted in a salt-air bilge or console on a South Florida boat."
+      },
+      {
+        "name": "Value",
+        "weight": 10,
+        "description": "Price of the unit plus replacement elements for a year of use at the maker's change interval."
+      }
+    ],
     "lastUpdated": null
   },
   {
     "name": "Fuel stabilizers",
     "slug": "fuel-stabilizers",
     "department": "fuel-systems",
-    "description": "",
-    "criteria": [],
+    "description": "Additives meant to keep stored fuel fresh through long layups, summer heat and humid air.",
+    "criteria": [
+      {
+        "name": "Oxidation protection",
+        "weight": 35,
+        "description": "Treated and untreated fuel stored side by side in a hot shed, with gum measured at set intervals by evaporating samples and weighing the residue."
+      },
+      {
+        "name": "Water tolerance",
+        "weight": 20,
+        "description": "Treated and untreated E10 samples dosed with water in measured steps, recording how much water each holds before it phase separates."
+      },
+      {
+        "name": "Engine starts",
+        "weight": 20,
+        "description": "Identical small engines left with treated and untreated fuel through a summer layup, then timed to start and checked for fuel system deposits."
+      },
+      {
+        "name": "Dosing",
+        "weight": 10,
+        "description": "How easily the right dose is measured for common tank sizes, using the bottle's measuring chamber or the label's dose chart."
+      },
+      {
+        "name": "Cost per gallon treated",
+        "weight": 15,
+        "description": "Price per gallon of fuel treated at the label's storage dose, compared across products."
+      }
+    ],
     "lastUpdated": null
   },
   {
     "name": "Portable fuel tanks",
     "slug": "portable-fuel-tanks",
     "department": "fuel-systems",
-    "description": "",
-    "criteria": [],
+    "description": "Carry-on tanks for small outboards and kickers. Only tanks certified to EPA evaporative rules are ranked.",
+    "criteria": [
+      {
+        "name": "Leaks and venting",
+        "weight": 30,
+        "description": "Tanks filled, closed and left in direct sun, then checked for leaks and fuel smell, and whether the relief valves stop the shell bulging or collapsing."
+      },
+      {
+        "name": "UV and heat durability",
+        "weight": 20,
+        "description": "Shell, gauge and cap checked for cracking, fading and warping after months outdoors on a South Florida boat."
+      },
+      {
+        "name": "Gauge accuracy",
+        "weight": 15,
+        "description": "Fuel gauge reading compared with the measured volume in the tank at set fill levels."
+      },
+      {
+        "name": "Handling and fit",
+        "weight": 15,
+        "description": "Weight when full, handle comfort and how securely it sits and straps down in a boat, scored by several testers."
+      },
+      {
+        "name": "Fuel line hookup",
+        "weight": 10,
+        "description": "How easily the outlet connects to common fuel line fittings, and whether the engine draws fuel with no air leaks or vent lock while running."
+      },
+      {
+        "name": "Value",
+        "weight": 10,
+        "description": "Price per gallon of capacity, plus warranty length."
+      }
+    ],
     "lastUpdated": null
   },
   {
     "name": "Bilge pumps",
     "slug": "bilge-pumps",
     "department": "pumps-and-plumbing",
-    "description": "",
-    "criteria": [],
+    "description": "Pumps that keep water out of the hull. Only ignition-protected pumps are ranked; real flow counts most.",
+    "criteria": [
+      {
+        "name": "Real-world flow",
+        "weight": 30,
+        "description": "Gallons per hour measured on a bench at set head heights and hose lengths, at 12.0 and 13.6 volts, compared with the rated flow."
+      },
+      {
+        "name": "Endurance",
+        "weight": 25,
+        "description": "Repeated on-off cycles and long continuous runs in warm salt water, with flow loss, stalls and failures logged."
+      },
+      {
+        "name": "Debris handling",
+        "weight": 15,
+        "description": "Flow measured before and after pumping water mixed with hair, leaves and sand, and whether the pump clogs or stalls."
+      },
+      {
+        "name": "Current draw",
+        "weight": 10,
+        "description": "Amps measured with a clamp meter at each test head height, since draw sets wire size and battery drain."
+      },
+      {
+        "name": "Install and service",
+        "weight": 10,
+        "description": "Time to mount, wire, and pull the motor or clean the strainer, done by the same tester for every pump."
+      },
+      {
+        "name": "Value and warranty",
+        "weight": 10,
+        "description": "Price per tested gallon per hour at the middle test head height, plus warranty length and terms."
+      }
+    ],
     "lastUpdated": null
   },
   {
     "name": "Float switches",
     "slug": "float-switches",
     "department": "pumps-and-plumbing",
-    "description": "",
-    "criteria": [],
+    "description": "Switches that turn on the bilge pump as water rises. Only ignition-protected switches are ranked.",
+    "criteria": [
+      {
+        "name": "Switching reliability",
+        "weight": 35,
+        "description": "Switches cycled repeatedly in a saltwater tank while switching a running bilge pump, with every missed turn-on or failed turn-off logged."
+      },
+      {
+        "name": "Debris resistance",
+        "weight": 20,
+        "description": "Repeated cycling in water with oil sheen, sand and hair, checking whether the switch sticks on or off."
+      },
+      {
+        "name": "On and off levels",
+        "weight": 15,
+        "description": "Water depth at turn-on and turn-off measured in the tank, and whether the pump short-cycles at that setting."
+      },
+      {
+        "name": "Sealing and corrosion",
+        "weight": 20,
+        "description": "Housing, leads and seals checked for leaks and corrosion after a heated saltwater soak and months in a South Florida bilge."
+      },
+      {
+        "name": "Testing and install",
+        "weight": 10,
+        "description": "Whether the owner can test the switch by hand without removing it, and how easily it mounts and lifts out for bilge cleaning."
+      }
+    ],
     "lastUpdated": null
   },
   {
     "name": "Livewell pumps",
     "slug": "livewell-pumps",
     "department": "pumps-and-plumbing",
-    "description": "",
-    "criteria": [],
+    "description": "Pumps that keep fresh seawater moving through the livewell so bait and fish stay alive in summer heat.",
+    "criteria": [
+      {
+        "name": "Flow",
+        "weight": 25,
+        "description": "Gallons per hour measured on a bench at set head heights through the same hose and fittings for every pump."
+      },
+      {
+        "name": "Priming underway",
+        "weight": 20,
+        "description": "Whether the pump primes and keeps flowing at speed, trimmed up and in shallow water, tested on the same boat."
+      },
+      {
+        "name": "Durability",
+        "weight": 20,
+        "description": "Long continuous runs in warm salt water, with flow loss, bearing noise and failures logged."
+      },
+      {
+        "name": "Debris handling",
+        "weight": 15,
+        "description": "Flow measured before and after running water with seagrass and sand through the pump and its intake screen."
+      },
+      {
+        "name": "Noise and current draw",
+        "weight": 10,
+        "description": "Amps measured with a clamp meter and running noise with a sound meter at a set distance."
+      },
+      {
+        "name": "Value",
+        "weight": 10,
+        "description": "Pump price plus the cost of a replacement cartridge or motor, with warranty length and terms."
+      }
+    ],
     "lastUpdated": null
   },
   {
     "name": "Washdown pumps",
     "slug": "washdown-pumps",
     "department": "pumps-and-plumbing",
-    "description": "",
-    "criteria": [],
+    "description": "Pressure pumps for rinsing decks, anchors and fish blood with raw or fresh water. Pressure and flow matter.",
+    "criteria": [
+      {
+        "name": "Pressure and flow",
+        "weight": 30,
+        "description": "Pressure and gallons per minute measured at the nozzle on a bench rig with a set hose length and voltage."
+      },
+      {
+        "name": "Durability",
+        "weight": 25,
+        "description": "Long runs on raw salt water, repeated on-off cycles and a set period of dry running, with leaks, pressure loss and failures logged."
+      },
+      {
+        "name": "Debris handling",
+        "weight": 15,
+        "description": "Pressure and flow measured before and after pulling raw water with sand and seaweed through the intake strainer."
+      },
+      {
+        "name": "Pressure control",
+        "weight": 10,
+        "description": "How steadily the pump holds pressure and whether it cycles rapidly at low flow, logged with a pressure gauge."
+      },
+      {
+        "name": "Current draw",
+        "weight": 10,
+        "description": "Amps measured with a clamp meter at working pressure, since draw sets wire size and battery drain."
+      },
+      {
+        "name": "Value and warranty",
+        "weight": 10,
+        "description": "Price per tested gallon per minute at working pressure, plus warranty length and terms."
+      }
+    ],
     "lastUpdated": null
   },
   {
     "name": "Freshwater pumps",
     "slug": "freshwater-pumps",
     "department": "pumps-and-plumbing",
-    "description": "",
-    "criteria": [],
+    "description": "Pumps that pressurize sinks, showers and heads on boats with freshwater tanks. Steady and quiet counts.",
+    "criteria": [
+      {
+        "name": "Pressure and flow",
+        "weight": 25,
+        "description": "Flow and pressure measured at a faucet with one and then two outlets open, on a bench rig at a set voltage."
+      },
+      {
+        "name": "Pressure steadiness",
+        "weight": 20,
+        "description": "How much the pressure pulses and how often the pump cycles at low flow, logged with a pressure gauge."
+      },
+      {
+        "name": "Noise and vibration",
+        "weight": 15,
+        "description": "Running noise measured with a sound meter at a set distance on the same mounting board, since these often sit under a berth."
+      },
+      {
+        "name": "Durability",
+        "weight": 20,
+        "description": "Repeated cycles and long runs on the bench, plus months in a hot, humid compartment on a South Florida boat, with leaks and failures logged."
+      },
+      {
+        "name": "Current draw",
+        "weight": 10,
+        "description": "Amps measured with a clamp meter with one and two outlets open, since these pumps often run off the house battery at anchor."
+      },
+      {
+        "name": "Value and warranty",
+        "weight": 10,
+        "description": "Price, plus warranty length and the cost of a replacement pump head or pressure switch."
+      }
+    ],
     "lastUpdated": null
   },
   {
     "name": "Boat soaps",
     "slug": "boat-soaps",
     "department": "cleaning-and-detailing",
-    "description": "",
-    "criteria": [],
+    "description": "Wash soaps for gelcoat, nonskid and canvas. They should cut salt and grime without stripping wax.",
+    "criteria": [
+      {
+        "name": "Cleaning power",
+        "weight": 35,
+        "description": "Taped panels on the same hull soiled with salt, dirt and fish residue, washed with each soap and graded side by side in the same light."
+      },
+      {
+        "name": "Wax and coating safety",
+        "weight": 20,
+        "description": "Water beading on freshly waxed and coated test panels photographed before and after repeated washes with each soap."
+      },
+      {
+        "name": "Rinsing and spotting",
+        "weight": 20,
+        "description": "How easily it rinses off and whether it leaves spots or film when washed in full sun, scored on dark and white test panels."
+      },
+      {
+        "name": "Cost per wash",
+        "weight": 15,
+        "description": "Cost per bucket at the label's mixing ratio, compared across products."
+      },
+      {
+        "name": "Label and ingredients",
+        "weight": 10,
+        "description": "Whether ingredients and dilution are clearly listed, and whether claims like biodegradable cite a named standard."
+      }
+    ],
     "lastUpdated": null
   },
   {
     "name": "Hull stain removers",
     "slug": "hull-stain-removers",
     "department": "cleaning-and-detailing",
-    "description": "",
-    "criteria": [],
+    "description": "Cleaners for the brown waterline stain, rust streaks and scum that build up on hulls kept in salt water.",
+    "criteria": [
+      {
+        "name": "Stain removal",
+        "weight": 35,
+        "description": "Taped sections of the same stained hull treated per each label, photographed before and after in the same light."
+      },
+      {
+        "name": "Surface safety",
+        "weight": 20,
+        "description": "Gloss readings on gelcoat panels before and after repeated use, plus strips of bottom paint, aluminum and stainless checked for etching or staining."
+      },
+      {
+        "name": "Working time",
+        "weight": 15,
+        "description": "Time from application to clean, and how much wiping or scrubbing it takes, done by the same tester."
+      },
+      {
+        "name": "Handling",
+        "weight": 15,
+        "description": "Whether it stays on a vertical hull without running, plus fumes and the protective gear the label calls for."
+      },
+      {
+        "name": "Value",
+        "weight": 15,
+        "description": "Cost per square foot of hull cleaned on the test sections."
+      }
+    ],
     "lastUpdated": null
   },
   {
     "name": "Vinyl cleaners",
     "slug": "vinyl-cleaners",
     "department": "cleaning-and-detailing",
-    "description": "",
-    "criteria": [],
+    "description": "Cleaners for seats and bolsters that face sun, sunscreen, fish and mildew without drying out the vinyl.",
+    "criteria": [
+      {
+        "name": "Cleaning power",
+        "weight": 30,
+        "description": "Taped sections of the same weathered seats stained with sunscreen, fish blood and grime, cleaned with each product and graded side by side."
+      },
+      {
+        "name": "Mildew removal",
+        "weight": 20,
+        "description": "Mildew-spotted vinyl from boats kept in humid South Florida conditions cleaned with each product and photographed before and after."
+      },
+      {
+        "name": "Vinyl safety",
+        "weight": 20,
+        "description": "Swatches cleaned repeatedly and left in the sun for months beside water-only swatches, then checked for stiffness, cracking, color loss and seam damage."
+      },
+      {
+        "name": "Residue",
+        "weight": 15,
+        "description": "Whether the surface is left slick, sticky or greasy, and how fast dirt returns over the following weeks."
+      },
+      {
+        "name": "Value",
+        "weight": 15,
+        "description": "Cost per use at the label's dilution or spray amount."
+      }
+    ],
     "lastUpdated": null
   },
   {
     "name": "Metal polish",
     "slug": "metal-polish",
     "department": "cleaning-and-detailing",
-    "description": "",
-    "criteria": [],
+    "description": "Polishes for stainless rails, cleats and fittings. Fast rust removal and a shine that lasts in salt air.",
+    "criteria": [
+      {
+        "name": "Rust removal",
+        "weight": 30,
+        "description": "Taped sections of the same rust-stained stainless rail polished with each product using the same cloth and passes, photographed before and after."
+      },
+      {
+        "name": "Shine",
+        "weight": 15,
+        "description": "Polished sections compared side by side, with gloss meter readings on flat stainless test plates."
+      },
+      {
+        "name": "Lasting protection",
+        "weight": 30,
+        "description": "Polished rails and test plates left outdoors on a South Florida boat, with the days until rust spots return logged."
+      },
+      {
+        "name": "Residue and staining",
+        "weight": 15,
+        "description": "Black residue left in welds and crevices, and whether the polish stains nearby gelcoat, vinyl or canvas, checked on the test rail."
+      },
+      {
+        "name": "Value",
+        "weight": 10,
+        "description": "Cost per foot of rail polished on the test sections."
+      }
+    ],
     "lastUpdated": null
   },
   {
     "name": "Ceramic coatings",
     "slug": "ceramic-coatings",
     "department": "coatings-and-paint",
-    "description": "",
-    "criteria": [],
+    "description": "Hard coatings for gelcoat and paint that shed water and dirt. How long they last in sun and salt matters most.",
+    "criteria": [
+      {
+        "name": "Durability",
+        "weight": 35,
+        "description": "Taped hull sections coated per the label, with water beading photographed and measured monthly on boats kept outdoors in South Florida."
+      },
+      {
+        "name": "UV protection",
+        "weight": 20,
+        "description": "Fading and chalking of coated and uncoated gelcoat panels left side by side in full sun, checked with a gloss meter at set intervals."
+      },
+      {
+        "name": "Easy cleaning",
+        "weight": 15,
+        "description": "How easily dried salt, fish blood and waterline scum wash off coated sections with plain boat soap, compared with an uncoated section."
+      },
+      {
+        "name": "Application",
+        "weight": 15,
+        "description": "Prep steps, working time and how forgiving it is of high spots, applied by the same tester in summer heat and humidity."
+      },
+      {
+        "name": "Value",
+        "weight": 15,
+        "description": "Cost per square foot coated, spread across the months it keeps beading in the durability test."
+      }
+    ],
     "lastUpdated": null
   },
   {
     "name": "Boat wax",
     "slug": "boat-wax",
     "department": "coatings-and-paint",
-    "description": "",
-    "criteria": [],
+    "description": "Waxes and polymer sealants that shield gelcoat from sun and salt. How long they last matters most.",
+    "criteria": [
+      {
+        "name": "Durability",
+        "weight": 30,
+        "description": "Taped hull sections waxed per the label, with water beading checked at set intervals on boats kept outdoors in South Florida."
+      },
+      {
+        "name": "UV protection",
+        "weight": 20,
+        "description": "Fading and chalking of waxed and unwaxed gelcoat panels left side by side in full sun, checked with a gloss meter at set intervals."
+      },
+      {
+        "name": "Gloss",
+        "weight": 15,
+        "description": "Gloss meter readings and side-by-side photos right after application on the same faded and newer gelcoat."
+      },
+      {
+        "name": "Ease of application",
+        "weight": 20,
+        "description": "Time to apply and buff a set area by hand and by machine, and whether it streaks or dusts in summer heat."
+      },
+      {
+        "name": "Value",
+        "weight": 15,
+        "description": "Cost per square foot, spread across the weeks it keeps beading in the durability test."
+      }
+    ],
     "lastUpdated": null
   },
   {
     "name": "Gelcoat compounds",
     "slug": "gelcoat-compounds",
     "department": "coatings-and-paint",
-    "description": "",
-    "criteria": [],
+    "description": "Rubbing compounds that cut oxidation and fine scratches from faded gelcoat before polishing and waxing.",
+    "criteria": [
+      {
+        "name": "Cut",
+        "weight": 30,
+        "description": "Oxidized taped sections of the same hull given a set number of passes with each compound on the same pad and machine speed, gloss measured before and after."
+      },
+      {
+        "name": "Finish",
+        "weight": 20,
+        "description": "Haze and swirl left behind before any polish, checked under a swirl light and with a gloss meter."
+      },
+      {
+        "name": "Open time",
+        "weight": 15,
+        "description": "How long the product stays wet and workable before it dries or dusts on the panel, checked in summer heat."
+      },
+      {
+        "name": "Dust and cleanup",
+        "weight": 15,
+        "description": "Dust, sling and residue left on the boat, and how easily it wipes off nonskid and trim."
+      },
+      {
+        "name": "Hand use",
+        "weight": 10,
+        "description": "Gloss gained on a test section worked by hand with a foam applicator, for owners without a machine polisher."
+      },
+      {
+        "name": "Value",
+        "weight": 10,
+        "description": "Cost per square foot restored on the test sections."
+      }
+    ],
     "lastUpdated": null
   },
   {
     "name": "Antifouling paint",
     "slug": "antifouling-paint",
     "department": "coatings-and-paint",
-    "description": "",
-    "criteria": [],
+    "description": "Bottom paint for hulls kept in warm water, where growth is fast. Only EPA-registered paints are ranked.",
+    "criteria": [
+      {
+        "name": "Fouling resistance",
+        "weight": 40,
+        "description": "Panels hung side by side at South Florida marinas, plus painted strips on a boat in regular use, scored for slime, weed and barnacles at set intervals."
+      },
+      {
+        "name": "Service life",
+        "weight": 20,
+        "description": "Paint film left on the test panels over a season, measured with a film thickness gauge."
+      },
+      {
+        "name": "Application",
+        "weight": 10,
+        "description": "Coverage, dry times and recoat windows checked against the label, applied by the same painter in summer humidity."
+      },
+      {
+        "name": "Compatibility",
+        "weight": 10,
+        "description": "Whether the label clearly states which old paints and metals it can go over, including aluminum drives and trim tabs."
+      },
+      {
+        "name": "Value",
+        "weight": 20,
+        "description": "Cost per season of protection, from price, label coverage and the service life measured on the test panels."
+      }
+    ],
     "lastUpdated": null
   },
   {
     "name": "Boat covers",
     "slug": "boat-covers",
     "department": "covers-and-canvas",
-    "description": "",
-    "criteria": [],
+    "description": "Covers that keep sun, rain and debris off a boat on a trailer or lift. Fit, fabric and tie-downs matter.",
+    "criteria": [
+      {
+        "name": "UV resistance",
+        "weight": 25,
+        "description": "Fading and stiffness checked, and swatch tear strength measured with a pull scale, new and after months outdoors in South Florida sun."
+      },
+      {
+        "name": "Water resistance",
+        "weight": 20,
+        "description": "Fabric and seams checked for leaks under a hose spray and after summer storms, with dry towels laid under each test area."
+      },
+      {
+        "name": "Wind and fit",
+        "weight": 20,
+        "description": "Flapping, chafe and water pooling checked while trailering at highway speed, and the cover inspected after summer storms on a lift."
+      },
+      {
+        "name": "Breathability",
+        "weight": 10,
+        "description": "Humidity inside a covered boat logged against outside air, with mildew checked under the cover after a humid month."
+      },
+      {
+        "name": "Ease of use",
+        "weight": 10,
+        "description": "Time for one person to put the cover on and take it off, and how well straps, buckles and the storage bag hold up."
+      },
+      {
+        "name": "Value and warranty",
+        "weight": 15,
+        "description": "Price weighed against fabric life in the UV test, plus warranty length and what it covers."
+      }
+    ],
     "lastUpdated": null
   },
   {
     "name": "Bimini tops",
     "slug": "bimini-tops",
     "department": "covers-and-canvas",
-    "description": "",
-    "criteria": [],
+    "description": "Folding sun tops that shade the cockpit. They need to stay put in wind, fold down easily and resist UV.",
+    "criteria": [
+      {
+        "name": "Shade",
+        "weight": 20,
+        "description": "Shaded area measured at midday, and temperature under the top compared with an unshaded spot on the same boat."
+      },
+      {
+        "name": "Wind stability",
+        "weight": 25,
+        "description": "Frame flex, rattle and fabric flutter checked at set boat speeds up to the maker's rated limit, with the top strapped per the instructions."
+      },
+      {
+        "name": "Weathering",
+        "weight": 25,
+        "description": "Fabric fading and stitching wear checked after months of South Florida sun, with frame and fittings checked for corrosion."
+      },
+      {
+        "name": "Setup and stowing",
+        "weight": 15,
+        "description": "Time for one person to raise and fold the top, and how well the boot and stowed frame stay out of the way."
+      },
+      {
+        "name": "Value and warranty",
+        "weight": 15,
+        "description": "Price of the top with boot and hardware, plus warranty length and what it covers for fabric and frame."
+      }
+    ],
     "lastUpdated": null
   },
   {
     "name": "Console covers",
     "slug": "console-covers",
     "department": "covers-and-canvas",
-    "description": "",
-    "criteria": [],
+    "description": "Covers that protect a center console's electronics, seat and helm from sun, rain and salt between trips.",
+    "criteria": [
+      {
+        "name": "Fit and coverage",
+        "weight": 20,
+        "description": "How well the cover fits the console, helm and windshield it is sized for, checking gaps where sun and rain get in."
+      },
+      {
+        "name": "UV durability",
+        "weight": 25,
+        "description": "Fabric fading, stiffening and thread breakdown checked after months on boats kept outdoors in South Florida."
+      },
+      {
+        "name": "Water protection",
+        "weight": 20,
+        "description": "Hose spray and summer storm checks, with water-sensitive paper left on the helm under the cover."
+      },
+      {
+        "name": "Wind hold",
+        "weight": 15,
+        "description": "Whether the cover stays put on a trailered boat at highway speed, and its condition after summer storms on a lift."
+      },
+      {
+        "name": "Ease of use",
+        "weight": 10,
+        "description": "Time to put on and take off, and whether zippers, snaps and drawcords still work smoothly after salt exposure."
+      },
+      {
+        "name": "Value",
+        "weight": 10,
+        "description": "Price weighed against fabric life in the UV test, plus warranty length."
+      }
+    ],
     "lastUpdated": null
   },
   {
     "name": "Helm seats",
     "slug": "helm-seats",
     "department": "seating-and-decking",
-    "description": "",
-    "criteria": [],
+    "description": "Helm seats and bolsters. Comfort in chop, a solid mount and vinyl that survives the sun matter most.",
+    "criteria": [
+      {
+        "name": "Ride comfort",
+        "weight": 25,
+        "description": "Testers of different builds drive the same route in chop and score comfort, support and fatigue after a set time at the helm."
+      },
+      {
+        "name": "Mount strength",
+        "weight": 20,
+        "description": "Wobble and flex at the base and pedestal measured under a set side load, new and after a season of rough water."
+      },
+      {
+        "name": "Weathering",
+        "weight": 25,
+        "description": "Vinyl, foam, stitching and hardware checked for cracking, fading, soaked foam and rust after months outdoors in South Florida."
+      },
+      {
+        "name": "Adjustability",
+        "weight": 15,
+        "description": "Range and ease of slide, swivel and bolster adjustments, checked with gloves on and wet hands."
+      },
+      {
+        "name": "Value and warranty",
+        "weight": 15,
+        "description": "Price including pedestal or mount, plus warranty length and what it covers for vinyl, foam and frame."
+      }
+    ],
     "lastUpdated": null
   },
   {
     "name": "Seat cushions",
     "slug": "seat-cushions",
     "department": "seating-and-decking",
-    "description": "",
-    "criteria": [],
+    "description": "Replacement and add-on cushions for boat seating. They must drain, dry fast and hold their shape in heat.",
+    "criteria": [
+      {
+        "name": "Drainage and drying",
+        "weight": 25,
+        "description": "Cushions soaked under a hose, then weighed at set intervals to see how fast they drain and dry."
+      },
+      {
+        "name": "UV durability",
+        "weight": 25,
+        "description": "Covers checked for fading, cracking and seam failure after months in the sun on a South Florida boat."
+      },
+      {
+        "name": "Comfort and support",
+        "weight": 20,
+        "description": "Foam compression measured under a set weight, new and after months of use, plus scores from several testers."
+      },
+      {
+        "name": "Mildew resistance",
+        "weight": 15,
+        "description": "Cushions stored damp in a humid locker for a set period, then checked for mildew and odor."
+      },
+      {
+        "name": "Value",
+        "weight": 15,
+        "description": "Price for a cushion of a set size, plus warranty length and what it covers."
+      }
+    ],
     "lastUpdated": null
   },
   {
     "name": "Traction decking",
     "slug": "traction-decking",
     "department": "seating-and-decking",
-    "description": "",
-    "criteria": [],
+    "description": "Foam deck pads and traction mats for decks, swim platforms and casting decks. Grip, heat and adhesion matter.",
+    "criteria": [
+      {
+        "name": "Wet grip",
+        "weight": 25,
+        "description": "Wet slip resistance measured with a weighted sled pulled on the same shoe sole, plus barefoot checks on deck by several testers."
+      },
+      {
+        "name": "Heat underfoot",
+        "weight": 15,
+        "description": "Surface temperature measured with an infrared thermometer after the same time in midday sun, comparing same-color samples with bare gelcoat."
+      },
+      {
+        "name": "Adhesion",
+        "weight": 20,
+        "description": "Edges and seams checked for lifting after months of sun, heat and washdowns, plus a peel test on a sample piece."
+      },
+      {
+        "name": "UV and wear",
+        "weight": 20,
+        "description": "Fading, shrinking and surface wear checked after months on a South Florida boat with regular foot traffic."
+      },
+      {
+        "name": "Cleaning",
+        "weight": 10,
+        "description": "How easily fish blood, sunscreen and scuff marks wash out with boat soap and a soft brush."
+      },
+      {
+        "name": "Value",
+        "weight": 10,
+        "description": "Price per square foot, including adhesive or an install kit if sold separately."
+      }
+    ],
     "lastUpdated": null
   },
   {
     "name": "Marine carpet",
     "slug": "marine-carpet",
     "department": "seating-and-decking",
-    "description": "",
-    "criteria": [],
+    "description": "Outdoor carpet for decks, pontoons and cabin floors. It should drain, dry fast and resist mildew and fading.",
+    "criteria": [
+      {
+        "name": "Drainage and drying",
+        "weight": 25,
+        "description": "Carpet samples soaked, then weighed at set intervals to see how fast they shed water and dry."
+      },
+      {
+        "name": "Mildew resistance",
+        "weight": 20,
+        "description": "Samples kept damp in a humid enclosure and on a covered boat, then checked for mildew and odor."
+      },
+      {
+        "name": "UV and fading",
+        "weight": 20,
+        "description": "Color and fiber condition checked after months on an uncovered South Florida deck, compared with a sample kept indoors."
+      },
+      {
+        "name": "Wear and grip",
+        "weight": 20,
+        "description": "Fiber wear and matting after a set number of foot-traffic passes, plus wet slip resistance measured with the same shoe sole."
+      },
+      {
+        "name": "Value",
+        "weight": 15,
+        "description": "Price per square foot, plus warranty length."
+      }
+    ],
     "lastUpdated": null
   },
   {
     "name": "Rod holders",
     "slug": "rod-holders",
     "department": "fishing-and-rigging",
-    "description": "",
-    "criteria": [],
+    "description": "Flush-mount, clamp-on and rail-mount holders that keep rods secure under load and in rough water.",
+    "criteria": [
+      {
+        "name": "Holding strength",
+        "weight": 30,
+        "description": "Pulling load applied at set angles with a scale until the holder slips, flexes or breaks, mounted to the same test rail or panel."
+      },
+      {
+        "name": "Rod security",
+        "weight": 20,
+        "description": "Whether rods stay put without a leash over a set run in chop, and how well the holder grips common rod butts and gimbal pins."
+      },
+      {
+        "name": "Corrosion",
+        "weight": 20,
+        "description": "Metal parts, welds and fasteners checked for rust and pitting after months of salt spray on a South Florida boat."
+      },
+      {
+        "name": "Rod protection",
+        "weight": 15,
+        "description": "Whether the holder scratches or crushes rod butts and reel seats, checked after repeated use."
+      },
+      {
+        "name": "Install",
+        "weight": 15,
+        "description": "Time and tools needed to mount on a rail or deck, whether the right hardware comes in the box, and how well flush mounts seal against leaks."
+      }
+    ],
     "lastUpdated": null
   },
   {
     "name": "Outriggers",
     "slug": "outriggers",
     "department": "fishing-and-rigging",
-    "description": "",
-    "criteria": [],
+    "description": "Poles and mounts that spread trolling lines wide. They need to stay stiff and secure at speed and in seas.",
+    "criteria": [
+      {
+        "name": "Stiffness",
+        "weight": 25,
+        "description": "Tip deflection measured under a set load hung from the end, with the mounts checked for flex at full spread."
+      },
+      {
+        "name": "Mount security",
+        "weight": 20,
+        "description": "Base wobble and lock hold checked after hours of trolling in head and following seas."
+      },
+      {
+        "name": "Corrosion",
+        "weight": 20,
+        "description": "Poles, bases and line hardware checked for corrosion after months of salt spray on a South Florida boat."
+      },
+      {
+        "name": "Rigging and adjustment",
+        "weight": 15,
+        "description": "Time to deploy, set the angle and rig the halyards, and whether release clips and pulleys run smoothly."
+      },
+      {
+        "name": "Weight and stowage",
+        "weight": 10,
+        "description": "Weight of the pole set and how securely it stows upright for running and trailering."
+      },
+      {
+        "name": "Value",
+        "weight": 10,
+        "description": "Price of a complete pole and mount set, including the rigging kit if sold separately, plus warranty length."
+      }
+    ],
     "lastUpdated": null
   },
   {
     "name": "Downriggers",
     "slug": "downriggers",
     "department": "fishing-and-rigging",
-    "description": "",
-    "criteria": [],
+    "description": "Reels that hold a heavy weight and your line at a set depth while trolling. Depth accuracy and speed matter.",
+    "criteria": [
+      {
+        "name": "Depth accuracy",
+        "weight": 25,
+        "description": "Counter readings compared with the weight's actual depth, logged by a depth sensor on the weight at set trolling speeds."
+      },
+      {
+        "name": "Retrieve speed",
+        "weight": 15,
+        "description": "Time to bring a set weight up from a set depth, at a set voltage for electric models and by the same tester for manual ones."
+      },
+      {
+        "name": "Durability",
+        "weight": 25,
+        "description": "Motor, clutch, boom and cable checked for failures and corrosion after months of saltwater trolling on a South Florida boat."
+      },
+      {
+        "name": "Ease of use",
+        "weight": 15,
+        "description": "How easy it is to set depth, release the line and stop the weight at the surface, scored by several testers."
+      },
+      {
+        "name": "Mounting",
+        "weight": 10,
+        "description": "How solidly it mounts and swivels and how easily it comes off for storage, with base flex checked under load."
+      },
+      {
+        "name": "Value and warranty",
+        "weight": 10,
+        "description": "Price including boom, cable and base, plus warranty length and terms."
+      }
+    ],
     "lastUpdated": null
   },
   {
     "name": "Fish boxes",
     "slug": "fish-boxes",
     "department": "fishing-and-rigging",
-    "description": "",
-    "criteria": [],
+    "description": "Insulated fish bags and add-on boxes that keep a catch on ice through a hot day. Ice life and draining matter.",
+    "criteria": [
+      {
+        "name": "Ice retention",
+        "weight": 35,
+        "description": "Boxes loaded with ice to the same share of their capacity and left in direct sun, with inside temperature logged until the ice is gone."
+      },
+      {
+        "name": "Draining and cleaning",
+        "weight": 20,
+        "description": "How fully meltwater and blood drain, and how quickly the box cleans up and dries without odor."
+      },
+      {
+        "name": "UV and salt durability",
+        "weight": 20,
+        "description": "Shell, seams, zippers and latches checked for cracking, fading and corrosion after months on a South Florida boat."
+      },
+      {
+        "name": "Capacity and fit",
+        "weight": 10,
+        "description": "Usable interior volume measured by filling with water, and whether it holds a long fish without bending it."
+      },
+      {
+        "name": "Value",
+        "weight": 15,
+        "description": "Price per quart of measured interior capacity, plus warranty length."
+      }
+    ],
     "lastUpdated": null
   },
   {
     "name": "Towables",
     "slug": "towables",
     "department": "watersports",
-    "description": "",
-    "criteria": [],
+    "description": "Inflatable tubes and ride-on towables pulled behind the boat. Stable tracking and secure handles matter most.",
+    "criteria": [
+      {
+        "name": "Ride and stability",
+        "weight": 30,
+        "description": "Tracking, bounce and flip tendency through the same turns at set speeds under the maker's limit, scored by the same riders and driver."
+      },
+      {
+        "name": "Handles and grip",
+        "weight": 20,
+        "description": "Handle padding, knuckle guards and grip judged by the same riders on set runs, with each handle anchor pull tested before and after the season."
+      },
+      {
+        "name": "Durability",
+        "weight": 25,
+        "description": "Cover, stitching, bladder, valves and tow point checked for fading, fraying and air loss after a season of South Florida sun and salt."
+      },
+      {
+        "name": "Inflation and storage",
+        "weight": 15,
+        "description": "Time to inflate and deflate with the same electric pump, plus packed size and how it fits in a typical boat locker."
+      },
+      {
+        "name": "Value",
+        "weight": 10,
+        "description": "Price per rider of rated capacity, compared among towables of the same type."
+      }
+    ],
     "lastUpdated": null
   },
   {
     "name": "Tow ropes",
     "slug": "tow-ropes",
     "department": "watersports",
-    "description": "",
-    "criteria": [],
+    "description": "Ropes for tubing, skiing and wakeboarding. Strength and the right stretch for the sport matter most.",
+    "criteria": [
+      {
+        "name": "Rated strength",
+        "weight": 25,
+        "description": "Breaking strength of new rope checked against the label on a calibrated pull tester, with its splices and connectors in place."
+      },
+      {
+        "name": "Stretch",
+        "weight": 20,
+        "description": "Elongation measured under set loads on the pull tester and compared with the use the rope is sold for: tubing, skiing or wakeboarding."
+      },
+      {
+        "name": "Sun and salt wear",
+        "weight": 20,
+        "description": "Fading, stiffening and fraying checked, and breaking strength retested, after months stored on a South Florida boat in sun and salt spray."
+      },
+      {
+        "name": "Splices and floats",
+        "weight": 15,
+        "description": "Spliced loops, connectors and floats checked for slipping and wear over the season, and whether slack rope floats clear of the prop."
+      },
+      {
+        "name": "Handling",
+        "weight": 10,
+        "description": "Coiling, tangling and handle grip judged by the same testers over a season of tubing and ski sessions."
+      },
+      {
+        "name": "Value",
+        "weight": 10,
+        "description": "Price per foot, compared among ropes sold for the same use and rider count."
+      }
+    ],
     "lastUpdated": null
   },
   {
     "name": "Inflatable paddle boards",
     "slug": "inflatable-paddle-boards",
     "department": "watersports",
-    "description": "",
-    "criteria": [],
+    "description": "Inflatable stand-up paddle boards that pack small enough to bring aboard. Stiffness and stability matter most.",
+    "criteria": [
+      {
+        "name": "Stiffness",
+        "weight": 25,
+        "description": "Flex at the board's center measured under a set weight at the maker's recommended pressure, comparing boards of similar length."
+      },
+      {
+        "name": "Stability",
+        "weight": 20,
+        "description": "Standing, turning and climbing on from the water scored by the same paddlers of different sizes in flat water and light chop."
+      },
+      {
+        "name": "Tracking and speed",
+        "weight": 15,
+        "description": "Time and stroke count over the same marked course, plus how straight the board runs between strokes, paddled by the same tester."
+      },
+      {
+        "name": "Durability",
+        "weight": 20,
+        "description": "Seams, valve, deck pad and fins checked after a season of sun, salt and boat storage, plus pressure checked overnight and after hours on a hot deck."
+      },
+      {
+        "name": "Inflation and packing",
+        "weight": 10,
+        "description": "Time to reach recommended pressure with the included pump, plus packed size and weight for stowing aboard."
+      },
+      {
+        "name": "Value",
+        "weight": 10,
+        "description": "Price of the complete kit, counting pump, paddle, leash and bag, plus the cost of any of those sold separately."
+      }
+    ],
     "lastUpdated": null
   },
   {
     "name": "Swim ladders",
     "slug": "swim-ladders",
     "department": "watersports",
-    "description": "",
-    "criteria": [],
+    "description": "Boarding ladders for getting back aboard from the water. Secure steps and a strong mount matter most.",
+    "criteria": [
+      {
+        "name": "Climbing ease",
+        "weight": 25,
+        "description": "Reach below the surface, step width, spacing and grip with wet feet, and handholds, judged by testers of different sizes climbing out of deep water."
+      },
+      {
+        "name": "Mount strength",
+        "weight": 25,
+        "description": "Ladder and mount loaded with a set static weight on the mount type it is sold for, then checked for flex, loosening and gelcoat cracks."
+      },
+      {
+        "name": "Deploying and stowing",
+        "weight": 20,
+        "description": "Whether a swimmer can reach and deploy it from the water, time to deploy and stow, and whether it stays stowed while running."
+      },
+      {
+        "name": "Corrosion resistance",
+        "weight": 20,
+        "description": "Tubing, welds, hinges and fasteners inspected for rust staining and pitting after months of salt spray and dunking on a South Florida boat."
+      },
+      {
+        "name": "Value",
+        "weight": 10,
+        "description": "Price including mounting hardware and any backing plates, compared among ladders with the same number of steps."
+      }
+    ],
     "lastUpdated": null
   },
   {
     "name": "Trailer winches",
     "slug": "trailer-winches",
     "department": "trailering",
-    "description": "",
-    "criteria": [],
+    "description": "Hand and electric trailer winches. Pulling power, smooth control and rust resistance matter most.",
+    "criteria": [
+      {
+        "name": "Pulling power",
+        "weight": 25,
+        "description": "Line pull measured with an inline load cell at a set crank force or battery voltage, same trailer and ramp angle, within each rated capacity."
+      },
+      {
+        "name": "Brake and control",
+        "weight": 20,
+        "description": "Brake and pawl checked under load: whether the winch holds the boat when the handle or switch is released, and lets out strap smoothly."
+      },
+      {
+        "name": "Corrosion resistance",
+        "weight": 20,
+        "description": "Gears, housing and hook inspected for rust and seizing after months of saltwater launches with a freshwater rinse after each."
+      },
+      {
+        "name": "Strap or cable",
+        "weight": 15,
+        "description": "Included strap or cable pull tested, and checked for fraying and fading after a season stored on the trailer in South Florida sun."
+      },
+      {
+        "name": "Ease of use",
+        "weight": 10,
+        "description": "Crank effort, handle comfort and strap speed, plus remote and wiring setup time on electric models, judged by the same tester."
+      },
+      {
+        "name": "Value and warranty",
+        "weight": 10,
+        "description": "Price for the rated capacity, counting a strap, hook or handle sold separately, plus warranty length and what it covers."
+      }
+    ],
     "lastUpdated": null
   },
   {
     "name": "Trailer tires",
     "slug": "trailer-tires",
     "department": "trailering",
-    "description": "",
-    "criteria": [],
+    "description": "Tires for boat trailers. Only DOT-marked tires rated for trailer use qualify. Heat and sun aging matter most.",
+    "criteria": [
+      {
+        "name": "Load and heat",
+        "weight": 30,
+        "description": "Tread temperature read with an infrared thermometer after a set highway run at rated load and pressure, same size tires on the same trailer."
+      },
+      {
+        "name": "Sun and aging",
+        "weight": 20,
+        "description": "Sidewalls inspected for weather checking and cracking after months parked uncovered in direct South Florida sun."
+      },
+      {
+        "name": "Pressure retention",
+        "weight": 15,
+        "description": "Pressure logged weekly with the same gauge over months, with the trailer parked outdoors through summer heat."
+      },
+      {
+        "name": "Tread wear",
+        "weight": 15,
+        "description": "Tread depth measured with a gauge at set mileage intervals on the same trailer and mix of roads."
+      },
+      {
+        "name": "Ride and tracking",
+        "weight": 10,
+        "description": "Sway, vibration and tracking at highway speed judged by the same driver, plus balance weight needed at mounting."
+      },
+      {
+        "name": "Value and warranty",
+        "weight": 10,
+        "description": "Price per tire for the size and load range, plus warranty length and whether road hazards are covered."
+      }
+    ],
     "lastUpdated": null
   },
   {
     "name": "Trailer lights",
     "slug": "trailer-lights",
     "department": "trailering",
-    "description": "",
-    "criteria": [],
+    "description": "Trailer stop, turn and marker lights. Only DOT-compliant lights qualify. Staying sealed matters most.",
+    "criteria": [
+      {
+        "name": "Waterproofing",
+        "weight": 30,
+        "description": "Lights run warm, then dunked in salt water over repeated cycles as at the ramp, and opened to check for water inside."
+      },
+      {
+        "name": "Brightness",
+        "weight": 20,
+        "description": "Output read with a light meter at a set distance and angle, new and after months parked in sun, plus a check from a following car day and night."
+      },
+      {
+        "name": "Wiring and contacts",
+        "weight": 20,
+        "description": "Contacts, pigtails and mounting hardware inspected for corrosion and flicker after months of saltwater launches."
+      },
+      {
+        "name": "Impact resistance",
+        "weight": 10,
+        "description": "Lens and housing checked for cracks after set drop tests and a season of ramp bumps and road debris."
+      },
+      {
+        "name": "Installation",
+        "weight": 10,
+        "description": "Time to mount and wire on the same trailer, and how complete the included hardware and connectors are."
+      },
+      {
+        "name": "Value and warranty",
+        "weight": 10,
+        "description": "Price for a complete set, counting wiring, brackets and connectors sold separately, plus warranty length."
+      }
+    ],
     "lastUpdated": null
   },
   {
     "name": "Bearing protectors",
     "slug": "bearing-protectors",
     "department": "trailering",
-    "description": "",
-    "criteria": [],
+    "description": "Hub caps that keep grease in and water out of trailer wheel bearings. A tight seal after dunking matters most.",
+    "criteria": [
+      {
+        "name": "Water exclusion",
+        "weight": 35,
+        "description": "Hubs opened after repeated saltwater launches straight off a highway run, and grease and bearings checked for water, milky grease and rust."
+      },
+      {
+        "name": "Fit and retention",
+        "weight": 20,
+        "description": "Press fit checked on the same hubs after highway runs and ramp launches, logging any loosening or a lost cap."
+      },
+      {
+        "name": "Greasing",
+        "weight": 20,
+        "description": "How evenly grease fills through the fitting, whether the cap holds light pressure, and whether excess vents without pushing past the rear seal."
+      },
+      {
+        "name": "Corrosion resistance",
+        "weight": 15,
+        "description": "Cap body and fitting inspected for rust and pitting after months of saltwater launches and storage near the coast."
+      },
+      {
+        "name": "Value",
+        "weight": 10,
+        "description": "Price per pair, counting any dust covers sold separately, compared within the same hub size."
+      }
+    ],
     "lastUpdated": null
   },
   {
     "name": "Marine air conditioners",
     "slug": "marine-air-conditioners",
     "department": "climate-and-ventilation",
-    "description": "",
-    "criteria": [],
+    "description": "Self-contained and split units that cool boat cabins. Cooling through Florida summer heat matters most.",
+    "criteria": [
+      {
+        "name": "Cooling performance",
+        "weight": 25,
+        "description": "Time to cool the same closed cabin from midday heat to a set temperature with warm summer seawater, comparing units of the same rated capacity."
+      },
+      {
+        "name": "Power draw",
+        "weight": 20,
+        "description": "Starting and running amps logged on shore power and generator, including whether a generator of a set size starts it reliably."
+      },
+      {
+        "name": "Noise",
+        "weight": 15,
+        "description": "Sound level measured with a meter at the berth on low and high fan, with the meter at the same spot for every unit."
+      },
+      {
+        "name": "Humidity removal",
+        "weight": 15,
+        "description": "Cabin relative humidity logged over a summer day and night, plus condensate drain function checked."
+      },
+      {
+        "name": "Reliability",
+        "weight": 15,
+        "description": "Faults logged, and condenser coil, raw water pump and controls inspected, over a season of steady South Florida summer use."
+      },
+      {
+        "name": "Warranty and support",
+        "weight": 10,
+        "description": "Warranty terms, parts availability and access to authorized service in South Florida."
+      }
+    ],
     "lastUpdated": null
   },
   {
     "name": "12V fans",
     "slug": "12v-fans",
     "department": "climate-and-ventilation",
-    "description": "",
-    "criteria": [],
+    "description": "Low-draw fans for cabins, berths and helms. Airflow per amp and quiet running matter most.",
+    "criteria": [
+      {
+        "name": "Airflow",
+        "weight": 25,
+        "description": "Air speed measured with an anemometer at set distances on each fan setting, every fan tested in the same room."
+      },
+      {
+        "name": "Power draw",
+        "weight": 20,
+        "description": "Current measured on each setting at a set battery voltage and compared with the airflow at the same setting."
+      },
+      {
+        "name": "Noise",
+        "weight": 20,
+        "description": "Sound level measured with a meter at a set distance on each setting, in the same quiet room."
+      },
+      {
+        "name": "Durability",
+        "weight": 15,
+        "description": "Motor, blades and housing checked for corrosion, and any failures logged, after months running in a humid South Florida cabin."
+      },
+      {
+        "name": "Mounting and controls",
+        "weight": 10,
+        "description": "Mount hold, head adjustment and switch or timer use judged during install and while underway in chop."
+      },
+      {
+        "name": "Value",
+        "weight": 10,
+        "description": "Price per fan, compared among fans of similar blade size."
+      }
+    ],
     "lastUpdated": null
   },
   {
     "name": "Solar vents",
     "slug": "solar-vents",
     "department": "climate-and-ventilation",
-    "description": "",
-    "criteria": [],
+    "description": "Sun-powered deck vents that move air through closed cabins. Airflow and a watertight seal matter most.",
+    "criteria": [
+      {
+        "name": "Airflow",
+        "weight": 25,
+        "description": "Air speed at the vent measured with an anemometer in full sun and overcast, and after dark on models with a battery."
+      },
+      {
+        "name": "Watertightness",
+        "weight": 30,
+        "description": "Vents hosed at set pressure and watched through summer storms for leaks into the cabin, open and closed."
+      },
+      {
+        "name": "Cabin effect",
+        "weight": 15,
+        "description": "Cabin temperature and humidity logged with the vent running, against the same cabin sealed over a stretch of matching weather."
+      },
+      {
+        "name": "Sun and salt durability",
+        "weight": 20,
+        "description": "Panel, lens and housing checked for fading, crazing and corrosion, and airflow rechecked, after months on deck in South Florida sun and salt."
+      },
+      {
+        "name": "Value",
+        "weight": 10,
+        "description": "Price per vent, counting a deck plate or trim ring sold separately."
+      }
+    ],
     "lastUpdated": null
   },
   {
     "name": "Dehumidifiers",
     "slug": "dehumidifiers",
     "department": "climate-and-ventilation",
-    "description": "",
-    "criteria": [],
+    "description": "Electric and desiccant units that dry out closed cabins. Water removed and mildew control matter most.",
+    "criteria": [
+      {
+        "name": "Water removal",
+        "weight": 30,
+        "description": "Water collected or absorbed per day in a closed room held at set heat and humidity, every unit run for the same length of time."
+      },
+      {
+        "name": "Cabin dryness",
+        "weight": 20,
+        "description": "Humidity logged and lockers checked for mildew and odor after weeks closed up on a South Florida boat, against a matching cabin with no unit."
+      },
+      {
+        "name": "Unattended running",
+        "weight": 20,
+        "description": "Restart after a power cut, humidistat accuracy against a reference meter, overflow shutoff and continuous drain checked, since nobody is aboard."
+      },
+      {
+        "name": "Cost to own",
+        "weight": 20,
+        "description": "Price plus a year of running cost, from energy read on a plug-in meter or refills and recharges at the rate used in the room test."
+      },
+      {
+        "name": "Size and noise",
+        "weight": 10,
+        "description": "Footprint in a small cabin, plus sound level measured with a meter at a set distance."
+      }
+    ],
     "lastUpdated": null
   },
   {
     "name": "Hydraulic steering",
     "slug": "hydraulic-steering",
     "department": "steering-and-controls",
-    "description": "",
-    "criteria": [],
+    "description": "Helm pumps, cylinders and hoses that steer outboards and stern drives. Light, precise steering matters most.",
+    "criteria": [
+      {
+        "name": "Steering effort",
+        "weight": 25,
+        "description": "Force at the wheel rim measured with a gauge at idle and cruise, on the same boat and motor, with each system rated for that motor."
+      },
+      {
+        "name": "Precision",
+        "weight": 20,
+        "description": "Turns lock to lock, free play at the wheel and any drift when the wheel is released, measured on the same boat."
+      },
+      {
+        "name": "Seals and leaks",
+        "weight": 20,
+        "description": "Helm, cylinder and fittings inspected for weeping fluid and air in the system after a season of use in heat and salt."
+      },
+      {
+        "name": "Corrosion resistance",
+        "weight": 15,
+        "description": "Cylinder rod, tiller bracket and fittings checked for pitting and rust after months exposed to salt spray at the transom."
+      },
+      {
+        "name": "Install and bleeding",
+        "weight": 10,
+        "description": "Time to install and bleed on the same boat by the same tech, and how clear the instructions and included fittings are."
+      },
+      {
+        "name": "Warranty and support",
+        "weight": 10,
+        "description": "Warranty terms, seal kit and parts availability, and access to service in South Florida."
+      }
+    ],
     "lastUpdated": null
   },
   {
     "name": "Steering wheels",
     "slug": "steering-wheels",
     "department": "steering-and-controls",
-    "description": "",
-    "criteria": [],
+    "description": "Helm wheels for center consoles and runabouts. Grip when wet and a finish that survives the sun matter most.",
+    "criteria": [
+      {
+        "name": "Grip and feel",
+        "weight": 25,
+        "description": "Hold and feel judged by the same drivers with wet hands, sunscreen and fishing gloves through a set series of turns on the water."
+      },
+      {
+        "name": "Sun and heat",
+        "weight": 20,
+        "description": "Rim temperature read with an infrared thermometer after the same midday sun, plus fading and cracking checked after months outdoors."
+      },
+      {
+        "name": "Corrosion resistance",
+        "weight": 20,
+        "description": "Spokes, hub and nut checked for pitting, rust staining and finish loss after months of salt spray at an open helm."
+      },
+      {
+        "name": "Strength",
+        "weight": 15,
+        "description": "Rim and spokes loaded with a set force at several points, as when crew brace on the wheel in chop, then checked for flex, cracks and hub slip."
+      },
+      {
+        "name": "Fit and install",
+        "weight": 10,
+        "description": "Hub fit checked on common helm shafts, adapters and hardware needed noted, and install time logged."
+      },
+      {
+        "name": "Value",
+        "weight": 10,
+        "description": "Price, counting a hub adapter or spinner knob sold separately, compared among wheels of the same diameter."
+      }
+    ],
     "lastUpdated": null
   },
   {
     "name": "Engine gauges",
     "slug": "engine-gauges",
     "department": "steering-and-controls",
-    "description": "",
-    "criteria": [],
+    "description": "Analog and digital gauges for RPM, temperature, fuel and more. Accuracy and sunlight readability matter most.",
+    "criteria": [
+      {
+        "name": "Accuracy",
+        "weight": 30,
+        "description": "Readings checked on the same engine against a handheld tachometer, reference thermometer and calibrated pressure gauge, and fuel level against measured fills."
+      },
+      {
+        "name": "Sunlight readability",
+        "weight": 20,
+        "description": "Display read at set angles in direct midday sun, through polarized sunglasses and at night, by the same testers."
+      },
+      {
+        "name": "Fog and leak resistance",
+        "weight": 20,
+        "description": "Gauges checked for internal fogging and leaks after hose spray and months at an open helm in South Florida heat and humidity."
+      },
+      {
+        "name": "Compatibility",
+        "weight": 15,
+        "description": "Senders, engine data connections and cutout sizes checked against common outboards and dash panels, plus wiring time logged."
+      },
+      {
+        "name": "Value and warranty",
+        "weight": 15,
+        "description": "Price, counting senders or data cables sold separately, plus warranty length and how easily replacement senders can be bought."
+      }
+    ],
     "lastUpdated": null
   },
   {
     "name": "Cleats",
     "slug": "cleats",
     "department": "hardware-and-deck",
-    "description": "",
-    "criteria": [],
+    "description": "Deck cleats for docking and anchor lines. Holding strength and a solid mount matter most.",
+    "criteria": [
+      {
+        "name": "Holding strength",
+        "weight": 35,
+        "description": "Cleat and backing plate loaded on a pull tester at set angles until movement or failure, mounted as the maker recommends, within each cleat length."
+      },
+      {
+        "name": "Line handling",
+        "weight": 20,
+        "description": "How quickly common line sizes can be made fast and released, and any chafe or snagging after a season of docking."
+      },
+      {
+        "name": "Corrosion resistance",
+        "weight": 20,
+        "description": "Finish and base inspected for rust staining, pitting and crevice corrosion after months of salt spray at a South Florida dock."
+      },
+      {
+        "name": "Mounting",
+        "weight": 15,
+        "description": "Bolt count and size, base footprint, backing plate options and how flat the base sits for bedding, checked during install by the same tech."
+      },
+      {
+        "name": "Value",
+        "weight": 10,
+        "description": "Price per cleat of a given length, counting a backing plate sold separately."
+      }
+    ],
     "lastUpdated": null
   },
   {
     "name": "Marine sealants",
     "slug": "marine-sealants",
     "department": "hardware-and-deck",
-    "description": "",
-    "criteria": [],
+    "description": "Sealants and adhesives for bedding deck hardware. Staying watertight in heat and sun matters most.",
+    "criteria": [
+      {
+        "name": "Adhesion",
+        "weight": 25,
+        "description": "Peel and pull strength tested with a gauge on gelcoat, stainless and aluminum samples after full cure."
+      },
+      {
+        "name": "Watertight seal",
+        "weight": 25,
+        "description": "Fittings bedded on a deck panel and checked for leaks with dye water after months of rain, washdowns and flexing."
+      },
+      {
+        "name": "UV and heat resistance",
+        "weight": 20,
+        "description": "Exposed beads checked for chalking, cracking and shrinking after months in direct South Florida sun."
+      },
+      {
+        "name": "Working time and cure",
+        "weight": 10,
+        "description": "Skin time, cleanup and time to full cure measured on the same panels in summer heat and humidity."
+      },
+      {
+        "name": "Material compatibility",
+        "weight": 10,
+        "description": "Beads applied to acrylic, polycarbonate, ABS and painted samples, then checked for crazing, staining or a weak bond after cure."
+      },
+      {
+        "name": "Removability",
+        "weight": 10,
+        "description": "How cleanly bedded hardware and old sealant come off later, judged against the label, since permanent adhesives are not meant to release."
+      }
+    ],
     "lastUpdated": null
   },
   {
     "name": "Deck hatches",
     "slug": "deck-hatches",
     "department": "hardware-and-deck",
-    "description": "",
-    "criteria": [],
+    "description": "Hatches for decks, cabins and lockers. Staying dry in rain and spray and standing up to the sun matter most.",
+    "criteria": [
+      {
+        "name": "Watertightness",
+        "weight": 25,
+        "description": "Closed hatches hosed at set pressure and watched through summer storms for leaks into the space below."
+      },
+      {
+        "name": "UV resistance",
+        "weight": 20,
+        "description": "Lens, frame and gasket checked for crazing, fading and cracking after months in direct South Florida sun."
+      },
+      {
+        "name": "Strength",
+        "weight": 20,
+        "description": "Lens and frame loaded with a set static weight to check flex, since crew step on deck hatches, plus a dropped weight impact test."
+      },
+      {
+        "name": "Hinges and latches",
+        "weight": 15,
+        "description": "Latch, hinge and stay checked for stiffness and corrosion after months of salt spray, and whether it opens from both inside and out."
+      },
+      {
+        "name": "Fit and install",
+        "weight": 10,
+        "description": "Cutout size and corner shape compared with common replacement openings, plus install time by the same tech."
+      },
+      {
+        "name": "Value",
+        "weight": 10,
+        "description": "Price for the opening size, counting a trim ring, screen or shade sold separately."
+      }
+    ],
     "lastUpdated": null
   },
   {
     "name": "Stainless fasteners",
     "slug": "stainless-fasteners",
     "department": "hardware-and-deck",
-    "description": "",
-    "criteria": [],
+    "description": "Screws, bolts and nuts for mounting gear on deck and below. Resisting rust and staining matters most.",
+    "criteria": [
+      {
+        "name": "Corrosion resistance",
+        "weight": 35,
+        "description": "Fasteners mounted on a test panel and inspected for rust staining and pitting after months of salt spray on a South Florida boat."
+      },
+      {
+        "name": "Grade and consistency",
+        "weight": 20,
+        "description": "Alloy grade on the label verified by lab analysis of samples, plus thread and head consistency checked across a box."
+      },
+      {
+        "name": "Strength and drive",
+        "weight": 20,
+        "description": "Samples driven and torqued to failure in the same material, checking head and thread strength and whether the bit cams out."
+      },
+      {
+        "name": "Galling resistance",
+        "weight": 15,
+        "description": "Nuts run on and off bolts repeatedly, dry and with anti-seize, to check for galling and seizing."
+      },
+      {
+        "name": "Value",
+        "weight": 10,
+        "description": "Price per fastener of the same size and grade, in the box size most owners buy."
+      }
+    ],
     "lastUpdated": null
   },
   {
     "name": "Marine toilets",
     "slug": "marine-toilets",
     "department": "galley-and-head",
-    "description": "",
-    "criteria": [],
+    "description": "Manual and electric heads for boats. Reliable flushing, low odor and easy service matter most.",
+    "criteria": [
+      {
+        "name": "Flushing",
+        "weight": 25,
+        "description": "Bowl clearing and rinse checked with the same test load each time, counting pump strokes or flush seconds, on the same plumbing run."
+      },
+      {
+        "name": "Odor control",
+        "weight": 20,
+        "description": "Odor judged in a closed head over weeks of summer use, including whether a fresh water flush option avoids raw water intake smell."
+      },
+      {
+        "name": "Water and power use",
+        "weight": 15,
+        "description": "Water per flush measured in a graduated container, since it fills the holding tank, plus current draw logged on electric models."
+      },
+      {
+        "name": "Reliability",
+        "weight": 20,
+        "description": "Clogs, leaks, valve failures and pump faults logged over a season of regular use on a South Florida boat."
+      },
+      {
+        "name": "Serviceability",
+        "weight": 10,
+        "description": "Time for the same tech to replace valves and seals, plus availability of rebuild kits and parts."
+      },
+      {
+        "name": "Value and warranty",
+        "weight": 10,
+        "description": "Price, counting controls or pumps sold separately, plus warranty length and what it covers."
+      }
+    ],
     "lastUpdated": null
   },
   {
     "name": "Rail-mount grills",
     "slug": "rail-mount-grills",
     "department": "galley-and-head",
-    "description": "",
-    "criteria": [],
+    "description": "Grills that mount to a boat rail or rod holder. Even heat in the wind and a secure mount matter most.",
+    "criteria": [
+      {
+        "name": "Heat and evenness",
+        "weight": 25,
+        "description": "Grate temperature mapped with an infrared thermometer after a set preheat, plus the same food cooked on every grill."
+      },
+      {
+        "name": "Wind performance",
+        "weight": 20,
+        "description": "Flame stability, blowouts and preheat time checked with a fan at set wind speeds, then at anchor in a breeze."
+      },
+      {
+        "name": "Mount and stowing",
+        "weight": 20,
+        "description": "Wobble and slipping on rails and rod holders underway in chop and at anchor, plus how easily the grill comes off the mount and stows."
+      },
+      {
+        "name": "Corrosion resistance",
+        "weight": 15,
+        "description": "Body, grate, burner and valve inspected for rust and pitting after months stowed and used in salt air."
+      },
+      {
+        "name": "Grease and cleanup",
+        "weight": 10,
+        "description": "Grease containment and flare-ups during the same fatty cook, so nothing drips on the deck, plus time to clean the grate and tray."
+      },
+      {
+        "name": "Value",
+        "weight": 10,
+        "description": "Price including the mount, compared among grills of similar cooking area."
+      }
+    ],
     "lastUpdated": null
   },
   {
     "name": "12V refrigerators",
     "slug": "12v-refrigerators",
     "department": "galley-and-head",
-    "description": "",
-    "criteria": [],
+    "description": "Compressor fridges and freezers that run off boat batteries. Holding temperature on little power matters most.",
+    "criteria": [
+      {
+        "name": "Cooling and hold",
+        "weight": 25,
+        "description": "Time to pull down to a set temperature and how steadily it holds, logged with probes inside the cabinet in summer heat."
+      },
+      {
+        "name": "Power draw",
+        "weight": 25,
+        "description": "Amp hours used over 24 hours at a set cabinet temperature, in a room held at summer cabin heat, measured with an inline battery monitor."
+      },
+      {
+        "name": "Battery protection",
+        "weight": 10,
+        "description": "Low voltage cutoff settings checked against a variable power supply, plus restart behavior after a cutoff."
+      },
+      {
+        "name": "Build and seal",
+        "weight": 15,
+        "description": "Lid seal, latches and hinges checked for leaks and rattles after months of running in chop and salt air."
+      },
+      {
+        "name": "Usable capacity",
+        "weight": 15,
+        "description": "Interior space measured with the same set of drinks and food containers, plus fit in common console and cabin spaces."
+      },
+      {
+        "name": "Value and warranty",
+        "weight": 10,
+        "description": "Price for the usable capacity, plus warranty length and whether the compressor has longer coverage."
+      }
+    ],
     "lastUpdated": null
   },
   {
     "name": "Marine coolers",
     "slug": "marine-coolers",
     "department": "galley-and-head",
-    "description": "",
-    "criteria": [],
+    "description": "Hard coolers for fish, bait and drinks that often double as seats. Ice retention and toughness matter most.",
+    "criteria": [
+      {
+        "name": "Ice retention",
+        "weight": 30,
+        "description": "Time until ice fully melts, each cooler filled to the same share of its capacity and left closed side by side in South Florida sun."
+      },
+      {
+        "name": "Build and latches",
+        "weight": 20,
+        "description": "Latches, hinges, gasket and drain checked after months on deck and a set series of drop tests."
+      },
+      {
+        "name": "Seat and deck use",
+        "weight": 15,
+        "description": "Lid flex under a standing adult, non-slip top and tie-down points checked on a boat underway."
+      },
+      {
+        "name": "Sun and salt durability",
+        "weight": 15,
+        "description": "Shell and hardware checked for fading, chalking and rust after months on an open deck in sun and salt spray."
+      },
+      {
+        "name": "Cleaning and drainage",
+        "weight": 10,
+        "description": "How fully the cooler drains and how easily fish slime and odor clean out, judged after the same catch."
+      },
+      {
+        "name": "Value",
+        "weight": 10,
+        "description": "Price per quart of measured interior capacity."
+      }
+    ],
     "lastUpdated": null
   },
   {
     "name": "Boat monitoring systems",
     "slug": "boat-monitoring-systems",
     "department": "security-and-monitoring",
-    "description": "",
-    "criteria": [],
+    "description": "Devices that alert your phone to bilge water, lost shore power, low batteries or a break-in aboard.",
+    "criteria": [
+      {
+        "name": "Alert reliability",
+        "weight": 30,
+        "description": "Bilge water, shore power loss, low battery and entry triggered on purpose over months, logging alert delay and any missed alerts."
+      },
+      {
+        "name": "Connectivity",
+        "weight": 20,
+        "description": "Connection uptime logged at a marina dock and on a mooring, over cellular and Wi-Fi where offered, through summer storms."
+      },
+      {
+        "name": "Backup power",
+        "weight": 15,
+        "description": "Standby draw measured with an inline meter, plus how long the unit keeps reporting on backup power after shore power is cut."
+      },
+      {
+        "name": "Sensor coverage",
+        "weight": 10,
+        "description": "Range of sensors offered, and how far wireless sensors reach through bulkheads and hatches on the same boat."
+      },
+      {
+        "name": "App and setup",
+        "weight": 10,
+        "description": "Install time and how clearly the app shows status, history and alert settings, judged by the same testers."
+      },
+      {
+        "name": "Cost of ownership",
+        "weight": 15,
+        "description": "Device and sensor prices plus two years of subscription fees, compared among systems watching the same conditions."
+      }
+    ],
     "lastUpdated": null
   },
   {
     "name": "Marine cameras",
     "slug": "marine-cameras",
     "department": "security-and-monitoring",
-    "description": "",
-    "criteria": [],
+    "description": "Security and docking cameras for boats. Clear video day and night and surviving salt spray matter most.",
+    "criteria": [
+      {
+        "name": "Image quality",
+        "weight": 25,
+        "description": "Footage of the same scene in daylight, glare and dusk recorded side by side, judged by the same reviewers for detail and color."
+      },
+      {
+        "name": "Weather resistance",
+        "weight": 25,
+        "description": "Cameras left through summer storms and months of salt spray, then checked for fogging, leaks and connector corrosion."
+      },
+      {
+        "name": "Night vision",
+        "weight": 15,
+        "description": "Usable detail in darkness at set distances, measured with the same test chart at the dock."
+      },
+      {
+        "name": "Recording and access",
+        "weight": 15,
+        "description": "Live view delay, recording gaps and remote access logged over weeks on the boat's Wi-Fi or cellular link."
+      },
+      {
+        "name": "Mounting and integration",
+        "weight": 10,
+        "description": "Mount stability in chop, install time on the same boat, and whether video shows on common chartplotters and apps."
+      },
+      {
+        "name": "Cost of ownership",
+        "weight": 10,
+        "description": "Price plus two years of any storage or subscription fees, counting cables or adapters needed to install it."
+      }
+    ],
     "lastUpdated": null
   },
   {
     "name": "Outboard locks",
     "slug": "outboard-locks",
     "department": "security-and-monitoring",
-    "description": "",
-    "criteria": [],
+    "description": "Locks that stop an outboard from being unclamped or unbolted. Resisting common theft tools matters most.",
+    "criteria": [
+      {
+        "name": "Attack resistance",
+        "weight": 35,
+        "description": "Timed attack with common theft tools such as bolt cutters, pry bars, drills and hammers, by the same tester on every lock."
+      },
+      {
+        "name": "Corrosion resistance",
+        "weight": 20,
+        "description": "Lock body and cylinder checked for rust, seizing and stiff keys after months on the transom in salt spray with no lubrication."
+      },
+      {
+        "name": "Fit",
+        "weight": 15,
+        "description": "Fit checked on common clamp and bolt-on transom mounts, across the motor sizes the lock is sold for."
+      },
+      {
+        "name": "Ease of use",
+        "weight": 15,
+        "description": "Time to fit and remove the lock at the dock, including with wet hands, by the same tester."
+      },
+      {
+        "name": "Value and keys",
+        "weight": 15,
+        "description": "Price for the motor sizes it fits, plus how replacement keys are ordered and whether keyed-alike sets are offered."
+      }
+    ],
     "lastUpdated": null
   }
 ]

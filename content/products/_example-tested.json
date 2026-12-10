@@ -1,0 +1,16 @@
+{
+  "slug": "example-tested-lithium-battery",
+  "name": "Example Tested Lithium Battery",
+  "brand": "Example Brand",
+  "category": "lithium-batteries",
+  "photo": null,
+  "photoAlt": "Example lithium battery on a studio grey background",
+  "specs": [
+    { "label": "Capacity", "value": "100Ah" },
+    { "label": "Weight", "value": "24 lb" }
+  ],
+  "score": 8.7,
+  "verdict": "EXAMPLE ONLY. Shows how a tested product looks. Real scores come from testing.",
+  "testedOn": "2026-01-01",
+  "testLink": null
+}
