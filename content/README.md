@@ -2,14 +2,25 @@
 
 Every page on the site fills itself from the files in this folder. Edit a file, push, and Vercel rebuilds the site with the change.
 
-Files that start with `_` (like `_example.json`) are examples and never appear on the site. Copy one, drop the `_`, and fill it in.
+Files that start with `_` (like `products/_example.json`) are examples or drafts and never appear on the live site. Copy one, drop the `_`, and fill it in.
+
+To see how tested products and pro listings look before real ones exist, start the dev server with `CONTENT_INCLUDE_EXAMPLES=1 npm run dev`. That loads `products/_example*.json` (one tested product with a score, one untested) and `pros/_example*.json` (two example pros) locally. Never set it on Vercel. Field Studies starting with `_` stay hidden either way.
 
 Run `npm run check:content` after editing. It checks the rules below and tells you exactly what's wrong.
+
+## How it's organized
+
+- **22 departments** (`departments.json`, numbered 01–22), each with a big word for its header and its categories in display order.
+- **102 categories** (`categories.json`). Each belongs to exactly one department and is one ranking: `/rankings/<department>/<category>`. Its criteria and weights are also listed on `/how-we-rank#<category>`.
+- **Products**, **pros** and **Field Studies** point at categories by slug. A product belongs to one category; a pro lists the categories they install or detail; a Field Study can link to one category's ranking.
+- **Problems** (`problems.json`) are plain-language entry points ("My battery keeps dying") that each link to a category.
+
+To add a category: add its record to `categories.json`, add its slug to its department's `categories` list, and run `npm run check:content`. Its ranking page, its How we rank entry and its sitemap entry appear on the next build.
 
 ## The rules
 
 - **A product gets a score only after it has been tested.** Leave `score`, `verdict` and `testedOn` as `null` until then; the site shows "Not yet ranked" and never a number. No product shows as #1 until it has a real score.
-- **Criteria and weights live on the category.** Each category in `categories.json` lists its ranking criteria with weights that add up to 100. The category page and the How we rank page read them from there, so the method shown is always the one used.
+- **Criteria and weights live on the category.** Each category in `categories.json` lists its ranking criteria with weights that add up to 100. The category page and the How we rank page read them from there, so the method shown is always the one used. Publish a category's criteria before testing anything in it, and set its `lastUpdated` date whenever its ranking changes (a product tested, a score changed, the criteria revised). The check fails if a category has a tested product but no `lastUpdated` date.
 - **No brand pays for placement.** There is no "sponsored" field, and the check fails if one is added.
 - **No made-up numbers.** Counts on the site are computed from these files.
 
@@ -19,12 +30,13 @@ Run `npm run check:content` after editing. It checks the rules below and tells y
 | --- | --- | --- |
 | Department | `departments.json` | `number` (1–22), `name`, `slug`, `bigWord` (the huge word in the header, e.g. "Power."), `description`, `categories` (slugs, in display order) |
 | Category | `categories.json` | `name`, `slug`, `department` (slug), `description`, `criteria` (`name`, `weight`, `description`), `lastUpdated` (`"YYYY-MM-DD"` or `null`) |
-| Product | `products/<slug>.json` | See `products/_example.json`. `photo` is a path under `/public`, e.g. `/photos/products/<slug>.jpg` |
-| Pro (detailer or installer) | `pros/<slug>.json` | See `pros/_example.json`. `categories` decides which ranking pages show the pro. Only add a `rating` if it comes from a named source (e.g. Google). Set `verifiedDate` when you've confirmed the listing. |
-| Field Study | `field-studies/<slug>.mdx` | Front matter: `title`, `type` (`tested` or `tip`), `department`, `category` (optional), `author`, `date`, `readTime`, `hero` (optional photo path), `heroShot` (planned photo, shown until the photo exists), `shortAnswer`, `description`. The rest of the file is the post, in Markdown. |
+| Product | `products/<slug>.json` | See `products/_example.json` (untested) and `products/_example-tested.json` (tested). `photo` is a path under `/public`, e.g. `/photos/products/<slug>.jpg`, with `photoAlt` |
+| Pro (detailer or installer) | `pros/<slug>.json` | See `pros/_example.json`. `categories` decides which ranking pages show the pro. Only add a `rating` if it comes from a named source (e.g. Google). Confirm the listing by phone before adding it, and set `verifiedDate` to that date. |
+| Field Study | `field-studies/<slug>.mdx` | Front matter: `title`, `type` (`tested` or `tip`), `department`, `category` (optional), `author`, `date`, `readTime`, `hero` (optional photo path), `heroAlt` (alt text for the hero photo), `heroShot` (planned photo, shown until the photo exists), `shortAnswer`, `description`, and for tested posts optionally `testBoat`, `testWater`, `testDuration`. The rest of the file is the post, in Markdown. |
 | Author | `authors.json` | `id`, `name`, `role`, `photo`, `bio` |
-| Home boat diagram | `boat-diagram.json` | `photo` (set it when the real boat photo exists), and 15 `hotspots` with `x`/`y` positions in percent |
-| Featured list | `featured.json` | Title, intro and the categories on `/rankings/featured` |
+| Home boat diagram | `boat-diagram.json` | `photo` (set it when the real boat photo exists) and `photoAlt`, and 15 `hotspots`: `label`, `blurb`, `category` slug, `x`/`y` (the numbered dot) and `tx`/`ty` (where its leader line points), all in percent |
+| Featured list | `featured.json` | `title`, `eyebrow` (small accent line, e.g. "#1"), `bigWord`, `intro`, `updated`, and `items` (`category` slug + a short `note`) for `/rankings/featured` and the Rankings hub |
+| Problems | `problems.json` | The "Something wrong on board?" rows on `/rankings`: `problem` (in the owner's words) and the `category` slug it links to |
 
 ## Photos
 

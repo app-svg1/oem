@@ -112,6 +112,13 @@ export type FieldStudyFrontmatter = {
   shortAnswer: string;
   /** Meta description. */
   description: string;
+  /**
+   * Tested posts only (all optional): the test setup shown in caps under the byline,
+   * e.g. testBoat "24ft center console", testWater "Saltwater", testDuration "182 days".
+   */
+  testBoat?: string;
+  testWater?: string;
+  testDuration?: string;
 };
 
 export type FieldStudy = FieldStudyFrontmatter & {
@@ -152,9 +159,19 @@ export type BoatDiagram = {
 
 export type FeaturedList = {
   title: string;
+  /** Small accent line above the big word, e.g. "#1". */
+  eyebrow?: string;
   bigWord: string;
   intro: string;
   /** ISO date. */
   updated: string;
   items: { category: string; note: string }[];
+};
+
+/** "Something wrong on board?" rows on the Rankings hub (content/problems.json). */
+export type Problem = {
+  /** In the owner's words, e.g. "My battery keeps dying". */
+  problem: string;
+  /** Category slug the row links to. */
+  category: string;
 };

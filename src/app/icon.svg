@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Best for Boats</title>
+  <rect width="64" height="64" fill="#0C1E24"/>
+  <path fill="#FFFFFF" fill-rule="evenodd" d="M20 11H35C40 11 43 14 43 19V20C43 23.5 41.5 25.8 39 27C42.5 28.2 44.5 31 44.5 35V37C44.5 42 41 45 36 45H20ZM27.5 17V24H34C35.6 24 36.5 23.1 36.5 21.5V19.5C36.5 17.9 35.6 17 34 17ZM27.5 30V39H34.5C36.4 39 37.5 37.9 37.5 36V33C37.5 31.1 36.4 30 34.5 30Z"/>
+  <rect y="54" width="64" height="10" fill="#FF7F4D"/>
+</svg>

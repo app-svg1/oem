@@ -14,6 +14,7 @@ import type {
   FieldStudy,
   FieldStudyFrontmatter,
   Pro,
+  Problem,
   Product,
 } from "./types";
 
@@ -100,7 +101,8 @@ export function getProductsForCategory(categorySlug: string): Product[] {
 
 /** Only tested products can be ranked. Returns them in rank order. */
 export function getRankedProducts(categorySlug: string): Product[] {
-  return getProductsForCategory(categorySlug).filter((p) => p.score !== null);
+  // A missing or non-numeric score in hand-edited JSON counts as untested, never as ranked.
+  return getProductsForCategory(categorySlug).filter((p) => typeof p.score === "number" && Number.isFinite(p.score));
 }
 
 /** The #1 pick, or undefined until at least one product has been tested. */
@@ -180,4 +182,9 @@ export function getBoatDiagram(): BoatDiagram {
 
 export function getFeaturedList(): FeaturedList {
   return readJson<FeaturedList>("featured.json");
+}
+
+/** "Something wrong on board?" rows for the Rankings hub, in display order. */
+export function getProblems(): Problem[] {
+  return readJson<Problem[]>("problems.json");
 }

@@ -115,6 +115,11 @@ for (const { file, data: p } of products) {
     if (typeof p.score !== "number" || p.score < 0 || p.score > 10) err(`${file}: score must be a number from 0 to 10`);
     if (!p.testedOn) err(`${file}: has a score but no testedOn date. Only tested products get a score.`);
     if (!p.verdict) err(`${file}: tested products need a verdict`);
+    // How we rank promises every ranking shows when it was last updated.
+    const cat = catBySlug.get(p.category);
+    if (cat && !cat.lastUpdated) err(`${file}: is tested, so category "${p.category}" needs a lastUpdated date in categories.json`);
+    else if (cat && p.testedOn && cat.lastUpdated < p.testedOn)
+      warn(`${file}: tested ${p.testedOn}, after category "${p.category}" lastUpdated ${cat.lastUpdated}`);
   } else if (p.verdict) {
     warn(`${file}: has a verdict but no score`);
   }
@@ -124,8 +129,16 @@ for (const { file, data: p } of products) {
 }
 
 // Pros
+const proSlugs = new Set();
 for (const { file, data: p } of readDir("pros")) {
   if (!SLUG.test(p.slug ?? "")) err(`${file}: bad slug`);
+  if (proSlugs.has(p.slug)) err(`${file}: slug "${p.slug}" is used twice`);
+  proSlugs.add(p.slug);
+  for (const key of ["businessName", "city", "phone", "description"])
+    if (typeof p[key] !== "string" || !p[key].trim()) err(`${file}: missing "${key}"`);
+  if (p.verifiedDate != null && !ISO.test(p.verifiedDate)) err(`${file}: verifiedDate must be YYYY-MM-DD or null`);
+  for (const ph of p.photos ?? [])
+    if (!fs.existsSync(path.join(root, "..", "public", ph))) err(`${file}: photo ${ph} not found in /public`);
   for (const c of p.categories ?? []) if (!catBySlug.has(c)) err(`${file}: category "${c}" does not exist`);
   if (!["mobile", "shop", "both"].includes(p.type)) err(`${file}: type must be mobile, shop or both`);
   if (p.rating && !p.rating.source) err(`${file}: a rating needs a named source`);
@@ -138,6 +151,13 @@ if (diagram.hotspots.length !== 15) warn(`boat-diagram.json has ${diagram.hotspo
 for (const h of diagram.hotspots) if (!catBySlug.has(h.category)) err(`boat-diagram hotspot ${h.number}: category "${h.category}" does not exist`);
 const featured = readJson("featured.json");
 for (const i of featured.items) if (!catBySlug.has(i.category)) err(`featured.json: category "${i.category}" does not exist`);
+const problems = readJson("problems.json");
+if (!Array.isArray(problems)) err("problems.json must be a list of { problem, category }");
+else
+  for (const [n, p] of problems.entries()) {
+    if (!p.problem) err(`problems.json item ${n + 1}: missing "problem"`);
+    if (!catBySlug.has(p.category)) err(`problems.json item ${n + 1}: category "${p.category}" does not exist`);
+  }
 
 for (const w of warnings) console.warn(`warning: ${w}`);
 if (errors.length) {

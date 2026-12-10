@@ -1,24 +1,25 @@
 {
-  "title": "The South Florida starter list",
-  "bigWord": "Featured.",
-  "intro": "Sun, salt, summer storms and shallow flats are hard on boats down here. These are the rankings we're building first, because they're the upgrades South Florida owners ask about most.",
-  "updated": "2026-12-09",
+  "title": "The Ultimate Showdown",
+  "eyebrow": "#1",
+  "bigWord": "Best.",
+  "intro": "Only the single highest-scoring winner from each category. No runner-ups, no filler.",
+  "updated": "2026-12-10",
   "items": [
+    {
+      "category": "lithium-batteries",
+      "note": "The house bank runs everything else on board. Usable capacity and heat life decide it."
+    },
+    {
+      "category": "bilge-pumps",
+      "note": "Summer downpours fill a boat on a lift fast. The pump is what saves it."
+    },
     {
       "category": "ceramic-coatings",
       "note": "Year-round UV is the fastest way to chalk a gelcoat. A coating is the first line of defense."
     },
     {
       "category": "boat-covers",
-      "note": "A cover that fits and breathes keeps afternoon storms and sun off everything else on this list."
-    },
-    {
-      "category": "bilge-pumps",
-      "note": "Summer downpours fill a boat on a lift fast. The pump and its float switch are what save it."
-    },
-    {
-      "category": "lithium-batteries",
-      "note": "Lighter, longer-lasting power for electronics, trolling motors and sound systems."
+      "note": "A cover that fits and breathes keeps sun and afternoon storms off everything else."
     },
     {
       "category": "vhf-radios",
