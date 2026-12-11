@@ -1,8 +1,11 @@
-/** Site-wide settings. Change the name and URL here when the domain is final. */
+/** Site-wide settings. */
 export const site = {
+  /** The name in page titles and running text. The logo spells the domain. */
   name: "Best for Boats",
-  /** Used for canonical URLs, the sitemap and social cards. Set NEXT_PUBLIC_SITE_URL on Vercel. */
-  url: (process.env.NEXT_PUBLIC_SITE_URL || "https://bestforboats.com").replace(/\/$/, ""),
+  /** The domain, as the logo writes it. */
+  domain: "bestfor.boats",
+  /** Used for canonical URLs, the sitemap and social cards. NEXT_PUBLIC_SITE_URL overrides it (e.g. for previews). */
+  url: (process.env.NEXT_PUBLIC_SITE_URL || "https://bestfor.boats").replace(/\/$/, ""),
   tagline: "Boat products, ranked. Local pros to install them.",
   description:
     "Free, independent rankings of boat products, tested in South Florida, with local detailers and installers for each one. No brand pays for placement.",

@@ -1,9 +1,10 @@
 import { readFile } from "node:fs/promises";
 import { join } from "node:path";
 import { ImageResponse } from "next/og";
+import { LOGO_DOT, LOGO_LETTERS, LOGO_TRANSFORM, LOGO_VIEWBOX } from "@/components/site/logo-paths";
 import { site } from "@/lib/site";
 
-/** The social card every page shares unless it sets its own: navy band, wordmark, tagline, boot stripe. */
+/** The social card every page shares unless it sets its own: navy band, logo, tagline, boot stripe. */
 export const alt = `${site.name}: ${site.tagline}`;
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
@@ -17,6 +18,14 @@ const navy = "#0C1E24";
 const paper = "#FFFFFF";
 const navyMuted = "#A9BCC1";
 const accent = "#FF7F4D";
+
+/** The logo in white with the accent dot, as an SVG data URI (ImageResponse draws <img> SVGs). */
+const [, , logoW, logoH] = LOGO_VIEWBOX.split(" ").map(Number);
+const logoSvg =
+  `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${LOGO_VIEWBOX}"><g transform="${LOGO_TRANSFORM}">` +
+  `<path fill="${paper}" d="${LOGO_LETTERS}"/><path fill="${accent}" d="${LOGO_DOT}"/></g></svg>`;
+const logoSrc = `data:image/svg+xml;base64,${Buffer.from(logoSvg).toString("base64")}`;
+const LOGO_HEIGHT = 62;
 
 export default async function OpengraphImage() {
   return new ImageResponse(
@@ -62,9 +71,7 @@ export default async function OpengraphImage() {
               flex: 1,
             }}
           >
-            <div style={{ fontFamily: "Barlow Condensed", fontSize: 84, lineHeight: 1, letterSpacing: -1, color: paper }}>
-              {site.name}
-            </div>
+            <img src={logoSrc} alt="" width={Math.round((logoW / logoH) * LOGO_HEIGHT)} height={LOGO_HEIGHT} />
             <div style={{ fontFamily: "Barlow", fontSize: 34, lineHeight: 1.3, color: navyMuted }}>{site.tagline}</div>
             <div
               style={{
