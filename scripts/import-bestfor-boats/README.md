@@ -4,6 +4,7 @@ Builds `content/departments.json`, `content/categories.json` and `content/produc
 
 - `catalog_taxonomy.py`: the departments and categories, with ranking criteria. Categories marked `None` keep the criteria already in `content/categories.json`.
 - `catalog_products.py`: every product, with the feed entries it comes from. The first entry is the main source; later entries add sources. Product lines left out are listed in `EXCLUDED_LINES`, with the reason.
+- `photos.json`: each product's photo, with the maker image and page it came from. `_overrides` holds hand picks (an image URL, or `""` for no photo). Photos are saved as WebP in `public/photos/products/`.
 - `catalog.py`: reads the feed and the two tables, checks that every guide product and product line is placed or excluded, and writes the files.
 
 ```bash

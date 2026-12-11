@@ -21,6 +21,10 @@ library = json.load(open(os.path.join(content_dir, "library", "library.json")))
 old_categories = {c["slug"]: c for c in json.load(open(os.path.join(content_dir, "categories.json")))}
 
 guides = {g["slug"]: g for g in facts["bestGuides"]}
+# Product photos found on the makers' pages (see photos.json): slug -> {file, image, page}.
+PHOTOS_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "photos.json")
+PHOTOS = {k: v for k, v in (json.load(open(PHOTOS_PATH)).items() if os.path.exists(PHOTOS_PATH) else []) if not k.startswith("_")}
+PUBLIC = os.path.join(content_dir, "..", "public")
 brands = {b["slug"]: b for b in facts["brands"]}
 problems = []
 
@@ -199,6 +203,12 @@ for entry in PRODUCTS:
         "category": cat,
         "photo": None,
     }
+    photo = PHOTOS.get(entry["slug"])
+    if photo and os.path.exists(os.path.join(PUBLIC, photo["file"].lstrip("/"))):
+        p["photo"] = photo["file"]
+        p["photoAlt"] = f'{entry["brand"]} {entry["name"]}'
+    elif photo:
+        problems.append(f'{entry["slug"]}: photo {photo["file"]} is in photos.json but not in /public')
     if description:
         p["description"] = description
     if suited:
