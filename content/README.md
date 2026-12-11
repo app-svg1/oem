@@ -37,6 +37,7 @@ To add a category: add its record to `categories.json`, add its slug to its depa
 | Home boat diagram | `boat-diagram.json` | `photo` (set it when the real boat photo exists) and `photoAlt`, and 15 `hotspots`: `label`, `blurb`, `category` slug, `x`/`y` (the numbered dot) and `tx`/`ty` (where its leader line points), all in percent |
 | Featured list | `featured.json` | `title`, `eyebrow` (small accent line, e.g. "#1"), `bigWord`, `intro`, `updated`, and `items` (`category` slug + a short `note`) for `/rankings/featured` and the Rankings hub |
 | Problems | `problems.json` | The "Something wrong on board?" rows on `/rankings`: `problem` (in the owner's words) and the `category` slug it links to |
+| Library (source documents) | `library/library.json` | Every document listed on bestfor.boats/library (manufacturer pages, manuals, warranties, standards, reviews, owner accounts), cleaned and grouped, with the comparisons that cite each. Pulled 2026-12-11. Not shown on the site yet. The same list as `library/library.csv` (spreadsheet) and `library/library.md` (readable) |
 
 ## Photos
 
