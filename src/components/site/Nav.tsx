@@ -171,6 +171,7 @@ export function Nav({ departments, categoryCount }: NavProps) {
   }
 
   const dark = menuOpen || (overHero && atTop && !panelOpen);
+  const shopActive = isActive(pathname, listYourShop.href);
   const hide = tucked && !menuOpen && !panelOpen;
 
   return (
@@ -307,12 +308,15 @@ export function Nav({ departments, categoryCount }: NavProps) {
           <div className="ml-auto flex items-center gap-sm">
             <Link
               href={listYourShop.href}
+              aria-current={shopActive ? "page" : undefined}
               className={cx(
-                "hidden h-10 items-center rounded-sm border px-md transition-colors duration-200 sm:inline-flex",
+                "hidden h-11 items-center rounded-sm border px-md transition-colors duration-200 sm:inline-flex",
                 navType,
                 dark
                   ? "border-paper/55 text-paper hover:border-paper hover:bg-paper hover:text-ink"
-                  : "border-ink/20 text-ink hover:border-ink hover:bg-ink hover:text-paper",
+                  : shopActive
+                    ? "border-ink bg-ink text-paper"
+                    : "border-ink/20 text-ink hover:border-ink hover:bg-ink hover:text-paper",
               )}
             >
               {listYourShop.label}
@@ -391,6 +395,7 @@ export function Nav({ departments, categoryCount }: NavProps) {
           >
             <Link
               href={listYourShop.href}
+              aria-current={shopActive ? "page" : undefined}
               onClick={() => setMenuOpen(false)}
               className={cx("inline-flex h-12 items-center justify-center rounded-sm bg-paper px-lg text-ink", navType)}
             >

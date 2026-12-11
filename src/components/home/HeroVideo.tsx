@@ -79,13 +79,13 @@ export function HeroVideo({ src, srcSmall, poster, position = "55% center" }: He
         />
       </div>
 
-      <div className="pointer-events-none absolute inset-x-0 top-[76px] z-10 md:top-auto md:bottom-0">
+      <div className="pointer-events-none absolute inset-x-0 top-[74px] z-10 md:top-auto md:bottom-0">
         <div className="page-container flex justify-end md:pb-2xl">
           <button
             type="button"
             onClick={toggle}
             aria-label={playing ? "Pause the background video" : "Play the background video"}
-            className="pointer-events-auto flex size-10 items-center justify-center rounded-full border border-paper/40 bg-navy/25 text-paper backdrop-blur-sm transition-colors duration-200 ease-out hover:border-paper hover:bg-paper hover:text-ink"
+            className="pointer-events-auto flex size-11 items-center justify-center rounded-full border border-paper/40 bg-navy/25 text-paper backdrop-blur-sm transition-colors duration-200 ease-out hover:border-paper hover:bg-paper hover:text-ink"
           >
             {playing ? (
               <svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true" fill="currentColor">

@@ -24,7 +24,7 @@ _As of 2026-12-11. Run `npm run check:content` for the current counts._
 - **Built:** all 12 routes in the build plan, milestones 1–6, plus first versions of the six milestone 7 pages (category ranking, product, find a pro, pro profile, how we rank, list your shop) in the same visual language. The six milestone 7 pages have no Stitch design yet.
 - **Design source:** the Stitch exports came from the claude.ai artifact "Best for Boats prototype" and are copied into `/design`. No `DESIGN.md` was ever supplied; `docs/DESIGN-SYSTEM.md` stands in for it.
 - **Content:** 22 departments, 102 categories (all with criteria and weights), 0 real products, 0 real pros, 2 Field Studies (both `tip` posts), 1 author ("Best for Boats Editors"). `content/library/` holds 611 source documents from bestfor.boats (not shown on any page yet).
-- **Deployed:** Vercel project `best-for-boats`, production at https://best-for-boats.vercel.app (public and indexable). It is deployed by the Vercel CLI from cloud sessions (see CLAUDE.md); the project is not linked to GitHub, so a push does not deploy. Last deploy: commit `8f33eaa` (new logo). No custom domain yet. No environment variables are set, so the forms show "not connected yet".
+- **Deployed:** Vercel project `best-for-boats`, production at https://best-for-boats.vercel.app (public and indexable). It is deployed by the Vercel CLI from cloud sessions (see CLAUDE.md); the project is not linked to GitHub, so a push does not deploy. Last deploy: the home redesign (Arc-style video hero and nav, Thumbtack-style diagram tabs), 2026-12-11. No custom domain yet. No environment variables are set, so the forms show "not connected yet".
 - **Checks:** `npm run check` (content + TypeScript + lint) and `npm run build` pass. On a fresh clone run `npx next typegen` first (see CLAUDE.md).
 - **Placeholder photos:** the six photos in `public/photos/` are not cleared for commercial use; see `docs/placeholder-photos.md`.
 
@@ -34,10 +34,9 @@ Who is changing what right now. Check this before you edit a shared file, add yo
 
 | Since (UTC) | Session | Doing | Files it will change |
 | --- | --- | --- | --- |
-| 2026-12-11 19:38 | New project setup | Home redesign in the style of arcboats.com: a transparent nav that turns solid on scroll, a Rankings dropdown, a full-screen mobile menu, a full-height looping video hero with the search bar, and stats computed from content. The boat diagram is rebuilt in the style of Thumbtack's "Pros for every project": 7 zone tabs, no numbered dots or 1–15 list, category cards below. | `src/app/page.tsx`, `src/components/site/Nav.tsx`, `src/components/home/*`, `src/components/ui/SearchField.tsx`, `content/boat-diagram.json` (adds zones), `content/home.json`, `public/` (hero video) |
 | 2026-12-11 19:40 | Product library data extraction | Turning the bestfor.boats product lines and 16 comparisons into product records, all "Not yet ranked". It is also restructuring departments and categories around bestfor.boats' 10 product areas: it may drop, merge or rename categories and re-point anything that links to them. | `content/departments.json`, `content/categories.json`, new `content/products/*.json`, `content/featured.json`, `content/problems.json`, `content/boat-diagram.json` (hotspot categories), Field Study front matter, `content/README.md`, possibly `src/lib/types.ts`, `scripts/check-content.mjs`, `src/components/pros/ShopForm.tsx` |
 
-**Overlap:** both sessions will change `content/boat-diagram.json`, and both may change home page copy that mentions counts. Whichever pushes second must merge carefully and run `npm run check`.
+**Overlap:** the home redesign is pushed (see the Session log). `content/boat-diagram.json` now has a `zones` list (the tabs over the boat), and the checker requires every hotspot to sit in exactly one zone, so if you drop or rename a hotspot's category, re-point the hotspot rather than deleting it, and run `npm run check`.
 
 ## Docs: which one to read for what
 
@@ -165,7 +164,7 @@ Other gaps:
 
 - No product has a tested score, so no ranking shows a #1 yet (by design).
 - The placeholder photos must be replaced before the site goes public (`docs/placeholder-photos.md`).
-- Reviewer leftovers: some tap targets are under 44px (breadcrumbs, the ProCard name, "List your shop" in the nav); the nav doesn't mark "List your shop" active; Field Studies `openGraph` merging; `site.description` says "tested in South Florida" before anything has been tested.
+- Reviewer leftovers: some tap targets are under 44px (breadcrumbs, the ProCard name); Field Studies `openGraph` merging; `site.description` says "tested in South Florida" before anything has been tested.
 - `design/README.md` is out of date (see the docs table).
 - The bestfor.boats library is in `content/library/` but not shown on any page. It has 3 dead links (#38, #528, #587), and 339 entries have no document type.
 - The `tsconfig.json` `include` list carries `.next-shoottest` entries left by an earlier screenshot run; they are harmless.
@@ -176,6 +175,7 @@ Newest first. One or two lines per piece of work: what changed, where, and what'
 
 | Date (UTC) | Session | Work |
 | --- | --- | --- |
+| 2026-12-11 | New project setup | Home redesign after arcboats.com and thumbtack.com, at the user's request. Nav (all pages): uppercase letter-spaced links, a Rankings panel of all departments, an outlined "List your shop" (marked when active), a full-screen navy menu on phones; on the home page it floats transparent over the hero, goes solid on scroll and tucks away scrolling down. Hero: full-screen looping Pexels aerial video (`public/video/home`, placeholder) with the search bar and real counts; reduced motion keeps the still frame. Search list opens upward when the field sits low. Diagram: centred two-line heading, 6 icon tabs from `zones` in `content/boat-diagram.json`, label pills and cards; the numbered dots and 1–15 list are gone. These two home sections use Barlow (not Condensed) sentence-case headings and rounder cards on purpose, to match the references. |
 | 2026-12-11 | Project onboarding and documentation | Added `CLAUDE.md` and this index. No site code or content changed. |
 | 2026-12-11 | Product library data extraction | Pulled bestfor.boats/library into `content/library/` (611 documents; `ab0ac63`). |
 | 2026-12-11 | New project setup | New bestfor.boats logo: wordmark, "b." badge favicon, iPhone icon, social card (`8f33eaa`). Deployed. |

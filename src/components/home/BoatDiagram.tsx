@@ -191,7 +191,7 @@ export function BoatDiagram({ zones, art }: BoatDiagramProps) {
                 type="button"
                 tabIndex={-1}
                 onClick={() => scrollTabs(side === "left" ? -1 : 1)}
-                className="pointer-events-auto flex size-10 items-center justify-center rounded-full bg-paper text-ink shadow-[0_2px_12px_rgba(12,30,36,0.18)] transition-transform duration-200 ease-out hover:scale-105"
+                className="pointer-events-auto flex size-11 items-center justify-center rounded-full bg-paper text-ink shadow-[0_2px_12px_rgba(12,30,36,0.18)] transition-transform duration-200 ease-out hover:scale-105"
               >
                 <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
                   {side === "left" ? <path d="M10 3 5 8l5 5" /> : <path d="m6 3 5 5-5 5" />}
