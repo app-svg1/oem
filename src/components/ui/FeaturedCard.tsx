@@ -5,6 +5,7 @@ import type { Product } from "@/lib/types";
 import { cx } from "./cx";
 import { Ledger, type LedgerItem } from "./Ledger";
 import { Photo } from "./Photo";
+import { ProductLineup } from "./ProductLineup";
 import { Score } from "./Score";
 import { testedScore } from "./tested";
 
@@ -40,6 +41,8 @@ export type FeaturedCardProps = {
   photo?: string | null;
   /** Planned shot for the placeholder. */
   shot: string;
+  /** With no photo and no tested pick: a few of the category's products (getLineup) instead of the placeholder. */
+  lineup?: Product[];
   /**
    * Large card only: label/value pairs under the title (e.g. Tested on, Water, Runtime). Real values only.
    * Default for a tested pick: the test date and the first specs (three in all); none while untested.
@@ -64,6 +67,7 @@ export function FeaturedCard({
   number,
   photo,
   shot,
+  lineup,
   ledger,
   pendingText = "No product tested yet",
   size = "large",
@@ -71,6 +75,7 @@ export function FeaturedCard({
   const score = testedScore(topPick);
   const pick = score !== null ? topPick : undefined;
   const image = photo ?? pick?.photo ?? null;
+  const showLineup = !image && !!lineup && lineup.length > 0;
 
   if (size === "small") {
     return (
@@ -93,7 +98,11 @@ export function FeaturedCard({
             <span />
           )}
           <div className="h-20 w-24 shrink-0">
-            <Photo decorative src={image} alt="" shot={shot} aspect="none" compact sizes="96px" />
+            {showLineup ? (
+              <ProductLineup products={lineup.slice(0, 2)} sizes="48px" />
+            ) : (
+              <Photo decorative src={image} alt="" shot={shot} aspect="none" compact sizes="96px" />
+            )}
           </div>
         </div>
         <div>
@@ -143,7 +152,11 @@ export function FeaturedCard({
       </div>
 
       <div className="aspect-[16/9] w-full overflow-hidden bg-studio">
-        <Photo decorative src={image} alt="" shot={shot} aspect="none" zoomOnHover sizes="(min-width: 1024px) 55vw, 100vw" />
+        {showLineup ? (
+          <ProductLineup products={lineup} sizes="(min-width: 1024px) 18vw, 33vw" />
+        ) : (
+          <Photo decorative src={image} alt="" shot={shot} aspect="none" zoomOnHover sizes="(min-width: 1024px) 55vw, 100vw" />
+        )}
       </div>
 
       <div className="flex flex-col gap-md">

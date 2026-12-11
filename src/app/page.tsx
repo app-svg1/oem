@@ -25,6 +25,7 @@ import {
   getDepartments,
   getFeaturedList,
   getHomeHero,
+  getLineup,
   getProducts,
   getPros,
   getRankedProducts,
@@ -255,6 +256,7 @@ export default function Home() {
                 description={firstSentence(c.description)}
                 photo={c.photo}
                 shot={`${c.name}, on a boat`}
+                lineup={getLineup(c.slug)}
                 rankedCount={getRankedProducts(c.slug).length}
               />
             ))}

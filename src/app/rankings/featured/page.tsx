@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { FeaturedRail, type FeaturedRailItem } from "@/components/rankings/FeaturedRail";
-import { Arrow, BigWordHeader, JsonLd, Ledger, Photo, Score, testedScore, type LedgerItem } from "@/components/ui";
+import { Arrow, BigWordHeader, JsonLd, Ledger, Photo, ProductLineup, Score, testedScore, type LedgerItem } from "@/components/ui";
 import { cx } from "@/components/ui/cx";
-import { categoryHref, getCategories, getDepartments, getFeaturedList, getTopPick } from "@/lib/content";
+import { categoryHref, getCategories, getDepartments, getFeaturedList, getLineup, getTopPick } from "@/lib/content";
 import { formatDate, pad2, plural } from "@/lib/format";
 import { site } from "@/lib/site";
 import type { Category, Product } from "@/lib/types";
@@ -147,16 +147,21 @@ export default function FeaturedPage() {
                 aria-hidden="true"
                 className={cx("group block overflow-hidden bg-studio lg:col-span-7", flipped && "lg:order-1")}
               >
-                <Photo
-                  decorative
-                  src={item.pick?.photo}
-                  alt=""
-                  shot={`${item.category.name}, studio shot`}
-                  aspect="16/10"
-                  zoomOnHover
-                  eager={i === 0}
-                  sizes="(min-width: 1024px) 55vw, 100vw"
-                />
+                {item.pick?.photo ? (
+                  <Photo
+                    decorative
+                    src={item.pick.photo}
+                    alt=""
+                    shot={`${item.category.name}, studio shot`}
+                    aspect="16/10"
+                    zoomOnHover
+                    eager={i === 0}
+                    sizes="(min-width: 1024px) 55vw, 100vw"
+                  />
+                ) : (
+                  // Nothing ranked yet: picture the category by a few of its products, never one "winner".
+                  <ProductLineup products={getLineup(item.category.slug)} aspect="16/10" sizes="(min-width: 1024px) 18vw, 33vw" />
+                )}
               </Link>
             </div>
           </section>

@@ -112,6 +112,30 @@ export function getTopPick(categorySlug: string): Product | undefined {
   return getRankedProducts(categorySlug)[0];
 }
 
+/**
+ * A few products to picture a category while nothing in it is ranked, in the category's listing
+ * order: photos first (one per brand, then any), then other brands without a photo. It shows what
+ * is in the ranking, not a pick.
+ */
+export function getLineup(categorySlug: string, max = 3): Product[] {
+  const products = getProductsForCategory(categorySlug);
+  const withPhoto = products.filter((p) => p.photo);
+  const picked: Product[] = [];
+  const brands = new Set<string>();
+  const take = (list: Product[], newBrandOnly: boolean) => {
+    for (const p of list) {
+      if (picked.length >= max) return;
+      if (picked.includes(p) || (newBrandOnly && brands.has(p.brand))) continue;
+      picked.push(p);
+      brands.add(p.brand);
+    }
+  };
+  take(withPhoto, true);
+  take(withPhoto, false);
+  take(products, true);
+  return picked;
+}
+
 /* Pros */
 
 export function getPros(): Pro[] {

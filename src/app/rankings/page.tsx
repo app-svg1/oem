@@ -18,6 +18,7 @@ import {
   getCategories,
   getDepartments,
   getFeaturedList,
+  getLineup,
   getProblems,
   getProducts,
   getRankedProducts,
@@ -184,6 +185,7 @@ export default function RankingsPage() {
                   topPick={getTopPick(lead.category.slug)}
                   testedCount={getRankedProducts(lead.category.slug).length}
                   shot={`${lead.category.name}, studio shot`}
+                  lineup={getLineup(lead.category.slug)}
                 />
               }
               side={
@@ -198,6 +200,7 @@ export default function RankingsPage() {
                         topPick={getTopPick(f.category.slug)}
                         number={f.position}
                         shot={`${f.category.name}, studio shot`}
+                        lineup={getLineup(f.category.slug)}
                       />
                     ))
                   : undefined

@@ -8,6 +8,8 @@ export type PhotoProps = {
   alt: string;
   /** Planned shot, shown on the placeholder while there is no photo. */
   shot: string;
+  /** Name set on the placeholder instead of the camera while there is no photo, e.g. the product's brand. */
+  label?: string;
   /** CSS aspect ratio, e.g. "4/3" (default) or "16/10". "none" fills the parent (give the parent a size). */
   aspect?: string;
   /** next/image sizes hint, e.g. "(min-width: 1024px) 25vw, 50vw". */
@@ -30,6 +32,7 @@ export function Photo({
   src,
   alt,
   shot,
+  label,
   aspect = "4/3",
   sizes = "100vw",
   fit = "cover",
@@ -40,7 +43,7 @@ export function Photo({
   className,
 }: PhotoProps) {
   if (!src)
-    return <PhotoPlaceholder shot={shot} aspect={aspect} compact={compact} decorative={decorative} className={className} />;
+    return <PhotoPlaceholder shot={shot} label={label} aspect={aspect} compact={compact} decorative={decorative} className={className} />;
   const ratio = aspect === "none" ? undefined : aspect.replace("/", " / ");
   return (
     <div

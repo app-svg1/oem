@@ -16,11 +16,11 @@ Apart from the Pexels files (free to use under the Pexels licence), none of thes
 
 ## Product photos
 
-`public/photos/products/*.webp` (105 files, added 2026-12-11) are the makers' own product images, taken from the product page each product cites. `scripts/import-bestfor-boats/photos.json` lists every one with the image URL and page it came from; `content/products/*.json` points to them through `photo` and `photoAlt`. They are not cleared for commercial use either. Before launch, get permission from each maker (most share press or dealer images) or replace them with our own studio shots.
+`public/photos/products/*.webp` (105 files, added 2026-12-11) are the makers' own product images, taken from the product page each product cites. A flat light background was turned white and the empty margin trimmed; nothing else was changed. `scripts/import-bestfor-boats/photos.json` lists every one with the image URL and page it came from; `content/products/*.json` points to them through `photo` and `photoAlt`. They are not cleared for commercial use either. Before launch, get permission from each maker (most share press or dealer images) or replace them with our own studio shots.
 
 Some show a sibling model or the whole series where the maker has one photo for several sizes (Rule bilge and livewell pumps, Johnson UltimaBilge, Sea-Shield shaft anodes, Scanstrut outlets, Shurflo Pro Blaster). A few are lifestyle shots rather than studio shots (Kent immersion suits, Onyx rearming kits and throwable cushions, Spinlock Deckvest, Abyss reel batteries, South Wind flagpoles and hose hammock, Taylor Made fenders, ZipStiks).
 
-The other 146 products have no photo yet and show the placeholder. Their pages cite only PDFs or dealer listings, or the maker page had no usable product image. Six had an image that was dropped by hand (a sale banner, a stock photo, a logo banner or the wrong product); they are under `_overrides` in `photos.json`.
+The other 146 products have no photo yet and show a studio tile with the brand name. Their pages cite only PDFs or dealer listings, or the maker page had no usable product image. Six had an image that was dropped by hand (a sale banner, a stock photo, a logo banner or the wrong product); they are under `_overrides` in `photos.json`.
 
 To replace the hero video: export a muted loop of 10–20 seconds at 1920 wide (H.264 MP4, about 2–4 MB) and a 1280-wide copy for phones, save its first frame as the poster JPEG, and set all three paths in `content/home.json`. Set `heroVideo` to null to fall back to `heroPhoto`.
 

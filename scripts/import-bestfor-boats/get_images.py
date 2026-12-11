@@ -1,9 +1,9 @@
 """Download the chosen image for each product, check it, and save a web copy.
 Usage: python3 -I get_images.py <candidates.json> <raw dir> <public photos dir> <manifest.json> [--only slug,slug]
 Raw downloads (untrusted) stay in <raw dir>; only re-encoded WebP files go to <public photos dir>."""
-import io, json, os, re, subprocess, sys
+import hashlib, io, json, os, re, subprocess, sys
 from concurrent.futures import ThreadPoolExecutor
-from PIL import Image
+from PIL import Image, ImageChops, ImageDraw
 
 cands_path, raw_dir, out_dir, manifest_path = sys.argv[1:5]
 only = set(sys.argv[sys.argv.index("--only") + 1].split(",")) if "--only" in sys.argv else None
@@ -31,6 +31,39 @@ def download(url, dest):
     r = subprocess.run(["curl", "-sL", "--max-time", "30", "-A", UA, "-o", dest, url], capture_output=True, timeout=45)
     return r.returncode == 0 and os.path.exists(dest) and os.path.getsize(dest) > 0
 
+TOL = 18  # how far (per channel) a pixel may be from the background colour and still count as background
+
+def clean(im):
+    """Studio-ready copy: a flat light background becomes pure white (the site multiplies white into its
+    studio grey) and the empty margin is trimmed, so the product fills its frame. Photos without a flat
+    border (lifestyle shots) are left as they are."""
+    if im.mode in ("RGBA", "LA", "P"):
+        im = im.convert("RGBA")
+        bg = Image.new("RGBA", im.size, (255, 255, 255, 255))
+        im = Image.alpha_composite(bg, im)
+    im = im.convert("RGB")
+    im.thumbnail((MAX, MAX))
+    w, h = im.size
+    px = im.load()
+    ring = [px[x, y] for x in range(0, w, 4) for y in (0, 1, h - 2, h - 1)] + [px[x, y] for y in range(0, h, 4) for x in (0, 1, w - 2, w - 1)]
+    med = tuple(sorted(c[i] for c in ring)[len(ring) // 2] for i in range(3))
+    near = sum(1 for c in ring if max(abs(c[i] - med[i]) for i in range(3)) <= TOL) / len(ring)
+    if near < 0.9 or min(med) < 190:
+        return im, False
+    if min(med) < 246:   # flat but not white: flood the background from the edges with white
+        seeds = [(x, y) for x in range(0, w, 6) for y in (0, h - 1)] + [(x, y) for y in range(0, h, 6) for x in (0, w - 1)]
+        for xy in seeds:
+            c = px[xy]
+            if c != (255, 255, 255) and max(abs(c[i] - med[i]) for i in range(3)) <= TOL:
+                ImageDraw.floodfill(im, xy, (255, 255, 255), thresh=TOL)
+    diff = ImageChops.difference(im, Image.new("RGB", im.size, (255, 255, 255))).convert("L").point(lambda v: 255 if v > 14 else 0)
+    box = diff.getbbox()
+    if box:
+        pad = int(max(box[2] - box[0], box[3] - box[1]) * 0.04)
+        box = (max(0, box[0] - pad), max(0, box[1] - pad), min(w, box[2] + pad), min(h, box[3] + pad))
+        im = im.crop(box)
+    return im, True
+
 def save(slug, url, page):
     raw = os.path.join(raw_dir, slug)
     tag = raw + ".url"   # the URL the cached download came from
@@ -49,11 +82,15 @@ def save(slug, url, page):
     w, h = im.size
     if min(w, h) < MIN_SIDE:
         return None, f"too small {w}x{h}"
-    im = im.convert("RGBA") if (im.mode in ("RGBA", "LA", "P") ) else im.convert("RGB")
-    im.thumbnail((MAX, MAX))
-    name = f"{slug}.webp"
-    im.save(os.path.join(out_dir, name), "WEBP", quality=82, method=6)
-    return {"file": f"/photos/products/{name}", "image": url, "page": page, "size": list(im.size)}, None
+    im, studio = clean(im)
+    buf = io.BytesIO()
+    im.save(buf, "WEBP", quality=82, method=6)
+    data = buf.getvalue()
+    # The name carries a hash of the image, so a changed photo gets a new path (browsers and Vercel cache by path).
+    name = f"{slug}-{hashlib.sha1(data).hexdigest()[:8]}.webp"
+    with open(os.path.join(out_dir, name), "wb") as f:
+        f.write(data)
+    return {"file": f"/photos/products/{name}", "image": url, "page": page, "size": list(im.size), "studio": studio}, None
 
 def work(slug):
     c = cands[slug]

@@ -245,6 +245,7 @@ export default async function ProductPage({ params }: Props) {
                 src={product.photo}
                 alt={product.photoAlt ?? `${product.name} on a studio background`}
                 shot={`${product.name}, studio shot`}
+                label={product.brand}
                 aspect="16/10"
                 fit="contain"
                 eager

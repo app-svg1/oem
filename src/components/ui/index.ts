@@ -19,6 +19,7 @@ export { Ledger, type LedgerItem, type LedgerProps } from "./Ledger";
 export { Photo, type PhotoProps } from "./Photo";
 export { PhotoPair, type PhotoPairProps, type PhotoPairSide } from "./PhotoPair";
 export { PhotoPlaceholder, type PhotoPlaceholderProps } from "./PhotoPlaceholder";
+export { ProductLineup, type ProductLineupProps } from "./ProductLineup";
 export { PostCard, type PostCardProps } from "./PostCard";
 export { ProblemList, type ProblemItem, type ProblemListProps } from "./ProblemList";
 export { ProCard, ProGrid, type ProCardProps } from "./ProCard";

@@ -21,6 +21,7 @@ import {
   PhotoPair,
   PhotoPlaceholder,
   PostCard,
+  ProductLineup,
   ProblemList,
   ProCard,
   ProductRankRow,
@@ -43,7 +44,9 @@ import {
   getDepartments,
   getFeaturedList,
   getFieldStudies,
+  getLineup,
   getProducts,
+  getProductsForCategory,
   getRankedProducts,
   getTopPick,
 } from "@/lib/content";
@@ -91,6 +94,7 @@ const sections = [
   { id: "buttons", name: "Button" },
   { id: "empty-state", name: "EmptyState" },
   { id: "photo", name: "Photo + PhotoPlaceholder" },
+  { id: "product-lineup", name: "ProductLineup" },
   { id: "signup-form", name: "SignupForm" },
   { id: "boot-stripe", name: "BootStripe + JsonLd" },
 ] as const;
@@ -355,8 +359,9 @@ export default function ComponentsPage() {
         note={
           <>
             Category rows from batteries-and-power.html. Takes {"{ number, category, topPick?, rankedCount, large? }"}. With a
-            tested #1: photo, &ldquo;#1 Pick&rdquo;, name, &ldquo;x.x / 10&rdquo;, &ldquo;N ranked&rdquo;. Without one: studio block,
-            &ldquo;Not yet ranked&rdquo;, no score, no count, no #1. The first list uses sample products; the second is the real
+            tested #1: photo, &ldquo;#1 Pick&rdquo;, name, &ldquo;x.x / 10&rdquo;, &ldquo;N ranked&rdquo;. Without one: the lineup (a few
+            of the category&rsquo;s products, from getLineup) or a studio block, &ldquo;Not yet ranked&rdquo; and &ldquo;N products
+            listed&rdquo;, no score, no #1. The first list uses sample products; the second is the real
             Department 01 from /content.
           </>
         }
@@ -381,6 +386,8 @@ export default function ComponentsPage() {
                   category={{ name: c.name, description: c.description, href: categoryHref(c) }}
                   topPick={getTopPick(c.slug)}
                   rankedCount={getRankedProducts(c.slug).length}
+                  productCount={getProductsForCategory(c.slug).length}
+                  lineup={getLineup(c.slug)}
                 />
               ))}
             </RankList>
@@ -849,6 +856,38 @@ export default function ComponentsPage() {
                 <PhotoPlaceholder compact decorative shot="" aspect="none" />
               </div>
             </div>
+          </Demo>
+          <Demo label="label: a product's brand, no photo yet">
+            <PhotoPlaceholder label="Turning Point" shot="Propeller, studio shot" aspect="16/10" />
+          </Demo>
+          <Demo label="label, compact thumbnails">
+            <div className="flex items-center gap-md">
+              <div className="h-14 w-16">
+                <PhotoPlaceholder label="Perko" compact decorative shot="" aspect="none" />
+              </div>
+              <div className="h-[72px] w-24">
+                <PhotoPlaceholder label="Interactive Technologies" compact decorative shot="" aspect="none" />
+              </div>
+            </div>
+          </Demo>
+        </div>
+      </Section>
+
+      {/* ProductLineup */}
+      <Section
+        id="product-lineup"
+        name="ProductLineup"
+        note="A category pictured by a few of its products (getLineup: photos first, one per brand) while nothing in it is ranked. Never a pick: it always sits beside “Not yet ranked”. A product without a photo shows its brand. Stage for cards, tiles for list rows."
+      >
+        <div className="grid grid-cols-1 gap-lg sm:grid-cols-3">
+          <Demo label="stage 16:10, real content (lithium batteries)">
+            <ProductLineup products={getLineup("lithium-batteries")} aspect="16/10" />
+          </Demo>
+          <Demo label="stage 16:10, brands only (marine varnish)">
+            <ProductLineup products={getLineup("marine-varnish")} aspect="16/10" />
+          </Demo>
+          <Demo label="tiles (shore power cords)">
+            <ProductLineup variant="tiles" products={getLineup("shore-power-cords")} />
           </Demo>
         </div>
       </Section>

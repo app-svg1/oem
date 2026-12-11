@@ -1,11 +1,12 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
-import { pad2 } from "@/lib/format";
+import { pad2, plural } from "@/lib/format";
 import type { Product } from "@/lib/types";
 import { cx } from "./cx";
 import { Arrow } from "./icons";
 import { Photo } from "./Photo";
 import { PhotoPlaceholder } from "./PhotoPlaceholder";
+import { ProductLineup } from "./ProductLineup";
 import { Score } from "./Score";
 import { testedScore } from "./tested";
 
@@ -34,15 +35,28 @@ export type RankRowProps = {
   large?: boolean;
   /** Second line of the pick slot while nothing is tested. Default "No product tested yet". */
   pendingText?: string;
+  /** While nothing is tested: a few of the category's products (getLineup) shown in the pick slot. */
+  lineup?: Product[];
+  /** While nothing is tested: how many products the category lists, shown as "N products listed". */
+  productCount?: number;
 };
 
 /**
  * Category row from the department export: big number, category name (+ description on the
  * large row), #1 pick with photo, "x.x / 10" and "N ranked", accent arrow; fog on hover.
- * Until a product in the category has a tested score, the pick slot shows a studio block,
- * "Not yet ranked" and pendingText, and no score, count or "#1" appears.
+ * Until a product in the category has a tested score, the pick slot shows the lineup (or a studio
+ * block), "Not yet ranked" and the product count (or pendingText), and no score, count or "#1" appears.
  */
-export function RankRow({ number, category, topPick, rankedCount, large = false, pendingText = "No product tested yet" }: RankRowProps) {
+export function RankRow({
+  number,
+  category,
+  topPick,
+  rankedCount,
+  large = false,
+  pendingText = "No product tested yet",
+  lineup,
+  productCount,
+}: RankRowProps) {
   const score = testedScore(topPick);
   const pick = score !== null ? topPick : undefined;
   const thumb = large ? "h-[72px] w-24 lg:h-32 lg:w-44" : "h-[72px] w-24";
@@ -105,6 +119,16 @@ export function RankRow({ number, category, topPick, rankedCount, large = false,
                 <span className="font-body text-body-md font-semibold text-ink">{pick.name}</span>
               </div>
             </>
+          ) : lineup && lineup.length > 0 ? (
+            <div className="flex min-w-0 flex-col gap-sm sm:flex-row sm:items-center sm:gap-md">
+              <ProductLineup variant="tiles" products={lineup} />
+              <div className="flex min-w-0 flex-col gap-xs">
+                <span className="font-label text-label-caps uppercase text-ink-muted">Not yet ranked</span>
+                <span className="font-body text-body-md text-ink-muted">
+                  {productCount ? `${plural(productCount, "product")} listed` : pendingText}
+                </span>
+              </div>
+            </div>
           ) : (
             <>
               <div className={cx("shrink-0", thumb)}>
@@ -199,6 +223,7 @@ export function ProductRankRow({ product, rank, href, large }: ProductRankRowPro
               src={product.photo}
               alt={product.photoAlt ?? product.name}
               shot={`${product.name}, studio shot`}
+              label={product.brand}
               aspect="none"
               fit="contain"
               compact

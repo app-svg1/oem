@@ -6,6 +6,8 @@ import {
   getCategoriesForDepartment,
   getDepartment,
   getDepartments,
+  getLineup,
+  getProductsForCategory,
   getPros,
   getRankedProducts,
   getTopPick,
@@ -51,6 +53,8 @@ export default async function DepartmentPage({ params }: Props) {
     category: c,
     topPick: getTopPick(c.slug),
     rankedCount: getRankedProducts(c.slug).length,
+    productCount: getProductsForCategory(c.slug).length,
+    lineup: getLineup(c.slug),
   }));
 
   // Meta line: real counts only, and a date only once a ranking has one.
@@ -109,6 +113,8 @@ export default async function DepartmentPage({ params }: Props) {
                   category={{ name: r.category.name, description: r.category.description, href: categoryHref(r.category) }}
                   topPick={r.topPick}
                   rankedCount={r.rankedCount}
+                  productCount={r.productCount}
+                  lineup={r.lineup}
                 />
               ))}
             </RankList>
