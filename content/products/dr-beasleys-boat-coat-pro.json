@@ -3,7 +3,8 @@
   "name": "Boat Coat Pro",
   "brand": "Dr. Beasley's",
   "category": "ceramic-coatings",
-  "photo": null,
+  "photo": "/photos/products/dr-beasleys-boat-coat-pro.webp",
+  "photoAlt": "Dr. Beasley's Boat Coat Pro",
   "specs": [
     {
       "label": "Type",

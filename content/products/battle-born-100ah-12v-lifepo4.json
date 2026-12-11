@@ -3,7 +3,8 @@
   "name": "100Ah 12V LiFePO4 Deep Cycle Battery (BB10012)",
   "brand": "Battle Born",
   "category": "lithium-batteries",
-  "photo": null,
+  "photo": "/photos/products/battle-born-100ah-12v-lifepo4.webp",
+  "photoAlt": "Battle Born 100Ah 12V LiFePO4 Deep Cycle Battery (BB10012)",
   "specs": [
     {
       "label": "Capacity",

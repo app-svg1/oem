@@ -3,7 +3,8 @@
   "name": "Automatic Bilge Pump, 1100 GPH (27SA)",
   "brand": "Rule",
   "category": "bilge-pumps",
-  "photo": null,
+  "photo": "/photos/products/rule-27sa-automatic-bilge-pump-1100-gph.webp",
+  "photoAlt": "Rule Automatic Bilge Pump, 1100 GPH (27SA)",
   "description": "A fully submersible 12 V automatic pump that needs no float switch. It is the size that suits most 18 to 25 ft boats, and the same series covers 500 GPH to 4000 GPH for smaller and larger hulls.",
   "models": [
     "27SA: Rule 1100 GPH automatic bilge pump, 12 V DC",

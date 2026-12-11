@@ -1,0 +1,987 @@
+{
+ "_crop": {
+  "jabsco-quiet-flush-e2-electric-toilet": [
+   0,
+   0,
+   465,
+   410
+  ],
+  "rule-27sa-automatic-bilge-pump-1100-gph": [
+   0,
+   0,
+   465,
+   410
+  ],
+  "rule-livewell-pump-series-601-603-605": [
+   0,
+   0,
+   465,
+   410
+  ],
+  "rule-lopro-lp900s-bilge-pump": [
+   0,
+   0,
+   465,
+   410
+  ],
+  "rule-standard-bilge-pump-500-to-1100-gph": [
+   0,
+   0,
+   465,
+   410
+  ]
+ },
+ "_overrides": {
+  "edura-marine-panels": "",
+  "litime-12v-100ah-group-24-dual-purpose": "",
+  "onyx-air-span-breeze": "",
+  "rule-3700-gph-standard-bilge-pump": "",
+  "smartplug-30-amp-combo-kit": "",
+  "smartplug-dual-configuration-cordset-30a": ""
+ },
+ "abyss-12v-120ah-dual-purpose-lithium": {
+  "file": "/photos/products/abyss-12v-120ah-dual-purpose-lithium.webp",
+  "image": "https://www.abyssbattery.com/cdn/shop/files/preview_images/12v-120Ah.jpg?crop=center&height=630&v=1792781418&width=1200",
+  "page": "https://www.abyssbattery.com/products/12v-120ah-lithium-marine-cranking-battery",
+  "size": [
+   630,
+   630
+  ]
+ },
+ "abyss-12v-206ah-dual-purpose-nmea-lithium": {
+  "file": "/photos/products/abyss-12v-206ah-dual-purpose-nmea-lithium.webp",
+  "image": "https://www.abyssbattery.com/cdn/shop/files/preview_images/ABYSS_-12V-206Ah-Dual-Purpose-NMEA-Battery.jpg?crop=center&height=630&v=1792781727&width=1200",
+  "page": "https://www.abyssbattery.com/products/12v-206ah-dual-purpose-marine-lithium-battery",
+  "size": [
+   630,
+   630
+  ]
+ },
+ "abyss-12v-460ah-dual-purpose-nmea-lithium": {
+  "file": "/photos/products/abyss-12v-460ah-dual-purpose-nmea-lithium.webp",
+  "image": "https://www.abyssbattery.com/cdn/shop/files/preview_images/ABYSS_-12V-460Ah-Dual-Purpose-NMEA-Battery.jpg?crop=center&height=630&v=1792781884&width=1200",
+  "page": "https://www.abyssbattery.com/products/12v-460ah-dual-purpose-lithium-marine-battery",
+  "size": [
+   630,
+   630
+  ]
+ },
+ "abyss-12v-60ah-dual-purpose-lithium": {
+  "file": "/photos/products/abyss-12v-60ah-dual-purpose-lithium.webp",
+  "image": "https://www.abyssbattery.com/cdn/shop/files/preview_images/12V-60Ah.jpg?crop=center&height=630&v=1792781158&width=1200",
+  "page": "https://www.abyssbattery.com/products/12v-60ah-dual-purpose-marine-lithium-battery",
+  "size": [
+   630,
+   630
+  ]
+ },
+ "abyss-24v-60ah-lithium-trolling-motor": {
+  "file": "/photos/products/abyss-24v-60ah-lithium-trolling-motor.webp",
+  "image": "https://www.abyssbattery.com/cdn/shop/files/preview_images/24v-60Ah.jpg?crop=center&height=630&v=1792782351&width=1200",
+  "page": "https://www.abyssbattery.com/products/24v-60ah-deep-cycle-lithium-marine-battery",
+  "size": [
+   630,
+   630
+  ]
+ },
+ "abyss-36v-105ah-lithium-trolling-motor": {
+  "file": "/photos/products/abyss-36v-105ah-lithium-trolling-motor.webp",
+  "image": "https://www.abyssbattery.com/cdn/shop/files/preview_images/36V-105Ah-BT.jpg?crop=center&height=630&v=1792779471&width=1200",
+  "page": "https://www.abyssbattery.com/products/36v-105ah-deep-cycle-lithium-battery",
+  "size": [
+   630,
+   630
+  ]
+ },
+ "abyss-36v-60ah-lithium-trolling-motor": {
+  "file": "/photos/products/abyss-36v-60ah-lithium-trolling-motor.webp",
+  "image": "https://www.abyssbattery.com/cdn/shop/files/preview_images/36v-60ah-push-button.jpg?crop=center&height=630&v=1792780615&width=1200",
+  "page": "https://www.abyssbattery.com/products/36v-60ah-deep-cycle-lithium-battery",
+  "size": [
+   630,
+   630
+  ]
+ },
+ "abyss-fishing-reel-batteries": {
+  "file": "/photos/products/abyss-fishing-reel-batteries.webp",
+  "image": "http://www.abyssbattery.com/cdn/shop/files/Lithium-marine-batteries_393d8a51-d6ce-43da-add3-ec21d50d37f0.jpg?crop=center&height=630&v=1793119742&width=1200",
+  "page": "https://www.abyssbattery.com",
+  "size": [
+   1200,
+   630
+  ]
+ },
+ "abyss-seal-36v-105ah-trolling-motor": {
+  "file": "/photos/products/abyss-seal-36v-105ah-trolling-motor.webp",
+  "image": "https://www.abyssbattery.com/cdn/shop/files/preview_images/SEAL-FN4_Casing.jpg?crop=center&height=630&v=1792780435&width=1200",
+  "page": "https://www.abyssbattery.com/products/seal-36v-105ah-trolling-motor-battery",
+  "size": [
+   630,
+   630
+  ]
+ },
+ "battle-born-100ah-12v-lifepo4": {
+  "file": "/photos/products/battle-born-100ah-12v-lifepo4.webp",
+  "image": "https://battlebornbatteries.com/cdn/shop/files/BB10012-2.png?v=1773072174&width=480",
+  "page": "https://battlebornbatteries.com/products/100ah-12v-lifepo4-deep-cycle-battery/",
+  "size": [
+   480,
+   480
+  ]
+ },
+ "bennett-bolt-electric-trim-tabs": {
+  "file": "/photos/products/bennett-bolt-electric-trim-tabs.webp",
+  "image": "https://bennetttrimtabs.com/wp-content/uploads/BOLT-montage2@0.25x.jpg",
+  "page": "https://bennetttrimtabs.com/product/bolt-electric-trim-tab-systems/",
+  "size": [
+   600,
+   600
+  ]
+ },
+ "better-boat-premium-boat-wash": {
+  "file": "/photos/products/better-boat-premium-boat-wash.webp",
+  "image": "https://betterboat.com/cdn/shop/files/boat-soap-shop.jpg?v=1769462662&width=1600",
+  "page": "https://betterboat.com/products/premium-boat-soap-concentrate",
+  "size": [
+   1600,
+   1600
+  ]
+ },
+ "bluestorm-cirrus-26": {
+  "file": "/photos/products/bluestorm-cirrus-26.webp",
+  "image": "http://bluestormusa.com/cdn/shop/files/Cirrus_HIVISFront_1200x1200.png?v=1764688963",
+  "page": "https://bluestormusa.com/products/cirrus-27",
+  "size": [
+   1200,
+   1200
+  ]
+ },
+ "booyah-clean-boat-wash": {
+  "file": "/photos/products/booyah-clean-boat-wash.webp",
+  "image": "https://www.booyahclean.com/cdn/shop/files/VL95Q1_Boat_Wash_Qt_2000.jpg?v=1754329048&width=2000",
+  "page": "https://www.booyahclean.com/products/booyah-boat-wash",
+  "size": [
+   1600,
+   1600
+  ]
+ },
+ "booyah-clean-cleaning-kit-gallon-trio": {
+  "file": "/photos/products/booyah-clean-cleaning-kit-gallon-trio.webp",
+  "image": "https://www.booyahclean.com/cdn/shop/files/Booyah_GallonTrio_ListingShopify.jpg?v=1720805282&width=4167",
+  "page": "https://www.booyahclean.com/products/gallon-trio",
+  "size": [
+   1600,
+   1600
+  ]
+ },
+ "booyah-clean-cleaning-kit-quart-trio": {
+  "file": "/photos/products/booyah-clean-cleaning-kit-quart-trio.webp",
+  "image": "https://www.booyahclean.com/cdn/shop/files/Booyah-BoatCleaningQuartTrio-ListingShopify1.jpg?v=1720718061&width=1000",
+  "page": "https://www.booyahclean.com/products/quart-trio",
+  "size": [
+   1000,
+   1000
+  ]
+ },
+ "booyah-clean-deck-cleaner": {
+  "file": "/photos/products/booyah-clean-deck-cleaner.webp",
+  "image": "https://www.booyahclean.com/cdn/shop/files/Deck_CLeaner_bf321f5e-e50b-4df9-a58e-976a2f04e90f.jpg?v=1753198355&width=800",
+  "page": "https://www.booyahclean.com/products/deck-cleaner",
+  "size": [
+   800,
+   800
+  ]
+ },
+ "booyah-clean-heavy-duty-bilge-cleaner": {
+  "file": "/photos/products/booyah-clean-heavy-duty-bilge-cleaner.webp",
+  "image": "https://www.booyahclean.com/cdn/shop/files/VL992XG1_Bilge_Gal_2000.jpg?v=1752264186&width=2000",
+  "page": "https://www.booyahclean.com/products/booyah-clean-2x-heavy-duty-cleaner-degreaser",
+  "size": [
+   1600,
+   1600
+  ]
+ },
+ "booyah-clean-mold-mildew-stain-remover": {
+  "file": "/photos/products/booyah-clean-mold-mildew-stain-remover.webp",
+  "image": "https://www.booyahclean.com/cdn/shop/files/InstantMoldStainRemoverQuart.png?v=1720728631&width=3827",
+  "page": "https://www.booyahclean.com/products/instant-mold-mildew-stain-remover",
+  "size": [
+   1600,
+   1600
+  ]
+ },
+ "booyah-clean-non-acid-hull-cleaner": {
+  "file": "/photos/products/booyah-clean-non-acid-hull-cleaner.webp",
+  "image": "https://www.booyahclean.com/cdn/shop/files/VL960NAQ1_NAIHC_Qt_2000.jpg?v=1753199953&width=2000",
+  "page": "https://www.booyahclean.com/products/booyah-instant-hull-cleaner",
+  "size": [
+   1600,
+   1600
+  ]
+ },
+ "booyah-clean-pontoon-cleaner-and-brightener": {
+  "file": "/photos/products/booyah-clean-pontoon-cleaner-and-brightener.webp",
+  "image": "https://www.booyahclean.com/cdn/shop/files/VL93G1_Pontoon_Gal_2000.jpg?v=1752675681&width=2000",
+  "page": "https://www.booyahclean.com/products/aluminum-pontoon-cleaner-brightener",
+  "size": [
+   1600,
+   1600
+  ]
+ },
+ "booyah-clean-salt-remover-and-protectant": {
+  "file": "/photos/products/booyah-clean-salt-remover-and-protectant.webp",
+  "image": "https://www.booyahclean.com/cdn/shop/files/VL50Q1SaltRemoverConc.Quart_2000.jpg?v=1749655450&width=2000",
+  "page": "https://www.booyahclean.com/products/booyah-instant-salt-remover-protectant-concentrate",
+  "size": [
+   1600,
+   1600
+  ]
+ },
+ "booyah-clean-wash-and-wax": {
+  "file": "/photos/products/booyah-clean-wash-and-wax.webp",
+  "image": "https://www.booyahclean.com/cdn/shop/files/VL94Q1_W_W_2000.jpg?v=1752263893&width=2000",
+  "page": "https://www.booyahclean.com/products/wash-wax",
+  "size": [
+   1600,
+   1600
+  ]
+ },
+ "boss-audio-mckgb350b-6-gauge-receiver-package": {
+  "file": "/photos/products/boss-audio-mckgb350b-6-gauge-receiver-package.webp",
+  "image": "https://bossaudio.com/cdn/shop/files/qnyd1tkvhvrdq5rikzvf_1024x1024.png?v=1728959392",
+  "page": "https://bossaudio.com/products/791489123013",
+  "size": [
+   1024,
+   1024
+  ]
+ },
+ "boss-audio-mpwt50-wake-tower-speakers": {
+  "file": "/photos/products/boss-audio-mpwt50-wake-tower-speakers.webp",
+  "image": "https://bossaudio.com/cdn/shop/files/uvfsq3vrn3bwbk4hpdh4_b09fbbc4-6306-4a1d-9571-0102539cc0b8_1024x1024.png?v=1728956582",
+  "page": "https://bossaudio.com/products/791489129169",
+  "size": [
+   1024,
+   1024
+  ]
+ },
+ "dakota-lithium-12v-100ah-group-24": {
+  "file": "/photos/products/dakota-lithium-12v-100ah-group-24.webp",
+  "image": "https://dakotalithium.com/cdn/shop/files/DL-10012-G24-1.png?v=1793202813&width=1920",
+  "page": "https://dakotalithium.com/products/12V-100Ah-LiFePO4-Deep-Cycle-Battery-Group-24",
+  "size": [
+   1600,
+   1600
+  ]
+ },
+ "dr-beasleys-boat-coat-pro": {
+  "file": "/photos/products/dr-beasleys-boat-coat-pro.webp",
+  "image": "https://www.drbeasleys.com/wp-content/uploads/2022/07/Boat-Coat-Pro-Ceramic-Coating-for-Boats-2000x2000-1.jpg",
+  "page": "https://www.drbeasleys.com/boat-coat-pro.html",
+  "size": [
+   1600,
+   1600
+  ]
+ },
+ "extreme-max-boattector-fender": {
+  "file": "/photos/products/extreme-max-boattector-fender.webp",
+  "image": "https://www.extrememax.com/v/vspfiles/photos/3006.7291-2T.jpg",
+  "page": "https://www.extrememax.com/product-p/3006.7291.htm",
+  "size": [
+   650,
+   650
+  ]
+ },
+ "flex-pe-14-2-150-rotary-polisher": {
+  "file": "/photos/products/flex-pe-14-2-150-rotary-polisher.webp",
+  "image": "https://hub.flex-tools.com/_f/2fb/2fb539042811e567d90ab43e4c700e559e0708e3/PRO_PHO_MAI_PE14-2-150-MIT-PAD.webp",
+  "page": "https://www.flex-tools.com/en-gb/products/polishers/rotary-polishers/pe-14-2-150-230-bs",
+  "size": [
+   1600,
+   960
+  ]
+ },
+ "flitz-liquid-metal-polish": {
+  "file": "/photos/products/flitz-liquid-metal-polish.webp",
+  "image": "https://cdn11.bigcommerce.com/s-imlukvc/images/stencil/500x659/products/85/2946/flitz-liquid-metal-polish-16oz-bottle__34279.1793886961.jpg?c=2",
+  "page": "https://www.flitz.com/flitz-polish-liquid/",
+  "size": [
+   500,
+   500
+  ]
+ },
+ "full-throttle-infant-baby-safe": {
+  "file": "/photos/products/full-throttle-infant-baby-safe.webp",
+  "image": "http://www.fullthrottlewatersports.com/cdn/shop/files/104000-200-000-14.jpg?v=1700683093",
+  "page": "https://www.fullthrottlewatersports.com/products/infant-baby-safe-life-jacket",
+  "size": [
+   1200,
+   1200
+  ]
+ },
+ "full-throttle-rapid-dry-flex-back": {
+  "file": "/photos/products/full-throttle-rapid-dry-flex-back.webp",
+  "image": "http://www.fullthrottlewatersports.com/cdn/shop/files/142500-500-XXX-26_2000x2000_8f57bb5d-d841-4d75-ac4a-935ca64fbdbe.jpg?v=1775153770",
+  "page": "https://www.fullthrottlewatersports.com/products/mens-rapid-dry-flex-back-life-jacket",
+  "size": [
+   1600,
+   1600
+  ]
+ },
+ "fusion-signature-series-3-classic-speakers": {
+  "file": "/photos/products/fusion-signature-series-3-classic-speakers.webp",
+  "image": "https://res.garmin.com/en/products/010-02432-00/v/cf-lg-31fce018-2906-4aaf-8da6-63bd80221e1f.jpg",
+  "page": "https://www.garmin.com/en-US/p/709227/",
+  "size": [
+   600,
+   600
+  ]
+ },
+ "fusion-signature-series-sg-da82000-amplifier": {
+  "file": "/photos/products/fusion-signature-series-sg-da82000-amplifier.webp",
+  "image": "https://res.garmin.com/en/products/010-02162-00/v/cf-lg-c3e004e0-d669-422c-a952-44c375a0a397.jpg",
+  "page": "https://www.garmin.com/en-GB/p/537761/pn/010-02162-00/",
+  "size": [
+   600,
+   600
+  ]
+ },
+ "gtechniq-marine-ceramic-base": {
+  "file": "/photos/products/gtechniq-marine-ceramic-base.webp",
+  "image": "https://www.gtechniq.co.uk/wp-content/uploads/2024/07/new-base-marine-min-version2.jpg",
+  "page": "https://www.gtechniq.co.uk/shop/marine/ceramic-coatings-marine/marine-ceramic-base/",
+  "size": [
+   800,
+   641
+  ]
+ },
+ "gtechniq-marine-ceramic-fast-coat": {
+  "file": "/photos/products/gtechniq-marine-ceramic-fast-coat.webp",
+  "image": "https://www.gtechniq.co.uk/wp-content/uploads/2022/02/Ceramic-Fast-Coat.jpg",
+  "page": "https://www.gtechniq.co.uk/shop/marine/coating-sealants-marine/ceramic-fast-coat/",
+  "size": [
+   800,
+   641
+  ]
+ },
+ "gtechniq-marine-ceramic-top": {
+  "file": "/photos/products/gtechniq-marine-ceramic-top.webp",
+  "image": "https://www.gtechniq.co.uk/wp-content/uploads/2024/07/new-base-top-min-version2.jpg",
+  "page": "https://www.gtechniq.co.uk/shop/marine/ceramic-coatings-marine/marine-ceramic-top/",
+  "size": [
+   800,
+   641
+  ]
+ },
+ "gtechniq-marine-multi-stage-polish": {
+  "file": "/photos/products/gtechniq-marine-multi-stage-polish.webp",
+  "image": "https://www.gtechniq.co.uk/wp-content/uploads/2022/02/Multi-Stage-Polish.jpg",
+  "page": "https://www.gtechniq.co.uk/shop/marine/wash-decon-polish-marine/multi-stage-polish/",
+  "size": [
+   800,
+   641
+  ]
+ },
+ "gtechniq-marine-synthetic-deck-sealant": {
+  "file": "/photos/products/gtechniq-marine-synthetic-deck-sealant.webp",
+  "image": "https://www.gtechniq.co.uk/wp-content/uploads/2025/08/Synthetic-Deck-Sealant-500ml.jpg",
+  "page": "https://www.gtechniq.co.uk/shop/marine/coating-sealants-marine/synthetic-deck-sealant/",
+  "size": [
+   1600,
+   1282
+  ]
+ },
+ "gtechniq-rinse-on-ceramic": {
+  "file": "/photos/products/gtechniq-rinse-on-ceramic.webp",
+  "image": "https://www.gtechniq.co.uk/wp-content/uploads/2020/07/Rinse-On-Ceramic-500ML-spray-1.jpg",
+  "page": "https://www.gtechniq.co.uk/shop/marine/coating-sealants-marine/rinse-on-ceramic/",
+  "size": [
+   1600,
+   1282
+  ]
+ },
+ "hubbell-hbl303ss-hull-inlet": {
+  "file": "/photos/products/hubbell-hbl303ss-hull-inlet.webp",
+  "image": "https://hubbellcdn.com/prodimage300/WBP_HBL303SS_PRODIMAGE_300.webp",
+  "page": "https://www.hubbell.com/wiringdevice-kellems/en/products/locking-devices-twist-lock-marine-grade-hull-inlet-30a-125v-2-pole-3-wire-grounding-l5-30p-screw-terminal-stainless-steel/p/19411442",
+  "size": [
+   300,
+   300
+  ]
+ },
+ "hubbell-hbl61cm08-ship-to-shore-cableset": {
+  "file": "/photos/products/hubbell-hbl61cm08-ship-to-shore-cableset.webp",
+  "image": "https://hubbellcdn.com/prodimage300/WBP_HBL61CM08_PRODIMAGE_300.webp",
+  "page": "https://www.hubbell.com/wiringdevice-kellems/en/products/locking-devices-twist-lock-marine-grade-ship-to-shore-cableset-30a-125v-2-pole-3-wire-grounding-l5-30-yellow/p/19415206",
+  "size": [
+   300,
+   300
+  ]
+ },
+ "hubbell-hbl61cm52-ship-to-shore-cableset": {
+  "file": "/photos/products/hubbell-hbl61cm52-ship-to-shore-cableset.webp",
+  "image": "https://hubbellcdn.com/prodimage300/WBP_HBL61CM52_PRODIMAGE_300.webp",
+  "page": "https://www.hubbell.com/wiringdevice-kellems/en/products/locking-devices-twist-lock-marine-grade-ship-to-shore-cableset-50a-125250v-3-pole-4-wire-grounding-non-nema-yellow/p/19415218",
+  "size": [
+   300,
+   300
+  ]
+ },
+ "jabsco-quiet-flush-e2-electric-toilet": {
+  "file": "/photos/products/jabsco-quiet-flush-e2-electric-toilet.webp",
+  "image": "https://www.xylem.com/siteassets/brand/jabsco/product-images/qfe2-regular-left-465x465.jpg",
+  "page": "https://www.xylem.com/en-us/products--services/pumps-packaged-pump-systems/packaged-solutions/marine-toilets/quiet-flush-e2-marine-toilet/",
+  "size": [
+   465,
+   410
+  ]
+ },
+ "jl-audio-mv800-8i-marine-amplifier": {
+  "file": "/photos/products/jl-audio-mv800-8i-marine-amplifier.webp",
+  "image": "https://res.garmin.com/en/products/010-03339-00/v/cf-lg.jpg",
+  "page": "https://www.garmin.com/en-US/p/1707541/pn/010-03339-00/",
+  "size": [
+   600,
+   600
+  ]
+ },
+ "johnson-pump-aqua-o2-800-gph": {
+  "file": "/photos/products/johnson-pump-aqua-o2-800-gph.webp",
+  "image": "https://www.ittflowtechnologies.com/assets/open-graph-image/johnson-pump-marine-aqua-o2-aerator-02.jpg",
+  "page": "https://www.ittflowtechnologies.com/johnson-pump-marine/products/aqua-o2-cartridge-aerator-pumps/",
+  "size": [
+   1200,
+   1440
+  ]
+ },
+ "johnson-pump-ultima-bilge-1000-gph": {
+  "file": "/photos/products/johnson-pump-ultima-bilge-1000-gph.webp",
+  "image": "https://www.ittflowtechnologies.com/assets/open-graph-image/johnson-pump-marine-ultimabilge-lineup.jpg",
+  "page": "https://www.spxflow.com/johnson-pump-marine/products/ultima-bilge-automatic-submersible-bilge-pumps",
+  "size": [
+   1200,
+   997
+  ]
+ },
+ "johnson-pump-ultima-bilge-1250-gph": {
+  "file": "/photos/products/johnson-pump-ultima-bilge-1250-gph.webp",
+  "image": "https://www.ittflowtechnologies.com/assets/open-graph-image/johnson-pump-marine-ultimabilge-lineup.jpg",
+  "page": "https://www.spxflow.com/johnson-pump-marine/products/ultima-bilge-automatic-submersible-bilge-pumps",
+  "size": [
+   1200,
+   997
+  ]
+ },
+ "kanberra-all-natural-spray": {
+  "file": "/photos/products/kanberra-all-natural-spray.webp",
+  "image": "http://kanberragel.com/cdn/shop/files/kanberra-all-natural-spray-8oz-1200_961d9b74-28cf-402f-8d07-0e4ec004a483.jpg?v=1773645694",
+  "page": "https://kanberragel.com/products/tea-tree-odor-remover-kanberra-spray",
+  "size": [
+   1599,
+   1600
+  ]
+ },
+ "kanberra-gel": {
+  "file": "/photos/products/kanberra-gel.webp",
+  "image": "http://kanberragel.com/cdn/shop/files/kanberra-gel-4oz-1200_ada2827f-1f7f-4dd2-ac6a-9180f7543b6a.jpg?v=1773768156",
+  "page": "https://kanberragel.com/products/tea-tree-air-purifier-kanberra-gel",
+  "size": [
+   1200,
+   1200
+  ]
+ },
+ "kanberra-multi-purpose-wipes": {
+  "file": "/photos/products/kanberra-multi-purpose-wipes.webp",
+  "image": "https://kanberragel.com/cdn/shop/files/kanberra-all-natural-wipes-1200.jpg?v=1773390933&width=1920",
+  "page": "https://kanberragel.com/products/kanberra-all-natural-multi-purpose-wipes-70-count",
+  "size": [
+   1200,
+   1200
+  ]
+ },
+ "kent-a-33-all-clear-inflatable-work-vest": {
+  "file": "/photos/products/kent-a-33-all-clear-inflatable-work-vest.webp",
+  "image": "http://www.kentsafetyproducts.com/cdn/shop/files/134402-200-004-21.jpg?v=1694035425",
+  "page": "https://www.kentsafetyproducts.com/products/a-33-all-clear-automatic-inflatable-work-vest",
+  "size": [
+   1200,
+   1200
+  ]
+ },
+ "kent-a-m-24-inflatable": {
+  "file": "/photos/products/kent-a-m-24-inflatable.webp",
+  "image": "http://www.kentsafetyproducts.com/cdn/shop/files/132002-200-004-19.jpg?v=1694008164",
+  "page": "https://www.kentsafetyproducts.com/products/a-m-24-automatic-manual-inflatable-life-jacket",
+  "size": [
+   1200,
+   1200
+  ]
+ },
+ "kent-immersion-suits": {
+  "file": "/photos/products/kent-immersion-suits.webp",
+  "image": "http://www.kentsafetyproducts.com/cdn/shop/collections/KT_Collection_ImmersionSuits.jpg?v=1729272941",
+  "page": "https://www.kentsafetyproducts.com/collections/immersion-suits",
+  "size": [
+   1600,
+   1067
+  ]
+ },
+ "kent-mesh-deluxe-vest": {
+  "file": "/photos/products/kent-mesh-deluxe-vest.webp",
+  "image": "http://www.kentsafetyproducts.com/cdn/shop/files/150800-200-0X0-20.jpg?v=1694008635",
+  "page": "https://www.kentsafetyproducts.com/products/mesh-deluxe-vest",
+  "size": [
+   1200,
+   1200
+  ]
+ },
+ "kent-type-i-adult-universal-vest": {
+  "file": "/photos/products/kent-type-i-adult-universal-vest.webp",
+  "image": "http://www.kentsafetyproducts.com/cdn/shop/files/100400-200-004-16.jpg?v=1694009887",
+  "page": "https://www.kentsafetyproducts.com/products/type-i-adult-universal-vest-style-life-jacket",
+  "size": [
+   1200,
+   1200
+  ]
+ },
+ "kent-universal-vest": {
+  "file": "/photos/products/kent-universal-vest.webp",
+  "image": "http://www.kentsafetyproducts.com/cdn/shop/files/150000-200-004-12.jpg?v=1694010122",
+  "page": "https://www.kentsafetyproducts.com/products/universal-vest",
+  "size": [
+   1200,
+   1200
+  ]
+ },
+ "makita-9237c-polisher": {
+  "file": "/photos/products/makita-9237c-polisher.webp",
+  "image": "https://cdn.makitatools.com/apps/cms/img/923/0f308fc8-cc70-4097-bc12-e78cad344553_9237c_p_500px.png?h=300",
+  "page": "https://makitatools.com/products/details/9237C",
+  "size": [
+   300,
+   300
+  ]
+ },
+ "modus-mx12-marine-receiver": {
+  "file": "/photos/products/modus-mx12-marine-receiver.webp",
+  "image": "https://modusglobal.com/cdn/shop/files/xaxc1hk9hgjy2kleegqa.png?v=1774273343&width=1200",
+  "page": "https://modusglobal.com/products/mx12",
+  "size": [
+   1200,
+   1200
+  ]
+ },
+ "modus-mza-6m-6-channel-marine-amplifier": {
+  "file": "/photos/products/modus-mza-6m-6-channel-marine-amplifier.webp",
+  "image": "http://modusglobal.com/cdn/shop/files/mo8j6w9i0sszediby1as.png?v=1761947787",
+  "page": "https://modusglobal.com/products/mza6m",
+  "size": [
+   1600,
+   1600
+  ]
+ },
+ "modus-mza-8m-8-channel-marine-amplifier": {
+  "file": "/photos/products/modus-mza-8m-8-channel-marine-amplifier.webp",
+  "image": "https://modusglobal.com/cdn/shop/files/huvnmqqyqsllyiitfyx2.png?v=1761947787&width=1200",
+  "page": "https://modusglobal.com/products/mza8m",
+  "size": [
+   1200,
+   1200
+  ]
+ },
+ "modus-mzs-6-5msp-marine-coaxial-speakers": {
+  "file": "/photos/products/modus-mzs-6-5msp-marine-coaxial-speakers.webp",
+  "image": "https://modusglobal.com/cdn/shop/files/iq0b2iegugwiefyhaeeq.png?v=1780603691&width=1200",
+  "page": "https://modusglobal.com/products/mzs65msp",
+  "size": [
+   1200,
+   1200
+  ]
+ },
+ "onyx-a-m-24-all-clear-inflatable": {
+  "file": "/photos/products/onyx-a-m-24-all-clear-inflatable.webp",
+  "image": "http://www.onyxoutdoor.com/cdn/shop/files/132200-100-004-20.jpg?v=1706192281",
+  "page": "https://www.onyxoutdoor.com/products/a-m-24-all-clear-automatic-manual-inflatable-life-jacket",
+  "size": [
+   1200,
+   1200
+  ]
+ },
+ "onyx-adult-general-purpose-4-pack": {
+  "file": "/photos/products/onyx-adult-general-purpose-4-pack.webp",
+  "image": "http://www.onyxoutdoor.com/cdn/shop/files/103200-999-004-12.jpg?v=1700688214",
+  "page": "https://www.onyxoutdoor.com/products/adult-general-purpose-life-jacket-4-pack",
+  "size": [
+   1200,
+   1200
+  ]
+ },
+ "onyx-child-and-youth-general-purpose": {
+  "file": "/photos/products/onyx-child-and-youth-general-purpose.webp",
+  "image": "http://www.onyxoutdoor.com/cdn/shop/files/103000-500-001-12.jpg?v=1700690116",
+  "page": "https://www.onyxoutdoor.com/products/child-general-purpose-life-jacket",
+  "size": [
+   1200,
+   1200
+  ]
+ },
+ "onyx-impulse-a-m-33-all-clear-inflatable": {
+  "file": "/photos/products/onyx-impulse-a-m-33-all-clear-inflatable.webp",
+  "image": "http://www.onyxoutdoor.com/cdn/shop/files/132800-500-004-21.jpg?v=1700690179",
+  "page": "https://www.onyxoutdoor.com/products/impulse-a-m-33-all-clear-automatic-manual-inflatable-life-jacket",
+  "size": [
+   1200,
+   1200
+  ]
+ },
+ "onyx-m-16-manual-inflatable-belt-pack": {
+  "file": "/photos/products/onyx-m-16-manual-inflatable-belt-pack.webp",
+  "image": "http://www.onyxoutdoor.com/cdn/shop/files/130900-701-004-19.jpg?v=1700690303",
+  "page": "https://www.onyxoutdoor.com/products/m-16-manual-inflatable-belt-pack",
+  "size": [
+   1200,
+   1200
+  ]
+ },
+ "onyx-m-24-essential-manual-inflatable": {
+  "file": "/photos/products/onyx-m-24-essential-manual-inflatable.webp",
+  "image": "http://www.onyxoutdoor.com/cdn/shop/files/131200-100-004-23.jpg?v=1700685732",
+  "page": "https://www.onyxoutdoor.com/products/m-24-essential-manual-inflatable-life-jacket",
+  "size": [
+   1200,
+   1200
+  ]
+ },
+ "onyx-movevent-dynamic": {
+  "file": "/photos/products/onyx-movevent-dynamic.webp",
+  "image": "http://www.onyxoutdoor.com/cdn/shop/files/122200-505-XXX-14.jpg?v=1700690449",
+  "page": "https://www.onyxoutdoor.com/products/movevent-dynamic-life-jacket",
+  "size": [
+   1200,
+   1200
+  ]
+ },
+ "onyx-rearming-kits": {
+  "file": "/photos/products/onyx-rearming-kits.webp",
+  "image": "http://www.onyxoutdoor.com/cdn/shop/collections/ON_Collection_RearmingKits.jpg?v=1729265414",
+  "page": "https://www.onyxoutdoor.com/collections/rearming-kits",
+  "size": [
+   1600,
+   921
+  ]
+ },
+ "onyx-throwable-cushions": {
+  "file": "/photos/products/onyx-throwable-cushions.webp",
+  "image": "http://www.onyxoutdoor.com/cdn/shop/collections/ON_Collection_Cushions.jpg?v=1729266397",
+  "page": "https://www.onyxoutdoor.com/collections/cushions",
+  "size": [
+   1600,
+   1067
+  ]
+ },
+ "performance-metals-c1000a-shaft-anode": {
+  "file": "/photos/products/performance-metals-c1000a-shaft-anode.webp",
+  "image": "https://performancemetals.com/cdn/shop/files/IM1-C1000A.png?v=1781113292&width=1920",
+  "page": "https://performancemetals.com/products/c1000a-streamlined-shaft-anode-1",
+  "size": [
+   1600,
+   1600
+  ]
+ },
+ "polyform-a-series-buoys": {
+  "file": "/photos/products/polyform-a-series-buoys.webp",
+  "image": "http://polyformus.com/cdn/shop/products/Polyform-A2-SF-navytop-white.jpg?crop=center&height=1200&v=1696078312&width=1200",
+  "page": "https://polyformus.com/products/a-series-buoy-a-2-standard-blue-ropehold",
+  "size": [
+   1200,
+   1200
+  ]
+ },
+ "polyform-elite-fender-covers": {
+  "file": "/photos/products/polyform-elite-fender-covers.webp",
+  "image": "http://polyformus.com/cdn/shop/products/Polyform-EFC1-F1-Cover-black.jpg?crop=center&height=1200&v=1696271752&width=1200",
+  "page": "https://polyformus.com/products/elite-boat-fender-cover-efc-1",
+  "size": [
+   1200,
+   1200
+  ]
+ },
+ "polyform-f-series-fenders": {
+  "file": "/photos/products/polyform-f-series-fenders.webp",
+  "image": "http://polyformus.com/cdn/shop/products/Polyform-F1-SF-navytop-white.jpg?crop=center&height=1200&v=1696885030&width=1200",
+  "page": "https://polyformus.com/products/f-series-boat-fender-f-1-standard-blue-ropehold",
+  "size": [
+   1200,
+   1200
+  ]
+ },
+ "polyform-g-series-fenders": {
+  "file": "/photos/products/polyform-g-series-fenders.webp",
+  "image": "http://polyformus.com/cdn/shop/products/Polyform-G1-SF-white.jpg?crop=center&height=1200&v=1712862837&width=1200",
+  "page": "https://polyformus.com/products/g-series-boat-fenders-g-1",
+  "size": [
+   1200,
+   1200
+  ]
+ },
+ "polyform-htm-series-fenders": {
+  "file": "/photos/products/polyform-htm-series-fenders.webp",
+  "image": "http://polyformus.com/cdn/shop/products/Polyform-HTM1-SF-white.jpg?crop=center&height=1200&v=1696168151&width=1200",
+  "page": "https://polyformus.com/products/htm-series-boat-fenders-htm-1",
+  "size": [
+   1200,
+   1200
+  ]
+ },
+ "polyform-ld-series-low-drag-buoys": {
+  "file": "/photos/products/polyform-ld-series-low-drag-buoys.webp",
+  "image": "http://polyformus.com/cdn/shop/products/Polyform-LD1-SF-white.jpg?crop=center&height=1200&v=1696081388&width=1200",
+  "page": "https://polyformus.com/products/ld-series-low-drag-buoy-ld-1-standard-blue-ropehold",
+  "size": [
+   1200,
+   1200
+  ]
+ },
+ "polyform-nf-series-fenders": {
+  "file": "/photos/products/polyform-nf-series-fenders.webp",
+  "image": "http://polyformus.com/cdn/shop/products/Polyform-NF3-SF-white.jpg?crop=center&height=1200&v=1696168969&width=1200",
+  "page": "https://polyformus.com/products/nf-series-boat-fenders-nf-3",
+  "size": [
+   1200,
+   1200
+  ]
+ },
+ "recmar-marine-engine-spare-parts": {
+  "file": "/photos/products/recmar-marine-engine-spare-parts.webp",
+  "image": "https://recmarineparts.com/wp-content/uploads/2026/02/recmar-product-line-high-quality-marine-spare-parts.jpg",
+  "page": "https://recmarineparts.com/en/product-line/",
+  "size": [
+   600,
+   300
+  ]
+ },
+ "rule-27sa-automatic-bilge-pump-1100-gph": {
+  "file": "/photos/products/rule-27sa-automatic-bilge-pump-1100-gph.webp",
+  "image": "https://www.xylem.com/siteassets/brand/rule/product-images/500-auto-bilge-pump-main-465x465-1.jpg",
+  "page": "https://www.xylem.com/en-us/products--services/pumps-packaged-pump-systems/pumps/submersible-pumps/bilge-pumps/automatic-bilge-pumps/",
+  "size": [
+   465,
+   410
+  ]
+ },
+ "rule-db412-dry-bilge-pump": {
+  "file": "/photos/products/rule-db412-dry-bilge-pump.webp",
+  "image": "https://www.xylem.com/siteassets/brand/rule/product-images/13473_100472557.jpeg",
+  "page": "https://www.xylem.com/en-us/products--services/pumps-packaged-pump-systems/pumps/submersible-pumps/bilge-pumps/db412/",
+  "size": [
+   1600,
+   1200
+  ]
+ },
+ "rule-livewell-pump-series-601-603-605": {
+  "file": "/photos/products/rule-livewell-pump-series-601-603-605.webp",
+  "image": "https://www.xylem.com/siteassets/brand/rule/product-images/livewell-straight-seacock-main-465x465-r2.jpg",
+  "page": "https://www.xylem.com/en-us/products--services/pumps-packaged-pump-systems/packaged-solutions/live-bait-circulation-systems/livewell-pump-series-product-page/",
+  "size": [
+   465,
+   410
+  ]
+ },
+ "rule-lopro-lp900s-bilge-pump": {
+  "file": "/photos/products/rule-lopro-lp900s-bilge-pump.webp",
+  "image": "https://www.xylem.com/siteassets/brand/rule/product-images/lopro-lp900s-465x465.jpg",
+  "page": "https://www.xylem.com/en-us/products--services/pumps-packaged-pump-systems/pumps/submersible-pumps/bilge-pumps/lopro-bilge-pumps/",
+  "size": [
+   465,
+   410
+  ]
+ },
+ "rule-standard-bilge-pump-500-to-1100-gph": {
+  "file": "/photos/products/rule-standard-bilge-pump-500-to-1100-gph.webp",
+  "image": "https://www.xylem.com/siteassets/brand/rule/product-images/360-std-bilge-main-465x465-1.jpg",
+  "page": "https://www.xylem.com/en-us/products--services/pumps-packaged-pump-systems/pumps/submersible-pumps/bilge-pumps/standard-bilge-pumps/",
+  "size": [
+   465,
+   410
+  ]
+ },
+ "scanstrut-cable-seals": {
+  "file": "/photos/products/scanstrut-cable-seals.webp",
+  "image": "https://www.scanstrut.com/file/image/upload/Cable_Seals/DS-LP-MULTI-BLK/DS-LP-MULTI-BLK-ImagePreview.webp",
+  "page": "https://www.scanstrut.com/marine/seal",
+  "size": [
+   800,
+   600
+  ]
+ },
+ "scanstrut-chargers-and-outlets": {
+  "file": "/photos/products/scanstrut-chargers-and-outlets.webp",
+  "image": "https://www.scanstrut.com/file/image/upload/USB_Chargers/SC-USB-F3/Power-USB-SC-USB-F3-ImagePreview.webp",
+  "page": "https://www.scanstrut.com/marine/power",
+  "size": [
+   800,
+   600
+  ]
+ },
+ "scanstrut-electronics-mounts": {
+  "file": "/photos/products/scanstrut-electronics-mounts.webp",
+  "image": "https://www.scanstrut.com/file/image/upload/PowerTowers/APT-150-01/RadarMount-APT-150-01ImagePreview.webp",
+  "page": "https://www.scanstrut.com/marine/mount",
+  "size": [
+   800,
+   600
+  ]
+ },
+ "scanstrut-ventura-series-outlets": {
+  "file": "/photos/products/scanstrut-ventura-series-outlets.webp",
+  "image": "https://www.scanstrut.com/file/image/upload/USB_Chargers/SC-USB-F3/Power-USB-SC-USB-F3-ImagePreview.webp",
+  "page": "https://www.scanstrut.com/marine/power",
+  "size": [
+   800,
+   600
+  ]
+ },
+ "sea-shield-sl-1000-alu-shaft-anode": {
+  "file": "/photos/products/sea-shield-sl-1000-alu-shaft-anode.webp",
+  "image": "https://seashieldmarine.com/app/uploads/2014/04/Steamline2.png",
+  "page": "https://seashieldmarine.com/product/streamline-collars-shaft-anodes-aluminum/",
+  "size": [
+   298,
+   312
+  ]
+ },
+ "sea-shield-sl-1000-shaft-anode": {
+  "file": "/photos/products/sea-shield-sl-1000-shaft-anode.webp",
+  "image": "https://seashieldmarine.com/app/uploads/2014/04/Steamline2.png",
+  "page": "https://seashieldmarine.com/product/streamline-collars-shaft-anodes-zinc/",
+  "size": [
+   298,
+   312
+  ]
+ },
+ "shurflo-pro-blaster-ii-deluxe-4-0": {
+  "file": "/photos/products/shurflo-pro-blaster-ii-deluxe-4-0.webp",
+  "image": "https://www.pentair.com/content/dam/extranet/spray-specialty/product-related/hypro_shurflo/shurflo/4248-153-E09.png",
+  "page": "https://www.pentair.com/en-us/flow/shurflo/shurflo-products/shurflo-marine-applications/freshwater-washdown-systems/shurflo-pro-blaster-ii-washdown-pumps.html",
+  "size": [
+   507,
+   380
+  ]
+ },
+ "shurflo-pro-blaster-ii-ultimate-5-0": {
+  "file": "/photos/products/shurflo-pro-blaster-ii-ultimate-5-0.webp",
+  "image": "https://www.pentair.com/content/dam/extranet/spray-specialty/product-related/hypro_shurflo/shurflo/4248-153-E09.png",
+  "page": "https://www.pentair.com/en-us/flow/shurflo/shurflo-products/shurflo-marine-applications/freshwater-washdown-systems/shurflo-pro-blaster-ii-washdown-pumps.html",
+  "size": [
+   507,
+   380
+  ]
+ },
+ "smartplug-50a-to-30a-adapter-c50044l530p": {
+  "file": "/photos/products/smartplug-50a-to-30a-adapter-c50044l530p.webp",
+  "image": "https://smartplug.com/wp-content/uploads/2026/04/50A-SmartPlug-Female-Connector-to-30A-Male-Twist-type-Connector.png",
+  "page": "https://smartplug.com/50a-smartplug-female-connector-to-30a-male-twist-type-connector/",
+  "size": [
+   500,
+   500
+  ]
+ },
+ "smartplug-elci-sensor-breaker-combo-kit": {
+  "file": "/photos/products/smartplug-elci-sensor-breaker-combo-kit.webp",
+  "image": "https://smartplug.com/wp-content/uploads/2026/09/30A-50A-ELCI-Sensor-Breaker-Combo-Kit.png",
+  "page": "https://smartplug.com/elci-sensor-breaker-combo-kit-white/",
+  "size": [
+   1024,
+   747
+  ]
+ },
+ "south-wind-designs-hose-hammock": {
+  "file": "/photos/products/south-wind-designs-hose-hammock.webp",
+  "image": "https://sowinddesigns.com/assets/images/White204_zpssqdrtv5m.jpg",
+  "page": "https://sowinddesigns.com/Hose-Hammock_p_12.html",
+  "size": [
+   640,
+   480
+  ]
+ },
+ "south-wind-designs-rod-holder-flagpoles": {
+  "file": "/photos/products/south-wind-designs-rod-holder-flagpoles.webp",
+  "image": "https://sowinddesigns.com/assets/images/img_6862.jpg",
+  "page": "https://sowinddesigns.com/Build-your-6-Flagpole-_p_160.html",
+  "size": [
+   1600,
+   1200
+  ]
+ },
+ "spinlock-deckvest-lite-uscg": {
+  "file": "/photos/products/spinlock-deckvest-lite-uscg.webp",
+  "image": "https://www.spinlock.co.uk/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ODY1NSwicHVyIjoiYmxvYl9pZCJ9fQ==--3500f98818a50e527fc5dca78386a3aabf49bb15/Hero%20image%20-%20USCG%20LITE%20LITE%20PLUS.jpg?locale=en-GB&storefront=usa",
+  "page": "https://www.spinlock.co.uk/en-GB/usa/products/new-deckvest-lite-uscg",
+  "size": [
+   1600,
+   1086
+  ]
+ },
+ "star-brite-direct-release-boat-wash": {
+  "file": "/photos/products/star-brite-direct-release-boat-wash.webp",
+  "image": "https://www.starbrite.com/cdn/shop/files/202032.A1.jpg?v=1786385834&width=1920",
+  "page": "https://www.starbrite.com/products/star-brite-direct-release-boat-wash-plant-based-biodegradable-formula",
+  "size": [
+   1600,
+   1600
+  ]
+ },
+ "star-brite-heavy-duty-boat-wash": {
+  "file": "/photos/products/star-brite-heavy-duty-boat-wash.webp",
+  "image": "http://www.starbrite.com/cdn/shop/files/80416.A1_612e0252-3523-4836-982a-2d4c0f664863.jpg?v=1782929294",
+  "page": "https://www.starbrite.com/products/star-brite-concentrated-boat-wash-fresh-blueberry-scent",
+  "size": [
+   1600,
+   1600
+  ]
+ },
+ "taylor-made-big-b-fender": {
+  "file": "/photos/products/taylor-made-big-b-fender.webp",
+  "image": "https://www.taylormadeproducts.com/images/products/big-b.jpg",
+  "page": "https://www.taylormadeproducts.com/products/fenders-and-buoys/boat-fenders/big-b-fenders/",
+  "size": [
+   1084,
+   570
+  ]
+ },
+ "taylor-made-super-gard-fender": {
+  "file": "/photos/products/taylor-made-super-gard-fender.webp",
+  "image": "https://www.taylormadeproducts.com/images/products/super-gard.jpg",
+  "page": "https://www.taylormadeproducts.com/products/fenders-and-buoys/boat-fenders/super-gard-fenders/",
+  "size": [
+   742,
+   583
+  ]
+ },
+ "zipstiks-wire-management-strips": {
+  "file": "/photos/products/zipstiks-wire-management-strips.webp",
+  "image": "https://cdn.shopify.com/s/files/1/0620/4866/5821/files/ZipStiks_Install_1.png",
+  "page": "https://www.xanigomarine.com/products/zipstiks-50pk",
+  "size": [
+   1448,
+   1086
+  ]
+ },
+ "zipwake-series-e": {
+  "file": "/photos/products/zipwake-series-e.webp",
+  "image": "https://zipwake.com/wp-content/uploads/2021/09/eseries_kitbox.png",
+  "page": "https://zipwake.com/series-e/",
+  "size": [
+   700,
+   437
+  ]
+ },
+ "zipwake-series-s": {
+  "file": "/photos/products/zipwake-series-s.webp",
+  "image": "https://zipwake.com/wp-content/uploads/2022/10/zipwake-series-s-interceptor-700x437-1.png",
+  "page": "https://zipwake.com/series-s/",
+  "size": [
+   700,
+   437
+  ]
+ }
+}

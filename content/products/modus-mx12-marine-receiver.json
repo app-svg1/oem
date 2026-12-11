@@ -3,7 +3,8 @@
   "name": "MX12 Marine Receiver",
   "brand": "Modus",
   "category": "marine-stereos",
-  "photo": null,
+  "photo": "/photos/products/modus-mx12-marine-receiver.webp",
+  "photoAlt": "Modus MX12 Marine Receiver",
   "suitedTo": "Two-zone stereo for a boat up to about 26 ft",
   "specs": [
     {

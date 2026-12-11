@@ -3,7 +3,8 @@
   "name": "Dry Bilge Pump DB412",
   "brand": "Rule",
   "category": "bilge-pumps",
-  "photo": null,
+  "photo": "/photos/products/rule-db412-dry-bilge-pump.webp",
+  "photoAlt": "Rule Dry Bilge Pump DB412",
   "suitedTo": "Removing the last water that a submersible pump leaves behind",
   "specs": [
     {

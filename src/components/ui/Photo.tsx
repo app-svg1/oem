@@ -12,7 +12,7 @@ export type PhotoProps = {
   aspect?: string;
   /** next/image sizes hint, e.g. "(min-width: 1024px) 25vw, 50vw". */
   sizes?: string;
-  /** "cover" crops to fill (default); "contain" fits a product on the studio backdrop. */
+  /** "cover" crops to fill (default); "contain" fits a product on the studio backdrop, multiplying a white background into the backdrop grey. */
   fit?: "cover" | "contain";
   /** Placeholder shows the camera icon only (small thumbnails). */
   compact?: boolean;
@@ -55,7 +55,8 @@ export function Photo({
         loading={eager ? "eager" : undefined}
         fetchPriority={eager ? "high" : undefined}
         className={cx(
-          fit === "contain" ? "object-contain p-[8%]" : "object-cover",
+          // Multiply turns a maker photo's white background into the studio grey, so the product sits on the backdrop.
+          fit === "contain" ? "object-contain p-[8%] mix-blend-multiply" : "object-cover",
           zoomOnHover && "transition-transform duration-150 ease-out group-hover:scale-[1.02]",
         )}
       />

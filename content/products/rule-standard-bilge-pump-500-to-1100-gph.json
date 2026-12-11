@@ -3,7 +3,8 @@
   "name": "Standard Bilge Pump, 500 to 1100 GPH (25DA, 20DA, 27DA)",
   "brand": "Rule",
   "category": "bilge-pumps",
-  "photo": null,
+  "photo": "/photos/products/rule-standard-bilge-pump-500-to-1100-gph.webp",
+  "photoAlt": "Rule Standard Bilge Pump, 500 to 1100 GPH (25DA, 20DA, 27DA)",
   "suitedTo": "Trailered boats that only need a pump on a helm switch",
   "specs": [
     {

@@ -3,7 +3,8 @@
   "name": "Ultima Bilge 1250 GPH",
   "brand": "Johnson Pump",
   "category": "bilge-pumps",
-  "photo": null,
+  "photo": "/photos/products/johnson-pump-ultima-bilge-1250-gph.webp",
+  "photoAlt": "Johnson Pump Ultima Bilge 1250 GPH",
   "specs": [
     {
       "label": "Automatic control",

@@ -3,7 +3,8 @@
   "name": "A-Series Buoys",
   "brand": "Polyform",
   "category": "fenders",
-  "photo": null,
+  "photo": "/photos/products/polyform-a-series-buoys.webp",
+  "photoAlt": "Polyform A-Series Buoys",
   "suitedTo": "Rafting up",
   "specs": [
     {

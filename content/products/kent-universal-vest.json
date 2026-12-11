@@ -3,7 +3,8 @@
   "name": "Universal Vest (1500)",
   "brand": "Kent",
   "category": "life-jackets",
-  "photo": null,
+  "photo": "/photos/products/kent-universal-vest.webp",
+  "photoAlt": "Kent Universal Vest (1500)",
   "suitedTo": "Workboats and crew: Level 70 foam vest",
   "specs": [
     {

@@ -3,7 +3,8 @@
   "name": "Big B Fender 8 x 20",
   "brand": "Taylor Made",
   "category": "fenders",
-  "photo": null,
+  "photo": "/photos/products/taylor-made-big-b-fender.webp",
+  "photoAlt": "Taylor Made Big B Fender 8 x 20",
   "specs": [
     {
       "label": "Diameter",

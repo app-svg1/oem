@@ -3,7 +3,8 @@
   "name": "12V 120Ah Dual Purpose Lithium Marine Battery",
   "brand": "Abyss Battery",
   "category": "lithium-batteries",
-  "photo": null,
+  "photo": "/photos/products/abyss-12v-120ah-dual-purpose-lithium.webp",
+  "photoAlt": "Abyss Battery 12V 120Ah Dual Purpose Lithium Marine Battery",
   "description": "A 12.8 V, 120 Ah LiFePO4 battery in a Group 24 case that Abyss builds for both engine starting and deep-cycle house loads. It is the model Abyss matches to bay, bass and flats boats and single-engine center consoles, and to a 55 lb class 12V trolling motor on its own battery.",
   "models": [
     "AB-12V120-BT: 12V 120Ah Dual Purpose, Bluetooth / Group 24 (only variant listed)"

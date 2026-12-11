@@ -87,6 +87,7 @@ export function RankRow({ number, category, topPick, rankedCount, large = false,
                   alt={pick.photoAlt ?? pick.name}
                   shot={`${pick.name}, studio shot`}
                   aspect="none"
+                  fit="contain"
                   compact
                   sizes={large ? "176px" : "96px"}
                 />
@@ -199,6 +200,7 @@ export function ProductRankRow({ product, rank, href, large }: ProductRankRowPro
               alt={product.photoAlt ?? product.name}
               shot={`${product.name}, studio shot`}
               aspect="none"
+              fit="contain"
               compact
               sizes={big ? "176px" : "96px"}
             />

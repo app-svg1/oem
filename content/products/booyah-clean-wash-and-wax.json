@@ -3,7 +3,8 @@
   "name": "Wash & Wax",
   "brand": "BOOYAH Clean",
   "category": "boat-soaps",
-  "photo": null,
+  "photo": "/photos/products/booyah-clean-wash-and-wax.webp",
+  "photoAlt": "BOOYAH Clean Wash & Wax",
   "suitedTo": "Wash and leave some protection in one step",
   "specs": [
     {

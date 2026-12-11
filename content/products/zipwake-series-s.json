@@ -3,7 +3,8 @@
   "name": "Series S trim system",
   "brand": "Zipwake",
   "category": "trim-tabs",
-  "photo": null,
+  "photo": "/photos/products/zipwake-series-s.webp",
+  "photoAlt": "Zipwake Series S trim system",
   "specs": [
     {
       "label": "Type",

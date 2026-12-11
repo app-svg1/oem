@@ -3,7 +3,8 @@
   "name": "Cirrus 26",
   "brand": "Bluestorm",
   "category": "inflatable-pfds",
-  "photo": null,
+  "photo": "/photos/products/bluestorm-cirrus-26.webp",
+  "photoAlt": "Bluestorm Cirrus 26",
   "specs": [
     {
       "label": "Inflation",

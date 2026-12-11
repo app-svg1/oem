@@ -3,7 +3,8 @@
   "name": "MoveVent Dynamic Life Jacket",
   "brand": "Onyx",
   "category": "life-jackets",
-  "photo": null,
+  "photo": "/photos/products/onyx-movevent-dynamic.webp",
+  "photoAlt": "Onyx MoveVent Dynamic Life Jacket",
   "suitedTo": "Kayak and canoe: foam vest cut for a seat back",
   "specs": [
     {

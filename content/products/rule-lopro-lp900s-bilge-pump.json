@@ -3,7 +3,8 @@
   "name": "LoPro LP900S Bilge Pump",
   "brand": "Rule",
   "category": "bilge-pumps",
-  "photo": null,
+  "photo": "/photos/products/rule-lopro-lp900s-bilge-pump.webp",
+  "photoAlt": "Rule LoPro LP900S Bilge Pump",
   "suitedTo": "Shallow or tight bilges where a round pump will not fit",
   "specs": [
     {

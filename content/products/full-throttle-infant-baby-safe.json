@@ -3,7 +3,8 @@
   "name": "Infant Baby-Safe Life Jacket",
   "brand": "Full Throttle",
   "category": "life-jackets",
-  "photo": null,
+  "photo": "/photos/products/full-throttle-infant-baby-safe.webp",
+  "photoAlt": "Full Throttle Infant Baby-Safe Life Jacket",
   "suitedTo": "Infants under 30 lb",
   "specs": [
     {

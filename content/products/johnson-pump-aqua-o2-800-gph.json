@@ -3,7 +3,8 @@
   "name": "Aqua O2 800 GPH (10-13643-01)",
   "brand": "Johnson Pump",
   "category": "livewell-pumps",
-  "photo": null,
+  "photo": "/photos/products/johnson-pump-aqua-o2-800-gph.webp",
+  "photoAlt": "Johnson Pump Aqua O2 800 GPH (10-13643-01)",
   "specs": [
     {
       "label": "Type",

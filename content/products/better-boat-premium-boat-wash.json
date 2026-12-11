@@ -3,7 +3,8 @@
   "name": "Premium Boat Wash Soap Concentrate",
   "brand": "Better Boat",
   "category": "boat-soaps",
-  "photo": null,
+  "photo": "/photos/products/better-boat-premium-boat-wash.webp",
+  "photoAlt": "Better Boat Premium Boat Wash Soap Concentrate",
   "specs": [
     {
       "label": "Dilution",

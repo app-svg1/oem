@@ -3,7 +3,8 @@
   "name": "ELCI Sensor and Breaker Combo Kit",
   "brand": "SmartPlug",
   "category": "shore-power-cords",
-  "photo": null,
+  "photo": "/photos/products/smartplug-elci-sensor-breaker-combo-kit.webp",
+  "photoAlt": "SmartPlug ELCI Sensor and Breaker Combo Kit",
   "suitedTo": "Older boat with no whole-boat ground fault protection on the shore power circuit",
   "specs": [
     {
