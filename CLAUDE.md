@@ -6,7 +6,7 @@ Free, no-login consumer site (bestfor.boats) that ranks boat products and links 
 
 This branch (`claude/best-for-boats`) is the only one that matters for the site. The default branch `claude/loving-newton-nrezkl` holds unrelated Modus OEM research with a separate git history: don't merge it in and don't base site work on it.
 
-For a file-by-file map of the repo, read `docs/REPO-INDEX.md`.
+For a file-by-file map of the repo, read `REPO-INDEX.md`.
 
 ## Stack
 

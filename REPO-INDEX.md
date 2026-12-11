@@ -6,6 +6,7 @@ A map of every folder and the files worth knowing, so you can find things withou
 
 | Path | What it is |
 | --- | --- |
+| `REPO-INDEX.md` | This map |
 | `CLAUDE.md` | Working rules for Claude sessions and contributors |
 | `AGENTS.md` | Block that `next dev` writes and re-adds (Next 16 docs pointer). Leave it as is |
 | `README.md` | Overview, run commands, Vercel environment variables, layout |
