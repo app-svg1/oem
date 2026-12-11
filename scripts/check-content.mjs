@@ -46,7 +46,7 @@ const catBySlug = new Map(categories.map((c) => [c.slug, c]));
 const deptBySlug = new Map(departments.map((d) => [d.slug, d]));
 
 // Departments
-if (departments.length !== 22) warn(`departments.json has ${departments.length} departments (plan says 22).`);
+if (departments.length === 0) err("departments.json has no departments.");
 const numbers = new Set();
 for (const d of departments) {
   if (!SLUG.test(d.slug)) err(`department "${d.name}": bad slug "${d.slug}"`);
@@ -62,6 +62,11 @@ for (const d of departments) {
 }
 
 // Categories
+const listedIn = new Map();
+for (const d of departments) for (const c of d.categories) {
+  if (listedIn.has(c)) err(`category ${c} is listed under both ${listedIn.get(c)} and ${d.slug}`);
+  listedIn.set(c, d.slug);
+}
 const seen = new Set();
 for (const c of categories) {
   const where = `category ${c.slug}`;
@@ -125,6 +130,18 @@ for (const { file, data: p } of products) {
   }
   if (p.testLink && !postSlugs.has(p.testLink)) err(`${file}: testLink "${p.testLink}" is not a Field Study`);
   if (p.photo && !fs.existsSync(path.join(root, "..", "public", p.photo))) err(`${file}: photo ${p.photo} not found in /public`);
+  if (!p.name || !p.brand) err(`${file}: needs a name and a brand`);
+  if (!Array.isArray(p.specs)) err(`${file}: specs must be a list (it can be empty)`);
+  else
+    for (const s of p.specs) {
+      if (!s.label || !s.value) err(`${file}: every spec needs a label and a value`);
+      if (s.source !== undefined && !/^https?:\/\//.test(s.source)) err(`${file}: spec "${s.label}" source must be a URL`);
+    }
+  if (p.specsCheckedOn !== undefined && !ISO.test(p.specsCheckedOn)) err(`${file}: specsCheckedOn must be YYYY-MM-DD`);
+  if (p.makerUrl !== undefined && !/^https?:\/\//.test(p.makerUrl)) err(`${file}: makerUrl must be a URL`);
+  for (const src of p.sources ?? [])
+    if (!src.title || !/^https?:\/\//.test(src.url ?? "")) err(`${file}: every source needs a title and a URL`);
+  if (p.models !== undefined && !Array.isArray(p.models)) err(`${file}: models must be a list`);
   scanBannedKeys(p, file);
 }
 

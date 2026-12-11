@@ -15,7 +15,7 @@ import { site } from "@/lib/site";
 
 type Props = { params: Promise<{ department: string }> };
 
-/** Only the 22 departments in content/departments.json exist; anything else is a 404. */
+/** Only the departments in content/departments.json exist; anything else is a 404. */
 export const dynamicParams = false;
 
 export function generateStaticParams() {

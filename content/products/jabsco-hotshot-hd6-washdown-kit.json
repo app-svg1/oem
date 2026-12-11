@@ -1,0 +1,56 @@
+{
+  "slug": "jabsco-hotshot-hd6-washdown-kit",
+  "name": "HotShot HD6 Washdown Kit (P601J-219N-4A)",
+  "brand": "Jabsco",
+  "category": "washdown-pumps",
+  "photo": null,
+  "suitedTo": "40 ft cruiser or sportfishing boat: anchor chain and large cockpit washdown",
+  "specs": [
+    {
+      "label": "Open flow",
+      "value": "6 GPM (22.7 LPM)",
+      "source": "https://www.xylem.com/siteassets/brand/jabsco/resources/technical-brochure/p601j-219n-4a---hotshot-hd6-12-volt-kit-datasheet.pdf"
+    },
+    {
+      "label": "Pressure switch cut-off",
+      "value": "70 psi (4.8 bar)",
+      "source": "https://www.xylem.com/siteassets/brand/jabsco/resources/technical-brochure/p601j-219n-4a---hotshot-hd6-12-volt-kit-datasheet.pdf"
+    },
+    {
+      "label": "Max current draw",
+      "value": "19 A at 70 psi",
+      "source": "https://www.xylem.com/siteassets/brand/jabsco/resources/technical-brochure/p601j-219n-4a---hotshot-hd6-12-volt-kit-datasheet.pdf"
+    },
+    {
+      "label": "Fuse",
+      "value": "25 A (not included)",
+      "source": "https://www.xylem.com/siteassets/brand/jabsco/resources/technical-brochure/p601j-219n-4a---hotshot-hd6-12-volt-kit-datasheet.pdf"
+    },
+    {
+      "label": "Self-priming",
+      "value": "Up to 7 ft (2.1 m) dry prime",
+      "source": "https://www.xylem.com/siteassets/brand/jabsco/resources/technical-brochure/p601j-219n-4a---hotshot-hd6-12-volt-kit-datasheet.pdf"
+    },
+    {
+      "label": "Hose coil",
+      "value": "25 ft x 1/2 in ID, 3/4 in GHT fittings",
+      "source": "https://www.xylem.com/siteassets/brand/jabsco/resources/technical-brochure/p601j-219n-4a---hotshot-hd6-12-volt-kit-datasheet.pdf"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "makerUrl": "https://www.xylem.com/jabsco",
+  "sources": [
+    {
+      "title": "Jabsco HotShot HD6 12 V washdown kit P601J-219N-4A technical data sheet (Xylem)",
+      "url": "https://www.xylem.com/siteassets/brand/jabsco/resources/technical-brochure/p601j-219n-4a---hotshot-hd6-12-volt-kit-datasheet.pdf"
+    },
+    {
+      "title": "Jabsco HotShot marine washdown pumps brochure 950-0793 Rev D, 05/2025 (Xylem)",
+      "url": "https://www.xylem.com/siteassets/brand/jabsco/resources/brochure/hotshot-series_brochure_en.pdf"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

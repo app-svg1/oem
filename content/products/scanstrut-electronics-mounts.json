@@ -1,0 +1,21 @@
+{
+  "slug": "scanstrut-electronics-mounts",
+  "name": "Mounts for radar, Starlink, tablets and cameras",
+  "brand": "Scanstrut",
+  "category": "electronics-mounts",
+  "photo": null,
+  "description": "Mounts for Starlink, radar, Scanpod, tablets and phones, thermal cameras and satcom.",
+  "specs": [],
+  "specsCheckedOn": "2026-11-10",
+  "makerUrl": "https://www.scanstrut.com",
+  "sources": [
+    {
+      "title": "Scanstrut: Mounts",
+      "url": "https://www.scanstrut.com/marine/mount"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

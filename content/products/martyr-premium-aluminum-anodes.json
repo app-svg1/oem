@@ -1,0 +1,95 @@
+{
+  "slug": "martyr-premium-aluminum-anodes",
+  "name": "Premium Aluminum Anodes",
+  "brand": "Martyr",
+  "category": "anodes",
+  "photo": null,
+  "description": "An aluminum-zinc-indium anode alloy for salt and brackish water, sold across Martyr's range of engine kits, shaft collars, rudder and trim tab anodes and hull plates. It is the alloy that covers the most boats, because it is the one Martyr recommends for both salt and brackish water.",
+  "models": [
+    "CMX03AL: Streamlined shaft anode, aluminum, 1 in shaft (imperial)",
+    "CMX01AL: Streamlined shaft anode, aluminum, 3/4 in shaft",
+    "CMX02AL: Streamlined shaft anode, aluminum, 7/8 in shaft",
+    "CMX04AL: Streamlined shaft anode, aluminum, 1-1/8 in shaft",
+    "CMX05AL: Streamlined shaft anode, aluminum, 1-1/4 in shaft",
+    "CMX06AL: Streamlined shaft anode, aluminum, 1-3/8 in shaft",
+    "CMX07AL: Streamlined shaft anode, aluminum, 1-1/2 in shaft",
+    "CMX08AL: Streamlined shaft anode, aluminum, 1-3/4 in shaft",
+    "CMALPHAKITA: Engine kit, aluminum, Mercury Alpha",
+    "CMBRAVO3KITA: Engine kit, aluminum, Mercury Bravo 3",
+    "CMY150KITA: Engine kit, aluminum, Yamaha 150 hp"
+  ],
+  "specs": [
+    {
+      "label": "Water types",
+      "value": "Salt and brackish water",
+      "source": "https://martyranodes.com/anode-kit-finder/"
+    },
+    {
+      "label": "Capacity",
+      "value": "1,225 ampere-hours per pound (about 2,700 Ah per kg)",
+      "source": "https://martyranodes.com/understanding-alloy-specifications/"
+    },
+    {
+      "label": "Tested efficiency",
+      "value": "94%",
+      "source": "https://martyranodes.com/understanding-alloy-specifications/"
+    },
+    {
+      "label": "Consumption",
+      "value": "7.6 lb per amp-year (about 3.4 kg)",
+      "source": "https://martyranodes.com/understanding-alloy-specifications/"
+    },
+    {
+      "label": "Potential (Cu/CuSO4 reference)",
+      "value": "-1100 mV",
+      "source": "https://martyranodes.com/understanding-alloy-specifications/"
+    },
+    {
+      "label": "Composition",
+      "value": "Zinc 4.0% to 6.5%, indium 0.015% to 0.020%, remainder aluminum",
+      "source": "https://martyranodes.com/understanding-alloy-specifications/"
+    },
+    {
+      "label": "Alloy specification",
+      "value": "MIL-DTL-24779C(SH)",
+      "source": "https://martyranodes.com/anode-kit-finder/"
+    },
+    {
+      "label": "Batch testing",
+      "value": "Each alloy batch lab-tested; certification and traceability on request",
+      "source": "https://martyranodes.com/"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "makerUrl": "https://martyranodes.com/",
+  "sources": [
+    {
+      "title": "Martyr Pleasurecraft Anodes",
+      "url": "https://martyranodes.com/pleasurecraft-anodes/"
+    },
+    {
+      "title": "Martyr anode kit finder",
+      "url": "https://martyranodes.com/anode-kit-finder/"
+    },
+    {
+      "title": "Martyr Anodes: Understanding Alloy Specifications (capacity, efficiency, consumption, composition)",
+      "url": "https://martyranodes.com/understanding-alloy-specifications/"
+    },
+    {
+      "title": "Martyr Anodes home page (testing, traceability, range)",
+      "url": "https://martyranodes.com/"
+    },
+    {
+      "title": "Martyr Anodes Catalog 2026 (part numbers, weights and dimensions)",
+      "url": "https://martyranodes.com/wp-content/uploads/sites/13/2026/08/Martyr-Catalogue-2026-v5.pdf"
+    },
+    {
+      "title": "Martyr Zinc-Less: Premium Aluminum and Magnesium Fresh anodes",
+      "url": "https://martyranodes.com/martyr-zinc-less-smarter-corrosion-protection/"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

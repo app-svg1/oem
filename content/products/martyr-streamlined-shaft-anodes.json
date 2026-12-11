@@ -1,0 +1,37 @@
+{
+  "slug": "martyr-streamlined-shaft-anodes",
+  "name": "Streamlined Shaft Anodes (CMX series)",
+  "brand": "Martyr",
+  "category": "anodes",
+  "photo": null,
+  "suitedTo": "A 40 ft inboard cruiser: propeller shafts",
+  "specs": [
+    {
+      "label": "1-1/2 in shaft (CMX07)",
+      "value": "Aluminum 0.66 lb, magnesium 0.42 lb, zinc 1.70 lb",
+      "source": "https://martyranodes.com/wp-content/uploads/sites/13/2026/08/Martyr-Catalogue-2026-v5.pdf"
+    },
+    {
+      "label": "2 in shaft (CMX09)",
+      "value": "Aluminum 1.17 lb, magnesium 0.80 lb, zinc 2.97 lb",
+      "source": "https://martyranodes.com/wp-content/uploads/sites/13/2026/08/Martyr-Catalogue-2026-v5.pdf"
+    },
+    {
+      "label": "Hardware",
+      "value": "Stainless steel; Allen head, or slotted head by adding S to the part number",
+      "source": "https://martyranodes.com/wp-content/uploads/sites/13/2026/08/Martyr-Catalogue-2026-v5.pdf"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "makerUrl": "https://martyranodes.com/",
+  "sources": [
+    {
+      "title": "Martyr Anodes Catalog 2026 (part numbers, weights and dimensions)",
+      "url": "https://martyranodes.com/wp-content/uploads/sites/13/2026/08/Martyr-Catalogue-2026-v5.pdf"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

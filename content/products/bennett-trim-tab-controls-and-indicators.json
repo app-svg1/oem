@@ -1,0 +1,28 @@
+{
+  "slug": "bennett-trim-tab-controls-and-indicators",
+  "name": "Trim tab controls and indicators",
+  "brand": "Bennett",
+  "category": "trim-tabs",
+  "photo": null,
+  "description": "Helm controls, indicators, AutoTrim Pro and rocker switches.",
+  "models": [
+    "OBI9000E",
+    "OBI9000H",
+    "JOY1000",
+    "ES2000",
+    "BRC4000"
+  ],
+  "specs": [],
+  "specsCheckedOn": "2026-11-10",
+  "makerUrl": "https://bennetttrimtabs.com",
+  "sources": [
+    {
+      "title": "Bennett Marine: Indication and controls",
+      "url": "https://bennetttrimtabs.com/product-category/indication-controls/"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

@@ -1,0 +1,36 @@
+{
+  "slug": "booyah-clean-heavy-duty-bilge-cleaner",
+  "name": "Heavy-Duty Bilge Cleaner",
+  "brand": "BOOYAH Clean",
+  "category": "boat-cleaners",
+  "photo": null,
+  "suitedTo": "Oily, smelly bilge",
+  "specs": [
+    {
+      "label": "Dose",
+      "value": "1 quart per 25 ft of boat; proportional amount per foot for smaller boats",
+      "source": "https://www.booyahclean.com/pages/tech-sheet"
+    },
+    {
+      "label": "Frequency",
+      "value": "Once per month or as often as needed",
+      "source": "https://www.booyahclean.com/products/booyah-clean-2x-heavy-duty-cleaner-degreaser"
+    }
+  ],
+  "specsCheckedOn": "2026-12-08",
+  "makerUrl": "https://www.booyahclean.com",
+  "sources": [
+    {
+      "title": "BOOYAH Clean technical data sheets",
+      "url": "https://www.booyahclean.com/pages/tech-sheet"
+    },
+    {
+      "title": "BOOYAH Clean Heavy-Duty Bilge Cleaner product page",
+      "url": "https://www.booyahclean.com/products/booyah-clean-2x-heavy-duty-cleaner-degreaser"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

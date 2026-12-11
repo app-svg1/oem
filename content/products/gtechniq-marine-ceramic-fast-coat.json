@@ -1,0 +1,37 @@
+{
+  "slug": "gtechniq-marine-ceramic-fast-coat",
+  "name": "Marine Ceramic Fast Coat",
+  "brand": "Gtechniq",
+  "category": "ceramic-coatings",
+  "photo": null,
+  "suitedTo": "A 16 ft skiff or any trailered boat where you want protection without a polishing weekend",
+  "specs": [
+    {
+      "label": "Published durability",
+      "value": "Up to six months",
+      "source": "https://www.gtechniq.co.uk/shop/marine/coating-sealants-marine/ceramic-fast-coat/"
+    },
+    {
+      "label": "Sizes",
+      "value": "500 ml, 5 L",
+      "source": "https://www.gtechniq.co.uk/shop/marine/coating-sealants-marine/ceramic-fast-coat/"
+    },
+    {
+      "label": "Application",
+      "value": "Spray onto a microfibre, spread, then buff with a second microfibre",
+      "source": "https://www.gtechniq.co.uk/shop/marine/coating-sealants-marine/ceramic-fast-coat/"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "makerUrl": "https://www.gtechniq.co.uk/marine/",
+  "sources": [
+    {
+      "title": "Gtechniq Marine Ceramic Fast Coat",
+      "url": "https://www.gtechniq.co.uk/shop/marine/coating-sealants-marine/ceramic-fast-coat/"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

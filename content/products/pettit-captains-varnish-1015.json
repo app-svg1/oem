@@ -1,0 +1,50 @@
+{
+  "slug": "pettit-captains-varnish-1015",
+  "name": "Captain's Varnish 1015",
+  "brand": "Pettit",
+  "category": "marine-varnish",
+  "photo": null,
+  "specs": [
+    {
+      "label": "Type and base",
+      "value": "1-component; alkyd/phenolic resin, linseed/tung oil",
+      "source": "https://pettitpaint.com/media/5634/captians-varnish-product-data-sheet.pdf"
+    },
+    {
+      "label": "Solids by volume",
+      "value": "48 ± 1%",
+      "source": "https://pettitpaint.com/media/5634/captians-varnish-product-data-sheet.pdf"
+    },
+    {
+      "label": "VOC",
+      "value": "410 g/l",
+      "source": "https://pettitpaint.com/media/5634/captians-varnish-product-data-sheet.pdf"
+    },
+    {
+      "label": "Dry film per coat",
+      "value": "1.5 mils (3.1 mils wet)",
+      "source": "https://pettitpaint.com/media/5634/captians-varnish-product-data-sheet.pdf"
+    },
+    {
+      "label": "Coverage",
+      "value": "585 ft2/gal",
+      "source": "https://pettitpaint.com/media/5634/captians-varnish-product-data-sheet.pdf"
+    },
+    {
+      "label": "Application temperature",
+      "value": "40°F to 90°F",
+      "source": "https://pettitpaint.com/media/5634/captians-varnish-product-data-sheet.pdf"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "sources": [
+    {
+      "title": "Pettit Captain's Varnish 1015 product data sheet (REV 062022)",
+      "url": "https://pettitpaint.com/media/5634/captians-varnish-product-data-sheet.pdf"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

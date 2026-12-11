@@ -1,0 +1,50 @@
+{
+  "slug": "kenwood-kfc-1653mrw-marine-speakers",
+  "name": "KFC-1653MRW Marine Speakers",
+  "brand": "Kenwood",
+  "category": "marine-speakers",
+  "photo": null,
+  "specs": [
+    {
+      "label": "Continuous power",
+      "value": "50 W rated power, CEA spec (150 W peak)",
+      "source": "https://www.kenwood.com/usa/car/marine/kfc-1653mrw/spec.html"
+    },
+    {
+      "label": "Sensitivity (1 W/1 m)",
+      "value": "86 dB",
+      "source": "https://www.kenwood.com/usa/car/marine/kfc-1653mrw/spec.html"
+    },
+    {
+      "label": "Frequency response",
+      "value": "60 Hz - 20 kHz",
+      "source": "https://www.kenwood.com/usa/car/marine/kfc-1653mrw/spec.html"
+    },
+    {
+      "label": "Mounting depth",
+      "value": "2-7/8 in (about 73 mm) on the spec page; 2-7/16 in on the features page",
+      "source": "https://www.kenwood.com/usa/car/marine/kfc-1653mrw/spec.html"
+    },
+    {
+      "label": "Ingress rating",
+      "value": "No IP code on the spec page",
+      "source": "https://www.kenwood.com/usa/car/marine/kfc-1653mrw/spec.html"
+    },
+    {
+      "label": "Salt fog and UV statement",
+      "value": "Listed as \"Marine Quality\". No salt fog or UV statement on the spec page.",
+      "source": "https://www.kenwood.com/usa/car/marine/kfc-1653mrw/spec.html"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "sources": [
+    {
+      "title": "Kenwood KFC-1653MRW specifications",
+      "url": "https://www.kenwood.com/usa/car/marine/kfc-1653mrw/spec.html"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

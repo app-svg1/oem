@@ -1,0 +1,50 @@
+{
+  "slug": "seaflo-11-series-1100-gph",
+  "name": "11 Series 1100 GPH (SFBP1-G1100-11)",
+  "brand": "SEAFLO",
+  "category": "bilge-pumps",
+  "photo": null,
+  "specs": [
+    {
+      "label": "Automatic control",
+      "value": "Built-in magnetic float switch",
+      "source": "https://www.seaflo.com/index.php?m=home&c=View&a=index&aid=534"
+    },
+    {
+      "label": "Rated flow",
+      "value": "1100 GPH",
+      "source": "https://www.seaflo.com/index.php?m=home&c=View&a=index&aid=534"
+    },
+    {
+      "label": "Flow at about 1 m of head",
+      "value": "806 GPH at 1 m (12 V)",
+      "source": "https://www.seaflo.com/index.php?m=home&c=View&a=index&aid=534"
+    },
+    {
+      "label": "Outlet",
+      "value": "1-1/8 in (29 mm)",
+      "source": "https://www.seaflo.com/index.php?m=home&c=View&a=index&aid=534"
+    },
+    {
+      "label": "Current draw",
+      "value": "3.0 A",
+      "source": "https://www.seaflo.com/index.php?m=home&c=View&a=index&aid=534"
+    },
+    {
+      "label": "Fuse",
+      "value": "Not stated; 5.0 A maximum draw",
+      "source": "https://www.seaflo.com/index.php?m=home&c=View&a=index&aid=534"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "sources": [
+    {
+      "title": "SEAFLO 11 Series 1100 GPH automatic bilge pump: flow at head table, current and warranty",
+      "url": "https://www.seaflo.com/index.php?m=home&c=View&a=index&aid=534"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

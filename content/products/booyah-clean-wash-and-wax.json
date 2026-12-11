@@ -1,0 +1,42 @@
+{
+  "slug": "booyah-clean-wash-and-wax",
+  "name": "Wash & Wax",
+  "brand": "BOOYAH Clean",
+  "category": "boat-soaps",
+  "photo": null,
+  "suitedTo": "Wash and leave some protection in one step",
+  "specs": [
+    {
+      "label": "Dilution",
+      "value": "At least 1-2 oz per gallon of water on the product page; at least 4 oz on the tech sheet",
+      "source": "https://www.booyahclean.com/products/wash-wax"
+    },
+    {
+      "label": "Sizes",
+      "value": "U.S. quart and U.S. gallon",
+      "source": "https://www.booyahclean.com/products/wash-wax"
+    },
+    {
+      "label": "Surfaces",
+      "value": "Ceramic coatings, pre-waxed surfaces, teak, fiberglass, Plexiglas, vinyl, metal, glass, plastics, rubber, painted surfaces, carpets, decals",
+      "source": "https://www.booyahclean.com/products/wash-wax"
+    },
+    {
+      "label": "EPA Safer Choice",
+      "value": "EPA Safer Choice certified, direct release",
+      "source": "https://www.booyahclean.com/products/wash-wax"
+    }
+  ],
+  "specsCheckedOn": "2026-12-08",
+  "makerUrl": "https://www.booyahclean.com",
+  "sources": [
+    {
+      "title": "BOOYAH Clean Wash & Wax product page",
+      "url": "https://www.booyahclean.com/products/wash-wax"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

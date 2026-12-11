@@ -1,0 +1,31 @@
+{
+  "slug": "recmar-marine-engine-spare-parts",
+  "name": "Marine engine spare parts",
+  "brand": "Recmar",
+  "category": "engine-parts",
+  "photo": null,
+  "description": "Replacement parts for inboard and outboard engines. Recmar lists the groups: exhaust system, anodes, turbochargers, maintenance kits, workshop tools, fuel system, transmissions, filtration system, control cables, seals and sealing systems, internal components and control systems.",
+  "specs": [
+    {
+      "label": "Engines covered",
+      "value": "Parts catalogued for Yamaha, Mercury, Suzuki, Honda, Johnson Evinrude, Parsun, Tohatsu, Selva, Mercruiser, Volvo Penta, Yanmar, OMC, Caterpillar, Cummins and Detroit engines.",
+      "source": "https://www.recmarineparts.com"
+    }
+  ],
+  "specsCheckedOn": "2026-11-10",
+  "makerUrl": "https://www.recmarineparts.com",
+  "sources": [
+    {
+      "title": "Recmar product line",
+      "url": "https://recmarineparts.com/en/product-line/"
+    },
+    {
+      "title": "Recmar: Engine brand coverage",
+      "url": "https://www.recmarineparts.com"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

@@ -1,0 +1,36 @@
+{
+  "slug": "rule-db412-dry-bilge-pump",
+  "name": "Dry Bilge Pump DB412",
+  "brand": "Rule",
+  "category": "bilge-pumps",
+  "photo": null,
+  "suitedTo": "Removing the last water that a submersible pump leaves behind",
+  "specs": [
+    {
+      "label": "Flow",
+      "value": "Up to 4.0 US gpm (15 lpm)",
+      "source": "https://www.xylem.com/siteassets/brand/rule/resources/manual/user-guide--dry-bilge-pump.pdf"
+    },
+    {
+      "label": "Suction lift",
+      "value": "9.5 ft (3 m)",
+      "source": "https://www.xylem.com/siteassets/brand/rule/resources/manual/user-guide--dry-bilge-pump.pdf"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "makerUrl": "https://www.xylem.com/rule",
+  "sources": [
+    {
+      "title": "Rule Dry Bilge Pump DB412 instruction manual",
+      "url": "https://www.xylem.com/siteassets/brand/rule/resources/manual/user-guide--dry-bilge-pump.pdf"
+    },
+    {
+      "title": "Rule: Dry Bilge Pumps",
+      "url": "https://www.xylem.com/en-us/products--services/pumps-packaged-pump-systems/pumps/submersible-pumps/bilge-pumps/db412/"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

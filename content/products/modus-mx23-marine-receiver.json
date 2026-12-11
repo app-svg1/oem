@@ -1,0 +1,47 @@
+{
+  "slug": "modus-mx23-marine-receiver",
+  "name": "MX23 Marine Receiver",
+  "brand": "Modus",
+  "category": "marine-stereos",
+  "photo": null,
+  "suitedTo": "Three-zone stereo for a 27-40 ft cruiser, with NMEA 2000",
+  "specs": [
+    {
+      "label": "Output power",
+      "value": "25 W RMS x 6, speaker impedance 4-8 ohms",
+      "source": "https://images.salsify.com/image/upload/s--yI_4tyS4--/i6w0botjorpzdxfngcke.pdf"
+    },
+    {
+      "label": "Pre-amp outputs",
+      "value": "7-channel RCA at 4 V, including subwoofer",
+      "source": "https://images.salsify.com/image/upload/s--yI_4tyS4--/i6w0botjorpzdxfngcke.pdf"
+    },
+    {
+      "label": "Ingress protection",
+      "value": "IP66",
+      "source": "https://images.salsify.com/image/upload/s--yI_4tyS4--/i6w0botjorpzdxfngcke.pdf"
+    },
+    {
+      "label": "Power supply and current draw",
+      "value": "9-16 VDC, max 15 A, under 2 mA when powered off",
+      "source": "https://images.salsify.com/image/upload/s--yI_4tyS4--/i6w0botjorpzdxfngcke.pdf"
+    },
+    {
+      "label": "Mounting",
+      "value": "4.84 x 2.49 in (122.9 x 63.3 mm) cutout, 7.09 in (180 mm) depth",
+      "source": "https://images.salsify.com/image/upload/s--yI_4tyS4--/i6w0botjorpzdxfngcke.pdf"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "makerUrl": "https://modusglobal.com/",
+  "sources": [
+    {
+      "title": "Modus MX23 user manual (official PDF linked from the Modus product page)",
+      "url": "https://images.salsify.com/image/upload/s--yI_4tyS4--/i6w0botjorpzdxfngcke.pdf"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

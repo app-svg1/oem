@@ -1,0 +1,51 @@
+{
+  "slug": "boss-audio-mr60b-marine-speakers",
+  "name": "MR60B Marine Speakers",
+  "brand": "BOSS Audio",
+  "category": "marine-speakers",
+  "photo": null,
+  "specs": [
+    {
+      "label": "Continuous power",
+      "value": "Not published (200 W max)",
+      "source": "https://images.salsify.com/image/upload/s--0_ulidpv--/jqk2pqxwcwxcnom2q4o0.pdf"
+    },
+    {
+      "label": "Sensitivity (1 W/1 m)",
+      "value": "90 dB",
+      "source": "https://images.salsify.com/image/upload/s--0_ulidpv--/jqk2pqxwcwxcnom2q4o0.pdf"
+    },
+    {
+      "label": "Frequency response",
+      "value": "80 Hz - 20 kHz",
+      "source": "https://images.salsify.com/image/upload/s--0_ulidpv--/jqk2pqxwcwxcnom2q4o0.pdf"
+    },
+    {
+      "label": "Mounting depth",
+      "value": "2.63 in (67 mm)",
+      "source": "https://images.salsify.com/image/upload/s--0_ulidpv--/jqk2pqxwcwxcnom2q4o0.pdf"
+    },
+    {
+      "label": "Ingress rating",
+      "value": "No IP code published",
+      "source": "https://images.salsify.com/image/upload/s--0_ulidpv--/jqk2pqxwcwxcnom2q4o0.pdf"
+    },
+    {
+      "label": "Salt fog and UV statement",
+      "value": "Water resistant, for outdoor use, never submerge. No test hours published.",
+      "source": "https://images.salsify.com/image/upload/s--0_ulidpv--/jqk2pqxwcwxcnom2q4o0.pdf"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "makerUrl": "https://bossaudio.com/",
+  "sources": [
+    {
+      "title": "BOSS Audio MR60B / MR60W installation instructions (official PDF linked from the BOSS product page)",
+      "url": "https://images.salsify.com/image/upload/s--0_ulidpv--/jqk2pqxwcwxcnom2q4o0.pdf"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

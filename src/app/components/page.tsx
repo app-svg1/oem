@@ -320,7 +320,7 @@ export default function ComponentsPage() {
       <Section
         id="index-list"
         name="IndexList + IndexRow + ListHeader"
-        note="The Rankings hub department index as one clean 01–22 list (the section plates are removed, per the plan). Real departments.json. Number in accent-ink when highlighted (the export marks 01), fog on hover."
+        note="The Rankings hub department index as one clean numbered list (the section plates are removed, per the plan). Real departments.json. Number in accent-ink when highlighted (the export marks 01), fog on hover."
       >
         <div className="flex flex-col gap-lg">
           <ListHeader left={`Department index · 01 — ${pad2(departments.length)}`} right="Field manual contents" />
@@ -770,7 +770,7 @@ export default function ComponentsPage() {
         </div>
         <Breadcrumbs
           tone="light"
-          items={[{ label: "Rankings", href: "/rankings" }, { label: "Batteries and power", href: "/rankings/batteries-and-power" }, { label: "Lithium batteries" }]}
+          items={[{ label: "Rankings", href: "/rankings" }, { label: "Electrical and power", href: "/rankings/electrical-and-power" }, { label: "Lithium batteries" }]}
         />
       </Section>
 

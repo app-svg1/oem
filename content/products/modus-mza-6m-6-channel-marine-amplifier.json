@@ -1,0 +1,52 @@
+{
+  "slug": "modus-mza-6m-6-channel-marine-amplifier",
+  "name": "MZA-6M 6-Channel Marine Amplifier",
+  "brand": "Modus",
+  "category": "marine-amplifiers",
+  "photo": null,
+  "suitedTo": "Six speakers with more power each, subwoofer on a separate amp",
+  "specs": [
+    {
+      "label": "RMS power",
+      "value": "150 W x 6 at 4 ohm; 200 W x 6 at 2 ohm",
+      "source": "https://modusglobal.com/products/mza6m"
+    },
+    {
+      "label": "Type",
+      "value": "Full-range Class D, programmable DSP, lockable front controls",
+      "source": "https://modusglobal.com/products/mza6m"
+    },
+    {
+      "label": "Channels",
+      "value": "6",
+      "source": "https://modusglobal.com/products/mza6m"
+    },
+    {
+      "label": "RMS at 4 ohm",
+      "value": "150 W x 6",
+      "source": "https://modusglobal.com/products/mza6m"
+    },
+    {
+      "label": "RMS at 2 ohm",
+      "value": "200 W x 6",
+      "source": "https://modusglobal.com/products/mza6m"
+    },
+    {
+      "label": "Warranty",
+      "value": "2 years",
+      "source": "https://modusglobal.com/products/mza6m"
+    }
+  ],
+  "specsCheckedOn": "2026-11-27",
+  "makerUrl": "https://modusglobal.com/",
+  "sources": [
+    {
+      "title": "Modus MZA-6M 6-channel marine amplifier product page",
+      "url": "https://modusglobal.com/products/mza6m"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

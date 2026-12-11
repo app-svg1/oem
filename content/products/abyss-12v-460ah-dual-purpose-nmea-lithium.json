@@ -1,0 +1,47 @@
+{
+  "slug": "abyss-12v-460ah-dual-purpose-nmea-lithium",
+  "name": "12V 460Ah Dual Purpose NMEA Lithium Marine Battery",
+  "brand": "Abyss Battery",
+  "category": "lithium-batteries",
+  "photo": null,
+  "suitedTo": "40 ft cruiser or sportfish: air conditioning, gyro stabilizer, chill plates, inverter",
+  "specs": [
+    {
+      "label": "Capacity",
+      "value": "460Ah (5888Wh)",
+      "source": "https://www.abyssbattery.com/products/12v-460ah-dual-purpose-lithium-marine-battery"
+    },
+    {
+      "label": "Group size",
+      "value": "Group 8D, 20.67 x 10.63 x 8.66 in",
+      "source": "https://www.abyssbattery.com/products/12v-460ah-dual-purpose-lithium-marine-battery"
+    },
+    {
+      "label": "Approximate weight",
+      "value": "86.99 lbs (39.46 kg)",
+      "source": "https://www.abyssbattery.com/products/12v-460ah-dual-purpose-lithium-marine-battery"
+    },
+    {
+      "label": "Max. continuous discharge current",
+      "value": "200A",
+      "source": "https://www.abyssbattery.com/products/12v-460ah-dual-purpose-lithium-marine-battery"
+    },
+    {
+      "label": "NMEA 2000",
+      "value": "Yes",
+      "source": "https://www.abyssbattery.com/products/12v-460ah-dual-purpose-lithium-marine-battery"
+    }
+  ],
+  "specsCheckedOn": "2026-11-27",
+  "makerUrl": "https://www.abyssbattery.com",
+  "sources": [
+    {
+      "title": "ABYSS 12V 460Ah Dual Purpose NMEA Lithium Marine Battery: product page and specifications",
+      "url": "https://www.abyssbattery.com/products/12v-460ah-dual-purpose-lithium-marine-battery"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

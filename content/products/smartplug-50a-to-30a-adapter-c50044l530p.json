@@ -1,0 +1,27 @@
+{
+  "slug": "smartplug-50a-to-30a-adapter-c50044l530p",
+  "name": "50A Female to 30A Male Twist-Type Connector (C50044L530P)",
+  "brand": "SmartPlug",
+  "category": "shore-power-cords",
+  "photo": null,
+  "suitedTo": "Cruising between marinas with different pedestals",
+  "specs": [
+    {
+      "label": "Configuration",
+      "value": "50 Amp to 30 Amp, 4 feet",
+      "source": "https://smartplug.com/50a-smartplug-female-connector-to-30a-male-twist-type-connector/"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "makerUrl": "https://smartplug.com/categories/boat/",
+  "sources": [
+    {
+      "title": "SmartPlug 50A Female Connector to 30A Male Twist-type Connector",
+      "url": "https://smartplug.com/50a-smartplug-female-connector-to-30a-male-twist-type-connector/"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

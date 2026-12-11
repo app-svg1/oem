@@ -7,7 +7,7 @@ import { forms } from "@/lib/site";
 type Status = "idle" | "submitting" | "success" | "error";
 
 export type ShopFormProps = {
-  /** The 22 departments, in order, for the "What do you work on?" checkboxes. */
+  /** Every department, in order, for the "What do you work on?" checkboxes. */
   departments: { slug: string; name: string }[];
 };
 

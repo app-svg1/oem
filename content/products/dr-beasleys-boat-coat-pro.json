@@ -1,0 +1,45 @@
+{
+  "slug": "dr-beasleys-boat-coat-pro",
+  "name": "Boat Coat Pro",
+  "brand": "Dr. Beasley's",
+  "category": "ceramic-coatings",
+  "photo": null,
+  "specs": [
+    {
+      "label": "Type",
+      "value": "Gelcoat coating",
+      "source": "https://www.drbeasleys.com/boat-coat-pro.html"
+    },
+    {
+      "label": "Durability",
+      "value": "Up to a year or more in most environments",
+      "source": "https://www.drbeasleys.com/boat-coat-pro.html"
+    },
+    {
+      "label": "Surfaces",
+      "value": "All gelcoated surfaces; also non-skid, metal, engine cowlings",
+      "source": "https://www.drbeasleys.com/boat-coat-pro.html"
+    },
+    {
+      "label": "Who applies it",
+      "value": "DIYers and professionals",
+      "source": "https://www.drbeasleys.com/boat-coat-pro.html"
+    },
+    {
+      "label": "Guarantee",
+      "value": "90-day refund on return",
+      "source": "https://www.drbeasleys.com/boat-coat-pro.html"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "sources": [
+    {
+      "title": "Dr. Beasley's Boat Coat Pro",
+      "url": "https://www.drbeasleys.com/boat-coat-pro.html"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

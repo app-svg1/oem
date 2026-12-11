@@ -1,0 +1,42 @@
+{
+  "slug": "jabsco-twist-n-lock-manual-toilet",
+  "name": "Twist 'n' Lock Manual Toilet",
+  "brand": "Jabsco",
+  "category": "marine-toilets",
+  "photo": null,
+  "suitedTo": "No spare battery capacity: small cabin boats and sailboats that want the simplest head",
+  "specs": [
+    {
+      "label": "Net weight",
+      "value": "Compact bowl 9.5 kg (21 lb); regular bowl 10.9 kg (24 lb)",
+      "source": "https://www.xylem.com/siteassets/brand/jabsco/resources/manual/user-guide-twist-n-lock-manual-marine-toilet/"
+    },
+    {
+      "label": "Hoses",
+      "value": "19 mm (3/4 in) inlet; 38 mm (1-1/2 in) outlet",
+      "source": "https://www.xylem.com/siteassets/brand/jabsco/resources/manual/user-guide-twist-n-lock-manual-marine-toilet/"
+    },
+    {
+      "label": "Pump lift",
+      "value": "Self-primes from up to 1 m (3 ft) below the base; discharges up to 3 m (9 ft) above the base",
+      "source": "https://www.xylem.com/siteassets/brand/jabsco/resources/manual/user-guide-twist-n-lock-manual-marine-toilet/"
+    },
+    {
+      "label": "Mounting",
+      "value": "4 x 8 mm (5/16 in) stainless steel bolts",
+      "source": "https://www.xylem.com/siteassets/brand/jabsco/resources/manual/user-guide-twist-n-lock-manual-marine-toilet/"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "makerUrl": "https://www.xylem.com/jabsco",
+  "sources": [
+    {
+      "title": "Jabsco Twist 'n' Lock manual toilets: installation and operation manual",
+      "url": "https://www.xylem.com/siteassets/brand/jabsco/resources/manual/user-guide-twist-n-lock-manual-marine-toilet/"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

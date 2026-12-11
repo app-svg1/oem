@@ -1,0 +1,41 @@
+{
+  "slug": "smartplug-elci-sensor-breaker-combo-kit",
+  "name": "ELCI Sensor and Breaker Combo Kit",
+  "brand": "SmartPlug",
+  "category": "shore-power-cords",
+  "photo": null,
+  "suitedTo": "Older boat with no whole-boat ground fault protection on the shore power circuit",
+  "specs": [
+    {
+      "label": "Trip level",
+      "value": "Less than 30 mA (27 mA nominal)",
+      "source": "https://smartplug.com/elci-sensor-breaker-combo-kit-white/"
+    },
+    {
+      "label": "Trip time",
+      "value": "Under 100 ms (60 ms nominal)",
+      "source": "https://smartplug.com/elci-sensor-breaker-combo-kit-white/"
+    },
+    {
+      "label": "Protection range",
+      "value": "0-50 Amps, 120 VAC and 120/240 VAC",
+      "source": "https://smartplug.com/elci-sensor-breaker-combo-kit-white/"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "makerUrl": "https://smartplug.com/categories/boat/",
+  "sources": [
+    {
+      "title": "SmartPlug ELCI Sensor and Breaker Combo Kit",
+      "url": "https://smartplug.com/elci-sensor-breaker-combo-kit-white/"
+    },
+    {
+      "title": "SmartPlug Boat product range",
+      "url": "https://smartplug.com/categories/boat/"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

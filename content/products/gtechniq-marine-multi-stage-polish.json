@@ -1,0 +1,32 @@
+{
+  "slug": "gtechniq-marine-multi-stage-polish",
+  "name": "Marine Multi-Stage Polish",
+  "brand": "Gtechniq",
+  "category": "polishers-and-compounds",
+  "photo": null,
+  "suitedTo": "Oxidized or dull gelcoat that needs correcting before any coating",
+  "specs": [
+    {
+      "label": "Sizes",
+      "value": "500 ml, 5 L",
+      "source": "https://www.gtechniq.co.uk/shop/marine/wash-decon-polish-marine/multi-stage-polish/"
+    },
+    {
+      "label": "Surfaces",
+      "value": "Gelcoat or topcoat",
+      "source": "https://www.gtechniq.co.uk/shop/marine/wash-decon-polish-marine/multi-stage-polish/"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "makerUrl": "https://www.gtechniq.co.uk/marine/",
+  "sources": [
+    {
+      "title": "Gtechniq Marine Multi-Stage Polish",
+      "url": "https://www.gtechniq.co.uk/shop/marine/wash-decon-polish-marine/multi-stage-polish/"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

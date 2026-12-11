@@ -1,0 +1,51 @@
+{
+  "slug": "onyx-impulse-a-m-33-all-clear-inflatable",
+  "name": "Impulse A/M-33 All Clear Automatic/Manual Inflatable Life Jacket (1328)",
+  "brand": "Onyx",
+  "category": "inflatable-pfds",
+  "photo": null,
+  "suitedTo": "A 40 ft cruiser or any boat that goes offshore: more buoyancy to wear",
+  "specs": [
+    {
+      "label": "Minimum buoyancy",
+      "value": "35 lb",
+      "source": "https://issuu.com/absoluteoutdoor/docs/2025_onyx_outdoor_gear_and_full_throttle_waterspor/4"
+    },
+    {
+      "label": "USCG approval (recreational)",
+      "value": "Type V with Type II performance in automatic mode, Type III performance in manual mode",
+      "source": "https://issuu.com/absoluteoutdoor/docs/2025_onyx_outdoor_gear_and_full_throttle_waterspor/4"
+    },
+    {
+      "label": "Size",
+      "value": "Adult Universal, 30-65 in chest",
+      "source": "https://www.onyxoutdoor.com/products/impulse-a-m-33-all-clear-automatic-manual-inflatable-life-jacket"
+    },
+    {
+      "label": "Cover",
+      "value": "Heavy-duty nylon and Cordura fabric, Quickburst zipper",
+      "source": "https://www.onyxoutdoor.com/products/impulse-a-m-33-all-clear-automatic-manual-inflatable-life-jacket"
+    },
+    {
+      "label": "Rearming kit",
+      "value": "A/M-33 All Clear Rearming Kit (style 1363): 33 gram CO2 cylinder and bobbin",
+      "source": "https://issuu.com/absoluteoutdoor/docs/2025_onyx_outdoor_gear_and_full_throttle_waterspor/4"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "makerUrl": "https://www.onyxoutdoor.com",
+  "sources": [
+    {
+      "title": "2025 Onyx Outdoor Gear and Full Throttle Watersports catalog, page 4: inflatable life jackets (published by Absolute Outdoor on Issuu; embedded at onyxoutdoor.com/pages/online-catalog)",
+      "url": "https://issuu.com/absoluteoutdoor/docs/2025_onyx_outdoor_gear_and_full_throttle_waterspor/4"
+    },
+    {
+      "title": "Onyx Impulse A/M-33 All Clear Automatic/Manual Inflatable Life Jacket",
+      "url": "https://www.onyxoutdoor.com/products/impulse-a-m-33-all-clear-automatic-manual-inflatable-life-jacket"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

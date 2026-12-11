@@ -1,0 +1,70 @@
+{
+  "slug": "jl-audio-mv800-8i-marine-amplifier",
+  "name": "MV800/8i 8-Channel Marine Amplifier",
+  "brand": "JL Audio",
+  "category": "marine-amplifiers",
+  "photo": null,
+  "specs": [
+    {
+      "label": "Channels",
+      "value": "8 (4 bridged at 200 W)",
+      "source": "https://www.garmin.com/en-US/p/1707541/pn/010-03339-00/"
+    },
+    {
+      "label": "RMS at 4 ohm",
+      "value": "75 W x 8 at 14.4 V; 60 W x 8 at 12.5 V",
+      "source": "https://www.garmin.com/en-US/p/1707541/pn/010-03339-00/"
+    },
+    {
+      "label": "RMS at 2 ohm",
+      "value": "100 W x 8 at 14.4 V; 90 W x 8 at 12.5 V",
+      "source": "https://www.garmin.com/en-US/p/1707541/pn/010-03339-00/"
+    },
+    {
+      "label": "Rating conditions",
+      "value": "14.4 V and 12.5 V, below 1% THD",
+      "source": "https://www.garmin.com/en-US/p/1707541/pn/010-03339-00/"
+    },
+    {
+      "label": "Maximum current / fuse",
+      "value": "Maximum current not stated; 80 A fuse",
+      "source": "https://www.garmin.com/en-US/p/1707541/pn/010-03339-00/"
+    },
+    {
+      "label": "Supply voltage",
+      "value": "10-15 VDC",
+      "source": "https://www.garmin.com/en-US/p/1707541/pn/010-03339-00/"
+    },
+    {
+      "label": "Size (W x H x D)",
+      "value": "355 x 52 x 176 mm (13.96 x 2.05 x 6.93 in)",
+      "source": "https://www.garmin.com/en-US/p/1707541/pn/010-03339-00/"
+    },
+    {
+      "label": "Weight",
+      "value": "2.54 kg (5.6 lb)",
+      "source": "https://www.garmin.com/en-US/p/1707541/pn/010-03339-00/"
+    },
+    {
+      "label": "Water rating",
+      "value": "IPX2 mounted vertically, connections down",
+      "source": "https://www.garmin.com/en-US/p/1707541/pn/010-03339-00/"
+    },
+    {
+      "label": "Warranty",
+      "value": "3 years",
+      "source": "https://www.garmin.com/en-US/p/1707541/pn/010-03339-00/"
+    }
+  ],
+  "specsCheckedOn": "2026-11-27",
+  "sources": [
+    {
+      "title": "JL Audio MVi marine amplifiers with integrated DSP: specifications (Garmin)",
+      "url": "https://www.garmin.com/en-US/p/1707541/pn/010-03339-00/"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

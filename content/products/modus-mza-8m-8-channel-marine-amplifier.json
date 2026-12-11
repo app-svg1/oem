@@ -1,0 +1,93 @@
+{
+  "slug": "modus-mza-8m-8-channel-marine-amplifier",
+  "name": "Mezzo MZA-8M 8-Channel Marine Amplifier",
+  "brand": "Modus",
+  "category": "marine-amplifiers",
+  "photo": null,
+  "description": "An 8-channel Class D marine amplifier with programmable DSP and an internal lithium-ion battery. It drives six speakers and a bridged subwoofer, or eight speakers, while drawing no more than 26 A from a 12 V boat, and it runs on any supply from 9 to 58 V.",
+  "models": [
+    "MZA-8M: Modus MZA-8M 8-channel marine amplifier"
+  ],
+  "specs": [
+    {
+      "label": "Channels",
+      "value": "8, bridgeable to 4",
+      "source": "https://images.salsify.com/image/upload/s--k7-dGmkI--/po8wiqbopqrp87lldtdf.pdf"
+    },
+    {
+      "label": "RMS power",
+      "value": "125 W x 8 at 4 ohm; 200 W x 8 at 2 ohm; 400 W x 4 bridged at 4 ohm",
+      "source": "https://images.salsify.com/image/upload/s--k7-dGmkI--/po8wiqbopqrp87lldtdf.pdf"
+    },
+    {
+      "label": "Maximum current draw",
+      "value": "26 A at 12 V, 13 A at 24 V, 6.5 A at 48 V",
+      "source": "https://images.salsify.com/image/upload/s--k7-dGmkI--/po8wiqbopqrp87lldtdf.pdf"
+    },
+    {
+      "label": "Supply voltage",
+      "value": "9-58 VDC",
+      "source": "https://images.salsify.com/image/upload/s--k7-dGmkI--/po8wiqbopqrp87lldtdf.pdf"
+    },
+    {
+      "label": "Internal battery",
+      "value": "21.6 V, 8000 mAh, 173 Wh lithium-ion",
+      "source": "https://images.salsify.com/image/upload/s--k7-dGmkI--/po8wiqbopqrp87lldtdf.pdf"
+    },
+    {
+      "label": "Amplifier class",
+      "value": "Full-range Class D",
+      "source": "https://images.salsify.com/image/upload/s--k7-dGmkI--/po8wiqbopqrp87lldtdf.pdf"
+    },
+    {
+      "label": "THD / signal-to-noise",
+      "value": "below 0.05% / above 100 dB",
+      "source": "https://images.salsify.com/image/upload/s--k7-dGmkI--/po8wiqbopqrp87lldtdf.pdf"
+    },
+    {
+      "label": "Minimum impedance",
+      "value": "2 ohm stereo, 4 ohm bridged",
+      "source": "https://images.salsify.com/image/upload/s--k7-dGmkI--/po8wiqbopqrp87lldtdf.pdf"
+    },
+    {
+      "label": "Operating temperature",
+      "value": "-4 to 158 F (-20 to 70 C); long-term storage 32 to 104 F (0 to 40 C)",
+      "source": "https://images.salsify.com/image/upload/s--k7-dGmkI--/po8wiqbopqrp87lldtdf.pdf"
+    },
+    {
+      "label": "Size (W x H x D)",
+      "value": "15 x 2.45 x 8.3 in (381 x 62 x 210 mm)",
+      "source": "https://images.salsify.com/image/upload/s--k7-dGmkI--/po8wiqbopqrp87lldtdf.pdf"
+    },
+    {
+      "label": "Weight",
+      "value": "15.59 lb (7.07 kg)",
+      "source": "https://images.salsify.com/image/upload/s--k7-dGmkI--/po8wiqbopqrp87lldtdf.pdf"
+    },
+    {
+      "label": "Warranty",
+      "value": "2-year limited, including integrated rechargeable batteries; products bought through Modus or authorized sellers",
+      "source": "https://modusglobal.com/pages/warranty"
+    }
+  ],
+  "specsCheckedOn": "2026-11-27",
+  "makerUrl": "https://modusglobal.com/",
+  "sources": [
+    {
+      "title": "Modus MZA-8M 8-channel marine amplifier product page",
+      "url": "https://modusglobal.com/products/mza8m"
+    },
+    {
+      "title": "Modus MZA-8M marine amplifier user manual (Modus document, copy hosted by dealer Abt Electronics)",
+      "url": "https://images.salsify.com/image/upload/s--k7-dGmkI--/po8wiqbopqrp87lldtdf.pdf"
+    },
+    {
+      "title": "Modus warranty page",
+      "url": "https://modusglobal.com/pages/warranty"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

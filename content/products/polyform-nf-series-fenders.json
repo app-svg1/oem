@@ -1,0 +1,42 @@
+{
+  "slug": "polyform-nf-series-fenders",
+  "name": "NF-Series Fenders",
+  "brand": "Polyform",
+  "category": "fenders",
+  "photo": null,
+  "suitedTo": "Small boats in locks and tidal berths, 10-35 ft",
+  "specs": [
+    {
+      "label": "Sizes",
+      "value": "3 (NF-3, NF-4, NF-5)",
+      "source": "https://polyformus.com/products/nf-series-boat-fenders-nf-3"
+    },
+    {
+      "label": "Diameter x length",
+      "value": "5.6 x 19.0 in to 8.9 x 26.8 in",
+      "source": "https://polyformus.com/products/nf-series-boat-fenders-nf-3"
+    },
+    {
+      "label": "NF-3 (10-20 ft boats)",
+      "value": "5.6 x 19.0 in, 2.2 lb",
+      "source": "https://polyformus.com/products/nf-series-boat-fenders-nf-3"
+    },
+    {
+      "label": "Recommended boat length",
+      "value": "10-20 ft through 25-35 ft",
+      "source": "https://polyformus.com/products/nf-series-boat-fenders-nf-3"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "makerUrl": "https://polyformus.com/",
+  "sources": [
+    {
+      "title": "Polyform US NF-Series boat fender: features and size chart",
+      "url": "https://polyformus.com/products/nf-series-boat-fenders-nf-3"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

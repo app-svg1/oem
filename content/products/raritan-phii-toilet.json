@@ -1,0 +1,50 @@
+{
+  "slug": "raritan-phii-toilet",
+  "name": "PHII marine toilet",
+  "brand": "Raritan",
+  "category": "marine-toilets",
+  "photo": null,
+  "specs": [
+    {
+      "label": "Type",
+      "value": "Manual, double-action piston",
+      "source": "https://www.raritaneng.com/media/pdf_files/ph_II/L04v0505.pdf"
+    },
+    {
+      "label": "Rinse water",
+      "value": "Through a 3/4 in I.D. intake hose",
+      "source": "https://www.raritaneng.com/media/pdf_files/ph_II/L04v0505.pdf"
+    },
+    {
+      "label": "Voltage",
+      "value": "None",
+      "source": "https://www.raritaneng.com/media/pdf_files/ph_II/L04v0505.pdf"
+    },
+    {
+      "label": "Fuse or breaker at 12 V",
+      "value": "None",
+      "source": "https://www.raritaneng.com/media/pdf_files/ph_II/L04v0505.pdf"
+    },
+    {
+      "label": "Water per flush",
+      "value": "Not published (hand pumped)",
+      "source": "https://www.raritaneng.com/media/pdf_files/ph_II/L04v0505.pdf"
+    },
+    {
+      "label": "Discharge hose",
+      "value": "1-1/2 in I.D.",
+      "source": "https://www.raritaneng.com/media/pdf_files/ph_II/L04v0505.pdf"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "sources": [
+    {
+      "title": "Raritan PHII and PHEII marine toilets: installation and maintenance instructions",
+      "url": "https://www.raritaneng.com/media/pdf_files/ph_II/L04v0505.pdf"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

@@ -1,0 +1,70 @@
+{
+  "slug": "fusion-signature-series-sg-da82000-amplifier",
+  "name": "Signature Series SG-DA82000 8-Channel Amplifier",
+  "brand": "Fusion",
+  "category": "marine-amplifiers",
+  "photo": null,
+  "specs": [
+    {
+      "label": "Channels",
+      "value": "8 (4 bridged at 280 W)",
+      "source": "https://www.garmin.com/en-GB/p/537761/pn/010-02162-00/"
+    },
+    {
+      "label": "RMS at 4 ohm",
+      "value": "100 W x 8",
+      "source": "https://www.garmin.com/en-GB/p/537761/pn/010-02162-00/"
+    },
+    {
+      "label": "RMS at 2 ohm",
+      "value": "140 W x 8",
+      "source": "https://www.garmin.com/en-GB/p/537761/pn/010-02162-00/"
+    },
+    {
+      "label": "Rating conditions",
+      "value": "14.4 V, below 1% THD",
+      "source": "https://www.garmin.com/en-GB/p/537761/pn/010-02162-00/"
+    },
+    {
+      "label": "Maximum current / fuse",
+      "value": "100 A at 14.4 V; 4 x 40 A ATC fuses on the amp",
+      "source": "https://www.garmin.com/en-GB/p/537761/pn/010-02162-00/"
+    },
+    {
+      "label": "Supply voltage",
+      "value": "10.8-16 VDC",
+      "source": "https://www.garmin.com/en-GB/p/537761/pn/010-02162-00/"
+    },
+    {
+      "label": "Size (W x H x D)",
+      "value": "420 x 210 x 57 mm (16.54 x 8.27 x 2.24 in)",
+      "source": "https://www.garmin.com/en-GB/p/537761/pn/010-02162-00/"
+    },
+    {
+      "label": "Weight",
+      "value": "5.6 kg (12.35 lb)",
+      "source": "https://www.garmin.com/en-GB/p/537761/pn/010-02162-00/"
+    },
+    {
+      "label": "Water rating",
+      "value": "Not stated on product page; conformal-coated boards",
+      "source": "https://www.garmin.com/en-GB/p/537761/pn/010-02162-00/"
+    },
+    {
+      "label": "Warranty",
+      "value": "3 years",
+      "source": "https://www.garmin.com/en-GB/p/537761/pn/010-02162-00/"
+    }
+  ],
+  "specsCheckedOn": "2026-11-27",
+  "sources": [
+    {
+      "title": "Fusion Signature Series marine amplifiers: specifications (Garmin UK)",
+      "url": "https://www.garmin.com/en-GB/p/537761/pn/010-02162-00/"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

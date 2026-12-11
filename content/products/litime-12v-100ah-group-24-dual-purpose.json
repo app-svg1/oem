@@ -1,0 +1,60 @@
+{
+  "slug": "litime-12v-100ah-group-24-dual-purpose",
+  "name": "12V 100Ah 900 CCA Group 24 Dual Purpose Marine Lithium Battery",
+  "brand": "LiTime",
+  "category": "lithium-batteries",
+  "photo": null,
+  "specs": [
+    {
+      "label": "Capacity",
+      "value": "100Ah",
+      "source": "https://www.litime.com/products/12v-100ah-group-24-dual-purpose-marine-battery"
+    },
+    {
+      "label": "Case size",
+      "value": "Group 24",
+      "source": "https://www.litime.com/products/12v-100ah-group-24-dual-purpose-marine-battery"
+    },
+    {
+      "label": "Weight",
+      "value": "22.71 lbs",
+      "source": "https://www.litime.com/products/12v-100ah-group-24-dual-purpose-marine-battery"
+    },
+    {
+      "label": "Continuous discharge",
+      "value": "100A",
+      "source": "https://www.litime.com/products/12v-100ah-group-24-dual-purpose-marine-battery"
+    },
+    {
+      "label": "Engine-start rating",
+      "value": "900 CCA (@14°F) / 1000 MCA (@32°F)",
+      "source": "https://www.litime.com/products/12v-100ah-group-24-dual-purpose-marine-battery"
+    },
+    {
+      "label": "Cycle life",
+      "value": "4000+ deep cycles at 100% DOD",
+      "source": "https://www.litime.com/products/12v-100ah-group-24-dual-purpose-marine-battery"
+    },
+    {
+      "label": "Ingress rating",
+      "value": "IP67",
+      "source": "https://www.litime.com/products/12v-100ah-group-24-dual-purpose-marine-battery"
+    },
+    {
+      "label": "Warranty",
+      "value": "5 years",
+      "source": "https://www.litime.com/products/12v-100ah-group-24-dual-purpose-marine-battery"
+    }
+  ],
+  "specsCheckedOn": "2026-11-27",
+  "sources": [
+    {
+      "title": "LiTime 12V 100Ah 900 CCA Group 24 Dual Purpose Marine Lithium Battery",
+      "url": "https://www.litime.com/products/12v-100ah-group-24-dual-purpose-marine-battery"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

@@ -1,0 +1,27 @@
+{
+  "slug": "cameron-connect-marine-wire-and-cable",
+  "name": "Marine wire and cable",
+  "brand": "Cameron Connect",
+  "category": "marine-wire",
+  "photo": null,
+  "description": "Marine primary wire, battery cable and multi-conductor boat cable.",
+  "models": [
+    "Marine Primary Wire (UL 1015)",
+    "Marine Battery Cable (UL 1232/1283/1284)",
+    "Flat Multi-Conductor Boat Cable",
+    "Round Multi-Conductor Boat Cable"
+  ],
+  "specs": [],
+  "specsCheckedOn": "2026-11-10",
+  "makerUrl": "https://www.cameronconnect.com",
+  "sources": [
+    {
+      "title": "Cameron Connect marine",
+      "url": "https://www.cameronconnect.com/marine/"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

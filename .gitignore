@@ -43,3 +43,6 @@ next-env.d.ts
 # extra local dev/build dirs (NEXT_DIST_DIR) and screenshots
 /.next-*/
 /screenshots/
+
+# python
+__pycache__/

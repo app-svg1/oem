@@ -1,0 +1,50 @@
+{
+  "slug": "yamaha-painted-stainless-steel-propeller",
+  "name": "Painted Stainless Steel Propeller",
+  "brand": "Yamaha",
+  "category": "propellers",
+  "photo": null,
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Painted stainless steel",
+      "source": "https://yamahaoutboards.com/propellers/medium-small-boats"
+    },
+    {
+      "label": "Blade options",
+      "value": "3",
+      "source": "https://yamahaoutboards.com/propellers/medium-small-boats"
+    },
+    {
+      "label": "Engine range",
+      "value": "25 hp to 300 hp outboards",
+      "source": "https://yamahaoutboards.com/propellers/medium-small-boats"
+    },
+    {
+      "label": "Hub",
+      "value": "Pressed-in hub on the sizes listed",
+      "source": "https://yamahaoutboards.com/propellers/medium-small-boats"
+    },
+    {
+      "label": "Rotation",
+      "value": "Right hand; left hand in 13 x 17, 13 x 19 and 13 x 21",
+      "source": "https://yamahaoutboards.com/propellers/medium-small-boats"
+    },
+    {
+      "label": "Hub warranty",
+      "value": "Parts and accessories: 1 year (pleasure use); 90 days (commercial use)",
+      "source": "https://yamahaoutboards.com/propellers/medium-small-boats"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "sources": [
+    {
+      "title": "Yamaha Outboards: propellers for medium and small boats",
+      "url": "https://yamahaoutboards.com/propellers/medium-small-boats"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

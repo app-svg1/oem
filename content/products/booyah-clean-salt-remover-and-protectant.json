@@ -1,0 +1,37 @@
+{
+  "slug": "booyah-clean-salt-remover-and-protectant",
+  "name": "Instant Salt Remover & Protectant (concentrate)",
+  "brand": "BOOYAH Clean",
+  "category": "boat-cleaners",
+  "photo": null,
+  "suitedTo": "Saltwater boats: salt on hardware, engine and trailer",
+  "specs": [
+    {
+      "label": "Dilution",
+      "value": "1:60 (2.1 oz per gallon) up to 1:100 (1.28 oz per gallon)",
+      "source": "https://www.booyahclean.com/products/booyah-instant-salt-remover-protectant-concentrate"
+    },
+    {
+      "label": "Engine flush",
+      "value": "Run through a hose mixer for 2 to 5 minutes",
+      "source": "https://www.booyahclean.com/products/booyah-instant-salt-remover-protectant-concentrate"
+    },
+    {
+      "label": "Gear soak",
+      "value": "1 oz of concentrate per gallon of water",
+      "source": "https://www.booyahclean.com/products/booyah-instant-salt-remover-protectant-concentrate"
+    }
+  ],
+  "specsCheckedOn": "2026-12-08",
+  "makerUrl": "https://www.booyahclean.com",
+  "sources": [
+    {
+      "title": "BOOYAH Clean Instant Salt Remover & Protectant (concentrate) product page",
+      "url": "https://www.booyahclean.com/products/booyah-instant-salt-remover-protectant-concentrate"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

@@ -1,0 +1,46 @@
+{
+  "slug": "jabsco-hotshot-hd5-washdown-kit",
+  "name": "HotShot HD5 Washdown Kit (P501J-119N-4A)",
+  "brand": "Jabsco",
+  "category": "washdown-pumps",
+  "photo": null,
+  "specs": [
+    {
+      "label": "Type",
+      "value": "Washdown, diaphragm",
+      "source": "https://www.xylem.com/siteassets/brand/jabsco/resources/brochure/hotshot-series_brochure_en.pdf"
+    },
+    {
+      "label": "Open flow",
+      "value": "5 GPM",
+      "source": "https://www.xylem.com/siteassets/brand/jabsco/resources/brochure/hotshot-series_brochure_en.pdf"
+    },
+    {
+      "label": "Shut-off pressure",
+      "value": "70 psi",
+      "source": "https://www.xylem.com/siteassets/brand/jabsco/resources/brochure/hotshot-series_brochure_en.pdf"
+    },
+    {
+      "label": "Current",
+      "value": "16.0 A max at 12 V",
+      "source": "https://www.xylem.com/siteassets/brand/jabsco/resources/brochure/hotshot-series_brochure_en.pdf"
+    },
+    {
+      "label": "Fuse",
+      "value": "20 A",
+      "source": "https://www.xylem.com/siteassets/brand/jabsco/resources/brochure/hotshot-series_brochure_en.pdf"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "makerUrl": "https://www.xylem.com/jabsco",
+  "sources": [
+    {
+      "title": "Jabsco HotShot marine washdown pumps brochure 950-0793 Rev D, 05/2025 (Xylem)",
+      "url": "https://www.xylem.com/siteassets/brand/jabsco/resources/brochure/hotshot-series_brochure_en.pdf"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

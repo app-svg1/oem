@@ -1,0 +1,104 @@
+{
+  "slug": "rule-livewell-pump-series-601-603-605",
+  "name": "Livewell Pump Series (601, 603 and 605)",
+  "brand": "Rule",
+  "category": "livewell-pumps",
+  "photo": null,
+  "description": "A 12 V livewell and baitwell pump in three flows (500, 800 and 1100 GPH) and three inlet styles, with a motor cartridge that twists out by hand. The 603 (800 GPH) is the size to start from; step down to the 601 for a small well or up to the 605 for a large one.",
+  "models": [
+    "601FC: 601 series, 500 GPH, straight seacock (FC), 12 V",
+    "603FC: 603 series, 800 GPH, straight seacock (FC), 12 V",
+    "605FC: 605 series, 1100 GPH, straight seacock (FC), 12 V",
+    "601STC: 601 series, 500 GPH, straight thru-hull (STC), 12 V",
+    "603STC: 603 series, 800 GPH, straight thru-hull (STC), 12 V",
+    "605STC: 605 series, 1100 GPH, straight thru-hull (STC), 12 V",
+    "601C: 601 series, 500 GPH, angled thru-hull (C), 12 V",
+    "603C: 603 series, 800 GPH, angled thru-hull (C), 12 V"
+  ],
+  "specs": [
+    {
+      "label": "Open flow",
+      "value": "500 GPH (601), 800 GPH (603), 1100 GPH (605)",
+      "source": "https://www.xylem.com/siteassets/brand/rule/resources/manual/user-guide---livewell-pumps.pdf"
+    },
+    {
+      "label": "Flow at 3.3 ft (1 m) head",
+      "value": "425 GPH, 600 GPH, 825 GPH",
+      "source": "https://www.xylem.com/siteassets/brand/rule/resources/manual/user-guide---livewell-pumps.pdf"
+    },
+    {
+      "label": "Voltage",
+      "value": "12 V DC",
+      "source": "https://www.xylem.com/siteassets/brand/rule/resources/brochure/rule-livewell-sales-flyer-950-0040-rev-a.pdf"
+    },
+    {
+      "label": "Amp draw at 12 V DC",
+      "value": "3.0 A, 4.1 A, 4.7 A",
+      "source": "https://www.xylem.com/siteassets/brand/rule/resources/brochure/rule-livewell-sales-flyer-950-0040-rev-a.pdf"
+    },
+    {
+      "label": "Required fuse",
+      "value": "5 A, 7.5 A, 7.5 A",
+      "source": "https://www.xylem.com/siteassets/brand/rule/resources/manual/user-guide---livewell-pumps.pdf"
+    },
+    {
+      "label": "Inlet styles",
+      "value": "C angled thru-hull, STC straight thru-hull, FC straight seacock (3/4 in NPT)",
+      "source": "https://www.xylem.com/siteassets/brand/rule/resources/brochure/rule-livewell-sales-flyer-950-0040-rev-a.pdf"
+    },
+    {
+      "label": "Discharge hose barb",
+      "value": "3/4 in (601, 603), 1 1/8 in (605)",
+      "source": "https://www.xylem.com/siteassets/brand/rule/resources/brochure/rule-livewell-sales-flyer-950-0040-rev-a.pdf"
+    },
+    {
+      "label": "Second port",
+      "value": "1/2 in NPT female, plugged, for a washdown pump",
+      "source": "https://www.xylem.com/siteassets/brand/rule/resources/manual/user-guide---livewell-pumps.pdf"
+    },
+    {
+      "label": "Mounting hole",
+      "value": "1 in (25 mm), below the waterline",
+      "source": "https://www.xylem.com/siteassets/brand/rule/resources/manual/user-guide---livewell-pumps.pdf"
+    },
+    {
+      "label": "Replacement motor cartridges",
+      "value": "65DR (500 GPH), 66DR (800 GPH), 67DR (1100 GPH)",
+      "source": "https://www.xylem.com/siteassets/brand/rule/resources/manual/user-guide---livewell-pumps.pdf"
+    },
+    {
+      "label": "Maintenance interval",
+      "value": "Inspect the impeller every 6 months",
+      "source": "https://www.xylem.com/siteassets/brand/rule/resources/manual/user-guide---livewell-pumps.pdf"
+    },
+    {
+      "label": "Warranty",
+      "value": "1 year from date of manufacture",
+      "source": "https://www.xylem.com/siteassets/brand/rule/resources/manual/user-guide---livewell-pumps.pdf"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "makerUrl": "https://www.xylem.com/rule",
+  "sources": [
+    {
+      "title": "Rule Livewell Pump Series product page (Xylem)",
+      "url": "https://www.xylem.com/en-us/products--services/pumps-packaged-pump-systems/packaged-solutions/live-bait-circulation-systems/livewell-pump-series-product-page/"
+    },
+    {
+      "title": "Rule Livewell Pumps: installation and operation manual, models 601, 603 and 605 (Xylem)",
+      "url": "https://www.xylem.com/siteassets/brand/rule/resources/manual/user-guide---livewell-pumps.pdf"
+    },
+    {
+      "title": "Rule Livewell Pumps sales flyer 950-0040 Rev A, 06/2025 (Xylem)",
+      "url": "https://www.xylem.com/siteassets/brand/rule/resources/brochure/rule-livewell-sales-flyer-950-0040-rev-a.pdf"
+    },
+    {
+      "title": "Rule brand page at Xylem",
+      "url": "https://www.xylem.com/en-us/brand/rule/"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

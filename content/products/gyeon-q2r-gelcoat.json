@@ -1,0 +1,45 @@
+{
+  "slug": "gyeon-q2r-gelcoat",
+  "name": "Q2R GelCoat",
+  "brand": "Gyeon",
+  "category": "ceramic-coatings",
+  "photo": null,
+  "specs": [
+    {
+      "label": "Type",
+      "value": "Gelcoat coating",
+      "source": "https://gyeon.co/product/gelcoat/"
+    },
+    {
+      "label": "Durability",
+      "value": "1-2 seasons",
+      "source": "https://gyeon.co/product/gelcoat/"
+    },
+    {
+      "label": "Usage",
+      "value": "3-5 ml per square metre",
+      "source": "https://gyeon.co/product/gelcoat/"
+    },
+    {
+      "label": "Sizes",
+      "value": "100 ml, 200 ml",
+      "source": "https://gyeon.co/product/gelcoat/"
+    },
+    {
+      "label": "Surfaces",
+      "value": "Gelcoat and yacht paint",
+      "source": "https://gyeon.co/product/gelcoat/"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "sources": [
+    {
+      "title": "Gyeon Q2R GelCoat product page",
+      "url": "https://gyeon.co/product/gelcoat/"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

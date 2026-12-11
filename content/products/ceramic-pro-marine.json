@@ -1,0 +1,45 @@
+{
+  "slug": "ceramic-pro-marine",
+  "name": "Ceramic Pro Marine",
+  "brand": "Ceramic Pro",
+  "category": "ceramic-coatings",
+  "photo": null,
+  "specs": [
+    {
+      "label": "Type",
+      "value": "Installer-applied ceramic coating",
+      "source": "https://ceramicpro.com/marine-industry/"
+    },
+    {
+      "label": "Durability",
+      "value": "1-3 years above the waterline",
+      "source": "https://ceramicpro.com/marine-industry/"
+    },
+    {
+      "label": "Surfaces",
+      "value": "Every surface of the vessel, per its FAQ",
+      "source": "https://ceramicpro.com/marine-industry/"
+    },
+    {
+      "label": "Who applies it",
+      "value": "Trained and certified professionals only",
+      "source": "https://ceramicpro.com/marine-industry/"
+    },
+    {
+      "label": "Guarantee",
+      "value": "3 years new, 18 months used (Platinum, Gold); US-registered vessels",
+      "source": "https://ceramicpro.com/marine-industry/"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "sources": [
+    {
+      "title": "Ceramic Pro Marine",
+      "url": "https://ceramicpro.com/marine-industry/"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

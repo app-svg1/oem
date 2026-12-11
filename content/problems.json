@@ -1,8 +1,8 @@
 [
   { "problem": "My battery keeps dying", "category": "lithium-batteries" },
-  { "problem": "My hull looks chalky", "category": "gelcoat-compounds" },
-  { "problem": "My bilge pump won't shut off", "category": "float-switches" },
+  { "problem": "My hull looks chalky", "category": "polishers-and-compounds" },
+  { "problem": "My bilge pump won't shut off", "category": "bilge-pumps" },
   { "problem": "My shore power plug is melting", "category": "shore-power-cords" },
   { "problem": "My zincs wear out fast", "category": "anodes" },
-  { "problem": "My vinyl is cracking", "category": "vinyl-cleaners" }
+  { "problem": "My cabin smells musty", "category": "odor-control" }
 ]

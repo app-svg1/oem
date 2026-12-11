@@ -1,0 +1,25 @@
+{
+  "slug": "wera-stainless-steel-screwdrivers",
+  "name": "Stainless steel screwdrivers",
+  "brand": "Wera",
+  "category": "hand-tools",
+  "photo": null,
+  "description": "Stainless steel screwdrivers in slotted, Phillips, Pozidriv and TORX versions, within the Wera Specials range.",
+  "models": [
+    "Kraftform Kompakt 60, stainless",
+    "3335 Screwdriver for slotted screws, stainless"
+  ],
+  "specs": [],
+  "specsCheckedOn": "2026-11-10",
+  "makerUrl": "https://www.wera.de/en/",
+  "sources": [
+    {
+      "title": "Wera Tools: Stainless steel screwdrivers",
+      "url": "https://www.wera.de/en/tools/wera-specials/stainless"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

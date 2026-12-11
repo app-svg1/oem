@@ -1,0 +1,51 @@
+{
+  "slug": "bennett-premier-line-xpt-bxt-sst",
+  "name": "Premier Line XPT, BXT and SST Trim Tab Systems",
+  "brand": "Bennett",
+  "category": "trim-tabs",
+  "photo": null,
+  "suitedTo": "Cruisers, sportfish and yachts from 30 ft to 120 ft",
+  "specs": [
+    {
+      "label": "Vessel length",
+      "value": "9 m (30 ft) to 38 m (120 ft)",
+      "source": "https://bennetttrimtabs.com/product/premier-line-xpt-bxt-sst-trim-tab-systems/"
+    },
+    {
+      "label": "XPT sizes",
+      "value": "12 x 18 in, 15 x 20 in, 18 x 24 in; BXT and SST in multiple or custom sizes",
+      "source": "https://bennetttrimtabs.com/product/premier-line-xpt-bxt-sst-trim-tab-systems/"
+    },
+    {
+      "label": "Trim planes",
+      "value": "Laser-cut 7-gauge (4.7 mm) stainless steel",
+      "source": "https://bennetttrimtabs.com/product/premier-line-xpt-bxt-sst-trim-tab-systems/"
+    },
+    {
+      "label": "Hydraulic power",
+      "value": "Two compact dual acting power units, each producing about 1,100 kg (2,400 lb) of force through two actuators",
+      "source": "https://bennetttrimtabs.com/product/premier-line-xpt-bxt-sst-trim-tab-systems/"
+    },
+    {
+      "label": "Warranty",
+      "value": "1 year on the Premier stainless steel actuator and on Premier (Oildyne) hydraulic power units",
+      "source": "https://bennetttrimtabs.com/tech-help/the-bennett-warranty/"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "makerUrl": "https://bennetttrimtabs.com",
+  "sources": [
+    {
+      "title": "Bennett Premier Line XPT, BXT, SST Trim Tab Systems",
+      "url": "https://bennetttrimtabs.com/product/premier-line-xpt-bxt-sst-trim-tab-systems/"
+    },
+    {
+      "title": "The Bennett warranty",
+      "url": "https://bennetttrimtabs.com/tech-help/the-bennett-warranty/"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

@@ -1,0 +1,97 @@
+{
+  "slug": "rupes-bigfoot-lh19e-with-xc-100",
+  "name": "BigFoot LH19E Rotary Polisher with MARINE XC-100 Extra-Cut Compound",
+  "brand": "RUPES",
+  "category": "polishers-and-compounds",
+  "photo": null,
+  "description": "A 1200 W, 2.2 kg rotary polisher paired with the MARINE XC-100 Extra-Cut compound, used on a Rotary Twisted Wool Pad. It is the combination RUPES specifies for compounding aged, oxidized gelcoat, and it is followed by MARINE XF-500 Fine Polish to finish.",
+  "models": [
+    "LH19E/STD: RUPES BigFoot LH19E, Standard kit",
+    "LH19E/STN: RUPES BigFoot LH19E, STN kit (with coarse/fine compound and foam pads)",
+    "LH19E/DLX: RUPES BigFoot LH19E, DLX kit (includes wool pad 9.BL180H)",
+    "9.XC100/500: MARINE XC-100 Extra-Cut Compound, 500 ml",
+    "9.XC100/1KG: MARINE XC-100 Extra-Cut Compound, 1 kg",
+    "9.XC100/4.5KG: MARINE XC-100 Extra-Cut Compound, 4.5 kg",
+    "9.BL180H: Wool polishing pad Ø135 mm (as in the DLX kit)"
+  ],
+  "specs": [
+    {
+      "label": "Polisher type",
+      "value": "Rotary",
+      "source": "https://www.rupes.com/product/angle-polisher-lh19e-bigfoot/"
+    },
+    {
+      "label": "Power",
+      "value": "1200 W",
+      "source": "https://www.rupes.com/product/angle-polisher-lh19e-bigfoot/"
+    },
+    {
+      "label": "Speed",
+      "value": "450-1700 rpm, variable",
+      "source": "https://www.rupes.com/product/angle-polisher-lh19e-bigfoot/"
+    },
+    {
+      "label": "Weight",
+      "value": "2.2 kg (4.85 lb)",
+      "source": "https://www.rupes.com/product/angle-polisher-lh19e-bigfoot/"
+    },
+    {
+      "label": "Backing pad",
+      "value": "125 mm (5 in), 150 mm (6 in) or 165 mm (6.5 in); M14 thread",
+      "source": "https://www.rupes.com/product/angle-polisher-lh19e-bigfoot/"
+    },
+    {
+      "label": "USA version (120 V)",
+      "value": "120 V AC 60 Hz, 1020 W, 8.5 A, 5/8 in spindle thread, 2.25 kg, maximum pad 200 mm",
+      "source": "https://www.rupes.com/user-manuals/9.2786_LH19E%20%5BUSA%5D_rev%2003_07-2023.pdf"
+    },
+    {
+      "label": "Cord",
+      "value": "9 m (about 30 ft)",
+      "source": "https://www.rupes.com/product/angle-polisher-lh19e-bigfoot/"
+    },
+    {
+      "label": "Compound",
+      "value": "MARINE XC-100 Extra-Cut: removes P800/P1000 sanding marks; for severely oxidized boats",
+      "source": "https://www.rupes.com/product/marine-xc-100-extra-cut-compound/"
+    },
+    {
+      "label": "Compound sizes",
+      "value": "500 mL (9.XC100/500), 1 kg (9.XC100/1KG), 4.5 kg (9.XC100/4.5KG)",
+      "source": "https://www.rupes.com/product/marine-xc-100-extra-cut-compound/"
+    },
+    {
+      "label": "Pad for the compounding step",
+      "value": "Rotary Twisted Wool Pad, 180, 200 or 230 mm, 100% natural lamb's wool, 35 mm strand length (the LH19E manual gives 200 mm as the largest pad for the tool)",
+      "source": "https://www.rupes.com/product/wool-polishing-pads-for-rotary/"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "makerUrl": "https://rupes-marine.com/",
+  "sources": [
+    {
+      "title": "RUPES BigFoot LH19E rotary polisher: description and technical data",
+      "url": "https://www.rupes.com/product/angle-polisher-lh19e-bigfoot/"
+    },
+    {
+      "title": "RUPES BigFoot LH19E user manual, USA version (PDF)",
+      "url": "https://www.rupes.com/user-manuals/9.2786_LH19E%20%5BUSA%5D_rev%2003_07-2023.pdf"
+    },
+    {
+      "title": "RUPES MARINE XC-100 Extra-Cut Compound",
+      "url": "https://www.rupes.com/product/marine-xc-100-extra-cut-compound/"
+    },
+    {
+      "title": "RUPES Twisted wool polishing pads for rotary polishers",
+      "url": "https://www.rupes.com/product/wool-polishing-pads-for-rotary/"
+    },
+    {
+      "title": "RUPES Marine: Polishing Solutions",
+      "url": "https://rupes-marine.com/polishing-solutions/"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

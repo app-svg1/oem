@@ -1,0 +1,41 @@
+{
+  "slug": "rule-standard-bilge-pump-500-to-1100-gph",
+  "name": "Standard Bilge Pump, 500 to 1100 GPH (25DA, 20DA, 27DA)",
+  "brand": "Rule",
+  "category": "bilge-pumps",
+  "photo": null,
+  "suitedTo": "Trailered boats that only need a pump on a helm switch",
+  "specs": [
+    {
+      "label": "Capacities",
+      "value": "500 GPH (25DA), 800 GPH (20DA), 1100 GPH (27DA)",
+      "source": "https://www.xylem.com/siteassets/brand/rule/resources/technical-brochure/standard-bilge-pumps-model-number-table.pdf"
+    },
+    {
+      "label": "Current draw at 12 V",
+      "value": "1.6 A, 3.4 A, 3.7 A",
+      "source": "https://www.xylem.com/siteassets/brand/rule/resources/technical-brochure/standard-bilge-pumps-model-number-table.pdf"
+    },
+    {
+      "label": "Warranty",
+      "value": "Limited 3-year",
+      "source": "https://www.xylem.com/en-us/products--services/pumps-packaged-pump-systems/pumps/submersible-pumps/bilge-pumps/standard-bilge-pumps/"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "makerUrl": "https://www.xylem.com/rule",
+  "sources": [
+    {
+      "title": "Rule Standard Bilge Pumps model number table",
+      "url": "https://www.xylem.com/siteassets/brand/rule/resources/technical-brochure/standard-bilge-pumps-model-number-table.pdf"
+    },
+    {
+      "title": "Rule Standard Bilge Pumps: features, warranty and model numbers (Xylem)",
+      "url": "https://www.xylem.com/en-us/products--services/pumps-packaged-pump-systems/pumps/submersible-pumps/bilge-pumps/standard-bilge-pumps/"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

@@ -1,0 +1,76 @@
+{
+  "slug": "turning-point-hustler-aluminum-propeller",
+  "name": "Hustler Aluminum Propeller",
+  "brand": "Turning Point",
+  "category": "propellers",
+  "photo": null,
+  "description": "A squeeze-cast aluminum propeller line in 3- and 4-blade, left- and right-rotation models for 6 to 300+ hp (about 4.5 to 224 kW) outboards and sterndrives. Each propeller mounts on a separate MasterGuard hub kit chosen for the engine, so the same housing design covers many engine brands and the hub can outlast the prop.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Squeeze-cast aluminum",
+      "source": "https://turningpointpropellers.com/_CONTENT/hustler-aluminum-boat-propellers.php"
+    },
+    {
+      "label": "Engine range",
+      "value": "6 to 300+ hp (about 4.5 to 224 kW) outboards and sterndrives",
+      "source": "https://turningpointpropellers.com/_CONTENT/hustler-aluminum-boat-propellers.php"
+    },
+    {
+      "label": "Blades",
+      "value": "3 and 4",
+      "source": "https://turningpointpropellers.com/_CONTENT/hustler-aluminum-boat-propellers.php"
+    },
+    {
+      "label": "Rotation",
+      "value": "Left and right",
+      "source": "https://turningpointpropellers.com/_CONTENT/hustler-aluminum-boat-propellers.php"
+    },
+    {
+      "label": "Gearcase sizes",
+      "value": "2.5 in, 3 in, 3.5 in, 4.25 in and 4.75 in (about 64, 76, 89, 108 and 121 mm)",
+      "source": "https://turningpointpropellers.com/_CONTENT/hustler-aluminum-boat-propellers.php"
+    },
+    {
+      "label": "Finish",
+      "value": "Ultracoat powder coat, five-step process",
+      "source": "https://turningpointpropellers.com/_CONTENT/hustler-aluminum-boat-propellers.php"
+    },
+    {
+      "label": "Vented barrel",
+      "value": "Select models only: 13 in and 14 in (about 330 mm and 356 mm) diameter, 15 in pitch and up",
+      "source": "https://turningpointpropellers.com/_CONTENT/hustler-aluminum-boat-propellers.php"
+    },
+    {
+      "label": "Hub",
+      "value": "MasterGuard one-piece hub, glass-filled nylon over corrosion-resistant splines, sold as an installation kit matched to the engine",
+      "source": "https://turningpointpropellers.com/_CONTENT/hustler-aluminum-boat-propellers.php"
+    },
+    {
+      "label": "Warranty, propeller housing",
+      "value": "1 year from date of purchase",
+      "source": "https://turningpointpropellers.com/warranty/TP-Limited-Warranty.pdf"
+    },
+    {
+      "label": "Warranty, MasterGuard hub",
+      "value": "Lifetime limited (consumer use); 1 year (commercial use)",
+      "source": "https://turningpointpropellers.com/warranty/TP-Limited-Warranty.pdf"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "makerUrl": "https://www.turningpointpropellers.com",
+  "sources": [
+    {
+      "title": "Turning Point Propellers: Hustler aluminum boat propellers",
+      "url": "https://turningpointpropellers.com/_CONTENT/hustler-aluminum-boat-propellers.php"
+    },
+    {
+      "title": "Turning Point Propellers: Limited Warranty (PDF)",
+      "url": "https://turningpointpropellers.com/warranty/TP-Limited-Warranty.pdf"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

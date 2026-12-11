@@ -1,0 +1,45 @@
+{
+  "slug": "taylor-made-big-b-fender",
+  "name": "Big B Fender 8 x 20",
+  "brand": "Taylor Made",
+  "category": "fenders",
+  "photo": null,
+  "specs": [
+    {
+      "label": "Diameter",
+      "value": "8 in",
+      "source": "https://www.taylormadeproducts.com/products/fenders-and-buoys/boat-fenders/big-b-fenders/"
+    },
+    {
+      "label": "Length",
+      "value": "20 in",
+      "source": "https://www.taylormadeproducts.com/products/fenders-and-buoys/boat-fenders/big-b-fenders/"
+    },
+    {
+      "label": "Boat length",
+      "value": "25-35 ft",
+      "source": "https://www.taylormadeproducts.com/products/fenders-and-buoys/boat-fenders/big-b-fenders/"
+    },
+    {
+      "label": "Line attachment",
+      "value": "Centre tube, 3/4 in hole, rope up to 5/8 in",
+      "source": "https://www.taylormadeproducts.com/products/fenders-and-buoys/boat-fenders/big-b-fenders/"
+    },
+    {
+      "label": "Valve",
+      "value": "Rubber football needle valve",
+      "source": "https://www.taylormadeproducts.com/products/fenders-and-buoys/boat-fenders/big-b-fenders/"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "sources": [
+    {
+      "title": "Taylor Made Big B inflatable vinyl fenders: size chart",
+      "url": "https://www.taylormadeproducts.com/products/fenders-and-buoys/boat-fenders/big-b-fenders/"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

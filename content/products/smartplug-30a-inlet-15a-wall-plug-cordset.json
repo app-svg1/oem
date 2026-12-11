@@ -1,0 +1,40 @@
+{
+  "slug": "smartplug-30a-inlet-15a-wall-plug-cordset",
+  "name": "30A Inlet with 30 Amp Female Connector to 15 Amp Wall Plug Cordset",
+  "brand": "SmartPlug",
+  "category": "shore-power-cords",
+  "photo": null,
+  "suitedTo": "Small boat that only charges batteries from a household outlet (16-22 ft skiffs, bay boats, trailer boats)",
+  "specs": [
+    {
+      "label": "4 ft version",
+      "value": "C15043",
+      "source": "https://smartplug.com/15-amp-115v-30-amp-125v-4-cordset/"
+    },
+    {
+      "label": "25 ft and 50 ft versions",
+      "value": "CM15253 (25 ft), CM15503 (50 ft)",
+      "source": "https://smartplug.com/15-amp-115v-30-amp-125v-25-and-50%e2%80%b2-cordset/"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "makerUrl": "https://smartplug.com/categories/boat/",
+  "sources": [
+    {
+      "title": "SmartPlug: 30 Amp Female Connector and 15 Amp Male Wall Plug, 4 ft cordset",
+      "url": "https://smartplug.com/15-amp-115v-30-amp-125v-4-cordset/"
+    },
+    {
+      "title": "SmartPlug: 30 Amp Female Connector and 15 Amp Male Wall Plug, 25 ft and 50 ft cordset",
+      "url": "https://smartplug.com/15-amp-115v-30-amp-125v-25-and-50%e2%80%b2-cordset/"
+    },
+    {
+      "title": "SmartPlug Boat product range",
+      "url": "https://smartplug.com/categories/boat/"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

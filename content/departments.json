@@ -1,302 +1,135 @@
 [
   {
     "number": 1,
-    "name": "Batteries and power",
-    "slug": "batteries-and-power",
+    "name": "Electrical and power",
+    "slug": "electrical-and-power",
     "bigWord": "Power.",
-    "description": "Lithium house banks, AGM cranking, shore chargers",
+    "description": "Lithium batteries, shore power, switches, marine wire",
     "categories": [
       "lithium-batteries",
-      "starting-batteries",
-      "battery-chargers",
-      "battery-switches",
-      "solar-panels"
+      "shore-power-cords",
+      "switches-and-outlets",
+      "marine-wire"
     ]
   },
   {
     "number": 2,
-    "name": "Electrical and wiring",
-    "slug": "electrical-and-wiring",
-    "bigWord": "Wired.",
-    "description": "Tinned copper cable, busbars, breaker panels",
+    "name": "Lighting and navigation",
+    "slug": "lighting-and-navigation",
+    "bigWord": "Lit.",
+    "description": "Navigation lights, spotlights, underwater lights, compasses",
     "categories": [
-      "marine-wire",
-      "busbars-and-fuse-blocks",
-      "breaker-panels",
-      "shore-power-cords",
-      "inverters"
+      "navigation-lights",
+      "spotlights-and-floodlights",
+      "underwater-lights",
+      "compasses"
     ]
   },
   {
     "number": 3,
-    "name": "Lighting",
-    "slug": "lighting",
-    "bigWord": "Light.",
-    "description": "LED nav lights, deck floodlights, underwater",
+    "name": "Audio and electronics",
+    "slug": "audio-and-electronics",
+    "bigWord": "Sound.",
+    "description": "Speakers, stereos, amplifiers, electronics mounts",
     "categories": [
-      "navigation-lights",
-      "deck-floodlights",
-      "underwater-lights",
-      "interior-led-lights"
+      "marine-speakers",
+      "marine-stereos",
+      "marine-amplifiers",
+      "electronics-mounts"
     ]
   },
   {
     "number": 4,
-    "name": "Electronics and navigation",
-    "slug": "electronics-and-navigation",
-    "bigWord": "Navigate.",
-    "description": "Chartplotters, solid-state radar, transducers",
+    "name": "Propulsion, trim and anodes",
+    "slug": "propulsion-trim-and-anodes",
+    "bigWord": "Thrust.",
+    "description": "Propellers, trim tabs, anodes, steering controls",
     "categories": [
-      "chartplotters",
-      "marine-radar",
-      "transducers",
-      "fish-finders",
-      "autopilots"
+      "propellers",
+      "trim-tabs",
+      "anodes",
+      "steering-and-controls",
+      "engine-parts"
     ]
   },
   {
     "number": 5,
-    "name": "Communication and antennas",
-    "slug": "communication-and-antennas",
-    "bigWord": "Radio.",
-    "description": "Fixed VHF, AIS transceivers, fiberglass whips",
+    "name": "Pumps and plumbing",
+    "slug": "pumps-and-plumbing",
+    "bigWord": "Flow.",
+    "description": "Bilge, livewell and washdown pumps, heads, thru-hulls",
     "categories": [
-      "vhf-radios",
-      "handheld-vhf-radios",
-      "ais-transceivers",
-      "vhf-antennas"
+      "bilge-pumps",
+      "livewell-pumps",
+      "washdown-pumps",
+      "marine-toilets",
+      "utility-pumps",
+      "plumbing-parts",
+      "blowers"
     ]
   },
   {
     "number": 6,
-    "name": "Audio",
-    "slug": "audio",
-    "bigWord": "Sound.",
-    "description": "Marine head units, coaxial speakers, Class-D amps",
+    "name": "Safety and flotation",
+    "slug": "safety-and-flotation",
+    "bigWord": "Afloat.",
+    "description": "Life jackets, inflatables, life rafts, towables",
     "categories": [
-      "marine-stereos",
-      "marine-speakers",
-      "tower-speakers",
-      "marine-amplifiers",
-      "marine-subwoofers"
+      "life-jackets",
+      "inflatable-pfds",
+      "life-rafts",
+      "towables"
     ]
   },
   {
     "number": 7,
-    "name": "Engines and propulsion",
-    "slug": "engines-and-propulsion",
-    "bigWord": "Thrust.",
-    "description": "Outboards, stainless props, fuel-water separators",
+    "name": "Docking, mooring and anchoring",
+    "slug": "docking-mooring-and-anchoring",
+    "bigWord": "Tied.",
+    "description": "Fenders, buoys, dock bumpers, anchors and chain",
     "categories": [
-      "outboard-motors",
-      "propellers",
-      "fuel-water-separators",
-      "fuel-stabilizers"
+      "fenders",
+      "dock-bumpers",
+      "anchors"
     ]
   },
   {
     "number": 8,
-    "name": "Steering controls and trim",
-    "slug": "steering-controls-and-trim",
-    "bigWord": "Steer.",
-    "description": "Hydraulic helms, electric trim tabs, jack plates",
+    "name": "Cleaning, polishing and coatings",
+    "slug": "cleaning-polishing-and-coatings",
+    "bigWord": "Shine.",
+    "description": "Boat soaps, cleaners, polishers, coatings, varnish",
     "categories": [
-      "hydraulic-steering",
-      "trim-tabs",
-      "jack-plates",
-      "steering-wheels"
+      "boat-soaps",
+      "boat-cleaners",
+      "ceramic-coatings",
+      "polishers-and-compounds",
+      "marine-varnish",
+      "odor-control"
     ]
   },
   {
     "number": 9,
-    "name": "Plumbing and water systems",
-    "slug": "plumbing-and-water-systems",
-    "bigWord": "Pump.",
-    "description": "Bilge pumps, raw-water washdowns, float switches",
+    "name": "Hardware and boatbuilding",
+    "slug": "hardware-and-boatbuilding",
+    "bigWord": "Built.",
+    "description": "Hatches, doors, towers, flagpoles, boatbuilding panels",
     "categories": [
-      "bilge-pumps",
-      "float-switches",
-      "washdown-pumps",
-      "freshwater-pumps"
+      "deck-hatches",
+      "t-tops-and-towers",
+      "flagpoles-and-deck-accessories",
+      "boatbuilding-panels"
     ]
   },
   {
     "number": 10,
-    "name": "Safety",
-    "slug": "safety",
-    "bigWord": "Safe.",
-    "description": "Inflatable PFDs, EPIRBs, offshore first-aid kits",
+    "name": "Trailering and tools",
+    "slug": "trailering-and-tools",
+    "bigWord": "Hauled.",
+    "description": "Trailer winches, jacks, couplers, hand tools",
     "categories": [
-      "life-jackets",
-      "inflatable-pfds",
-      "epirbs-and-plbs",
-      "offshore-first-aid-kits",
-      "fire-extinguishers",
-      "visual-distress-signals"
-    ]
-  },
-  {
-    "number": 11,
-    "name": "Anchoring and docking",
-    "slug": "anchoring-and-docking",
-    "bigWord": "Anchor.",
-    "description": "Windlasses, double-braid dock lines, fenders",
-    "categories": [
-      "anchors",
-      "windlasses",
-      "shallow-water-anchors",
-      "dock-lines",
-      "fenders"
-    ]
-  },
-  {
-    "number": 12,
-    "name": "Deck and hull hardware",
-    "slug": "deck-and-hull-hardware",
-    "bigWord": "Deck.",
-    "description": "316 stainless cleats, rod holders, deck hatches",
-    "categories": [
-      "cleats",
-      "rod-holders",
-      "deck-hatches",
-      "marine-sealants",
-      "stainless-fasteners"
-    ]
-  },
-  {
-    "number": 13,
-    "name": "Boat care and cleaning",
-    "slug": "boat-care-and-cleaning",
-    "bigWord": "Clean.",
-    "description": "Ceramic hull coatings, non-skid cleaners, brushes",
-    "categories": [
-      "ceramic-coatings",
-      "boat-soaps",
-      "boat-wax",
-      "gelcoat-compounds",
-      "non-skid-cleaners",
-      "vinyl-cleaners",
-      "marine-varnish"
-    ]
-  },
-  {
-    "number": 14,
-    "name": "Hull paint repair and corrosion",
-    "slug": "hull-paint-repair-and-corrosion",
-    "bigWord": "Hull.",
-    "description": "Ablative bottom paint, epoxy barrier coats, zincs",
-    "categories": [
-      "antifouling-paint",
-      "epoxy-barrier-coats",
-      "anodes",
-      "gelcoat-repair-kits"
-    ]
-  },
-  {
-    "number": 15,
-    "name": "Seating covers and canvas",
-    "slug": "seating-covers-and-canvas",
-    "bigWord": "Canvas.",
-    "description": "Helm chairs, solution-dyed covers, T-top shades",
-    "categories": [
-      "helm-seats",
-      "boat-covers",
-      "bimini-tops",
-      "t-top-shades"
-    ]
-  },
-  {
-    "number": 16,
-    "name": "Galley cabin and comfort",
-    "slug": "galley-cabin-and-comfort",
-    "bigWord": "Galley.",
-    "description": "12V DC fridges, marine heads, cabin fans",
-    "categories": [
-      "12v-refrigerators",
-      "marine-toilets",
-      "12v-fans",
-      "marine-air-conditioners",
-      "rail-mount-grills"
-    ]
-  },
-  {
-    "number": 17,
-    "name": "Fishing",
-    "slug": "fishing",
-    "bigWord": "Fish.",
-    "description": "Spot-lock trolling motors, livewell pumps, outriggers",
-    "categories": [
-      "trolling-motors",
-      "livewell-pumps",
-      "outriggers",
-      "fish-boxes"
-    ]
-  },
-  {
-    "number": 18,
-    "name": "Watersports and paddling",
-    "slug": "watersports-and-paddling",
-    "bigWord": "Tow.",
-    "description": "Inflatable SUPs, towable harnesses, wake racks",
-    "categories": [
-      "inflatable-paddle-boards",
-      "towables",
-      "tow-ropes",
-      "board-racks",
-      "swim-ladders"
-    ]
-  },
-  {
-    "number": 19,
-    "name": "Trailering",
-    "slug": "trailering",
-    "bigWord": "Haul.",
-    "description": "Submersible LED kits, torsion axles, bow winches",
-    "categories": [
-      "trailer-lights",
-      "torsion-axles",
       "trailer-winches",
-      "trailer-tires",
-      "bearing-protectors"
-    ]
-  },
-  {
-    "number": 20,
-    "name": "Winterization and storage",
-    "slug": "winterization-and-storage",
-    "bigWord": "Store.",
-    "description": "Bilge heaters, moisture absorbers, engine fogging",
-    "categories": [
-      "bilge-heaters",
-      "moisture-absorbers",
-      "dehumidifiers",
-      "fogging-oil"
-    ]
-  },
-  {
-    "number": 21,
-    "name": "Sailing and rigging",
-    "slug": "sailing-and-rigging",
-    "bigWord": "Sail.",
-    "description": "Dyneema halyards, self-tailing winches, blocks",
-    "categories": [
-      "halyards",
-      "self-tailing-winches",
-      "blocks",
-      "furlers"
-    ]
-  },
-  {
-    "number": 22,
-    "name": "Apparel and personal gear",
-    "slug": "apparel-and-personal-gear",
-    "bigWord": "Gear.",
-    "description": "Offshore foul-weather bibs, deck boots, polarized",
-    "categories": [
-      "foul-weather-gear",
-      "deck-boots",
-      "polarized-sunglasses",
-      "sun-shirts"
+      "hand-tools"
     ]
   }
 ]

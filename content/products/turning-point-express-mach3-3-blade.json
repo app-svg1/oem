@@ -1,0 +1,37 @@
+{
+  "slug": "turning-point-express-mach3-3-blade",
+  "name": "Express Mach3 (3 blade)",
+  "brand": "Turning Point",
+  "category": "propellers",
+  "photo": null,
+  "suitedTo": "Fast boats with 40-300+ hp where top speed and handling justify stainless",
+  "specs": [
+    {
+      "label": "Engine range",
+      "value": "40-300+ hp",
+      "source": "https://turningpointpropellers.com/_CONTENT/express-stainless-steel-boat-propellers.php"
+    },
+    {
+      "label": "Gearcase",
+      "value": "4.25 in and 4.75 in",
+      "source": "https://turningpointpropellers.com/_CONTENT/express-stainless-steel-boat-propellers.php"
+    },
+    {
+      "label": "Material",
+      "value": "TP17 stainless steel, which Turning Point says has 20% higher chromium content than the competition",
+      "source": "https://turningpointpropellers.com/_CONTENT/express-stainless-steel-boat-propellers.php"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "makerUrl": "https://www.turningpointpropellers.com",
+  "sources": [
+    {
+      "title": "Turning Point Propellers: Express stainless steel boat propellers",
+      "url": "https://turningpointpropellers.com/_CONTENT/express-stainless-steel-boat-propellers.php"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

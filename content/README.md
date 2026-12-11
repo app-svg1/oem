@@ -10,8 +10,8 @@ Run `npm run check:content` after editing. It checks the rules below and tells y
 
 ## How it's organized
 
-- **22 departments** (`departments.json`, numbered 01–22), each with a big word for its header and its categories in display order.
-- **102 categories** (`categories.json`). Each belongs to exactly one department and is one ranking: `/rankings/<department>/<category>`. Its criteria and weights are also listed on `/how-we-rank#<category>`.
+- **10 departments** (`departments.json`, numbered 01–10), each with a big word for its header and its categories in display order.
+- **43 categories** (`categories.json`). Each belongs to exactly one department and is one ranking: `/rankings/<department>/<category>`. Its criteria and weights are also listed on `/how-we-rank#<category>`.
 - **Products**, **pros** and **Field Studies** point at categories by slug. A product belongs to one category; a pro lists the categories they install or detail; a Field Study can link to one category's ranking.
 - **Problems** (`problems.json`) are plain-language entry points ("My battery keeps dying") that each link to a category.
 
@@ -28,9 +28,9 @@ To add a category: add its record to `categories.json`, add its slug to its depa
 
 | Record | File | Notes |
 | --- | --- | --- |
-| Department | `departments.json` | `number` (1–22), `name`, `slug`, `bigWord` (the huge word in the header, e.g. "Power."), `description`, `categories` (slugs, in display order) |
+| Department | `departments.json` | `number` (1 up), `name`, `slug`, `bigWord` (the huge word in the header, e.g. "Power."), `description`, `categories` (slugs, in display order) |
 | Category | `categories.json` | `name`, `slug`, `department` (slug), `description`, `criteria` (`name`, `weight`, `description`), `lastUpdated` (`"YYYY-MM-DD"` or `null`) |
-| Product | `products/<slug>.json` | See `products/_example.json` (untested) and `products/_example-tested.json` (tested). `photo` is a path under `/public`, e.g. `/photos/products/<slug>.jpg`, with `photoAlt` |
+| Product | `products/<slug>.json` | See `products/_example.json` (untested) and `products/_example-tested.json` (tested). `photo` is a path under `/public`, e.g. `/photos/products/<slug>.jpg`, with `photoAlt`. Optional facts from the maker: `description`, `suitedTo` (the boat or job it is made for), `models` (models, sizes or part numbers), `specs` items can carry a `source` URL, `specsCheckedOn` (YYYY-MM-DD), `makerUrl` and `sources` (`title` + `url`). The 251 products here were built on 2026-12-11 from the bestfor.boats data feed (facts.json): its guides' picks, alternatives and comparison rows, and its brands' product lines. They are all untested, so none has a score |
 | Pro (detailer or installer) | `pros/<slug>.json` | See `pros/_example.json`. `categories` decides which ranking pages show the pro. Only add a `rating` if it comes from a named source (e.g. Google). Confirm the listing by phone before adding it, and set `verifiedDate` to that date. |
 | Field Study | `field-studies/<slug>.mdx` | Front matter: `title`, `type` (`tested` or `tip`), `department`, `category` (optional), `author`, `date`, `readTime`, `hero` (optional photo path), `heroAlt` (alt text for the hero photo), `heroShot` (planned photo, shown until the photo exists), `shortAnswer`, `description`, and for tested posts optionally `testBoat`, `testWater`, `testDuration`. The rest of the file is the post, in Markdown. |
 | Author | `authors.json` | `id`, `name`, `role`, `photo`, `bio` |

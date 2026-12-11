@@ -1,0 +1,106 @@
+{
+  "slug": "onyx-a-m-24-all-clear-inflatable",
+  "name": "A/M-24 All Clear Automatic/Manual Inflatable Life Jacket (1322)",
+  "brand": "Onyx",
+  "category": "inflatable-pfds",
+  "photo": null,
+  "description": "A 24 gram automatic/manual inflatable vest with a status window on the inflator and a zip front. It is sized for 30-65 in (76-165 cm) chests, and the Onyx catalog lists it as counting toward recreational carriage whether or not it is being worn.",
+  "models": [
+    "132200-100-004-20: Red, Adult Universal (style 1322)",
+    "132200-701-004-21: Grey, Adult Universal (style 1322)"
+  ],
+  "specs": [
+    {
+      "label": "Style number",
+      "value": "1322",
+      "source": "https://issuu.com/absoluteoutdoor/docs/2025_onyx_outdoor_gear_and_full_throttle_waterspor/4"
+    },
+    {
+      "label": "Inflation",
+      "value": "Water activated or pull cord; convertible to manual only",
+      "source": "https://www.onyxoutdoor.com/products/a-m-24-all-clear-automatic-manual-inflatable-life-jacket"
+    },
+    {
+      "label": "Minimum buoyancy",
+      "value": "22.5 lb (10.2 kg, about 100 N, by our conversion)",
+      "source": "https://issuu.com/absoluteoutdoor/docs/2025_onyx_outdoor_gear_and_full_throttle_waterspor/4"
+    },
+    {
+      "label": "USCG approval (recreational)",
+      "value": "Type V with Type III performance",
+      "source": "https://issuu.com/absoluteoutdoor/docs/2025_onyx_outdoor_gear_and_full_throttle_waterspor/4"
+    },
+    {
+      "label": "USCG approval (commercial, uninspected vessels under 40 ft, no passengers for hire)",
+      "value": "Type V, required to be worn",
+      "source": "https://issuu.com/absoluteoutdoor/docs/2025_onyx_outdoor_gear_and_full_throttle_waterspor/4"
+    },
+    {
+      "label": "Size",
+      "value": "Adult Universal, 30-65 in chest (76-165 cm by our conversion)",
+      "source": "https://www.onyxoutdoor.com/products/a-m-24-all-clear-automatic-manual-inflatable-life-jacket"
+    },
+    {
+      "label": "Wearer",
+      "value": "Ages 16 and over, 80 lb (36 kg) and over",
+      "source": "https://issuu.com/absoluteoutdoor/docs/2025_onyx_outdoor_gear_and_full_throttle_waterspor/4"
+    },
+    {
+      "label": "Closure",
+      "value": "Front zipper",
+      "source": "https://www.onyxoutdoor.com/products/a-m-24-all-clear-automatic-manual-inflatable-life-jacket"
+    },
+    {
+      "label": "Rearming kit",
+      "value": "A/M-24 All Clear Rearming Kit (style 1357): 24 gram CO2 cylinder with 1/2 in thread and water soluble bobbin",
+      "source": "https://www.onyxoutdoor.com/products/a-m-24-all-clear-rearming-kit"
+    },
+    {
+      "label": "Colors",
+      "value": "Grey, Red",
+      "source": "https://www.onyxoutdoor.com/products/a-m-24-all-clear-automatic-manual-inflatable-life-jacket"
+    },
+    {
+      "label": "Warranty",
+      "value": "One year from date of purchase against defects in workmanship or materials, not transferable",
+      "source": "https://www.onyxoutdoor.com/pages/warranty-registration"
+    },
+    {
+      "label": "Approval outside the US",
+      "value": "Onyx states its inflatable PFDs are not part of the dual US and Canada approvals at present. The Onyx product page and FAQ do not state ISO 12402, CE or AS 4758 approval.",
+      "source": "https://www.onyxoutdoor.com/pages/faqs"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "makerUrl": "https://www.onyxoutdoor.com",
+  "sources": [
+    {
+      "title": "Onyx A/M-24 All Clear Automatic/Manual Inflatable Life Jacket",
+      "url": "https://www.onyxoutdoor.com/products/a-m-24-all-clear-automatic-manual-inflatable-life-jacket"
+    },
+    {
+      "title": "2025 Onyx Outdoor Gear and Full Throttle Watersports catalog, page 4: inflatable life jackets (published by Absolute Outdoor on Issuu; embedded at onyxoutdoor.com/pages/online-catalog)",
+      "url": "https://issuu.com/absoluteoutdoor/docs/2025_onyx_outdoor_gear_and_full_throttle_waterspor/4"
+    },
+    {
+      "title": "Onyx A/M-24 All Clear Rearming Kit",
+      "url": "https://www.onyxoutdoor.com/products/a-m-24-all-clear-rearming-kit"
+    },
+    {
+      "title": "Onyx warranty and registration",
+      "url": "https://www.onyxoutdoor.com/pages/warranty-registration"
+    },
+    {
+      "title": "Onyx Outdoor frequently asked questions",
+      "url": "https://www.onyxoutdoor.com/pages/faqs"
+    },
+    {
+      "title": "Onyx Outdoor: Inflatable life jackets",
+      "url": "https://www.onyxoutdoor.com/collections/inflatable-life-jackets"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

@@ -1,0 +1,40 @@
+{
+  "slug": "johnson-pump-aqua-o2-800-gph",
+  "name": "Aqua O2 800 GPH (10-13643-01)",
+  "brand": "Johnson Pump",
+  "category": "livewell-pumps",
+  "photo": null,
+  "specs": [
+    {
+      "label": "Type",
+      "value": "Livewell, cartridge",
+      "source": "https://www.ittflowtechnologies.com/johnson-pump-marine/products/aqua-o2-cartridge-aerator-pumps/"
+    },
+    {
+      "label": "Open flow",
+      "value": "800 GPH",
+      "source": "https://www.ittflowtechnologies.com/johnson-pump-marine/products/aqua-o2-cartridge-aerator-pumps/"
+    },
+    {
+      "label": "Current",
+      "value": "3.7 A at 12 V",
+      "source": "https://www.ittflowtechnologies.com/johnson-pump-marine/products/aqua-o2-cartridge-aerator-pumps/"
+    },
+    {
+      "label": "Fuse",
+      "value": "5 A",
+      "source": "https://www.ittflowtechnologies.com/johnson-pump-marine/products/aqua-o2-cartridge-aerator-pumps/"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "sources": [
+    {
+      "title": "Johnson Pump Aqua O2 cartridge aerator pumps (SPX FLOW)",
+      "url": "https://www.ittflowtechnologies.com/johnson-pump-marine/products/aqua-o2-cartridge-aerator-pumps/"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

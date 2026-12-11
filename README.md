@@ -4,7 +4,7 @@ The consumer site for Best for Boats: a free, no-login site that ranks boat prod
 
 - **Stack:** Next.js 16 (App Router, TypeScript), Tailwind CSS v4, Barlow and Barlow Condensed via `next/font`, MDX for Field Studies, JSON content files, Formspree forms, Vercel hosting.
 - **Design rules:** `docs/DESIGN-SYSTEM.md` (tokens live in `src/app/globals.css`, shared parts in `src/components/ui`). Check them at `/components`.
-- **Content:** everything on the site comes from `/content`: 22 departments, 102 categories (each with published criteria and weights), products, pros, Field Studies and the problem shortcuts. See `content/README.md` for how to add records, and the data rules.
+- **Content:** everything on the site comes from `/content`: 10 departments, 43 categories (each with published criteria and weights), 251 products with maker specs and sources, pros, Field Studies and the problem shortcuts. See `content/README.md` for how to add records, and the data rules.
 - **Search engines and sharing:** `src/app/sitemap.ts` lists every page from `/content` (static pages, departments, categories, products, pros, Field Studies), `src/app/robots.ts` keeps `/components` out, `src/app/opengraph-image.tsx` draws the social card (fonts in `assets/fonts`), and `src/app/icon.svg` is the browser icon. Page titles follow the "Page | Best for Boats" template in `src/app/layout.tsx`.
 
 ## Run it

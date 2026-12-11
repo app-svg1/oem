@@ -1,0 +1,25 @@
+{
+  "slug": "scanstrut-chargers-and-outlets",
+  "name": "Wireless chargers, USB chargers and outlets",
+  "brand": "Scanstrut",
+  "category": "switches-and-outlets",
+  "photo": null,
+  "description": "Wireless chargers, USB chargers, 12V sockets, a waterproof 125V 20A AC outlet and the Wireless Powered Navlight.",
+  "models": [
+    "SC-V-P1",
+    "SC-NAV-01"
+  ],
+  "specs": [],
+  "specsCheckedOn": "2026-11-10",
+  "makerUrl": "https://www.scanstrut.com",
+  "sources": [
+    {
+      "title": "Scanstrut: Power",
+      "url": "https://www.scanstrut.com/marine/power"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

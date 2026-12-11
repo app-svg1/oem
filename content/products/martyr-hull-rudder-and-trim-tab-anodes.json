@@ -1,0 +1,37 @@
+{
+  "slug": "martyr-hull-rudder-and-trim-tab-anodes",
+  "name": "Diver's Dream Hull, CMR Rudder and Trim Tab Anodes",
+  "brand": "Martyr",
+  "category": "anodes",
+  "photo": null,
+  "suitedTo": "A 40 ft inboard cruiser: hull, rudders and trim tabs",
+  "specs": [
+    {
+      "label": "Diver's Dream (12 x 6 x 0.5 in)",
+      "value": "Aluminum CMDIVERA 3.48 lb, magnesium CMDIVERM 2.50 lb, zinc CMDIVERZ 7.52 lb",
+      "source": "https://martyranodes.com/wp-content/uploads/sites/13/2026/08/Martyr-Catalogue-2026-v5.pdf"
+    },
+    {
+      "label": "Rudder/trim tab anodes",
+      "value": "CMR01 (1.87 in diameter) to CMR07 (6.87 in diameter), sold in pairs",
+      "source": "https://martyranodes.com/wp-content/uploads/sites/13/2026/08/Martyr-Catalogue-2026-v5.pdf"
+    },
+    {
+      "label": "Bennett trim tab anode kit",
+      "value": "CMBNT1AKITA (aluminum), CMBNT1AKITM (magnesium), CMBNT1AKITZ (zinc); two anodes per kit",
+      "source": "https://martyranodes.com/wp-content/uploads/sites/13/2026/08/Martyr-Catalogue-2026-v5.pdf"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "makerUrl": "https://martyranodes.com/",
+  "sources": [
+    {
+      "title": "Martyr Anodes Catalog 2026 (part numbers, weights and dimensions)",
+      "url": "https://martyranodes.com/wp-content/uploads/sites/13/2026/08/Martyr-Catalogue-2026-v5.pdf"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

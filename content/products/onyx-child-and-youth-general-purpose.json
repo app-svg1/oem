@@ -1,0 +1,41 @@
+{
+  "slug": "onyx-child-and-youth-general-purpose",
+  "name": "Child and Youth General Purpose Life Jackets",
+  "brand": "Onyx",
+  "category": "life-jackets",
+  "photo": null,
+  "suitedTo": "Children 33-55 lb and youth 55-88 lb",
+  "specs": [
+    {
+      "label": "Child",
+      "value": "Fits children 33-55 lb, with leg strap",
+      "source": "https://www.onyxoutdoor.com/products/child-general-purpose-life-jacket"
+    },
+    {
+      "label": "Youth",
+      "value": "Fits youth 55-88 lb",
+      "source": "https://www.onyxoutdoor.com/products/youth-general-purpose-life-jacket"
+    },
+    {
+      "label": "Approval",
+      "value": "U.S. Coast Guard approved and Transport Canada approved",
+      "source": "https://www.onyxoutdoor.com/products/child-general-purpose-life-jacket"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "makerUrl": "https://www.onyxoutdoor.com",
+  "sources": [
+    {
+      "title": "Onyx Child General Purpose Life Jacket",
+      "url": "https://www.onyxoutdoor.com/products/child-general-purpose-life-jacket"
+    },
+    {
+      "title": "Onyx Youth General Purpose Life Jacket",
+      "url": "https://www.onyxoutdoor.com/products/youth-general-purpose-life-jacket"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

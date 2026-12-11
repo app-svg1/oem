@@ -1,0 +1,45 @@
+{
+  "slug": "dometic-8100-series-masterflush",
+  "name": "8100 Series MasterFlush",
+  "brand": "Dometic",
+  "category": "marine-toilets",
+  "photo": null,
+  "specs": [
+    {
+      "label": "Type",
+      "value": "Electric macerator",
+      "source": "https://media.dometic.com/externalassets/dometic-masterflush-mf-8120_62806.pdf"
+    },
+    {
+      "label": "Rinse water",
+      "value": "Water supply of at least 2.0 gpm at a 0.5 in NPT fitting",
+      "source": "https://media.dometic.com/externalassets/dometic-masterflush-mf-8120_62806.pdf"
+    },
+    {
+      "label": "Voltage",
+      "value": "12 or 24 V DC",
+      "source": "https://media.dometic.com/externalassets/dometic-masterflush-mf-8120_62806.pdf"
+    },
+    {
+      "label": "Fuse or breaker at 12 V",
+      "value": "20 A",
+      "source": "https://media.dometic.com/externalassets/dometic-masterflush-mf-8120_62806.pdf"
+    },
+    {
+      "label": "Discharge hose",
+      "value": "1.5 in or 1 in",
+      "source": "https://media.dometic.com/externalassets/dometic-masterflush-mf-8120_62806.pdf"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "sources": [
+    {
+      "title": "Dometic 8100 Series MasterFlush toilets: operation manual",
+      "url": "https://media.dometic.com/externalassets/dometic-masterflush-mf-8120_62806.pdf"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

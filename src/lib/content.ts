@@ -96,7 +96,8 @@ export function getProductsForCategory(categorySlug: string): Product[] {
       if (a.score !== null && b.score !== null) return b.score - a.score;
       if (a.score !== null) return -1;
       if (b.score !== null) return 1;
-      return a.name.localeCompare(b.name);
+      // Untested: grouped by brand, then by name, with numbers in natural order (800 GPH before 1100 GPH).
+      return a.brand.localeCompare(b.brand) || a.name.localeCompare(b.name, undefined, { numeric: true });
     });
 }
 

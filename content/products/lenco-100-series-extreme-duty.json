@@ -1,0 +1,50 @@
+{
+  "slug": "lenco-100-series-extreme-duty",
+  "name": "100 Series Extreme Duty (XD) Performance Kits (12 V)",
+  "brand": "Lenco Marine",
+  "category": "trim-tabs",
+  "photo": null,
+  "specs": [
+    {
+      "label": "Type",
+      "value": "Electric trim tabs, 12 V, single or dual actuator",
+      "source": "https://lencomarine.navico.com/trim/100-series-trim-tab-kits/"
+    },
+    {
+      "label": "Sizes",
+      "value": "17 x 12 in (single); 19 x 14 in and 24 x 14 in (dual)",
+      "source": "https://lencomarine.navico.com/trim/100-series-trim-tab-kits/"
+    },
+    {
+      "label": "Boat length",
+      "value": "20 ft to 40 ft (single); 23 ft to 50 ft (dual)",
+      "source": "https://lencomarine.navico.com/trim/100-series-trim-tab-kits/"
+    },
+    {
+      "label": "Helm control",
+      "value": "Not in the listed kit contents",
+      "source": "https://lencomarine.navico.com/trim/100-series-trim-tab-kits/"
+    },
+    {
+      "label": "Where the electric motor sits",
+      "value": "Electric actuators on the transom",
+      "source": "https://lencomarine.navico.com/trim/100-series-trim-tab-kits/"
+    },
+    {
+      "label": "Warranty",
+      "value": "5-year limited, from the original date of purchase",
+      "source": "https://lencomarine.navico.com/trim/100-series-trim-tab-kits/"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "sources": [
+    {
+      "title": "Lenco Marine: 100 Series Trim Tab Kits",
+      "url": "https://lencomarine.navico.com/trim/100-series-trim-tab-kits/"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

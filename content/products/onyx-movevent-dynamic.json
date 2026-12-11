@@ -1,0 +1,45 @@
+{
+  "slug": "onyx-movevent-dynamic",
+  "name": "MoveVent Dynamic Life Jacket",
+  "brand": "Onyx",
+  "category": "life-jackets",
+  "photo": null,
+  "suitedTo": "Kayak and canoe: foam vest cut for a seat back",
+  "specs": [
+    {
+      "label": "Sizes",
+      "value": "X-Small/Small (28-36 in), Medium/Large (36-44 in), X-Large/2X-Large (44-56 in)",
+      "source": "https://www.onyxoutdoor.com/pages/sizing"
+    },
+    {
+      "label": "Approval",
+      "value": "U.S. Coast Guard approved and Transport Canada approved",
+      "source": "https://www.onyxoutdoor.com/products/movevent-dynamic-life-jacket"
+    },
+    {
+      "label": "Equipment",
+      "value": "SOLAS grade reflective material, marine whistle, expandable zippered pocket",
+      "source": "https://www.onyxoutdoor.com/products/movevent-dynamic-life-jacket"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "makerUrl": "https://www.onyxoutdoor.com",
+  "sources": [
+    {
+      "title": "Onyx Outdoor size chart",
+      "url": "https://www.onyxoutdoor.com/pages/sizing"
+    },
+    {
+      "title": "Onyx MoveVent Dynamic Life Jacket",
+      "url": "https://www.onyxoutdoor.com/products/movevent-dynamic-life-jacket"
+    },
+    {
+      "title": "Onyx Outdoor: Foam life vests",
+      "url": "https://www.onyxoutdoor.com/collections/adult-vests"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

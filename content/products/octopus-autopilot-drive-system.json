@@ -1,0 +1,19 @@
+{
+  "slug": "octopus-autopilot-drive-system",
+  "name": "Autopilot drive system",
+  "brand": "Octopus",
+  "category": "steering-and-controls",
+  "photo": null,
+  "specs": [],
+  "specsCheckedOn": "2026-11-10",
+  "sources": [
+    {
+      "title": "CMP Group: Steering and controls",
+      "url": "https://cmpgroup.net/steering-and-controls/"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

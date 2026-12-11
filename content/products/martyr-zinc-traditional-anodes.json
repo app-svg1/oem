@@ -1,0 +1,55 @@
+{
+  "slug": "martyr-zinc-traditional-anodes",
+  "name": "Zinc Traditional Anodes",
+  "brand": "Martyr",
+  "category": "anodes",
+  "photo": null,
+  "suitedTo": "Salt water only, where the owner or the yard wants to stay with zinc",
+  "specs": [
+    {
+      "label": "Water types",
+      "value": "Salt water; not recommended in fresh water",
+      "source": "https://martyranodes.com/anode-kit-finder/"
+    },
+    {
+      "label": "Capacity",
+      "value": "355 ampere-hours per pound",
+      "source": "https://martyranodes.com/understanding-alloy-specifications/"
+    },
+    {
+      "label": "Consumption",
+      "value": "24.5 lb per amp-year",
+      "source": "https://martyranodes.com/understanding-alloy-specifications/"
+    },
+    {
+      "label": "Potential (Cu/CuSO4 reference)",
+      "value": "-1050 mV",
+      "source": "https://martyranodes.com/understanding-alloy-specifications/"
+    },
+    {
+      "label": "Alloy specification",
+      "value": "MIL-DTL-18001L",
+      "source": "https://martyranodes.com/anode-kit-finder/"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "makerUrl": "https://martyranodes.com/",
+  "sources": [
+    {
+      "title": "Martyr anode kit finder",
+      "url": "https://martyranodes.com/anode-kit-finder/"
+    },
+    {
+      "title": "Martyr Anodes: Understanding Alloy Specifications (capacity, efficiency, consumption, composition)",
+      "url": "https://martyranodes.com/understanding-alloy-specifications/"
+    },
+    {
+      "title": "Martyr Anodes Catalog 2026 (part numbers, weights and dimensions)",
+      "url": "https://martyranodes.com/wp-content/uploads/sites/13/2026/08/Martyr-Catalogue-2026-v5.pdf"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

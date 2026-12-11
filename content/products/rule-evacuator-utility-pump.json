@@ -1,0 +1,21 @@
+{
+  "slug": "rule-evacuator-utility-pump",
+  "name": "Evacuator utility pump",
+  "brand": "Rule",
+  "category": "utility-pumps",
+  "photo": null,
+  "description": "A high-volume utility pump listed on the Rule brand page.",
+  "specs": [],
+  "specsCheckedOn": "2026-11-10",
+  "makerUrl": "https://www.xylem.com/rule",
+  "sources": [
+    {
+      "title": "Rule brand page at Xylem",
+      "url": "https://www.xylem.com/en-us/brand/rule/"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

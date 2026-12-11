@@ -1,0 +1,58 @@
+{
+  "slug": "martyr-magnesium-fresh-anodes",
+  "name": "Magnesium Fresh Anodes",
+  "brand": "Martyr",
+  "category": "anodes",
+  "photo": null,
+  "suitedTo": "Any boat kept in fresh water (lakes and rivers)",
+  "specs": [
+    {
+      "label": "Water types",
+      "value": "Fresh water only",
+      "source": "https://martyranodes.com/anode-kit-finder/"
+    },
+    {
+      "label": "Alloy specification",
+      "value": "AZ91D",
+      "source": "https://martyranodes.com/anode-kit-finder/"
+    },
+    {
+      "label": "Composition",
+      "value": "Aluminum 8.3% to 9.7%, zinc 0.35% to 1.0%, manganese 0.15% to 0.50%, remainder magnesium",
+      "source": "https://martyranodes.com/understanding-alloy-specifications/"
+    },
+    {
+      "label": "Cadmium",
+      "value": "No added cadmium",
+      "source": "https://martyranodes.com/faq/"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "makerUrl": "https://martyranodes.com/",
+  "sources": [
+    {
+      "title": "Martyr anode kit finder",
+      "url": "https://martyranodes.com/anode-kit-finder/"
+    },
+    {
+      "title": "Martyr Anodes: Understanding Alloy Specifications (capacity, efficiency, consumption, composition)",
+      "url": "https://martyranodes.com/understanding-alloy-specifications/"
+    },
+    {
+      "title": "Martyr Anodes FAQ (replacement interval, mixing alloys, placement)",
+      "url": "https://martyranodes.com/faq/"
+    },
+    {
+      "title": "Martyr Anodes Catalog 2026 (part numbers, weights and dimensions)",
+      "url": "https://martyranodes.com/wp-content/uploads/sites/13/2026/08/Martyr-Catalogue-2026-v5.pdf"
+    },
+    {
+      "title": "Martyr Zinc-Less: Premium Aluminum and Magnesium Fresh anodes",
+      "url": "https://martyranodes.com/martyr-zinc-less-smarter-corrosion-protection/"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

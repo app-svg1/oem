@@ -1,0 +1,40 @@
+{
+  "slug": "hubbell-hbl303ss-hull-inlet",
+  "name": "HBL303SS Twist-Lock Marine Grade Hull Inlet",
+  "brand": "Hubbell",
+  "category": "shore-power-cords",
+  "photo": null,
+  "specs": [
+    {
+      "label": "Type",
+      "value": "Boat-side inlet",
+      "source": "https://www.hubbell.com/wiringdevice-kellems/en/products/locking-devices-twist-lock-marine-grade-hull-inlet-30a-125v-2-pole-3-wire-grounding-l5-30p-screw-terminal-stainless-steel/p/19411442"
+    },
+    {
+      "label": "Rating",
+      "value": "30 A, 125 VAC",
+      "source": "https://www.hubbell.com/wiringdevice-kellems/en/products/locking-devices-twist-lock-marine-grade-hull-inlet-30a-125v-2-pole-3-wire-grounding-l5-30p-screw-terminal-stainless-steel/p/19411442"
+    },
+    {
+      "label": "How it connects at the boat",
+      "value": "Twist-Lock, NEMA L5-30P; threaded base",
+      "source": "https://www.hubbell.com/wiringdevice-kellems/en/products/locking-devices-twist-lock-marine-grade-hull-inlet-30a-125v-2-pole-3-wire-grounding-l5-30p-screw-terminal-stainless-steel/p/19411442"
+    },
+    {
+      "label": "Ingress rating",
+      "value": "IP56 suitability",
+      "source": "https://www.hubbell.com/wiringdevice-kellems/en/products/locking-devices-twist-lock-marine-grade-hull-inlet-30a-125v-2-pole-3-wire-grounding-l5-30p-screw-terminal-stainless-steel/p/19411442"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "sources": [
+    {
+      "title": "Hubbell HBL303SS Twist-Lock Marine Grade Hull Inlet, 30A 125V",
+      "url": "https://www.hubbell.com/wiringdevice-kellems/en/products/locking-devices-twist-lock-marine-grade-hull-inlet-30a-125v-2-pole-3-wire-grounding-l5-30p-screw-terminal-stainless-steel/p/19411442"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

@@ -77,7 +77,7 @@ function morePosts(post: FieldStudy): FieldStudy[] {
 }
 
 /** Departments whose pros mostly apply things (detailers) rather than install them. */
-const DETAILING_DEPARTMENTS = new Set(["boat-care-and-cleaning", "hull-paint-repair-and-corrosion"]);
+const DETAILING_DEPARTMENTS = new Set(["cleaning-polishing-and-coatings"]);
 
 export default async function FieldStudyPage({ params }: Props) {
   const { post: slug } = await params;

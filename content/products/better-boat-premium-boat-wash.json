@@ -1,0 +1,40 @@
+{
+  "slug": "better-boat-premium-boat-wash",
+  "name": "Premium Boat Wash Soap Concentrate",
+  "brand": "Better Boat",
+  "category": "boat-soaps",
+  "photo": null,
+  "specs": [
+    {
+      "label": "Dilution",
+      "value": "1 capful per gallon of water (about 1 oz)",
+      "source": "https://betterboat.com/products/premium-boat-soap-concentrate"
+    },
+    {
+      "label": "Surfaces",
+      "value": "Fiberglass, vinyl, aluminum, painted surfaces, decks, hulls, cushions, galley areas",
+      "source": "https://betterboat.com/products/premium-boat-soap-concentrate"
+    },
+    {
+      "label": "EPA Safer Choice",
+      "value": "No Safer Choice statement on the page; described as non-toxic and phosphate free",
+      "source": "https://betterboat.com/products/premium-boat-soap-concentrate"
+    },
+    {
+      "label": "Sizes",
+      "value": "32 oz, 1 gallon",
+      "source": "https://betterboat.com/products/premium-boat-soap-concentrate"
+    }
+  ],
+  "specsCheckedOn": "2026-12-08",
+  "sources": [
+    {
+      "title": "Better Boat Premium Boat Wash Soap Concentrate product page",
+      "url": "https://betterboat.com/products/premium-boat-soap-concentrate"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

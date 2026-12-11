@@ -1,0 +1,45 @@
+{
+  "slug": "attwood-tsunami-mk2-t800-aerator",
+  "name": "Tsunami Mk2 T800 Aerator",
+  "brand": "Attwood",
+  "category": "livewell-pumps",
+  "photo": null,
+  "specs": [
+    {
+      "label": "Type",
+      "value": "Livewell, cartridge",
+      "source": "https://docs.navico.com/view/436738815/16/"
+    },
+    {
+      "label": "Open flow",
+      "value": "793 GPH at 13.6 V",
+      "source": "https://docs.navico.com/view/436738815/16/"
+    },
+    {
+      "label": "Flow at 3.3 ft head",
+      "value": "498 GPH at 13.6 V",
+      "source": "https://docs.navico.com/view/436738815/16/"
+    },
+    {
+      "label": "Current",
+      "value": "3 A at 13.6 V, open flow",
+      "source": "https://docs.navico.com/view/436738815/16/"
+    },
+    {
+      "label": "Fuse",
+      "value": "4 A",
+      "source": "https://docs.navico.com/view/436738815/16/"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "sources": [
+    {
+      "title": "Attwood catalog, page 16: Tsunami Mk2 aerator pumps (Navico Group)",
+      "url": "https://docs.navico.com/view/436738815/16/"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

@@ -1,0 +1,92 @@
+{
+  "slug": "booyah-clean-boat-wash",
+  "name": "Boat Wash",
+  "brand": "BOOYAH Clean",
+  "category": "boat-soaps",
+  "photo": null,
+  "description": "A concentrated, streak-free, high-sudsing boat soap sold by the quart and gallon. It is on EPA's Safer Choice list for outdoor use and BOOYAH lists it for every common surface on a fiberglass boat, including waxed and ceramic-coated hulls.",
+  "models": [
+    "VL95Q1: U.S. quart (32 fl oz)",
+    "VL95G1: U.S. gallon"
+  ],
+  "specs": [
+    {
+      "label": "Type",
+      "value": "Concentrated, streak-free, high-sudsing boat wash detergent",
+      "source": "https://www.booyahclean.com/pages/tech-sheet"
+    },
+    {
+      "label": "Dilution (label)",
+      "value": "1-2 oz per gallon of water, adjusted for soil conditions (about 8-16 mL per litre, our conversion)",
+      "source": "https://www.booyahclean.com/pages/product-labels"
+    },
+    {
+      "label": "Dilution (tech sheet)",
+      "value": "1-4 oz per gallon of water (about 8-31 mL per litre, our conversion)",
+      "source": "https://www.booyahclean.com/pages/tech-sheet"
+    },
+    {
+      "label": "Sizes",
+      "value": "U.S. quart (32 fl oz, 946 mL) and U.S. gallon (3.78 L)",
+      "source": "https://www.booyahclean.com/products/booyah-boat-wash"
+    },
+    {
+      "label": "Re-certification",
+      "value": "All formulations re-certified every 3 years, with EPA audits and on-site inspections (BOOYAH's statement)",
+      "source": "https://www.booyahclean.com/"
+    },
+    {
+      "label": "Non-US eco-labels",
+      "value": "Not stated on the BOOYAH pages we read; Safer Choice is a US EPA program",
+      "source": "https://www.booyahclean.com/"
+    },
+    {
+      "label": "Surfaces listed",
+      "value": "Ceramic coatings, pre-waxed surfaces, teak wood, fiberglass, Plexiglas, vinyl, metal, glass, plastics, rubber, painted surfaces, carpets, decals",
+      "source": "https://www.booyahclean.com/products/booyah-boat-wash"
+    },
+    {
+      "label": "EPA Safer Choice list",
+      "value": "Listed as Booyah Boat Wash, Marine/RV Cleaners, outdoor use: Yes",
+      "source": "https://www.epa.gov/saferchoice/products"
+    },
+    {
+      "label": "Label cautions",
+      "value": "May irritate eyes; may irritate skin",
+      "source": "https://www.booyahclean.com/pages/product-labels"
+    },
+    {
+      "label": "Made in",
+      "value": "U.S.A. (label)",
+      "source": "https://www.booyahclean.com/pages/product-labels"
+    }
+  ],
+  "specsCheckedOn": "2026-12-08",
+  "makerUrl": "https://www.booyahclean.com",
+  "sources": [
+    {
+      "title": "BOOYAH Clean Boat Wash product page",
+      "url": "https://www.booyahclean.com/products/booyah-boat-wash"
+    },
+    {
+      "title": "BOOYAH Clean technical data sheets",
+      "url": "https://www.booyahclean.com/pages/tech-sheet"
+    },
+    {
+      "title": "BOOYAH Clean product labels",
+      "url": "https://www.booyahclean.com/pages/product-labels"
+    },
+    {
+      "title": "BOOYAH Clean home page: Safer Choice Direct Release line and 3-year re-certification statement",
+      "url": "https://www.booyahclean.com/"
+    },
+    {
+      "title": "EPA Safer Choice: search products that meet the Safer Choice Standard",
+      "url": "https://www.epa.gov/saferchoice/products"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

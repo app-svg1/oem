@@ -1,0 +1,98 @@
+{
+  "slug": "modus-mzs-6-5msp-marine-coaxial-speakers",
+  "name": "MZS-6.5MSP 6.5 in Marine Coaxial Speakers (Mezzo series)",
+  "brand": "Modus",
+  "category": "marine-speakers",
+  "photo": null,
+  "description": "A 6.5 in two-way marine coaxial, sold as a pair, rated IP66 with 100 W RMS power handling at 4 ohms. It has RGB lighting, sealed Deutsch-style plug connectors and twist-lock grilles in black and white, and the same design is made in 7.7 in and 8.8 in.",
+  "models": [
+    "MZS-6.5MSP: MZS-6.5MSP 6.5 in marine coaxial speakers (pair; black and white grilles included)"
+  ],
+  "specs": [
+    {
+      "label": "Type",
+      "value": "6.5 in 2-way coaxial, polypropylene cone, 1 in synthetic soft dome tweeter, built-in crossover",
+      "source": "https://images.salsify.com/image/upload/s--ESPsNnIX--/s32vav84mo6wlbvswz2f.pdf"
+    },
+    {
+      "label": "Ingress protection",
+      "value": "IP66",
+      "source": "https://images.salsify.com/image/upload/s--ESPsNnIX--/s32vav84mo6wlbvswz2f.pdf"
+    },
+    {
+      "label": "Power handling",
+      "value": "100 W RMS",
+      "source": "https://images.salsify.com/image/upload/s--ESPsNnIX--/s32vav84mo6wlbvswz2f.pdf"
+    },
+    {
+      "label": "Sensitivity",
+      "value": "87 dB (1 watt/1 meter)",
+      "source": "https://images.salsify.com/image/upload/s--ESPsNnIX--/s32vav84mo6wlbvswz2f.pdf"
+    },
+    {
+      "label": "Frequency response",
+      "value": "70 Hz - 20 kHz",
+      "source": "https://images.salsify.com/image/upload/s--ESPsNnIX--/s32vav84mo6wlbvswz2f.pdf"
+    },
+    {
+      "label": "Nominal impedance",
+      "value": "4 ohms",
+      "source": "https://images.salsify.com/image/upload/s--ESPsNnIX--/s32vav84mo6wlbvswz2f.pdf"
+    },
+    {
+      "label": "Cutout diameter",
+      "value": "5.08 in (129 mm)",
+      "source": "https://images.salsify.com/image/upload/s--ESPsNnIX--/s32vav84mo6wlbvswz2f.pdf"
+    },
+    {
+      "label": "Mounting depth",
+      "value": "2.68 in (68 mm)",
+      "source": "https://images.salsify.com/image/upload/s--ESPsNnIX--/s32vav84mo6wlbvswz2f.pdf"
+    },
+    {
+      "label": "Overall diameter with grille",
+      "value": "7.17 in (182 mm)",
+      "source": "https://images.salsify.com/image/upload/s--ESPsNnIX--/s32vav84mo6wlbvswz2f.pdf"
+    },
+    {
+      "label": "Lighting",
+      "value": "RGB LED, 12 V supply only, 500 mA fuse recommended per speaker",
+      "source": "https://images.salsify.com/image/upload/s--ESPsNnIX--/s32vav84mo6wlbvswz2f.pdf"
+    },
+    {
+      "label": "In the box",
+      "value": "2 speakers, 2 spare grilles, 2 wire harnesses, 12 mounting screws and clip nuts, cutout template",
+      "source": "https://images.salsify.com/image/upload/s--ESPsNnIX--/s32vav84mo6wlbvswz2f.pdf"
+    },
+    {
+      "label": "Weight",
+      "value": "6.39 lb",
+      "source": "https://modusglobal.com/products/mzs65msp"
+    },
+    {
+      "label": "Warranty",
+      "value": "2-year limited",
+      "source": "https://modusglobal.com/pages/warranty"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "makerUrl": "https://modusglobal.com/",
+  "sources": [
+    {
+      "title": "Modus MZS-6.5MSP product page",
+      "url": "https://modusglobal.com/products/mzs65msp"
+    },
+    {
+      "title": "Modus MZS-6.5MSP / MZS-7.7MSP / MZS-8.8MSP user manual (official PDF linked from the Modus product page)",
+      "url": "https://images.salsify.com/image/upload/s--ESPsNnIX--/s32vav84mo6wlbvswz2f.pdf"
+    },
+    {
+      "title": "Modus warranty page",
+      "url": "https://modusglobal.com/pages/warranty"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

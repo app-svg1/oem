@@ -1,0 +1,40 @@
+{
+  "slug": "hubbell-hbl61cm08-ship-to-shore-cableset",
+  "name": "HBL61CM08 Twist-Lock Ship to Shore Cableset",
+  "brand": "Hubbell",
+  "category": "shore-power-cords",
+  "photo": null,
+  "specs": [
+    {
+      "label": "Type",
+      "value": "Cordset",
+      "source": "https://www.hubbell.com/wiringdevice-kellems/en/products/locking-devices-twist-lock-marine-grade-ship-to-shore-cableset-30a-125v-2-pole-3-wire-grounding-l5-30-yellow/p/19415206"
+    },
+    {
+      "label": "Rating",
+      "value": "30 A, 125 VAC",
+      "source": "https://www.hubbell.com/wiringdevice-kellems/en/products/locking-devices-twist-lock-marine-grade-ship-to-shore-cableset-30a-125v-2-pole-3-wire-grounding-l5-30-yellow/p/19415206"
+    },
+    {
+      "label": "How it connects at the boat",
+      "value": "Twist-Lock L5-30 with strain relief bull ring",
+      "source": "https://www.hubbell.com/wiringdevice-kellems/en/products/locking-devices-twist-lock-marine-grade-ship-to-shore-cableset-30a-125v-2-pole-3-wire-grounding-l5-30-yellow/p/19415206"
+    },
+    {
+      "label": "Ingress rating",
+      "value": "IP56 suitability (boatside)",
+      "source": "https://www.hubbell.com/wiringdevice-kellems/en/products/locking-devices-twist-lock-marine-grade-ship-to-shore-cableset-30a-125v-2-pole-3-wire-grounding-l5-30-yellow/p/19415206"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "sources": [
+    {
+      "title": "Hubbell HBL61CM08 Twist-Lock Marine Grade Ship to Shore Cableset, 30A 125V",
+      "url": "https://www.hubbell.com/wiringdevice-kellems/en/products/locking-devices-twist-lock-marine-grade-ship-to-shore-cableset-30a-125v-2-pole-3-wire-grounding-l5-30-yellow/p/19415206"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

@@ -1,0 +1,80 @@
+{
+  "slug": "polyform-f-series-fenders",
+  "name": "F-Series Fenders",
+  "brand": "Polyform",
+  "category": "fenders",
+  "photo": null,
+  "description": "A twin-eye cylindrical vinyl fender made in twelve sizes, for boats from 20 ft (6 m) to 70 ft (21 m) and up. It is the series Polyform builds for boats that stay in the water at exposed moorings, and it is the only Polyform fender series with sizes for boats over 60 ft (18 m).",
+  "specs": [
+    {
+      "label": "Sizes",
+      "value": "12 (F-1 to F-13)",
+      "source": "https://polyformus.com/products/f-series-boat-fender-f-1-standard-blue-ropehold"
+    },
+    {
+      "label": "Diameter",
+      "value": "6.0 in to 29.0 in (about 152 to 737 mm)",
+      "source": "https://polyformus.com/products/f-series-boat-fender-f-1-standard-blue-ropehold"
+    },
+    {
+      "label": "Length",
+      "value": "24.0 in to 76.5 in (about 610 to 1943 mm)",
+      "source": "https://polyformus.com/products/f-series-boat-fender-f-1-standard-blue-ropehold"
+    },
+    {
+      "label": "Weight",
+      "value": "2.6 lb to 62.7 lb (about 1.2 to 28.4 kg)",
+      "source": "https://polyformus.com/products/f-series-boat-fender-f-1-standard-blue-ropehold"
+    },
+    {
+      "label": "Recommended boat length",
+      "value": "20 ft to 70 ft and up (about 6 m to 21 m and up)",
+      "source": "https://polyformus.com/products/f-series-boat-fender-f-1-standard-blue-ropehold"
+    },
+    {
+      "label": "Attachment",
+      "value": "Twin eye, vertical or horizontal",
+      "source": "https://polyformus.com/products/f-series-boat-fender-f-1-standard-blue-ropehold"
+    },
+    {
+      "label": "Eye diameter",
+      "value": "0.7 in (F-1) to 1.2 in (F-13), about 18 to 30 mm",
+      "source": "https://polyformus.com/products/f-series-boat-fender-f-1-standard-blue-ropehold"
+    },
+    {
+      "label": "Inflation pressure",
+      "value": "2.1 psi (0.15 bar)",
+      "source": "https://polyformus.com/pages/boat-fender-buoy-inflation-guide"
+    },
+    {
+      "label": "Warranty",
+      "value": "For as long as the original purchaser owns it",
+      "source": "https://polyformus.com/pages/warranty"
+    },
+    {
+      "label": "Country of manufacture",
+      "value": "USA",
+      "source": "https://polyformus.com/products/f-series-boat-fender-f-1-standard-blue-ropehold"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "makerUrl": "https://polyformus.com/",
+  "sources": [
+    {
+      "title": "Polyform US F-Series boat fender: features and size chart",
+      "url": "https://polyformus.com/products/f-series-boat-fender-f-1-standard-blue-ropehold"
+    },
+    {
+      "title": "Boat Fender and Buoy Inflation Guide",
+      "url": "https://polyformus.com/pages/boat-fender-buoy-inflation-guide"
+    },
+    {
+      "title": "Polyform US warranty",
+      "url": "https://polyformus.com/pages/warranty"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

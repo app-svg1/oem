@@ -1,0 +1,36 @@
+{
+  "slug": "epifanes-poly-urethane-clear",
+  "name": "Poly-urethane Clear Gloss (or Satin)",
+  "brand": "Epifanes",
+  "category": "marine-varnish",
+  "photo": null,
+  "suitedTo": "Maximum hardness on plywood, tables and cabin soles (2-component)",
+  "specs": [
+    {
+      "label": "Pack",
+      "value": "750 g kit (500 g base + 250 g reactor), 2:1 by weight",
+      "source": "https://www.epifanes.com/page/clear-gloss-or-satin"
+    },
+    {
+      "label": "Recoat",
+      "value": "Between 24 and 48 hours without sanding; after 48 hours always sand",
+      "source": "https://www.epifanes.com/page/painting-wood"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "makerUrl": "https://www.epifanes.com/",
+  "sources": [
+    {
+      "title": "Epifanes PU Clear Gloss or Satin (Epifanes North America)",
+      "url": "https://www.epifanes.com/page/clear-gloss-or-satin"
+    },
+    {
+      "title": "Epifanes: Painting Wood (varnish systems, thinning and maintenance)",
+      "url": "https://www.epifanes.com/page/painting-wood"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

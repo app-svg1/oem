@@ -1,0 +1,25 @@
+{
+  "slug": "perko-searchlights",
+  "name": "Searchlights (Solar Ray and XR Series)",
+  "brand": "Perko",
+  "category": "spotlights-and-floodlights",
+  "photo": null,
+  "description": "Solar Ray incandescent and XR Series xenon searchlights.",
+  "models": [
+    "Solar Ray",
+    "XR Series"
+  ],
+  "specs": [],
+  "specsCheckedOn": "2026-11-10",
+  "makerUrl": "https://www.perko.com",
+  "sources": [
+    {
+      "title": "Perko: Searchlights",
+      "url": "https://www.perko.com/catalog/category/searchlights/"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

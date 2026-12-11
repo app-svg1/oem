@@ -9,7 +9,7 @@ These photos stand in for the Stitch design's images until the real ones are sho
 | `public/photos/categories/lithium-batteries.jpg` | Home tile | `content/categories.json` | Sportsman Boats product photo (battery install) |
 | `public/photos/categories/bilge-pumps.jpg` | Home tile | `content/categories.json` | BoatUS article photo |
 | `public/photos/categories/ceramic-coatings.jpg` | Home tile | `content/categories.json` | Sportsman Boats product photo |
-| `public/photos/categories/boat-covers.jpg` | Home tile | `content/categories.json` | Pexels photo 19750385 |
+| `public/photos/categories/boat-covers.jpg` | Not used: the boat covers category was dropped on 2026-12-11. Kept in case it comes back | — | Pexels photo 19750385 |
 
 None of these are cleared for commercial use. They show other companies' boats and branding, so swap them before the site goes public.
 

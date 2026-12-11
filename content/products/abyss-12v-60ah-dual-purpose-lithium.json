@@ -1,0 +1,47 @@
+{
+  "slug": "abyss-12v-60ah-dual-purpose-lithium",
+  "name": "12V 60Ah Dual Purpose Lithium Marine Battery",
+  "brand": "Abyss Battery",
+  "category": "lithium-batteries",
+  "photo": null,
+  "suitedTo": "16 ft skiff, jon boat or small center console: one outboard, light electronics",
+  "specs": [
+    {
+      "label": "Capacity",
+      "value": "60Ah (768Wh)",
+      "source": "https://www.abyssbattery.com/products/12v-60ah-dual-purpose-marine-lithium-battery"
+    },
+    {
+      "label": "Group size",
+      "value": "Group 22NF, 9.02 x 5.43 x 8.19 in",
+      "source": "https://www.abyssbattery.com/products/12v-60ah-dual-purpose-marine-lithium-battery"
+    },
+    {
+      "label": "Approximate weight",
+      "value": "14.64 lbs (6.64 kg)",
+      "source": "https://www.abyssbattery.com/products/12v-60ah-dual-purpose-marine-lithium-battery"
+    },
+    {
+      "label": "Max. continuous discharge current",
+      "value": "150A",
+      "source": "https://www.abyssbattery.com/products/12v-60ah-dual-purpose-marine-lithium-battery"
+    },
+    {
+      "label": "Cranking current",
+      "value": "800A (300ms)",
+      "source": "https://www.abyssbattery.com/products/12v-60ah-dual-purpose-marine-lithium-battery"
+    }
+  ],
+  "specsCheckedOn": "2026-11-27",
+  "makerUrl": "https://www.abyssbattery.com",
+  "sources": [
+    {
+      "title": "ABYSS 12V 60Ah Dual Purpose Lithium Marine Battery: product page and specifications",
+      "url": "https://www.abyssbattery.com/products/12v-60ah-dual-purpose-marine-lithium-battery"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

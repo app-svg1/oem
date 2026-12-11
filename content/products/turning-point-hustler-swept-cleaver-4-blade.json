@@ -1,0 +1,37 @@
+{
+  "slug": "turning-point-hustler-swept-cleaver-4-blade",
+  "name": "Hustler Swept Cleaver (4 blade)",
+  "brand": "Turning Point",
+  "category": "propellers",
+  "photo": null,
+  "suitedTo": "Ski, wakeboard, tri-toon and bay boats with 40-150 hp that need hole shot and stern lift",
+  "specs": [
+    {
+      "label": "Engine range",
+      "value": "40-150 hp",
+      "source": "https://turningpointpropellers.com/_CONTENT/hustler-aluminum-boat-propellers.php"
+    },
+    {
+      "label": "Gearcase",
+      "value": "4.25 in",
+      "source": "https://turningpointpropellers.com/_CONTENT/hustler-aluminum-boat-propellers.php"
+    },
+    {
+      "label": "Blades",
+      "value": "4",
+      "source": "https://turningpointpropellers.com/_CONTENT/hustler-aluminum-boat-propellers.php"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "makerUrl": "https://www.turningpointpropellers.com",
+  "sources": [
+    {
+      "title": "Turning Point Propellers: Hustler aluminum boat propellers",
+      "url": "https://turningpointpropellers.com/_CONTENT/hustler-aluminum-boat-propellers.php"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

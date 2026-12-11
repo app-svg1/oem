@@ -1,0 +1,47 @@
+{
+  "slug": "rule-mate-rm1500a-rm2000a",
+  "name": "Rule-Mate RM1500A and RM2000A",
+  "brand": "Rule",
+  "category": "bilge-pumps",
+  "photo": null,
+  "suitedTo": "Cruisers and sailboats of roughly 25 to 45 ft that want level sensing instead of a timed check",
+  "specs": [
+    {
+      "label": "Rated capacity",
+      "value": "RM1500A 1500 GPH (5678 LPH); RM2000A 2000 GPH (7571 LPH)",
+      "source": "https://amp.xylem.com/asset/170093f3-cd75-44ce-b6c2-d7c21afdf4b7/User-Guide-Rule-Mate-1500-2000-GPH.pdf"
+    },
+    {
+      "label": "Output at 3.35 ft / 6.7 ft head",
+      "value": "RM1500A 1200 / 680 GPH; RM2000A 1620 / 1300 GPH",
+      "source": "https://amp.xylem.com/asset/170093f3-cd75-44ce-b6c2-d7c21afdf4b7/User-Guide-Rule-Mate-1500-2000-GPH.pdf"
+    },
+    {
+      "label": "Current draw at 12 V",
+      "value": "RM1500A 4.8 A; RM2000A 8.4 A",
+      "source": "https://amp.xylem.com/asset/170093f3-cd75-44ce-b6c2-d7c21afdf4b7/User-Guide-Rule-Mate-1500-2000-GPH.pdf"
+    },
+    {
+      "label": "Fuse",
+      "value": "RM1500A 10 A; RM2000A 15 A",
+      "source": "https://amp.xylem.com/asset/170093f3-cd75-44ce-b6c2-d7c21afdf4b7/User-Guide-Rule-Mate-1500-2000-GPH.pdf"
+    },
+    {
+      "label": "24 V version",
+      "value": "RM2000A-24, 4.0 A at 24 V, 7.5 A fuse",
+      "source": "https://amp.xylem.com/asset/170093f3-cd75-44ce-b6c2-d7c21afdf4b7/User-Guide-Rule-Mate-1500-2000-GPH.pdf"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "makerUrl": "https://www.xylem.com/rule",
+  "sources": [
+    {
+      "title": "Rule-Mate RM1500A-RM2000A user guide (Xylem)",
+      "url": "https://amp.xylem.com/asset/170093f3-cd75-44ce-b6c2-d7c21afdf4b7/User-Guide-Rule-Mate-1500-2000-GPH.pdf"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

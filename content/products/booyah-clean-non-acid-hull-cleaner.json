@@ -1,0 +1,41 @@
+{
+  "slug": "booyah-clean-non-acid-hull-cleaner",
+  "name": "Non-Acid Instant Hull Cleaner",
+  "brand": "BOOYAH Clean",
+  "category": "boat-cleaners",
+  "photo": null,
+  "suitedTo": "Yellow or brown waterline stain, cleaned with the boat in the slip",
+  "specs": [
+    {
+      "label": "Dwell time",
+      "value": "2 minutes, then rinse with fresh water",
+      "source": "https://www.booyahclean.com/products/booyah-instant-hull-cleaner"
+    },
+    {
+      "label": "Sizes",
+      "value": "1 U.S. quart (32 fl oz) and 1 U.S. gallon, each with a trigger sprayer",
+      "source": "https://www.booyahclean.com/products/booyah-instant-hull-cleaner"
+    },
+    {
+      "label": "Trailers",
+      "value": "Safe for aluminum, galvanized or painted trailers",
+      "source": "https://www.booyahclean.com/products/booyah-instant-hull-cleaner"
+    }
+  ],
+  "specsCheckedOn": "2026-12-08",
+  "makerUrl": "https://www.booyahclean.com",
+  "sources": [
+    {
+      "title": "BOOYAH Clean Non-Acid Instant Hull Cleaner product page",
+      "url": "https://www.booyahclean.com/products/booyah-instant-hull-cleaner"
+    },
+    {
+      "title": "Safer Choice and Direct Release",
+      "url": "https://www.booyahclean.com/pages/safer-choice"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

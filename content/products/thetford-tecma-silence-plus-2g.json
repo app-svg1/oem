@@ -1,0 +1,50 @@
+{
+  "slug": "thetford-tecma-silence-plus-2g",
+  "name": "Tecma Silence Plus 2G",
+  "brand": "Thetford",
+  "category": "marine-toilets",
+  "photo": null,
+  "specs": [
+    {
+      "label": "Type",
+      "value": "Electric macerator",
+      "source": "https://www.thetfordmarine.com/us/product/silence-plus-2g/"
+    },
+    {
+      "label": "Rinse water",
+      "value": "Inlet solenoid (centralised system) or inlet pump (raw water)",
+      "source": "https://www.thetfordmarine.com/us/product/silence-plus-2g/"
+    },
+    {
+      "label": "Voltage",
+      "value": "12 or 24 V dc",
+      "source": "https://www.thetfordmarine.com/us/product/silence-plus-2g/"
+    },
+    {
+      "label": "Fuse or breaker at 12 V",
+      "value": "40 A recommended for the outlet pump",
+      "source": "https://www.thetfordmarine.com/us/product/silence-plus-2g/"
+    },
+    {
+      "label": "Water per flush",
+      "value": "0.5-2.7 L (0.1-0.7 gal)",
+      "source": "https://www.thetfordmarine.com/us/product/silence-plus-2g/"
+    },
+    {
+      "label": "Discharge hose",
+      "value": "Not stated; outlet duck bill valve requires 1.5 in ID",
+      "source": "https://www.thetfordmarine.com/us/product/silence-plus-2g/"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "sources": [
+    {
+      "title": "Thetford Marine: Tecma Silence Plus 2G",
+      "url": "https://www.thetfordmarine.com/us/product/silence-plus-2g/"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

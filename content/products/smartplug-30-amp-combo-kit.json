@@ -1,0 +1,87 @@
+{
+  "slug": "smartplug-30-amp-combo-kit",
+  "name": "30 Amp Combo Kit (B30ASSY)",
+  "brand": "SmartPlug",
+  "category": "shore-power-cords",
+  "photo": null,
+  "description": "A boat-side inlet and a matching cord-end connector sold together, so a boat with a 30 amp twist-type inlet can be converted while keeping its existing cable. The plug pushes straight in, locks with side clips and seals with gaskets in both the inlet cover and the plug body.",
+  "specs": [
+    {
+      "label": "Part numbers",
+      "value": "B30ASSY (30A), B50ASSY (50A)",
+      "source": "https://smartplug.com/smartplug-combokit/"
+    },
+    {
+      "label": "Contents",
+      "value": "SmartPlug inlet and SmartPlug connector",
+      "source": "https://smartplug.com/categories/boat/"
+    },
+    {
+      "label": "Inlet finishes",
+      "value": "Stainless steel, white, black, grey",
+      "source": "https://smartplug.com/smartplug-combokit/"
+    },
+    {
+      "label": "Contact area",
+      "value": "Over 27 times a traditional twist-type connector (SmartPlug's figure)",
+      "source": "https://smartplug.com/faqs/"
+    },
+    {
+      "label": "Ingress rating (30A/125V inlet)",
+      "value": "IP56",
+      "source": "https://smartplug.com/articles/smartplug-inlets-embody-safety-and-technology/"
+    },
+    {
+      "label": "Locking",
+      "value": "Side clips, push-in",
+      "source": "https://smartplug.com/smartplug-combokit/"
+    },
+    {
+      "label": "Materials",
+      "value": "316 stainless external metals, nickel-plated brass pins, Valox 553U resin",
+      "source": "https://smartplug.com/articles/why-does-smartplug-use-316-stainless-steel/"
+    },
+    {
+      "label": "Installation",
+      "value": "Flange matches twist-type hole pattern; about 30 minutes",
+      "source": "https://smartplug.com/smartplug-combokit/"
+    },
+    {
+      "label": "Warranty",
+      "value": "7 years, limited, original purchaser",
+      "source": "https://smartplug.com/warranty/"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "makerUrl": "https://smartplug.com/categories/boat/",
+  "sources": [
+    {
+      "title": "SmartPlug Combo Kit (B30ASSY, B50ASSY)",
+      "url": "https://smartplug.com/smartplug-combokit/"
+    },
+    {
+      "title": "SmartPlug Boat product range",
+      "url": "https://smartplug.com/categories/boat/"
+    },
+    {
+      "title": "SmartPlug FAQs",
+      "url": "https://smartplug.com/faqs/"
+    },
+    {
+      "title": "SmartPlug: Inlets Embody Safety and Technology (30A/125V inlet, IP56)",
+      "url": "https://smartplug.com/articles/smartplug-inlets-embody-safety-and-technology/"
+    },
+    {
+      "title": "SmartPlug: Why Does SmartPlug Use 316 Stainless Steel?",
+      "url": "https://smartplug.com/articles/why-does-smartplug-use-316-stainless-steel/"
+    },
+    {
+      "title": "SmartPlug warranty",
+      "url": "https://smartplug.com/warranty/"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

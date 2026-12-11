@@ -1,0 +1,56 @@
+{
+  "slug": "rule-209b-livewell-baitwell-pump-1600-gph",
+  "name": "209B and 209FDP 1600 GPH Livewell/Baitwell Pump",
+  "brand": "Rule",
+  "category": "livewell-pumps",
+  "photo": null,
+  "suitedTo": "40 ft sportfishing boat: large or multiple bait tanks on a seacock",
+  "specs": [
+    {
+      "label": "Flow",
+      "value": "1600 GPH (6056 LPH)",
+      "source": "https://www.xylem.com/siteassets/brand/rule/resources/manual/rule-tournament-series-iom-950-0062_rev_b.pdf"
+    },
+    {
+      "label": "Current",
+      "value": "5.0 A (209B), 4.9 A (209FDP), both at 13.5 V",
+      "source": "https://www.xylem.com/siteassets/brand/rule/resources/manual/rule-tournament-series-iom-950-0062_rev_b.pdf"
+    },
+    {
+      "label": "Fuse",
+      "value": "15 A",
+      "source": "https://www.xylem.com/siteassets/brand/rule/resources/manual/rule-tournament-series-iom-950-0062_rev_b.pdf"
+    },
+    {
+      "label": "Wire",
+      "value": "14 AWG (2.5 mm2) for normal installations",
+      "source": "https://www.xylem.com/siteassets/brand/rule/resources/manual/rule-tournament-series-iom-950-0062_rev_b.pdf"
+    },
+    {
+      "label": "Connection",
+      "value": "1 in NPT seacock, 1 1/8 in smooth wall hose",
+      "source": "https://www.xylem.com/siteassets/brand/rule/resources/manual/rule-tournament-series-iom-950-0062_rev_b.pdf"
+    },
+    {
+      "label": "Pump type",
+      "value": "209B bronze base, 209FDP dual port",
+      "source": "https://www.xylem.com/siteassets/brand/rule/resources/specification/tournament-series-model-number-table.pdf"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "makerUrl": "https://www.xylem.com/rule",
+  "sources": [
+    {
+      "title": "Rule 1600 GPH Livewell/Baitwell Pump instruction guide, models 209B and 209FDP (Xylem)",
+      "url": "https://www.xylem.com/siteassets/brand/rule/resources/manual/rule-tournament-series-iom-950-0062_rev_b.pdf"
+    },
+    {
+      "title": "Rule Tournament Series livewell/baitwell pumps model number table (Xylem)",
+      "url": "https://www.xylem.com/siteassets/brand/rule/resources/specification/tournament-series-model-number-table.pdf"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

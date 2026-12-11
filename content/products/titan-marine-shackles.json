@@ -1,0 +1,25 @@
+{
+  "slug": "titan-marine-shackles",
+  "name": "Marine shackles",
+  "brand": "Titan Marine Products",
+  "category": "anchors",
+  "photo": null,
+  "description": "Forged, hot dip galvanized bow (anchor) and D (chain) shackles in standard and high-strength versions.",
+  "models": [
+    "Standard Shackles",
+    "High Strength Shackles"
+  ],
+  "specs": [],
+  "specsCheckedOn": "2026-11-10",
+  "makerUrl": "https://titanmarineproducts.com/",
+  "sources": [
+    {
+      "title": "Titan Marine Products: Marine shackles",
+      "url": "https://titanmarineproducts.com/marine-shackles/"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

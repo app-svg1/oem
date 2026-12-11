@@ -1,0 +1,37 @@
+{
+  "slug": "bennett-sport-m80-m120-hydraulic",
+  "name": "Sport M80 and M120 Hydraulic Trim Tab Systems",
+  "brand": "Bennett",
+  "category": "trim-tabs",
+  "photo": null,
+  "suitedTo": "Bass boats, flats boats and other small boats with little transom space, 17-23 ft",
+  "specs": [
+    {
+      "label": "M80 size",
+      "value": "8 x 10 in",
+      "source": "https://bennetttrimtabs.com/product/sport-m80-m120-limited-space-hydraulic-trim-systems/"
+    },
+    {
+      "label": "M120 size",
+      "value": "10 x 12 in",
+      "source": "https://bennetttrimtabs.com/product/sport-m80-m120-limited-space-hydraulic-trim-systems/"
+    },
+    {
+      "label": "Set contents",
+      "value": "2 trim plane assemblies, 2 hydraulic actuators (A1200SRC), 1 hydraulic power unit (V351HPU1), tubing and hardware",
+      "source": "https://bennetttrimtabs.com/product/sport-m80-m120-limited-space-hydraulic-trim-systems/"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "makerUrl": "https://bennetttrimtabs.com",
+  "sources": [
+    {
+      "title": "Bennett Sport (M80/M120) Limited Space Hydraulic Trim Systems",
+      "url": "https://bennetttrimtabs.com/product/sport-m80-m120-limited-space-hydraulic-trim-systems/"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

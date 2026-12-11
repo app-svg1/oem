@@ -1,0 +1,25 @@
+{
+  "slug": "wera-torque-tools",
+  "name": "Click Torque and Safe-Torque tools",
+  "brand": "Wera",
+  "category": "hand-tools",
+  "photo": null,
+  "description": "Click Torque torque wrenches and the Safe-Torque range, which includes a torque wrench and a Speed torque screwdriver.",
+  "models": [
+    "Click Torque",
+    "Safe-Torque"
+  ],
+  "specs": [],
+  "specsCheckedOn": "2026-11-10",
+  "makerUrl": "https://www.wera.de/en/",
+  "sources": [
+    {
+      "title": "Wera Tools: Kraftform screwdrivers",
+      "url": "https://www.wera.de/en/tools/wera-specials"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

@@ -1,0 +1,40 @@
+{
+  "slug": "star-brite-heavy-duty-boat-wash",
+  "name": "Heavy Duty Boat Wash Concentrate",
+  "brand": "Star brite",
+  "category": "boat-soaps",
+  "photo": null,
+  "specs": [
+    {
+      "label": "Dilution",
+      "value": "1 oz per gallon of water; more for heavier cleaning",
+      "source": "https://www.starbrite.com/products/star-brite-concentrated-boat-wash-fresh-blueberry-scent"
+    },
+    {
+      "label": "Surfaces",
+      "value": "Fiberglass, vinyl, aluminum, teak, metal, plastic, painted surfaces",
+      "source": "https://www.starbrite.com/products/star-brite-concentrated-boat-wash-fresh-blueberry-scent"
+    },
+    {
+      "label": "EPA Safer Choice",
+      "value": "No Safer Choice statement on the page; described as phosphate-free",
+      "source": "https://www.starbrite.com/products/star-brite-concentrated-boat-wash-fresh-blueberry-scent"
+    },
+    {
+      "label": "Sizes",
+      "value": "16 oz, 1 gal",
+      "source": "https://www.starbrite.com/products/star-brite-concentrated-boat-wash-fresh-blueberry-scent"
+    }
+  ],
+  "specsCheckedOn": "2026-12-08",
+  "sources": [
+    {
+      "title": "Star brite Heavy Duty Boat Wash Concentrate product page",
+      "url": "https://www.starbrite.com/products/star-brite-concentrated-boat-wash-fresh-blueberry-scent"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

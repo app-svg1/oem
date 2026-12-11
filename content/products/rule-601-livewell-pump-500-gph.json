@@ -1,0 +1,46 @@
+{
+  "slug": "rule-601-livewell-pump-500-gph",
+  "name": "601C / 601STC / 601FC Livewell Pump (500 GPH)",
+  "brand": "Rule",
+  "category": "livewell-pumps",
+  "photo": null,
+  "suitedTo": "16 ft skiff or small bay boat: livewell under about 40 gallons",
+  "specs": [
+    {
+      "label": "Open flow",
+      "value": "500 GPH (1892 LPH)",
+      "source": "https://www.xylem.com/siteassets/brand/rule/resources/manual/user-guide---livewell-pumps.pdf"
+    },
+    {
+      "label": "Flow at 3.3 ft",
+      "value": "425 GPH (1609 LPH)",
+      "source": "https://www.xylem.com/siteassets/brand/rule/resources/manual/user-guide---livewell-pumps.pdf"
+    },
+    {
+      "label": "Amp draw at 12 V DC",
+      "value": "3.0 A",
+      "source": "https://www.xylem.com/siteassets/brand/rule/resources/brochure/rule-livewell-sales-flyer-950-0040-rev-a.pdf"
+    },
+    {
+      "label": "Fuse",
+      "value": "5 A",
+      "source": "https://www.xylem.com/siteassets/brand/rule/resources/manual/user-guide---livewell-pumps.pdf"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "makerUrl": "https://www.xylem.com/rule",
+  "sources": [
+    {
+      "title": "Rule Livewell Pumps: installation and operation manual, models 601, 603 and 605 (Xylem)",
+      "url": "https://www.xylem.com/siteassets/brand/rule/resources/manual/user-guide---livewell-pumps.pdf"
+    },
+    {
+      "title": "Rule Livewell Pumps sales flyer 950-0040 Rev A, 06/2025 (Xylem)",
+      "url": "https://www.xylem.com/siteassets/brand/rule/resources/brochure/rule-livewell-sales-flyer-950-0040-rev-a.pdf"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

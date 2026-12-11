@@ -1,0 +1,80 @@
+{
+  "slug": "epifanes-clear-varnish",
+  "name": "Clear Varnish (Clear Gloss) with Extra UV Filter",
+  "brand": "Epifanes",
+  "category": "marine-varnish",
+  "photo": null,
+  "description": "A traditional one-component high gloss yacht varnish based on tung oil, phenolic-modified alkyd resins and UV absorbers, for interior and exterior wood above the waterline. Epifanes describes it as famous for high gloss retention and long-lasting properties, even in tropical climates.",
+  "specs": [
+    {
+      "label": "Base",
+      "value": "Phenolic resin / alkyd resin / tung oil, oxidative drying",
+      "source": "https://www.epifanes.nl/include/php/download.php?filename=/UserFiles/product_files/45/en-001-epifanes-clear-varnish.pdf"
+    },
+    {
+      "label": "Solids",
+      "value": "52 ± 2% by volume",
+      "source": "https://www.epifanes.nl/include/php/download.php?filename=/UserFiles/product_files/45/en-001-epifanes-clear-varnish.pdf"
+    },
+    {
+      "label": "VOC",
+      "value": "370 g/l",
+      "source": "https://www.epifanes.nl/include/php/download.php?filename=/UserFiles/product_files/45/en-001-epifanes-clear-varnish.pdf"
+    },
+    {
+      "label": "Film per coat",
+      "value": "60-70 µm wet = 30-35 µm dry",
+      "source": "https://www.epifanes.nl/include/php/download.php?filename=/UserFiles/product_files/45/en-001-epifanes-clear-varnish.pdf"
+    },
+    {
+      "label": "Theoretical coverage",
+      "value": "15 m2 per litre at 35 µm dry",
+      "source": "https://www.epifanes.nl/include/php/download.php?filename=/UserFiles/product_files/45/en-001-epifanes-clear-varnish.pdf"
+    },
+    {
+      "label": "Application conditions",
+      "value": "5°C to 30°C; 50% to 85% relative humidity",
+      "source": "https://www.epifanes.nl/include/php/download.php?filename=/UserFiles/product_files/45/en-001-epifanes-clear-varnish.pdf"
+    },
+    {
+      "label": "Recoat",
+      "value": "24 hours at 20°C (40 hours at 10°C, 20 hours at 25°C)",
+      "source": "https://www.epifanes.nl/include/php/download.php?filename=/UserFiles/product_files/45/en-001-epifanes-clear-varnish.pdf"
+    },
+    {
+      "label": "Colour",
+      "value": "Transparent amber",
+      "source": "https://www.epifanes.nl/include/php/download.php?filename=/UserFiles/product_files/45/en-001-epifanes-clear-varnish.pdf"
+    },
+    {
+      "label": "Pack sizes",
+      "value": "250 ml, 500 ml, 1000 ml, 5000 ml",
+      "source": "https://www.epifanes.nl/include/php/download.php?filename=/UserFiles/product_files/45/en-001-epifanes-clear-varnish.pdf"
+    },
+    {
+      "label": "Shelf life",
+      "value": "3 years unopened, stored at 5-30°C",
+      "source": "https://www.epifanes.nl/include/php/download.php?filename=/UserFiles/product_files/45/en-001-epifanes-clear-varnish.pdf"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "makerUrl": "https://www.epifanes.com/",
+  "sources": [
+    {
+      "title": "Epifanes Clear Varnish (Epifanes North America)",
+      "url": "https://www.epifanes.com/page/clear-finishes"
+    },
+    {
+      "title": "Epifanes Clear Varnish technical data sheet EN-001 (September 2025)",
+      "url": "https://www.epifanes.nl/include/php/download.php?filename=/UserFiles/product_files/45/en-001-epifanes-clear-varnish.pdf"
+    },
+    {
+      "title": "Epifanes: Clear finishes",
+      "url": "https://www.epifanes.com/cle/clear-finishes"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

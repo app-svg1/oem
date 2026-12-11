@@ -1,0 +1,41 @@
+{
+  "slug": "bennett-performance-sport-tabs",
+  "name": "Performance Sport Tab Systems",
+  "brand": "Bennett",
+  "category": "trim-tabs",
+  "photo": null,
+  "suitedTo": "Performance boats in the 40-60 mph range",
+  "specs": [
+    {
+      "label": "Sizes",
+      "value": "12 x 9 in (ST9), 12 x 12 in (ST12), 12 x 16 in (ST16)",
+      "source": "https://bennetttrimtabs.com/product/performance-sport-tab-systems/"
+    },
+    {
+      "label": "Actuators",
+      "value": "2 to 4 hydraulic (A1101ARC)",
+      "source": "https://bennetttrimtabs.com/product/performance-sport-tab-systems/"
+    },
+    {
+      "label": "Speed range Bennett names",
+      "value": "40-60 mph",
+      "source": "https://bennetttrimtabs.com/tech-help/faq/"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "makerUrl": "https://bennetttrimtabs.com",
+  "sources": [
+    {
+      "title": "Bennett Performance Sport Tab Systems",
+      "url": "https://bennetttrimtabs.com/product/performance-sport-tab-systems/"
+    },
+    {
+      "title": "Bennett Marine: Frequently Asked Questions",
+      "url": "https://bennetttrimtabs.com/tech-help/faq/"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "zipwake-series-e",
+  "name": "Series E trim system",
+  "brand": "Zipwake",
+  "category": "trim-tabs",
+  "photo": null,
+  "specs": [
+    {
+      "label": "Type",
+      "value": "Electric interceptors with automatic control",
+      "source": "https://zipwake.com/series-e/"
+    },
+    {
+      "label": "Sizes",
+      "value": "12 interceptor models; 60 mm blade stroke",
+      "source": "https://zipwake.com/series-e/"
+    },
+    {
+      "label": "Boat length",
+      "value": "Planing and semi-planing boats and vessels up to 30 m (100 ft)",
+      "source": "https://zipwake.com/series-e/"
+    },
+    {
+      "label": "Helm control",
+      "value": "Control panel with automatic trim and motion control, included in the kit box",
+      "source": "https://zipwake.com/series-e/"
+    },
+    {
+      "label": "Where the electric motor sits",
+      "value": "Submersible servos inside each interceptor, below the waterline",
+      "source": "https://zipwake.com/series-e/"
+    },
+    {
+      "label": "Warranty",
+      "value": "2 years from the date of purchase",
+      "source": "https://zipwake.com/series-e/"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "sources": [
+    {
+      "title": "Zipwake Series E dynamic trim control system",
+      "url": "https://zipwake.com/series-e/"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

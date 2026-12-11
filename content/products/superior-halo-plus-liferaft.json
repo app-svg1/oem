@@ -1,0 +1,27 @@
+{
+  "slug": "superior-halo-plus-liferaft",
+  "name": "HALO+ Liferaft",
+  "brand": "Superior Life-Saving",
+  "category": "life-rafts",
+  "photo": null,
+  "description": "Built on the same hull as the HALO, with a full, automatically inflatable arch tube and canopy added, in 2, 4, 6 and 8 person sizes.",
+  "models": [
+    "HALO+ 2 Person",
+    "HALO+ 4 Person",
+    "HALO+ 6 Person",
+    "HALO+ 8 Person"
+  ],
+  "specs": [],
+  "specsCheckedOn": "2026-11-10",
+  "makerUrl": "https://superiorlifesaving.com/",
+  "sources": [
+    {
+      "title": "Superior Life-Saving Equipment: HALO+",
+      "url": "https://superiorlifesaving.com/pages/halo-1"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

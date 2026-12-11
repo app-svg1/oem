@@ -1,0 +1,41 @@
+{
+  "slug": "smartplug-dual-configuration-cordset-30a",
+  "name": "Dual Configuration Cordset, 30 Amp 125V",
+  "brand": "SmartPlug",
+  "category": "shore-power-cords",
+  "photo": null,
+  "suitedTo": "30 amp boat whose old cord is worn or heat-damaged",
+  "specs": [
+    {
+      "label": "Rating",
+      "value": "30 Amp 125V",
+      "source": "https://smartplug.com/dual-configuration-smartplug-cordset-w-shore-power-twist-type-connector/"
+    },
+    {
+      "label": "Lengths",
+      "value": "25 ft (7.6 m, C30253) and 50 ft (15.2 m)",
+      "source": "https://smartplug.com/dual-configuration-smartplug-cordset-w-shore-power-twist-type-connector/"
+    },
+    {
+      "label": "Conductors",
+      "value": "Tinned copper",
+      "source": "https://smartplug.com/dual-configuration-smartplug-cordset-w-shore-power-twist-type-connector/"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "makerUrl": "https://smartplug.com/categories/boat/",
+  "sources": [
+    {
+      "title": "SmartPlug Dual Configuration Cordset with Shore Power Twist-Type Connector",
+      "url": "https://smartplug.com/dual-configuration-smartplug-cordset-w-shore-power-twist-type-connector/"
+    },
+    {
+      "title": "SmartPlug: Cordsets Are Easier and More Efficient to Use",
+      "url": "https://smartplug.com/articles/smartplug-cordsets-are-easier-more-efficient-to-use/"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

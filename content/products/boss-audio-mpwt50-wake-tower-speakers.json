@@ -1,0 +1,37 @@
+{
+  "slug": "boss-audio-mpwt50-wake-tower-speakers",
+  "name": "MPWT50 5.25 in Wake Tower Speakers",
+  "brand": "BOSS Audio",
+  "category": "marine-speakers",
+  "photo": null,
+  "suitedTo": "Wakeboard tower or T-top pipework",
+  "specs": [
+    {
+      "label": "Ingress rating",
+      "value": "IPX6",
+      "source": "https://bossaudio.com/products/791489129169"
+    },
+    {
+      "label": "Power",
+      "value": "500 watts max per pair",
+      "source": "https://bossaudio.com/products/791489129169"
+    },
+    {
+      "label": "Drivers",
+      "value": "5.25 in (133 mm) midbass, 1 in (25 mm) dome tweeter",
+      "source": "https://bossaudio.com/products/791489129169"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "makerUrl": "https://bossaudio.com/",
+  "sources": [
+    {
+      "title": "BOSS Audio MPWT50 wake tower speakers product page",
+      "url": "https://bossaudio.com/products/791489129169"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

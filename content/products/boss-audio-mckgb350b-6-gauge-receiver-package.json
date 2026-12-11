@@ -1,0 +1,51 @@
+{
+  "slug": "boss-audio-mckgb350b-6-gauge-receiver-package",
+  "name": "MCKGB350B.6 Gauge Receiver and 6.5 in Speaker Package",
+  "brand": "BOSS Audio",
+  "category": "marine-stereos",
+  "photo": null,
+  "suitedTo": "16 ft skiff, jon boat or tender: one hole in the console, no amplifier",
+  "specs": [
+    {
+      "label": "Receiver cutout",
+      "value": "3 in (76 mm) round",
+      "source": "https://bossaudio.com/products/791489123013"
+    },
+    {
+      "label": "Receiver ingress rating",
+      "value": "IPX6",
+      "source": "https://bossaudio.com/products/791489123013"
+    },
+    {
+      "label": "Receiver output",
+      "value": "60 watts x 4 channels (max)",
+      "source": "https://bossaudio.com/products/791489123013"
+    },
+    {
+      "label": "Speakers",
+      "value": "One pair of 6.5 in, 180 watts max and 90 watts RMS power handling per pair",
+      "source": "https://bossaudio.com/products/791489123013"
+    },
+    {
+      "label": "Maximum current consumption (MGR350B receiver)",
+      "value": "15 A",
+      "source": "https://images.salsify.com/image/upload/s--deB32dhh--/flggvgzlyw057dknqe2t.pdf"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "makerUrl": "https://bossaudio.com/",
+  "sources": [
+    {
+      "title": "BOSS Audio MCKGB350B.6 gauge receiver and speaker package product page",
+      "url": "https://bossaudio.com/products/791489123013"
+    },
+    {
+      "title": "BOSS Audio MGR350B user manual (official PDF linked from the BOSS product page)",
+      "url": "https://images.salsify.com/image/upload/s--deB32dhh--/flggvgzlyw057dknqe2t.pdf"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

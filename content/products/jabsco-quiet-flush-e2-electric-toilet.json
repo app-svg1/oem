@@ -1,0 +1,123 @@
+{
+  "slug": "jabsco-quiet-flush-e2-electric-toilet",
+  "name": "Quiet Flush E2 Electric Marine Toilet",
+  "brand": "Jabsco",
+  "category": "marine-toilets",
+  "photo": null,
+  "description": "An electric macerating toilet with a separate rinse supply and discharge pump, a touch panel with eco, normal and dry-bowl functions, and a quick-release pump. It comes in compact and regular bowls, 12 V or 24 V, for on-board fresh water or for sea, river or lake water.",
+  "models": [
+    "38045-3092: Compact, fresh water (solenoid), 12 V, 25 A fuse",
+    "38045-3094: Compact, fresh water (solenoid), 24 V, 15 A fuse",
+    "38245-3092: Compact, sea/river/lake water (rinse pump), 12 V",
+    "38245-3094: Compact, sea/river/lake water (rinse pump), 24 V",
+    "38045-4192: Regular, composite seat with slow close lid, fresh water (solenoid), 12 V",
+    "38045-4194: Regular, composite seat with slow close lid, fresh water (solenoid), 24 V",
+    "38245-4192: Regular, composite seat with slow close lid, sea/river/lake water (rinse pump), 12 V",
+    "38245-4194: Regular, composite seat with slow close lid, sea/river/lake water (rinse pump), 24 V"
+  ],
+  "specs": [
+    {
+      "label": "Type",
+      "value": "Electric, centrifugal macerating discharge pump with separate rinse valve or rinse pump",
+      "source": "https://www.xylem.com/siteassets/brand/jabsco/resources/technical-brochure/quiet-flush-e2-technical-datasheet.pdf"
+    },
+    {
+      "label": "Voltage",
+      "value": "12 Vdc or 24 Vdc",
+      "source": "https://www.xylem.com/siteassets/brand/jabsco/resources/manual/user-guide-quiet-flush-e2.pdf"
+    },
+    {
+      "label": "Amp draw",
+      "value": "20 A at 12 V; 10 A at 24 V",
+      "source": "https://www.xylem.com/siteassets/brand/jabsco/resources/manual/user-guide-quiet-flush-e2.pdf"
+    },
+    {
+      "label": "Fuse / breaker",
+      "value": "25 A at 12 V; 15 A at 24 V",
+      "source": "https://www.xylem.com/siteassets/brand/jabsco/resources/manual/user-guide-quiet-flush-e2.pdf"
+    },
+    {
+      "label": "Water per flush",
+      "value": "Eco 1.0 L; Normal 2.0 L (about 1 and 2 US quarts)",
+      "source": "https://www.xylem.com/siteassets/brand/jabsco/resources/technical-brochure/quiet-flush-e2-technical-datasheet.pdf"
+    },
+    {
+      "label": "Bowl inlet",
+      "value": "19 mm (3/4 in) hose barb",
+      "source": "https://www.xylem.com/siteassets/brand/jabsco/resources/technical-brochure/quiet-flush-e2-technical-datasheet.pdf"
+    },
+    {
+      "label": "Waste discharge",
+      "value": "25 mm (1 in) hose barb, straight or 90 degree port; 38 mm (1.5 in) with adaptor",
+      "source": "https://www.xylem.com/siteassets/brand/jabsco/resources/technical-brochure/quiet-flush-e2-technical-datasheet.pdf"
+    },
+    {
+      "label": "Discharge pump open flow",
+      "value": "80 LPM (21 GPM); run-dry capable",
+      "source": "https://www.xylem.com/siteassets/brand/jabsco/resources/technical-brochure/quiet-flush-e2-technical-datasheet.pdf"
+    },
+    {
+      "label": "Maximum discharge head",
+      "value": "4 ft (1.2 m) total discharge head",
+      "source": "https://www.xylem.com/siteassets/brand/jabsco/resources/manual/user-guide-quiet-flush-e2.pdf"
+    },
+    {
+      "label": "Fresh water supply needed (solenoid version)",
+      "value": "Pressurised system capable of 3 GPM (11 LPM) or more",
+      "source": "https://www.xylem.com/siteassets/brand/jabsco/resources/manual/user-guide-quiet-flush-e2.pdf"
+    },
+    {
+      "label": "Compact model size and weight",
+      "value": "14.0 in high x 13.9 in wide x 16.3 in deep; 34.2 lb (15.5 kg)",
+      "source": "https://www.xylem.com/siteassets/brand/jabsco/resources/brochure/jabsco-qfe2-f100-473_rev_b.pdf"
+    },
+    {
+      "label": "Regular model size and weight",
+      "value": "14.4 in high x 14.8 in wide x 18.9 in deep; 38.6 lb (17.5 kg)",
+      "source": "https://www.xylem.com/siteassets/brand/jabsco/resources/brochure/jabsco-qfe2-f100-473_rev_b.pdf"
+    },
+    {
+      "label": "Bowl",
+      "value": "Glazed vitreous china",
+      "source": "https://www.xylem.com/siteassets/brand/jabsco/resources/technical-brochure/quiet-flush-e2-technical-datasheet.pdf"
+    },
+    {
+      "label": "Model numbers",
+      "value": "38045-3092, 38045-3094, 38045-4192, 38045-4194 (fresh water); 38245-3092, 38245-3094, 38245-4192, 38245-4194 (sea / river / lake water)",
+      "source": "https://www.xylem.com/siteassets/brand/jabsco/resources/brochure/jabsco-qfe2-f100-473_rev_b.pdf"
+    },
+    {
+      "label": "Warranty",
+      "value": "1 year from date of manufacture (Xylem limited warranty)",
+      "source": "https://www.xylem.com/siteassets/brand/jabsco/resources/manual/user-guide-quiet-flush-e2.pdf"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "makerUrl": "https://www.xylem.com/jabsco",
+  "sources": [
+    {
+      "title": "Xylem: Jabsco Quiet Flush E2 product page",
+      "url": "https://www.xylem.com/en-us/products--services/pumps-packaged-pump-systems/packaged-solutions/marine-toilets/quiet-flush-e2-marine-toilet/"
+    },
+    {
+      "title": "Jabsco Quiet Flush E2 technical data sheet",
+      "url": "https://www.xylem.com/siteassets/brand/jabsco/resources/technical-brochure/quiet-flush-e2-technical-datasheet.pdf"
+    },
+    {
+      "title": "Jabsco Quiet Flush E2 installation and operating manual",
+      "url": "https://www.xylem.com/siteassets/brand/jabsco/resources/manual/user-guide-quiet-flush-e2.pdf"
+    },
+    {
+      "title": "Jabsco Quiet Flush E2 brochure with model table and dimensions (F100-473 Rev B, 07/2025)",
+      "url": "https://www.xylem.com/siteassets/brand/jabsco/resources/brochure/jabsco-qfe2-f100-473_rev_b.pdf"
+    },
+    {
+      "title": "Jabsco: Marine toilets",
+      "url": "https://www.xylem.com/en-us/brand/jabsco/"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

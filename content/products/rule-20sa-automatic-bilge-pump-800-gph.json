@@ -1,0 +1,51 @@
+{
+  "slug": "rule-20sa-automatic-bilge-pump-800-gph",
+  "name": "Automatic Bilge Pump, 800 GPH (20SA)",
+  "brand": "Rule",
+  "category": "bilge-pumps",
+  "photo": null,
+  "suitedTo": "Skiffs, jon boats and other open boats under 18 ft",
+  "specs": [
+    {
+      "label": "Rated capacity",
+      "value": "800 GPH (3028 LPH)",
+      "source": "https://www.xylem.com/siteassets/brand/rule/resources/specification/automatic-bilge-pumps-model-number-table-072424.pdf.pdf"
+    },
+    {
+      "label": "Flow at 3.3 ft / 6.7 ft head",
+      "value": "790 GPH / 575 GPH",
+      "source": "https://www.xylem.com/siteassets/brand/rule/resources/manual/bilge-pump-standard-360-1100-gph.pdf"
+    },
+    {
+      "label": "Current draw and fuse",
+      "value": "3.4 A at 12 V; 7.5 A fuse",
+      "source": "https://www.xylem.com/siteassets/brand/rule/resources/specification/automatic-bilge-pumps-model-number-table-072424.pdf.pdf"
+    },
+    {
+      "label": "Hose diameter",
+      "value": "3/4 in (19 mm)",
+      "source": "https://www.xylem.com/siteassets/brand/rule/resources/specification/automatic-bilge-pumps-model-number-table-072424.pdf.pdf"
+    },
+    {
+      "label": "Height x width",
+      "value": "4.7 in (120 mm) x 2.9 in (74 mm)",
+      "source": "https://www.xylem.com/siteassets/brand/rule/resources/specification/automatic-bilge-pumps-model-number-table-072424.pdf.pdf"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "makerUrl": "https://www.xylem.com/rule",
+  "sources": [
+    {
+      "title": "Rule Automatic Bilge Pumps model number table",
+      "url": "https://www.xylem.com/siteassets/brand/rule/resources/specification/automatic-bilge-pumps-model-number-table-072424.pdf.pdf"
+    },
+    {
+      "title": "Rule 360-1100 GPH Bilge Pump instruction manual: wiring, fusing, plumbing and flow at head",
+      "url": "https://www.xylem.com/siteassets/brand/rule/resources/manual/bilge-pump-standard-360-1100-gph.pdf"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

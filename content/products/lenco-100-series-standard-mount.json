@@ -1,0 +1,50 @@
+{
+  "slug": "lenco-100-series-standard-mount",
+  "name": "100 Series Standard Mount Kits (12 V)",
+  "brand": "Lenco Marine",
+  "category": "trim-tabs",
+  "photo": null,
+  "specs": [
+    {
+      "label": "Type",
+      "value": "Electric trim tabs, 12 V",
+      "source": "https://lencomarine.navico.com/trim/100-series-trim-tab-kits/"
+    },
+    {
+      "label": "Sizes",
+      "value": "9 x 9 in to 12 x 36 in",
+      "source": "https://lencomarine.navico.com/trim/100-series-trim-tab-kits/"
+    },
+    {
+      "label": "Boat length",
+      "value": "14 ft to 69 ft (standard finish); 16 ft to 30 ft (electro-polished)",
+      "source": "https://lencomarine.navico.com/trim/100-series-trim-tab-kits/"
+    },
+    {
+      "label": "Helm control",
+      "value": "Not in the listed kit contents; kits with a switch are listed separately",
+      "source": "https://lencomarine.navico.com/trim/100-series-trim-tab-kits/"
+    },
+    {
+      "label": "Where the electric motor sits",
+      "value": "Electric actuators on the transom",
+      "source": "https://lencomarine.navico.com/trim/100-series-trim-tab-kits/"
+    },
+    {
+      "label": "Warranty",
+      "value": "5-year limited, from the original date of purchase",
+      "source": "https://lencomarine.navico.com/trim/100-series-trim-tab-kits/"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "sources": [
+    {
+      "title": "Lenco Marine: 100 Series Trim Tab Kits",
+      "url": "https://lencomarine.navico.com/trim/100-series-trim-tab-kits/"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

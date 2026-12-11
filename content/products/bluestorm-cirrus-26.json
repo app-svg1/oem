@@ -1,0 +1,45 @@
+{
+  "slug": "bluestorm-cirrus-26",
+  "name": "Cirrus 26",
+  "brand": "Bluestorm",
+  "category": "inflatable-pfds",
+  "photo": null,
+  "specs": [
+    {
+      "label": "Inflation",
+      "value": "Automatic/manual, manual override cap included",
+      "source": "https://bluestormusa.com/products/cirrus-27"
+    },
+    {
+      "label": "Buoyancy",
+      "value": "26 lb",
+      "source": "https://bluestormusa.com/products/cirrus-27"
+    },
+    {
+      "label": "USCG approval",
+      "value": "Type V with Type III performance; the owner's manual says it must be worn to count",
+      "source": "https://bluestormusa.com/products/cirrus-27"
+    },
+    {
+      "label": "Chest size",
+      "value": "30-56 in on the product page; 30 to 52 inches in the SL6F owner's manual",
+      "source": "https://bluestormusa.com/products/cirrus-27"
+    },
+    {
+      "label": "CO2 cylinder",
+      "value": "24 g (owner's manual)",
+      "source": "https://bluestormusa.com/products/cirrus-27"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "sources": [
+    {
+      "title": "Bluestorm Cirrus 26",
+      "url": "https://bluestormusa.com/products/cirrus-27"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

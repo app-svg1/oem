@@ -1,0 +1,32 @@
+{
+  "slug": "gtechniq-marine-synthetic-deck-sealant",
+  "name": "Marine Synthetic Deck Sealant",
+  "brand": "Gtechniq",
+  "category": "ceramic-coatings",
+  "photo": null,
+  "suitedTo": "Synthetic decking, where a slick hull coating must not be used",
+  "specs": [
+    {
+      "label": "Dry time",
+      "value": "6 hours",
+      "source": "https://www.gtechniq.co.uk/shop/marine/coating-sealants-marine/synthetic-deck-sealant/"
+    },
+    {
+      "label": "Sizes",
+      "value": "500 ml, 5 L",
+      "source": "https://www.gtechniq.co.uk/shop/marine/coating-sealants-marine/synthetic-deck-sealant/"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "makerUrl": "https://www.gtechniq.co.uk/marine/",
+  "sources": [
+    {
+      "title": "Gtechniq Marine Synthetic Deck Sealant",
+      "url": "https://www.gtechniq.co.uk/shop/marine/coating-sealants-marine/synthetic-deck-sealant/"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

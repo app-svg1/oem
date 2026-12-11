@@ -1,0 +1,37 @@
+{
+  "slug": "turning-point-express-mach3-9-9-to-74-hp",
+  "name": "Express Mach3 (9.9 hp Bigfoot to 74 hp)",
+  "brand": "Turning Point",
+  "category": "propellers",
+  "photo": null,
+  "suitedTo": "Small boat that wants stainless: 9.9 (bigfoot) to 74 hp",
+  "specs": [
+    {
+      "label": "Engine range",
+      "value": "9.9 (bigfoot)-74 hp",
+      "source": "https://turningpointpropellers.com/_CONTENT/express-stainless-steel-boat-propellers.php"
+    },
+    {
+      "label": "Gearcase",
+      "value": "3 in and 3.5 in",
+      "source": "https://turningpointpropellers.com/_CONTENT/express-stainless-steel-boat-propellers.php"
+    },
+    {
+      "label": "Material",
+      "value": "TP17 stainless steel",
+      "source": "https://turningpointpropellers.com/_CONTENT/express-stainless-steel-boat-propellers.php"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "makerUrl": "https://www.turningpointpropellers.com",
+  "sources": [
+    {
+      "title": "Turning Point Propellers: Express stainless steel boat propellers",
+      "url": "https://turningpointpropellers.com/_CONTENT/express-stainless-steel-boat-propellers.php"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

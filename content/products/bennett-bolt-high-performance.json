@@ -1,0 +1,37 @@
+{
+  "slug": "bennett-bolt-high-performance",
+  "name": "BOLT High Performance Trim Tab Systems",
+  "brand": "Bennett",
+  "category": "trim-tabs",
+  "photo": null,
+  "suitedTo": "Offshore boats that run hard and want electric tabs",
+  "specs": [
+    {
+      "label": "Sizes",
+      "value": "14 x 20 in (BOLT1420HD-OBI), 14 x 23 in (BOLT1423HD-OBI)",
+      "source": "https://bennetttrimtabs.com/product/bolt-high-performance-trim-tab-system/"
+    },
+    {
+      "label": "Tabs",
+      "value": "Electro-polished 10-gauge stainless steel",
+      "source": "https://bennetttrimtabs.com/product/bolt-high-performance-trim-tab-system/"
+    },
+    {
+      "label": "Actuators",
+      "value": "Four 12-volt adjustable upper hinge (BEA3000)",
+      "source": "https://bennetttrimtabs.com/product/bolt-high-performance-trim-tab-system/"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "makerUrl": "https://bennetttrimtabs.com",
+  "sources": [
+    {
+      "title": "Bennett BOLT High Performance Trim Tab Systems",
+      "url": "https://bennetttrimtabs.com/product/bolt-high-performance-trim-tab-system/"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

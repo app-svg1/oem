@@ -1,0 +1,41 @@
+{
+  "slug": "gtechniq-marine-ceramic-top",
+  "name": "Marine Ceramic Top",
+  "brand": "Gtechniq",
+  "category": "ceramic-coatings",
+  "photo": null,
+  "suitedTo": "Top layer over Ceramic Base, or the 40 ft cruiser that sits in the sun",
+  "specs": [
+    {
+      "label": "Usage",
+      "value": "5.5 to 7 ml per square metre (0.5 to 0.7 ml per square foot)",
+      "source": "https://www.gtechniq.co.uk/shop/marine/ceramic-coatings-marine/marine-ceramic-top/"
+    },
+    {
+      "label": "Bottle sizes",
+      "value": "50 ml, 250 ml",
+      "source": "https://www.gtechniq.co.uk/shop/marine/ceramic-coatings-marine/marine-ceramic-top/"
+    },
+    {
+      "label": "Shelf life",
+      "value": "Opened: use within 3 months. Unopened: use within 12 months",
+      "source": "https://www.gtechniq.co.uk/shop/marine/ceramic-coatings-marine/marine-ceramic-top/"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "makerUrl": "https://www.gtechniq.co.uk/marine/",
+  "sources": [
+    {
+      "title": "Gtechniq Marine Ceramic Top: description, usage and application",
+      "url": "https://www.gtechniq.co.uk/shop/marine/ceramic-coatings-marine/marine-ceramic-top/"
+    },
+    {
+      "title": "Gtechniq Marine Ceramic Base: description, usage, application and FAQs",
+      "url": "https://www.gtechniq.co.uk/shop/marine/ceramic-coatings-marine/marine-ceramic-base/"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

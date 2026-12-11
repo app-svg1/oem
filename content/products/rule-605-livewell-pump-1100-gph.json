@@ -1,0 +1,46 @@
+{
+  "slug": "rule-605-livewell-pump-1100-gph",
+  "name": "605C / 605STC / 605FC Livewell Pump (1100 GPH)",
+  "brand": "Rule",
+  "category": "livewell-pumps",
+  "photo": null,
+  "suitedTo": "Offshore center console with a 60 to 80 gallon bait tank",
+  "specs": [
+    {
+      "label": "Open flow",
+      "value": "1100 GPH (4163 LPH)",
+      "source": "https://www.xylem.com/siteassets/brand/rule/resources/manual/user-guide---livewell-pumps.pdf"
+    },
+    {
+      "label": "Flow at 3.3 ft",
+      "value": "825 GPH (3123 LPH)",
+      "source": "https://www.xylem.com/siteassets/brand/rule/resources/manual/user-guide---livewell-pumps.pdf"
+    },
+    {
+      "label": "Amp draw at 12 V DC",
+      "value": "4.7 A",
+      "source": "https://www.xylem.com/siteassets/brand/rule/resources/brochure/rule-livewell-sales-flyer-950-0040-rev-a.pdf"
+    },
+    {
+      "label": "Discharge hose barb",
+      "value": "1 1/8 in",
+      "source": "https://www.xylem.com/siteassets/brand/rule/resources/brochure/rule-livewell-sales-flyer-950-0040-rev-a.pdf"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "makerUrl": "https://www.xylem.com/rule",
+  "sources": [
+    {
+      "title": "Rule Livewell Pumps: installation and operation manual, models 601, 603 and 605 (Xylem)",
+      "url": "https://www.xylem.com/siteassets/brand/rule/resources/manual/user-guide---livewell-pumps.pdf"
+    },
+    {
+      "title": "Rule Livewell Pumps sales flyer 950-0040 Rev A, 06/2025 (Xylem)",
+      "url": "https://www.xylem.com/siteassets/brand/rule/resources/brochure/rule-livewell-sales-flyer-950-0040-rev-a.pdf"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

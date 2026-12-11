@@ -1,0 +1,50 @@
+{
+  "slug": "michigan-wheel-vortex-propeller",
+  "name": "Vortex Propeller (Series A to E)",
+  "brand": "Michigan Wheel",
+  "category": "propellers",
+  "photo": null,
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Aluminum, powder coated",
+      "source": "https://www.miwheel.com/propellers/outboard/vortex/"
+    },
+    {
+      "label": "Blade options",
+      "value": "3, 3 large diameter and 4 (Series E: 3 only)",
+      "source": "https://www.miwheel.com/propellers/outboard/vortex/"
+    },
+    {
+      "label": "Engine range",
+      "value": "9.9-35 HP outboards (Series E) up to V6/V8 outboards and sterndrives (Series A)",
+      "source": "https://www.miwheel.com/propellers/outboard/vortex/"
+    },
+    {
+      "label": "Hub",
+      "value": "Separate XHS / XHS II hub kit, sold separately (2020 catalog)",
+      "source": "https://www.miwheel.com/propellers/outboard/vortex/"
+    },
+    {
+      "label": "Rotation",
+      "value": "Right hand (2020 catalog)",
+      "source": "https://www.miwheel.com/propellers/outboard/vortex/"
+    },
+    {
+      "label": "Hub warranty",
+      "value": "1 year (propeller bushing, including XHS kit parts)",
+      "source": "https://www.miwheel.com/propellers/outboard/vortex/"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "sources": [
+    {
+      "title": "Michigan Wheel: Vortex series aluminum outboard propellers",
+      "url": "https://www.miwheel.com/propellers/outboard/vortex/"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

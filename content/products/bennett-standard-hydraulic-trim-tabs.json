@@ -1,0 +1,120 @@
+{
+  "slug": "bennett-standard-hydraulic-trim-tabs",
+  "name": "Standard (Classic) Hydraulic Trim Tab System",
+  "brand": "Bennett",
+  "category": "trim-tabs",
+  "photo": null,
+  "description": "A pair of stainless steel trim planes moved by hydraulic actuators from one hydraulic power unit inside the boat. It covers every size on Bennett's sizing chart except the Sport M80 and M120 tabs, so the same system suits a 15 ft (4.6 m) runabout and a 50 ft (15 m) cruiser.",
+  "models": [
+    "129: Tab set without controls, 12 x 9 in",
+    "189: Tab set without controls, 18 x 9 in",
+    "249: Tab set without controls, 24 x 9 in",
+    "309: Tab set without controls, 30 x 9 in",
+    "1212: Tab set without controls, 12 x 12 in",
+    "1812: Tab set without controls, 18 x 12 in",
+    "2412: Tab set without controls, 24 x 12 in",
+    "3012: Tab set without controls, 30 x 12 in",
+    "2412E: Tab set with ES2000 Euro-style rocker, 24 x 12 in",
+    "A1101A: Hydraulic actuator (2 per set)",
+    "V351HPU1: Hydraulic power unit, 12 V (1 per set)"
+  ],
+  "specs": [
+    {
+      "label": "Type",
+      "value": "Hydraulic trim tab system",
+      "source": "https://bennetttrimtabs.com/product/standard-classic-hydraulic-trim-tab-systems/"
+    },
+    {
+      "label": "Sizes, 9 in chord (span x chord)",
+      "value": "12 x 9, 18 x 9, 24 x 9, 30 x 9, 36 x 9, 42 x 9, 48 x 9, 54 x 9 in (about 30 x 23 cm to 137 x 23 cm)",
+      "source": "https://bennetttrimtabs.com/product/standard-classic-hydraulic-trim-tab-systems/"
+    },
+    {
+      "label": "Sizes, 12 in chord (span x chord)",
+      "value": "12 x 12, 18 x 12, 24 x 12, 30 x 12, 36 x 12, 42 x 12, 48 x 12, 54 x 12, 60 x 12, 66 x 12, 72 x 12 in (about 30 x 30 cm to 183 x 30 cm)",
+      "source": "https://bennetttrimtabs.com/product/standard-classic-hydraulic-trim-tab-systems/"
+    },
+    {
+      "label": "Set contents",
+      "value": "2 trim plane assemblies, 2 hydraulic actuators (A1101A), 1 hydraulic power unit (V351HPU1), hydraulic tubing and hardware; helm control optional",
+      "source": "https://bennetttrimtabs.com/product/standard-classic-hydraulic-trim-tab-systems/"
+    },
+    {
+      "label": "Maximum current draw",
+      "value": "20 A at 12 V, 10 A at 24 V (hydraulic power unit and helm control, each); a 24 V hydraulic power unit (V351HPU2) is listed",
+      "source": "https://bennetttrimtabs.com/product/standard-classic-hydraulic-trim-tab-systems/"
+    },
+    {
+      "label": "Fuse",
+      "value": "20 A in-line on a 12 V system, 10 A on a 24 V system, on the power lead to the helm control",
+      "source": "https://bennetttrimtabs.com/tech-help/faq/"
+    },
+    {
+      "label": "Helm control options",
+      "value": "Euro-style rocker, indicator control (OBI), AutoTrim Pro automatic control",
+      "source": "https://bennetttrimtabs.com/product/standard-classic-hydraulic-trim-tab-systems/"
+    },
+    {
+      "label": "Hydraulic fluid",
+      "value": "Any automatic transmission fluid (ATF); about 22 oz (about 650 mL) with the tabs fully retracted",
+      "source": "https://bennetttrimtabs.com/guide-to-trim-tabs/"
+    },
+    {
+      "label": "Tab material for painting purposes",
+      "value": "304 stainless steel",
+      "source": "https://bennetttrimtabs.com/tech-help/faq/"
+    },
+    {
+      "label": "Actuator material",
+      "value": "High impact fiberglass-filled nylon, with a flexible nylon upper hinge",
+      "source": "https://bennetttrimtabs.com/installManuals/owners_manual-052123.pdf"
+    },
+    {
+      "label": "Travel time, as published",
+      "value": "8-10 seconds for both tabs full up to full down; 4-5 seconds one tab at a time; twice as long on dual actuator systems",
+      "source": "https://bennetttrimtabs.com/installManuals/owners_manual-052123.pdf"
+    },
+    {
+      "label": "Where the hydraulic power unit goes",
+      "value": "Inside the boat, in a location dry enough to avoid submersion and drenching",
+      "source": "https://www.bennetttrimtabs.com/wp-content/uploads/2015/02/trimtab_installation.pdf"
+    },
+    {
+      "label": "Warranty",
+      "value": "Limited lifetime on the Classic hydraulic actuator, 5 years on the Classic hydraulic pump, 3 years on control switches (products purchased and used in the United States)",
+      "source": "https://bennetttrimtabs.com/tech-help/the-bennett-warranty/"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "makerUrl": "https://bennetttrimtabs.com",
+  "sources": [
+    {
+      "title": "Bennett Standard (Classic) Hydraulic Trim Tab Systems",
+      "url": "https://bennetttrimtabs.com/product/standard-classic-hydraulic-trim-tab-systems/"
+    },
+    {
+      "title": "Bennett Marine: Frequently Asked Questions",
+      "url": "https://bennetttrimtabs.com/tech-help/faq/"
+    },
+    {
+      "title": "Bennett Marine: Guide to Trim Tabs (sizing, use, maintenance and safety)",
+      "url": "https://bennetttrimtabs.com/guide-to-trim-tabs/"
+    },
+    {
+      "title": "Bennett Marine owner's manual, hydraulic trim tabs (PDF)",
+      "url": "https://bennetttrimtabs.com/installManuals/owners_manual-052123.pdf"
+    },
+    {
+      "title": "Bennett Marine trim tab installation instructions, hydraulic systems (PDF)",
+      "url": "https://www.bennetttrimtabs.com/wp-content/uploads/2015/02/trimtab_installation.pdf"
+    },
+    {
+      "title": "The Bennett warranty",
+      "url": "https://bennetttrimtabs.com/tech-help/the-bennett-warranty/"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

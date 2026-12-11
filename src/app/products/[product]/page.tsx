@@ -95,6 +95,14 @@ export default async function ProductPage({ params }: Props) {
   const pageHref = `/products/${product.slug}`;
   const name = inSentence(category.name);
   const specs = (product.specs ?? []).filter((s) => s && s.label && s.value);
+  const models = (product.models ?? []).filter(Boolean);
+  // Numbered sources: every spec source is listed, so each spec can point to its number.
+  const sources = [...(product.sources ?? [])];
+  for (const s of specs) {
+    if (s.source && !sources.some((src) => src.url === s.source)) sources.push({ title: s.source, url: s.source });
+  }
+  const sourceNumber = new Map(sources.map((src, i) => [src.url, i + 1]));
+  const longName = product.name.length > 40;
   // "Where it ranks": the top of the category's ranking, plus this product's own row if it ranks lower.
   const TOP = 3;
   const rankWindow = rankedInCategory.slice(0, TOP).map((p, i) => ({ product: p, rank: i + 1 }));
@@ -107,6 +115,7 @@ export default async function ProductPage({ params }: Props) {
     brand: { "@type": "Brand", name: product.brand },
     category: category.name,
     url: `${site.url}${pageHref}`,
+    ...(product.description ? { description: product.description } : {}),
     ...(product.photo ? { image: `${site.url}${product.photo}` } : {}),
     ...(specs.length > 0
       ? { additionalProperty: specs.map((s) => ({ "@type": "PropertyValue", name: s.label, value: s.value })) }
@@ -174,8 +183,26 @@ export default async function ProductPage({ params }: Props) {
 
               <div className="flex flex-col gap-xs">
                 <p className="font-label text-label-caps uppercase text-ink-muted">{product.brand}</p>
-                <h1 className="font-display text-display-lg text-balance break-words text-ink max-sm:text-[48px]">{product.name}</h1>
+                <h1
+                  className={
+                    longName
+                      ? "font-headline text-headline-lg text-balance break-words text-ink max-sm:text-[36px]"
+                      : "font-display text-display-lg text-balance break-words text-ink max-sm:text-[48px]"
+                  }
+                >
+                  {product.name}
+                </h1>
               </div>
+
+              {product.description && (
+                <p className="font-body text-body-lg text-pretty text-ink">{product.description}</p>
+              )}
+              {product.suitedTo && (
+                <p className="font-body text-body-md text-pretty text-ink">
+                  <span className="font-label text-label-caps uppercase text-ink-muted">Made for </span>
+                  {product.suitedTo}
+                </p>
+              )}
 
               <Ledger
                 columns={3}
@@ -228,20 +255,95 @@ export default async function ProductPage({ params }: Props) {
         </div>
       </section>
 
-      {/* Specs */}
+      {/* Specs, models and sources */}
       <section aria-labelledby="specs-title" className="bg-stone py-2xl">
         <div className="page-container grid grid-cols-1 gap-lg lg:grid-cols-12">
           <div className="flex flex-col gap-sm lg:col-span-4">
             <SectionHeader id="specs-title" title="Specs" />
             <p className="max-w-[28rem] font-body text-body-md text-pretty text-ink-muted">
-              A score comes only from testing, never from the spec sheet.
+              As the maker publishes them
+              {product.specsCheckedOn ? `, checked ${formatDate(product.specsCheckedOn)}` : ""}. A score comes only from
+              testing, never from the spec sheet.
             </p>
           </div>
-          <div className="lg:col-span-8">
+          <div className="flex flex-col gap-xl lg:col-span-8">
             {specs.length > 0 ? (
-              <Ledger items={specs} columns={specs.length >= 4 ? 4 : specs.length === 3 ? 3 : 2} gap="lg" className="gap-y-lg" />
+              <dl className="divide-y divide-hairline border-y border-hairline">
+                {specs.map((s, i) => {
+                  const n = s.source ? sourceNumber.get(s.source) : undefined;
+                  return (
+                    <div key={`${s.label}-${i}`} className="grid grid-cols-1 gap-xs py-sm sm:grid-cols-3 sm:gap-lg">
+                      <dt className="font-label text-label-caps uppercase text-ink-muted sm:pt-1">{s.label}</dt>
+                      <dd className="font-body text-body-md text-pretty text-ink sm:col-span-2">
+                        {s.value}
+                        {n !== undefined && (
+                          <a
+                            href={`#source-${n}`}
+                            className="ml-1 align-super font-label text-[11px] font-semibold text-accent-ink hover:underline"
+                          >
+                            <span className="sr-only">Source </span>[{n}]
+                          </a>
+                        )}
+                      </dd>
+                    </div>
+                  );
+                })}
+              </dl>
             ) : (
-              <p className="border-t border-navy/10 pt-md font-body text-body-md text-ink-muted">No specs listed yet.</p>
+              <p className="border-t border-hairline pt-md font-body text-body-md text-ink-muted">
+                No specs listed yet. The maker&rsquo;s pages below describe the range.
+              </p>
+            )}
+
+            {models.length > 0 && (
+              <div className="flex flex-col gap-sm">
+                <h3 className="font-label text-label-caps uppercase text-ink-muted">Models and part numbers</h3>
+                <ul className="flex flex-wrap gap-xs">
+                  {models.map((m) => (
+                    <li key={m} className="rounded-sm border border-hairline bg-paper px-sm py-xs font-body text-body-md text-ink">
+                      {m}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            )}
+
+            {(sources.length > 0 || product.makerUrl) && (
+              <div className="flex flex-col gap-sm">
+                <h3 className="font-label text-label-caps uppercase text-ink-muted">Sources</h3>
+                {sources.length > 0 && (
+                  <ol className="flex flex-col gap-xs">
+                    {sources.map((src, i) => (
+                      <li key={src.url} id={`source-${i + 1}`} className="flex gap-sm font-body text-body-md text-ink">
+                        <span className="w-6 shrink-0 font-label text-[13px] leading-6 font-semibold tabular-nums text-ink-muted">
+                          [{i + 1}]
+                        </span>
+                        <a
+                          href={src.url}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="min-w-0 break-words text-pretty text-ink underline decoration-hairline underline-offset-4 hover:text-accent-ink hover:decoration-accent-ink"
+                        >
+                          {src.title}
+                          <span className="sr-only"> (opens in a new tab)</span>
+                        </a>
+                      </li>
+                    ))}
+                  </ol>
+                )}
+                {product.makerUrl && (
+                  <a
+                    href={product.makerUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex min-h-11 items-center gap-xs self-start font-label text-[15px] leading-5 font-semibold text-accent-ink hover:underline"
+                  >
+                    {product.brand} website
+                    <Arrow />
+                    <span className="sr-only"> (opens in a new tab)</span>
+                  </a>
+                )}
+              </div>
             )}
           </div>
         </div>

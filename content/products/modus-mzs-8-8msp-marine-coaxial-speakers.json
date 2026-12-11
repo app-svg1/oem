@@ -1,0 +1,37 @@
+{
+  "slug": "modus-mzs-8-8msp-marine-coaxial-speakers",
+  "name": "MZS-8.8MSP 8.8 in Marine Coaxial Speakers",
+  "brand": "Modus",
+  "category": "marine-speakers",
+  "photo": null,
+  "suitedTo": "Open cockpit or flybridge that needs more output",
+  "specs": [
+    {
+      "label": "Power handling",
+      "value": "150 W RMS",
+      "source": "https://images.salsify.com/image/upload/s--ESPsNnIX--/s32vav84mo6wlbvswz2f.pdf"
+    },
+    {
+      "label": "Sensitivity",
+      "value": "90 dB (1 watt/1 meter)",
+      "source": "https://images.salsify.com/image/upload/s--ESPsNnIX--/s32vav84mo6wlbvswz2f.pdf"
+    },
+    {
+      "label": "Cutout and depth",
+      "value": "7.13 in (181 mm) cutout, 3.62 in (92 mm) mounting depth",
+      "source": "https://images.salsify.com/image/upload/s--ESPsNnIX--/s32vav84mo6wlbvswz2f.pdf"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "makerUrl": "https://modusglobal.com/",
+  "sources": [
+    {
+      "title": "Modus MZS-6.5MSP / MZS-7.7MSP / MZS-8.8MSP user manual (official PDF linked from the Modus product page)",
+      "url": "https://images.salsify.com/image/upload/s--ESPsNnIX--/s32vav84mo6wlbvswz2f.pdf"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

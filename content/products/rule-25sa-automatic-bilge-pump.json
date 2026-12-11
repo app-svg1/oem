@@ -1,0 +1,51 @@
+{
+  "slug": "rule-25sa-automatic-bilge-pump",
+  "name": "Automatic Bilge Pump (25SA)",
+  "brand": "Rule",
+  "category": "bilge-pumps",
+  "photo": null,
+  "specs": [
+    {
+      "label": "Automatic control",
+      "value": "Checks for water every 2 1/2 minutes",
+      "source": "https://www.xylem.com/siteassets/brand/rule/resources/specification/automatic-bilge-pumps-model-number-table-072424.pdf.pdf"
+    },
+    {
+      "label": "Rated flow",
+      "value": "500 GPH",
+      "source": "https://www.xylem.com/siteassets/brand/rule/resources/specification/automatic-bilge-pumps-model-number-table-072424.pdf.pdf"
+    },
+    {
+      "label": "Flow at about 1 m of head",
+      "value": "470 GPH at 3.3 ft",
+      "source": "https://www.xylem.com/siteassets/brand/rule/resources/specification/automatic-bilge-pumps-model-number-table-072424.pdf.pdf"
+    },
+    {
+      "label": "Outlet",
+      "value": "3/4 in",
+      "source": "https://www.xylem.com/siteassets/brand/rule/resources/specification/automatic-bilge-pumps-model-number-table-072424.pdf.pdf"
+    },
+    {
+      "label": "Current draw",
+      "value": "2.1 A at 12 V",
+      "source": "https://www.xylem.com/siteassets/brand/rule/resources/specification/automatic-bilge-pumps-model-number-table-072424.pdf.pdf"
+    },
+    {
+      "label": "Fuse",
+      "value": "4 A",
+      "source": "https://www.xylem.com/siteassets/brand/rule/resources/specification/automatic-bilge-pumps-model-number-table-072424.pdf.pdf"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "makerUrl": "https://www.xylem.com/rule",
+  "sources": [
+    {
+      "title": "Rule Automatic Bilge Pumps model number table",
+      "url": "https://www.xylem.com/siteassets/brand/rule/resources/specification/automatic-bilge-pumps-model-number-table-072424.pdf.pdf"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

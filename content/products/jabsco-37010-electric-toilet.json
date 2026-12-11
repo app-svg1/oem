@@ -1,0 +1,42 @@
+{
+  "slug": "jabsco-37010-electric-toilet",
+  "name": "Electric Marine Toilet (37010 series)",
+  "brand": "Jabsco",
+  "category": "marine-toilets",
+  "photo": null,
+  "suitedTo": "A single-button electric toilet with the lowest current draw in the range",
+  "specs": [
+    {
+      "label": "Amp draw and fuse",
+      "value": "16 A on a 25 A fuse at 12 V; 8 A on a 15 A fuse at 24 V",
+      "source": "https://www.xylem.com/siteassets/brand/jabsco/resources/manual/37010-electric-head.pdf"
+    },
+    {
+      "label": "Pump lift",
+      "value": "Flush pump self-primes with a vertical lift up to 4 ft (1.2 m); macerator discharges against a head up to 4 ft (1.2 m)",
+      "source": "https://www.xylem.com/siteassets/brand/jabsco/resources/manual/37010-electric-head.pdf"
+    },
+    {
+      "label": "Hoses",
+      "value": "3/4 in (19 mm) inlet; 1 in (25 mm) discharge, or 1-1/2 in (38 mm) with the included adaptor",
+      "source": "https://www.xylem.com/siteassets/brand/jabsco/resources/manual/37010-electric-head.pdf"
+    },
+    {
+      "label": "Models",
+      "value": "37010-3092, 37010-3094 (compact); 37010-4092, 37010-4192, 37010-4094, 37010-4194 (regular)",
+      "source": "https://www.xylem.com/siteassets/brand/jabsco/resources/manual/37010-electric-head.pdf"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "makerUrl": "https://www.xylem.com/jabsco",
+  "sources": [
+    {
+      "title": "Jabsco Electric marine toilet, 37010 series: instruction manual",
+      "url": "https://www.xylem.com/siteassets/brand/jabsco/resources/manual/37010-electric-head.pdf"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

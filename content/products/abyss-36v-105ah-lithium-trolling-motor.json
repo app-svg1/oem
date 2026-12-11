@@ -1,0 +1,42 @@
+{
+  "slug": "abyss-36v-105ah-lithium-trolling-motor",
+  "name": "36V 105Ah Lithium Trolling Motor Battery",
+  "brand": "Abyss Battery",
+  "category": "lithium-batteries",
+  "photo": null,
+  "suitedTo": "36V trolling motor on a center console of 30 ft and over, offshore or high-windage hull",
+  "specs": [
+    {
+      "label": "Nominal voltage and capacity",
+      "value": "38.4V, 105Ah (4032Wh)",
+      "source": "https://www.abyssbattery.com/products/36v-105ah-deep-cycle-lithium-battery"
+    },
+    {
+      "label": "Group size",
+      "value": "Group 4D, 20.67 x 9.45 x 8.66 in",
+      "source": "https://www.abyssbattery.com/products/36v-105ah-deep-cycle-lithium-battery"
+    },
+    {
+      "label": "Approximate weight",
+      "value": "65.85 lbs (29.87 kg)",
+      "source": "https://www.abyssbattery.com/products/36v-105ah-deep-cycle-lithium-battery"
+    },
+    {
+      "label": "Discharge current",
+      "value": "100A continuous, 200A peak (10s)",
+      "source": "https://www.abyssbattery.com/products/36v-105ah-deep-cycle-lithium-battery"
+    }
+  ],
+  "specsCheckedOn": "2026-11-27",
+  "makerUrl": "https://www.abyssbattery.com",
+  "sources": [
+    {
+      "title": "ABYSS 36V 105Ah Lithium Trolling Motor Battery: product page and specifications",
+      "url": "https://www.abyssbattery.com/products/36v-105ah-deep-cycle-lithium-battery"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

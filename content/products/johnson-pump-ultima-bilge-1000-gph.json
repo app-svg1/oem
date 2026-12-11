@@ -1,0 +1,50 @@
+{
+  "slug": "johnson-pump-ultima-bilge-1000-gph",
+  "name": "Ultima Bilge 1000 GPH",
+  "brand": "Johnson Pump",
+  "category": "bilge-pumps",
+  "photo": null,
+  "specs": [
+    {
+      "label": "Automatic control",
+      "value": "Integrated switch",
+      "source": "https://www.spxflow.com/johnson-pump-marine/products/ultima-bilge-automatic-submersible-bilge-pumps"
+    },
+    {
+      "label": "Rated flow",
+      "value": "1000 GPH",
+      "source": "https://www.spxflow.com/johnson-pump-marine/products/ultima-bilge-automatic-submersible-bilge-pumps"
+    },
+    {
+      "label": "Flow at about 1 m of head",
+      "value": "700 GPH at 3 ft (0.9 m), 13.6 V",
+      "source": "https://www.spxflow.com/johnson-pump-marine/products/ultima-bilge-automatic-submersible-bilge-pumps"
+    },
+    {
+      "label": "Outlet",
+      "value": "3/4 in",
+      "source": "https://www.spxflow.com/johnson-pump-marine/products/ultima-bilge-automatic-submersible-bilge-pumps"
+    },
+    {
+      "label": "Current draw",
+      "value": "3.2 A",
+      "source": "https://www.spxflow.com/johnson-pump-marine/products/ultima-bilge-automatic-submersible-bilge-pumps"
+    },
+    {
+      "label": "Fuse",
+      "value": "5 A",
+      "source": "https://www.spxflow.com/johnson-pump-marine/products/ultima-bilge-automatic-submersible-bilge-pumps"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "sources": [
+    {
+      "title": "Johnson Pump Ultima Bilge automatic submersible bilge pumps (SPX FLOW)",
+      "url": "https://www.spxflow.com/johnson-pump-marine/products/ultima-bilge-automatic-submersible-bilge-pumps"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

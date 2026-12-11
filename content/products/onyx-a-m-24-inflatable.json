@@ -1,0 +1,46 @@
+{
+  "slug": "onyx-a-m-24-inflatable",
+  "name": "A/M-24 Automatic/Manual Inflatable Life Jacket (1320)",
+  "brand": "Onyx",
+  "category": "inflatable-pfds",
+  "photo": null,
+  "specs": [
+    {
+      "label": "Inflation",
+      "value": "Automatic/manual, converts to manual only",
+      "source": "https://issuu.com/absoluteoutdoor/docs/2025_onyx_outdoor_gear_and_full_throttle_waterspor/5"
+    },
+    {
+      "label": "Buoyancy",
+      "value": "22.5 lb minimum",
+      "source": "https://issuu.com/absoluteoutdoor/docs/2025_onyx_outdoor_gear_and_full_throttle_waterspor/5"
+    },
+    {
+      "label": "USCG approval",
+      "value": "Type V with Type III performance",
+      "source": "https://issuu.com/absoluteoutdoor/docs/2025_onyx_outdoor_gear_and_full_throttle_waterspor/5"
+    },
+    {
+      "label": "Chest size",
+      "value": "30-52 in",
+      "source": "https://issuu.com/absoluteoutdoor/docs/2025_onyx_outdoor_gear_and_full_throttle_waterspor/5"
+    },
+    {
+      "label": "CO2 cylinder",
+      "value": "24 gram",
+      "source": "https://issuu.com/absoluteoutdoor/docs/2025_onyx_outdoor_gear_and_full_throttle_waterspor/5"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "makerUrl": "https://www.onyxoutdoor.com",
+  "sources": [
+    {
+      "title": "2025 Onyx Outdoor Gear and Full Throttle Watersports catalog, page 5: inflatable life jackets, continued",
+      "url": "https://issuu.com/absoluteoutdoor/docs/2025_onyx_outdoor_gear_and_full_throttle_waterspor/5"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

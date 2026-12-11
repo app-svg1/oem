@@ -1,0 +1,35 @@
+{
+  "slug": "star-brite-direct-release-boat-wash",
+  "name": "Direct Release Boat Wash",
+  "brand": "Star brite",
+  "category": "boat-soaps",
+  "photo": null,
+  "specs": [
+    {
+      "label": "Dilution",
+      "value": "2 capfuls per gallon of water for light cleaning, 4 capfuls for tougher jobs",
+      "source": "https://www.starbrite.com/products/star-brite-direct-release-boat-wash-plant-based-biodegradable-formula"
+    },
+    {
+      "label": "Surfaces",
+      "value": "Fiberglass, metal, vinyl, aluminum, plastic, painted and varnished surfaces",
+      "source": "https://www.starbrite.com/products/star-brite-direct-release-boat-wash-plant-based-biodegradable-formula"
+    },
+    {
+      "label": "EPA Safer Choice",
+      "value": "Certified under the U.S. EPA Safer Choice Program for Outdoor/Direct Release use",
+      "source": "https://www.starbrite.com/products/star-brite-direct-release-boat-wash-plant-based-biodegradable-formula"
+    }
+  ],
+  "specsCheckedOn": "2026-12-08",
+  "sources": [
+    {
+      "title": "Star brite Direct Release Boat Wash product page",
+      "url": "https://www.starbrite.com/products/star-brite-direct-release-boat-wash-plant-based-biodegradable-formula"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "fusion-signature-series-3-classic-speakers",
+  "name": "Signature Series 3 6.5 in Classic Speakers",
+  "brand": "Fusion",
+  "category": "marine-speakers",
+  "photo": null,
+  "specs": [
+    {
+      "label": "Continuous power",
+      "value": "75 W RMS (230 W peak)",
+      "source": "https://www.garmin.com/en-US/p/709227/"
+    },
+    {
+      "label": "Sensitivity (1 W/1 m)",
+      "value": "90 dB",
+      "source": "https://www.garmin.com/en-US/p/709227/"
+    },
+    {
+      "label": "Frequency response",
+      "value": "70 Hz - 22 kHz",
+      "source": "https://www.garmin.com/en-US/p/709227/"
+    },
+    {
+      "label": "Mounting depth",
+      "value": "3.11 in (79 mm) minimum clearance, per the installation instructions",
+      "source": "https://www.garmin.com/en-US/p/709227/"
+    },
+    {
+      "label": "Ingress rating",
+      "value": "IP65",
+      "source": "https://www.garmin.com/en-US/p/709227/"
+    },
+    {
+      "label": "Salt fog and UV statement",
+      "value": "Tested against salt fog, temperature, vibration and UV. No test hours on the product page.",
+      "source": "https://www.garmin.com/en-US/p/709227/"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "sources": [
+    {
+      "title": "Garmin: Fusion Signature Series 3 marine speakers product page",
+      "url": "https://www.garmin.com/en-US/p/709227/"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

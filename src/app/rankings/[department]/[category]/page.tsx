@@ -31,7 +31,7 @@ import { site } from "@/lib/site";
 type Params = { department: string; category: string };
 type Props = { params: Promise<Params> };
 
-/** Only the 102 categories in content/categories.json exist; anything else is a 404. */
+/** Only the categories in content/categories.json exist; anything else is a 404. */
 export const dynamicParams = false;
 
 export function generateStaticParams(): Params[] {

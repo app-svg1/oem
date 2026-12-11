@@ -1,0 +1,50 @@
+{
+  "slug": "flex-pe-14-2-150-rotary-polisher",
+  "name": "PE 14-2 150 Rotary Polisher (230 V version)",
+  "brand": "FLEX",
+  "category": "polishers-and-compounds",
+  "photo": null,
+  "specs": [
+    {
+      "label": "Type",
+      "value": "Rotary",
+      "source": "https://www.flex-tools.com/en-gb/products/polishers/rotary-polishers/pe-14-2-150-230-bs"
+    },
+    {
+      "label": "Backing pad or disc",
+      "value": "150 mm max. support plate, 200 mm max. polishing disc",
+      "source": "https://www.flex-tools.com/en-gb/products/polishers/rotary-polishers/pe-14-2-150-230-bs"
+    },
+    {
+      "label": "Orbit",
+      "value": "None (rotary)",
+      "source": "https://www.flex-tools.com/en-gb/products/polishers/rotary-polishers/pe-14-2-150-230-bs"
+    },
+    {
+      "label": "Speed",
+      "value": "380 - 2100 rpm",
+      "source": "https://www.flex-tools.com/en-gb/products/polishers/rotary-polishers/pe-14-2-150-230-bs"
+    },
+    {
+      "label": "Power",
+      "value": "1400 W consumption, 880 W output",
+      "source": "https://www.flex-tools.com/en-gb/products/polishers/rotary-polishers/pe-14-2-150-230-bs"
+    },
+    {
+      "label": "Weight",
+      "value": "2.3 kg",
+      "source": "https://www.flex-tools.com/en-gb/products/polishers/rotary-polishers/pe-14-2-150-230-bs"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "sources": [
+    {
+      "title": "FLEX PE 14-2 150 230/BS rotary polisher: technical data",
+      "url": "https://www.flex-tools.com/en-gb/products/polishers/rotary-polishers/pe-14-2-150-230-bs"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

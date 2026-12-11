@@ -1,0 +1,37 @@
+{
+  "slug": "rule-202k-portable-aerator-kit",
+  "name": "202K Portable Aerator Kit",
+  "brand": "Rule",
+  "category": "livewell-pumps",
+  "photo": null,
+  "suitedTo": "No built-in livewell: a bucket or cooler on a jon boat, kayak or dock",
+  "specs": [
+    {
+      "label": "Pump",
+      "value": "Rule 360 GPH, fully submersible",
+      "source": "https://www.xylem.com/siteassets/brand/rule/resources/manual/livewell-pump-portable-aerator-kit-202k.pdf"
+    },
+    {
+      "label": "Fuse",
+      "value": "2.5 A in the positive lead",
+      "source": "https://www.xylem.com/siteassets/brand/rule/resources/manual/livewell-pump-portable-aerator-kit-202k.pdf"
+    },
+    {
+      "label": "Kit contents",
+      "value": "Pump, foam filter, suction cup base, battery clips, aerator tube, adjustable spray head",
+      "source": "https://www.xylem.com/siteassets/brand/rule/resources/manual/livewell-pump-portable-aerator-kit-202k.pdf"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "makerUrl": "https://www.xylem.com/rule",
+  "sources": [
+    {
+      "title": "Rule Model 202K Portable Aerator Kit instructions (Xylem)",
+      "url": "https://www.xylem.com/siteassets/brand/rule/resources/manual/livewell-pump-portable-aerator-kit-202k.pdf"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

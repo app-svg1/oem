@@ -1,0 +1,51 @@
+{
+  "slug": "abyss-seal-36v-105ah-trolling-motor",
+  "name": "SEAL 36V 105Ah Trolling Motor Battery",
+  "brand": "Abyss Battery",
+  "category": "lithium-batteries",
+  "photo": null,
+  "suitedTo": "36V trolling battery with built-in fire suppression",
+  "specs": [
+    {
+      "label": "Rated voltage and capacity (FN4)",
+      "value": "38.4VDC, 105Ah (4.03kWh)",
+      "source": "https://www.abyssbattery.com/products/seal-36v-105ah-trolling-motor-battery"
+    },
+    {
+      "label": "Continuous discharge current",
+      "value": "100A",
+      "source": "https://www.abyssbattery.com/products/seal-36v-105ah-trolling-motor-battery"
+    },
+    {
+      "label": "Dimensions and weight (FN4)",
+      "value": "460 x 245 x 295mm, 33.5kg (73.85 lb)",
+      "source": "https://www.abyssbattery.com/products/seal-36v-105ah-trolling-motor-battery"
+    },
+    {
+      "label": "Cycle life",
+      "value": "4000 cycles (80% DOD, 80% EOL, 0.5C, 25°C / 77°F)",
+      "source": "https://www.abyssbattery.com/products/seal-36v-105ah-trolling-motor-battery"
+    },
+    {
+      "label": "Certifications",
+      "value": "CE, FCC, UN38.3; IP67",
+      "source": "https://www.abyssbattery.com/products/seal-36v-105ah-trolling-motor-battery"
+    }
+  ],
+  "specsCheckedOn": "2026-11-27",
+  "makerUrl": "https://www.abyssbattery.com",
+  "sources": [
+    {
+      "title": "SEAL 36V 105Ah Trolling Motor Battery: product page and specifications",
+      "url": "https://www.abyssbattery.com/products/seal-36v-105ah-trolling-motor-battery"
+    },
+    {
+      "title": "Abyss Battery: SEAL 36V 105Ah trolling motor battery",
+      "url": "https://www.abyssbattery.com"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "onyx-adult-general-purpose-4-pack",
+  "name": "Adult General Purpose Life Jacket 4-Pack with Throwable Foam Cushion",
+  "brand": "Onyx",
+  "category": "life-jackets",
+  "photo": null,
+  "suitedTo": "A 16 ft skiff or runabout: outfit the whole boat with foam",
+  "specs": [
+    {
+      "label": "Contents",
+      "value": "Four Adult Universal vests (two blue, two red) in a clear storage bag with mesh and carry strap",
+      "source": "https://www.onyxoutdoor.com/products/adult-general-purpose-life-jacket-4-pack"
+    },
+    {
+      "label": "Fits",
+      "value": "Adults 90 lb and over; Adult Universal 30-52 in chest",
+      "source": "https://www.onyxoutdoor.com/pages/sizing"
+    },
+    {
+      "label": "Approval",
+      "value": "U.S. Coast Guard approved and Transport Canada approved",
+      "source": "https://www.onyxoutdoor.com/products/adult-general-purpose-life-jacket-4-pack"
+    },
+    {
+      "label": "Throwable cushion",
+      "value": "15 x 16 x 2.5 in, webbing grab straps, U.S. Coast Guard approved",
+      "source": "https://www.onyxoutdoor.com/products/throwable-foam-cushion"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "makerUrl": "https://www.onyxoutdoor.com",
+  "sources": [
+    {
+      "title": "Onyx Adult General Purpose Life Jacket - 4 Pack",
+      "url": "https://www.onyxoutdoor.com/products/adult-general-purpose-life-jacket-4-pack"
+    },
+    {
+      "title": "Onyx Outdoor size chart",
+      "url": "https://www.onyxoutdoor.com/pages/sizing"
+    },
+    {
+      "title": "Onyx Throwable Foam Cushion",
+      "url": "https://www.onyxoutdoor.com/products/throwable-foam-cushion"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

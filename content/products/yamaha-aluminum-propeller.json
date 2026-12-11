@@ -1,0 +1,50 @@
+{
+  "slug": "yamaha-aluminum-propeller",
+  "name": "Aluminum Propeller",
+  "brand": "Yamaha",
+  "category": "propellers",
+  "photo": null,
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Aluminum",
+      "source": "https://yamahaoutboards.com/propellers/medium-small-boats"
+    },
+    {
+      "label": "Blade options",
+      "value": "3",
+      "source": "https://yamahaoutboards.com/propellers/medium-small-boats"
+    },
+    {
+      "label": "Engine range",
+      "value": "2 hp to 225 hp outboards",
+      "source": "https://yamahaoutboards.com/propellers/medium-small-boats"
+    },
+    {
+      "label": "Hub",
+      "value": "Pressed-in hub on the sizes listed",
+      "source": "https://yamahaoutboards.com/propellers/medium-small-boats"
+    },
+    {
+      "label": "Rotation",
+      "value": "Right hand on all 9 sizes listed",
+      "source": "https://yamahaoutboards.com/propellers/medium-small-boats"
+    },
+    {
+      "label": "Hub warranty",
+      "value": "Parts and accessories: 1 year (pleasure use); 90 days (commercial use)",
+      "source": "https://yamahaoutboards.com/propellers/medium-small-boats"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "sources": [
+    {
+      "title": "Yamaha Outboards: propellers for medium and small boats",
+      "url": "https://yamahaoutboards.com/propellers/medium-small-boats"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

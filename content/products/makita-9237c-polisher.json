@@ -1,0 +1,50 @@
+{
+  "slug": "makita-9237c-polisher",
+  "name": "9237C 7 in Polisher",
+  "brand": "Makita",
+  "category": "polishers-and-compounds",
+  "photo": null,
+  "specs": [
+    {
+      "label": "Type",
+      "value": "Rotary",
+      "source": "https://makitatools.com/products/details/9237C"
+    },
+    {
+      "label": "Backing pad or disc",
+      "value": "7 in sanding disc, 8 in wool bonnet",
+      "source": "https://makitatools.com/products/details/9237C"
+    },
+    {
+      "label": "Orbit",
+      "value": "None (rotary)",
+      "source": "https://makitatools.com/products/details/9237C"
+    },
+    {
+      "label": "Speed",
+      "value": "0 - 3,200 RPM",
+      "source": "https://makitatools.com/products/details/9237C"
+    },
+    {
+      "label": "Power",
+      "value": "10 AMPS",
+      "source": "https://makitatools.com/products/details/9237C"
+    },
+    {
+      "label": "Weight",
+      "value": "7 lbs.",
+      "source": "https://makitatools.com/products/details/9237C"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "sources": [
+    {
+      "title": "Makita 9237C 7 in Polisher: specifications",
+      "url": "https://makitatools.com/products/details/9237C"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

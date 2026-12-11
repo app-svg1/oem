@@ -1,0 +1,42 @@
+{
+  "slug": "epifanes-pp-varnish-extra",
+  "name": "PP Varnish Extra",
+  "brand": "Epifanes",
+  "category": "marine-varnish",
+  "photo": null,
+  "suitedTo": "Fast, hard build-up and sealing teak (2-component)",
+  "specs": [
+    {
+      "label": "Mix",
+      "value": "1 part A to 1 part B by volume; 1000 ml + 1000 ml kit",
+      "source": "https://www.epifanes.nl/include/php/download.php?filename=/UserFiles/product_files/57/en-011-epifanes-pp-varnish-extra.pdf"
+    },
+    {
+      "label": "Recoat",
+      "value": "2-3 hours at 20°C; pot life 1.5 hours at 20°C",
+      "source": "https://www.epifanes.nl/include/php/download.php?filename=/UserFiles/product_files/57/en-011-epifanes-pp-varnish-extra.pdf"
+    },
+    {
+      "label": "Coverage",
+      "value": "14 m2 per litre at 35 µm dry",
+      "source": "https://www.epifanes.nl/include/php/download.php?filename=/UserFiles/product_files/57/en-011-epifanes-pp-varnish-extra.pdf"
+    },
+    {
+      "label": "Application conditions",
+      "value": "10°C to 30°C; 50% to 75% relative humidity",
+      "source": "https://www.epifanes.nl/include/php/download.php?filename=/UserFiles/product_files/57/en-011-epifanes-pp-varnish-extra.pdf"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "makerUrl": "https://www.epifanes.com/",
+  "sources": [
+    {
+      "title": "Epifanes PP Varnish Extra technical data sheet EN-011",
+      "url": "https://www.epifanes.nl/include/php/download.php?filename=/UserFiles/product_files/57/en-011-epifanes-pp-varnish-extra.pdf"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

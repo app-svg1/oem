@@ -1,0 +1,46 @@
+{
+  "slug": "modus-mx12-marine-receiver",
+  "name": "MX12 Marine Receiver",
+  "brand": "Modus",
+  "category": "marine-stereos",
+  "photo": null,
+  "suitedTo": "Two-zone stereo for a boat up to about 26 ft",
+  "specs": [
+    {
+      "label": "Output power",
+      "value": "25 W RMS x 6",
+      "source": "https://images.salsify.com/image/upload/s--w7TS9jgZ--/dpsv4vos3aq0gnorfbk5.pdf"
+    },
+    {
+      "label": "Ingress protection",
+      "value": "IP66 (dustproof/weatherproof)",
+      "source": "https://images.salsify.com/image/upload/s--w7TS9jgZ--/dpsv4vos3aq0gnorfbk5.pdf"
+    },
+    {
+      "label": "Power supply and current draw",
+      "value": "9-16 VDC, max 15 A, ATC 15 A fuse",
+      "source": "https://images.salsify.com/image/upload/s--w7TS9jgZ--/dpsv4vos3aq0gnorfbk5.pdf"
+    },
+    {
+      "label": "Audio zones",
+      "value": "2, plus subwoofer output",
+      "source": "https://modusglobal.com/products/mx12"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "makerUrl": "https://modusglobal.com/",
+  "sources": [
+    {
+      "title": "Modus MX12 user manual (official PDF linked from the Modus product page)",
+      "url": "https://images.salsify.com/image/upload/s--w7TS9jgZ--/dpsv4vos3aq0gnorfbk5.pdf"
+    },
+    {
+      "title": "Modus MX12 marine receiver product page",
+      "url": "https://modusglobal.com/products/mx12"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

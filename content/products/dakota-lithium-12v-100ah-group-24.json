@@ -1,0 +1,45 @@
+{
+  "slug": "dakota-lithium-12v-100ah-group-24",
+  "name": "12V 100Ah LiFePO4 Deep Cycle Battery (Group 24)",
+  "brand": "Dakota Lithium",
+  "category": "lithium-batteries",
+  "photo": null,
+  "specs": [
+    {
+      "label": "Capacity",
+      "value": "100Ah",
+      "source": "https://dakotalithium.com/products/12V-100Ah-LiFePO4-Deep-Cycle-Battery-Group-24"
+    },
+    {
+      "label": "Case size",
+      "value": "Group 24",
+      "source": "https://dakotalithium.com/products/12V-100Ah-LiFePO4-Deep-Cycle-Battery-Group-24"
+    },
+    {
+      "label": "Weight",
+      "value": "27.6 lb",
+      "source": "https://dakotalithium.com/products/12V-100Ah-LiFePO4-Deep-Cycle-Battery-Group-24"
+    },
+    {
+      "label": "Continuous discharge",
+      "value": "100A max discharge current",
+      "source": "https://dakotalithium.com/products/12V-100Ah-LiFePO4-Deep-Cycle-Battery-Group-24"
+    },
+    {
+      "label": "Warranty",
+      "value": "11-year limited warranty",
+      "source": "https://dakotalithium.com/products/12V-100Ah-LiFePO4-Deep-Cycle-Battery-Group-24"
+    }
+  ],
+  "specsCheckedOn": "2026-11-27",
+  "sources": [
+    {
+      "title": "Dakota Lithium 12V 100Ah LiFePO4 Deep Cycle Battery (Group 24)",
+      "url": "https://dakotalithium.com/products/12V-100Ah-LiFePO4-Deep-Cycle-Battery-Group-24"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

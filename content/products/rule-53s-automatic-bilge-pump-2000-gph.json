@@ -1,0 +1,42 @@
+{
+  "slug": "rule-53s-automatic-bilge-pump-2000-gph",
+  "name": "Automatic Bilge Pump, 2000 GPH (53S)",
+  "brand": "Rule",
+  "category": "bilge-pumps",
+  "photo": null,
+  "suitedTo": "Main bilge pump on a 32 to 45 ft boat, with no float switch",
+  "specs": [
+    {
+      "label": "Rated capacity",
+      "value": "2000 GPH (7571 LPH)",
+      "source": "https://www.xylem.com/siteassets/brand/rule/resources/specification/automatic-bilge-pumps-model-number-table-072424.pdf.pdf"
+    },
+    {
+      "label": "Current draw and fuse",
+      "value": "8.4 A at 12 V; 15 A fuse",
+      "source": "https://www.xylem.com/siteassets/brand/rule/resources/specification/automatic-bilge-pumps-model-number-table-072424.pdf.pdf"
+    },
+    {
+      "label": "Hose diameter",
+      "value": "1-1/8 in (29 mm)",
+      "source": "https://www.xylem.com/siteassets/brand/rule/resources/specification/automatic-bilge-pumps-model-number-table-072424.pdf.pdf"
+    },
+    {
+      "label": "Height x width",
+      "value": "7.75 in (197 mm) x 4.75 in (121 mm)",
+      "source": "https://www.xylem.com/siteassets/brand/rule/resources/specification/automatic-bilge-pumps-model-number-table-072424.pdf.pdf"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "makerUrl": "https://www.xylem.com/rule",
+  "sources": [
+    {
+      "title": "Rule Automatic Bilge Pumps model number table",
+      "url": "https://www.xylem.com/siteassets/brand/rule/resources/specification/automatic-bilge-pumps-model-number-table-072424.pdf.pdf"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

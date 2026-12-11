@@ -1,0 +1,51 @@
+{
+  "slug": "rupes-bigfoot-lhr15-mark-v-with-xc-300",
+  "name": "BigFoot LHR15 Mark V Dual-Action Polisher with MARINE XC-300 Fast-Cut Compound",
+  "brand": "RUPES",
+  "category": "polishers-and-compounds",
+  "photo": null,
+  "suitedTo": "Lighter oxidation, a painted hull, or a first machine polisher (for example a 16 ft skiff polished by its owner)",
+  "specs": [
+    {
+      "label": "Backing pad",
+      "value": "125 mm (5 in)",
+      "source": "https://www.rupes.com/product/random-orbital-polisher-bigfoot-lhr15-mark-v/"
+    },
+    {
+      "label": "Orbit",
+      "value": "15 mm (19/32 in)",
+      "source": "https://www.rupes.com/product/random-orbital-polisher-bigfoot-lhr15-mark-v/"
+    },
+    {
+      "label": "Power and speed",
+      "value": "500 W, 3000-5200 rpm",
+      "source": "https://www.rupes.com/product/random-orbital-polisher-bigfoot-lhr15-mark-v/"
+    },
+    {
+      "label": "Weight",
+      "value": "2.35 kg (5.18 lb)",
+      "source": "https://www.rupes.com/product/random-orbital-polisher-bigfoot-lhr15-mark-v/"
+    },
+    {
+      "label": "Compound",
+      "value": "MARINE XC-300 Fast-Cut: removes P1200/P1500 or finer sanding marks on production and oxidized gelcoat and painted boats",
+      "source": "https://www.rupes.com/product/marine-xc-300-fast-cut-compound/"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "makerUrl": "https://rupes-marine.com/",
+  "sources": [
+    {
+      "title": "RUPES BigFoot LHR15 Mark V random orbital polisher: description and technical data",
+      "url": "https://www.rupes.com/product/random-orbital-polisher-bigfoot-lhr15-mark-v/"
+    },
+    {
+      "title": "RUPES MARINE XC-300 Fast-Cut Compound",
+      "url": "https://www.rupes.com/product/marine-xc-300-fast-cut-compound/"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

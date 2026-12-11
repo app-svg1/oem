@@ -1,0 +1,36 @@
+{
+  "slug": "booyah-clean-deck-cleaner",
+  "name": "Deck Cleaner",
+  "brand": "BOOYAH Clean",
+  "category": "boat-cleaners",
+  "photo": null,
+  "suitedTo": "Dirty non-skid and fish-blood decks",
+  "specs": [
+    {
+      "label": "Dwell time",
+      "value": "2-3 minutes before scrubbing",
+      "source": "https://www.booyahclean.com/products/deck-cleaner"
+    },
+    {
+      "label": "Sizes",
+      "value": "U.S. quart (32 fl oz) and U.S. gallon",
+      "source": "https://www.booyahclean.com/products/deck-cleaner"
+    }
+  ],
+  "specsCheckedOn": "2026-12-08",
+  "makerUrl": "https://www.booyahclean.com",
+  "sources": [
+    {
+      "title": "BOOYAH Clean Deck Cleaner product page",
+      "url": "https://www.booyahclean.com/products/deck-cleaner"
+    },
+    {
+      "title": "Safer Choice and Direct Release",
+      "url": "https://www.booyahclean.com/pages/safer-choice"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

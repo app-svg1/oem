@@ -1,0 +1,95 @@
+{
+  "slug": "abyss-12v-120ah-dual-purpose-lithium",
+  "name": "12V 120Ah Dual Purpose Lithium Marine Battery",
+  "brand": "Abyss Battery",
+  "category": "lithium-batteries",
+  "photo": null,
+  "description": "A 12.8 V, 120 Ah LiFePO4 battery in a Group 24 case that Abyss builds for both engine starting and deep-cycle house loads. It is the model Abyss matches to bay, bass and flats boats and single-engine center consoles, and to a 55 lb class 12V trolling motor on its own battery.",
+  "models": [
+    "AB-12V120-BT: 12V 120Ah Dual Purpose, Bluetooth / Group 24 (only variant listed)"
+  ],
+  "specs": [
+    {
+      "label": "Nominal voltage",
+      "value": "12.8V",
+      "source": "https://www.abyssbattery.com/products/12v-120ah-lithium-marine-cranking-battery"
+    },
+    {
+      "label": "Nominal capacity",
+      "value": "120Ah (1536Wh)",
+      "source": "https://www.abyssbattery.com/products/12v-120ah-lithium-marine-cranking-battery"
+    },
+    {
+      "label": "Group size",
+      "value": "Group 24",
+      "source": "https://www.abyssbattery.com/products/12v-120ah-lithium-marine-cranking-battery"
+    },
+    {
+      "label": "Dimensions",
+      "value": "10.24 x 6.62 x 8.23 in (260 x 168 x 209 mm)",
+      "source": "https://www.abyssbattery.com/products/12v-120ah-lithium-marine-cranking-battery"
+    },
+    {
+      "label": "Approximate weight",
+      "value": "24.27 lbs (11.01 kg)",
+      "source": "https://www.abyssbattery.com/products/12v-120ah-lithium-marine-cranking-battery"
+    },
+    {
+      "label": "Max. continuous discharge current",
+      "value": "200A",
+      "source": "https://www.abyssbattery.com/products/12v-120ah-lithium-marine-cranking-battery"
+    },
+    {
+      "label": "Cranking current",
+      "value": "1200A (300ms)",
+      "source": "https://www.abyssbattery.com/products/12v-120ah-lithium-marine-cranking-battery"
+    },
+    {
+      "label": "Charge voltage",
+      "value": "14.4V ±0.2V",
+      "source": "https://www.abyssbattery.com/products/12v-120ah-lithium-marine-cranking-battery"
+    },
+    {
+      "label": "Charge current",
+      "value": "40A standard, 100A fast",
+      "source": "https://www.abyssbattery.com/products/12v-120ah-lithium-marine-cranking-battery"
+    },
+    {
+      "label": "Cycle life",
+      "value": "4000 cycles @ 95% depth of discharge",
+      "source": "https://www.abyssbattery.com/products/12v-120ah-lithium-marine-cranking-battery"
+    },
+    {
+      "label": "IP rating",
+      "value": "IP67",
+      "source": "https://www.abyssbattery.com/products/12v-120ah-lithium-marine-cranking-battery"
+    },
+    {
+      "label": "Built-in heating",
+      "value": "Yes",
+      "source": "https://www.abyssbattery.com/products/12v-120ah-lithium-marine-cranking-battery"
+    },
+    {
+      "label": "Terminals",
+      "value": "M8",
+      "source": "https://www.abyssbattery.com/products/12v-120ah-lithium-marine-cranking-battery"
+    },
+    {
+      "label": "Monitoring",
+      "value": "Bluetooth (Android/iOS app)",
+      "source": "https://www.abyssbattery.com/products/12v-120ah-lithium-marine-cranking-battery"
+    }
+  ],
+  "specsCheckedOn": "2026-11-27",
+  "makerUrl": "https://www.abyssbattery.com",
+  "sources": [
+    {
+      "title": "ABYSS 12V 120Ah Dual Purpose Lithium Marine Battery: product page and specifications",
+      "url": "https://www.abyssbattery.com/products/12v-120ah-lithium-marine-cranking-battery"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

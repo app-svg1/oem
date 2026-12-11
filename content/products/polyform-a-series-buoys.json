@@ -1,0 +1,42 @@
+{
+  "slug": "polyform-a-series-buoys",
+  "name": "A-Series Buoys",
+  "brand": "Polyform",
+  "category": "fenders",
+  "photo": null,
+  "suitedTo": "Rafting up",
+  "specs": [
+    {
+      "label": "Sizes",
+      "value": "8 (A-0 to A-7)",
+      "source": "https://polyformus.com/products/a-series-buoy-a-2-standard-blue-ropehold"
+    },
+    {
+      "label": "Diameter",
+      "value": "8.0 in to 39.0 in",
+      "source": "https://polyformus.com/products/a-series-buoy-a-2-standard-blue-ropehold"
+    },
+    {
+      "label": "A-2 (30-40 ft boats)",
+      "value": "14.5 x 19.5 in, 4.4 lb",
+      "source": "https://polyformus.com/products/a-series-buoy-a-2-standard-blue-ropehold"
+    },
+    {
+      "label": "Recommended boat length",
+      "value": "Up to 15 ft through 70 ft and up",
+      "source": "https://polyformus.com/products/a-series-buoy-a-2-standard-blue-ropehold"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "makerUrl": "https://polyformus.com/",
+  "sources": [
+    {
+      "title": "Polyform US A-Series buoy: features and size chart",
+      "url": "https://polyformus.com/products/a-series-buoy-a-2-standard-blue-ropehold"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

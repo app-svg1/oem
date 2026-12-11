@@ -1,0 +1,45 @@
+{
+  "slug": "smartplug-50-amp-combo-kit-and-cordset",
+  "name": "50 Amp Combo Kit (B50ASSY) and 50 Amp Dual Configuration Cordset",
+  "brand": "SmartPlug",
+  "category": "shore-power-cords",
+  "photo": null,
+  "suitedTo": "50 amp boat (check the inlet and main breaker rating, since some larger boats have two 30 amp inlets instead)",
+  "specs": [
+    {
+      "label": "Combo Kit",
+      "value": "B50ASSY, 50A connector and inlet",
+      "source": "https://smartplug.com/smartplug-combokit/"
+    },
+    {
+      "label": "Cordset rating",
+      "value": "50A 125V/250V",
+      "source": "https://smartplug.com/articles/smartplug-cordsets-are-easier-more-efficient-to-use/"
+    },
+    {
+      "label": "Cordset lengths",
+      "value": "25 ft (7.6 m, C50254) and 50 ft (15.2 m)",
+      "source": "https://smartplug.com/dual-configuration-smartplug-cordset-w-shore-power-twist-type-connector/"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "makerUrl": "https://smartplug.com/categories/boat/",
+  "sources": [
+    {
+      "title": "SmartPlug Combo Kit (B30ASSY, B50ASSY)",
+      "url": "https://smartplug.com/smartplug-combokit/"
+    },
+    {
+      "title": "SmartPlug: Cordsets Are Easier and More Efficient to Use",
+      "url": "https://smartplug.com/articles/smartplug-cordsets-are-easier-more-efficient-to-use/"
+    },
+    {
+      "title": "SmartPlug Dual Configuration Cordset with Shore Power Twist-Type Connector",
+      "url": "https://smartplug.com/dual-configuration-smartplug-cordset-w-shore-power-twist-type-connector/"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

@@ -1,0 +1,47 @@
+{
+  "slug": "polyform-htm-series-fenders",
+  "name": "HTM-Series Fenders",
+  "brand": "Polyform",
+  "category": "fenders",
+  "photo": null,
+  "suitedTo": "Fenders that must stay put on a line, 20-60 ft",
+  "specs": [
+    {
+      "label": "Sizes",
+      "value": "5 (HTM-1 to HTM-5)",
+      "source": "https://polyformus.com/products/htm-series-boat-fenders-htm-1"
+    },
+    {
+      "label": "Diameter x height",
+      "value": "6.3 x 15.5 in to 15.25 x 48.0 in",
+      "source": "https://polyformus.com/products/htm-series-boat-fenders-htm-1"
+    },
+    {
+      "label": "Centre tube",
+      "value": "5/8 in",
+      "source": "https://polyformus.com/products/htm-series-boat-fenders-htm-1"
+    },
+    {
+      "label": "HTM-4 (40-50 ft boats)",
+      "value": "13.5 x 34.8 in, 10.5 lb",
+      "source": "https://polyformus.com/products/htm-series-boat-fenders-htm-1"
+    },
+    {
+      "label": "Recommended boat length",
+      "value": "20-25 ft through 50-60 ft",
+      "source": "https://polyformus.com/products/htm-series-boat-fenders-htm-1"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "makerUrl": "https://polyformus.com/",
+  "sources": [
+    {
+      "title": "Polyform US HTM-Series boat fender: features and size chart",
+      "url": "https://polyformus.com/products/htm-series-boat-fenders-htm-1"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

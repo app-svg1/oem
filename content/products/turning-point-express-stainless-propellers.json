@@ -1,0 +1,52 @@
+{
+  "slug": "turning-point-express-stainless-propellers",
+  "name": "Express Stainless Steel Propellers (Mach3, Mach3 OS, Mach4)",
+  "brand": "Turning Point",
+  "category": "propellers",
+  "photo": null,
+  "description": "Stainless steel 3 and 4 blade propellers made in TP17 stainless, including a dual-geometry 4 blade design.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "TP17 stainless steel",
+      "source": "https://turningpointpropellers.com/_CONTENT/express-stainless-steel-boat-propellers.php"
+    },
+    {
+      "label": "Blade options",
+      "value": "3 and 4",
+      "source": "https://turningpointpropellers.com/_CONTENT/express-stainless-steel-boat-propellers.php"
+    },
+    {
+      "label": "Engine range",
+      "value": "9.9 (bigfoot) to 300+ hp outboards and sterndrives",
+      "source": "https://turningpointpropellers.com/_CONTENT/express-stainless-steel-boat-propellers.php"
+    },
+    {
+      "label": "Hub",
+      "value": "Separate MasterGuard hub kit",
+      "source": "https://turningpointpropellers.com/_CONTENT/express-stainless-steel-boat-propellers.php"
+    },
+    {
+      "label": "Rotation",
+      "value": "Left and right",
+      "source": "https://turningpointpropellers.com/_CONTENT/express-stainless-steel-boat-propellers.php"
+    },
+    {
+      "label": "Hub warranty",
+      "value": "Lifetime limited (consumer use); 1 year (commercial use)",
+      "source": "https://turningpointpropellers.com/_CONTENT/express-stainless-steel-boat-propellers.php"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "makerUrl": "https://www.turningpointpropellers.com",
+  "sources": [
+    {
+      "title": "Turning Point Propellers: Express stainless steel boat propellers",
+      "url": "https://turningpointpropellers.com/_CONTENT/express-stainless-steel-boat-propellers.php"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

@@ -1,0 +1,93 @@
+{
+  "slug": "rule-27sa-automatic-bilge-pump-1100-gph",
+  "name": "Automatic Bilge Pump, 1100 GPH (27SA)",
+  "brand": "Rule",
+  "category": "bilge-pumps",
+  "photo": null,
+  "description": "A fully submersible 12 V automatic pump that needs no float switch. It is the size that suits most 18 to 25 ft boats, and the same series covers 500 GPH to 4000 GPH for smaller and larger hulls.",
+  "models": [
+    "27SA: Rule 1100 GPH automatic bilge pump, 12 V DC",
+    "27SA-24: Rule 1100 GPH automatic bilge pump, 24 V DC"
+  ],
+  "specs": [
+    {
+      "label": "Model",
+      "value": "27SA (12 V); 27SA-24 (24 V)",
+      "source": "https://www.xylem.com/siteassets/brand/rule/resources/specification/automatic-bilge-pumps-model-number-table-072424.pdf.pdf"
+    },
+    {
+      "label": "Rated capacity",
+      "value": "1100 GPH (4164 LPH)",
+      "source": "https://www.xylem.com/siteassets/brand/rule/resources/specification/automatic-bilge-pumps-model-number-table-072424.pdf.pdf"
+    },
+    {
+      "label": "Flow at 3.3 ft (1 m) head",
+      "value": "1005 GPH",
+      "source": "https://www.xylem.com/siteassets/brand/rule/resources/manual/bilge-pump-standard-360-1100-gph.pdf"
+    },
+    {
+      "label": "Flow at 6.7 ft (2 m) head",
+      "value": "825 GPH",
+      "source": "https://www.xylem.com/siteassets/brand/rule/resources/manual/bilge-pump-standard-360-1100-gph.pdf"
+    },
+    {
+      "label": "Maximum head",
+      "value": "10 ft (3 m)",
+      "source": "https://www.xylem.com/siteassets/brand/rule/resources/manual/bilge-pump-standard-360-1100-gph.pdf"
+    },
+    {
+      "label": "Current draw",
+      "value": "3.7 A at 12 V; 4.7 A at 13.6 V",
+      "source": "https://www.xylem.com/siteassets/brand/rule/resources/specification/automatic-bilge-pumps-model-number-table-072424.pdf.pdf"
+    },
+    {
+      "label": "Fuse",
+      "value": "7.5 A (12 V model)",
+      "source": "https://www.xylem.com/siteassets/brand/rule/resources/specification/automatic-bilge-pumps-model-number-table-072424.pdf.pdf"
+    },
+    {
+      "label": "Hose diameter",
+      "value": "1-1/8 in (29 mm) or 1 in (25 mm)",
+      "source": "https://www.xylem.com/siteassets/brand/rule/resources/specification/automatic-bilge-pumps-model-number-table-072424.pdf.pdf"
+    },
+    {
+      "label": "Height x width",
+      "value": "4.7 in (120 mm) x 2.9 in (74 mm)",
+      "source": "https://www.xylem.com/siteassets/brand/rule/resources/specification/automatic-bilge-pumps-model-number-table-072424.pdf.pdf"
+    },
+    {
+      "label": "Minimum voltage",
+      "value": "10.5 V on 12 V pumps",
+      "source": "https://www.xylem.com/siteassets/brand/rule/resources/manual/bilge-pump-standard-360-1100-gph.pdf"
+    },
+    {
+      "label": "Water check interval",
+      "value": "Every 2 1/2 minutes",
+      "source": "https://www.xylem.com/siteassets/brand/rule/resources/manual/bilge-pump-standard-360-1100-gph.pdf"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "makerUrl": "https://www.xylem.com/rule",
+  "sources": [
+    {
+      "title": "Rule Automatic Bilge Pumps: features and model numbers (Xylem)",
+      "url": "https://www.xylem.com/en-us/products--services/pumps-packaged-pump-systems/pumps/submersible-pumps/bilge-pumps/automatic-bilge-pumps/"
+    },
+    {
+      "title": "Rule Automatic Bilge Pumps model number table",
+      "url": "https://www.xylem.com/siteassets/brand/rule/resources/specification/automatic-bilge-pumps-model-number-table-072424.pdf.pdf"
+    },
+    {
+      "title": "Rule 360-1100 GPH Bilge Pump instruction manual: wiring, fusing, plumbing and flow at head",
+      "url": "https://www.xylem.com/siteassets/brand/rule/resources/manual/bilge-pump-standard-360-1100-gph.pdf"
+    },
+    {
+      "title": "Rule brand page at Xylem",
+      "url": "https://www.xylem.com/en-us/brand/rule/"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "zipwake-series-s",
+  "name": "Series S trim system",
+  "brand": "Zipwake",
+  "category": "trim-tabs",
+  "photo": null,
+  "specs": [
+    {
+      "label": "Type",
+      "value": "Electric interceptors with automatic control",
+      "source": "https://zipwake.com/series-s/"
+    },
+    {
+      "label": "Sizes",
+      "value": "13 interceptor models: four straight, four V-shaped, four chine, one intermediate",
+      "source": "https://zipwake.com/series-s/"
+    },
+    {
+      "label": "Boat length",
+      "value": "Planing or semi-planing boats of 6-15 m (20-50 ft), speeds up to 60 knots",
+      "source": "https://zipwake.com/series-s/"
+    },
+    {
+      "label": "Helm control",
+      "value": "Control panel with automatic pitch and roll control, included in the kit box",
+      "source": "https://zipwake.com/series-s/"
+    },
+    {
+      "label": "Where the electric motor sits",
+      "value": "Submersible servo inside each interceptor, below the waterline",
+      "source": "https://zipwake.com/series-s/"
+    },
+    {
+      "label": "Warranty",
+      "value": "2 years from the date of purchase",
+      "source": "https://zipwake.com/series-s/"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "sources": [
+    {
+      "title": "Zipwake Series S dynamic trim control system",
+      "url": "https://zipwake.com/series-s/"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

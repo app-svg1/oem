@@ -1,0 +1,51 @@
+{
+  "slug": "bennett-slt6-self-leveling-tabs",
+  "name": "Self-Leveling Tabs SLT6",
+  "brand": "Bennett",
+  "category": "trim-tabs",
+  "photo": null,
+  "suitedTo": "Skiffs, RIBs and runabouts up to 16 ft",
+  "specs": [
+    {
+      "label": "Tab size",
+      "value": "6 x 8 in",
+      "source": "https://bennetttrimtabs.com/wp-content/uploads/Bennett-Catalog-2026.pdf"
+    },
+    {
+      "label": "Boat length",
+      "value": "Up to 16 ft",
+      "source": "https://bennetttrimtabs.com/wp-content/uploads/Bennett-Catalog-2026.pdf"
+    },
+    {
+      "label": "Spring",
+      "value": "60 lb",
+      "source": "https://bennetttrimtabs.com/wp-content/uploads/Bennett-Catalog-2026.pdf"
+    },
+    {
+      "label": "Tabs",
+      "value": "14 gauge stainless steel with interlocking hinge",
+      "source": "https://bennetttrimtabs.com/product/self-leveling-tabs/"
+    },
+    {
+      "label": "Lift adjustment",
+      "value": "Three actuator mounting positions",
+      "source": "https://bennetttrimtabs.com/product/self-leveling-tabs/"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "makerUrl": "https://bennetttrimtabs.com",
+  "sources": [
+    {
+      "title": "Bennett Marine 2026 product catalog (PDF)",
+      "url": "https://bennetttrimtabs.com/wp-content/uploads/Bennett-Catalog-2026.pdf"
+    },
+    {
+      "title": "Bennett Self-Leveling Tabs",
+      "url": "https://bennetttrimtabs.com/product/self-leveling-tabs/"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

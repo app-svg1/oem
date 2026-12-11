@@ -1,0 +1,41 @@
+{
+  "slug": "rule-lopro-lp900s-bilge-pump",
+  "name": "LoPro LP900S Bilge Pump",
+  "brand": "Rule",
+  "category": "bilge-pumps",
+  "photo": null,
+  "suitedTo": "Shallow or tight bilges where a round pump will not fit",
+  "specs": [
+    {
+      "label": "Flow rate",
+      "value": "900 GPH (3407 LPH)",
+      "source": "https://www.xylem.com/en-us/products--services/pumps-packaged-pump-systems/pumps/submersible-pumps/bilge-pumps/lopro-bilge-pumps/"
+    },
+    {
+      "label": "Height x width (LP900D)",
+      "value": "2.4 in (60 mm) x 2.4 in (60 mm)",
+      "source": "https://www.xylem.com/siteassets/brand/rule/resources/technical-brochure/standard-bilge-pumps-model-number-table.pdf"
+    },
+    {
+      "label": "Certification",
+      "value": "CE, ISO 8849 and ISO 8846",
+      "source": "https://www.xylem.com/en-us/products--services/pumps-packaged-pump-systems/pumps/submersible-pumps/bilge-pumps/lopro-bilge-pumps/"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "makerUrl": "https://www.xylem.com/rule",
+  "sources": [
+    {
+      "title": "Rule LoPro bilge pumps (Xylem)",
+      "url": "https://www.xylem.com/en-us/products--services/pumps-packaged-pump-systems/pumps/submersible-pumps/bilge-pumps/lopro-bilge-pumps/"
+    },
+    {
+      "title": "Rule Standard Bilge Pumps model number table",
+      "url": "https://www.xylem.com/siteassets/brand/rule/resources/technical-brochure/standard-bilge-pumps-model-number-table.pdf"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "cobra-ul-3311-battery-cable",
+  "name": "UL 3311 Battery Cable",
+  "brand": "Cobra Wire & Cable",
+  "category": "marine-wire",
+  "photo": null,
+  "description": "Battery systems cable listed on the Cobra page.",
+  "models": [
+    "UL 3311 Battery Cable"
+  ],
+  "specs": [],
+  "specsCheckedOn": "2026-11-10",
+  "makerUrl": "https://cobrawire.com/",
+  "sources": [
+    {
+      "title": "Cobra Wire & Cable (AWC legacy brands page)",
+      "url": "https://www.awcwire.com/about-us/legacy-brands/cobra"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

@@ -1,0 +1,51 @@
+{
+  "slug": "kent-type-i-adult-universal-vest",
+  "name": "Type I Adult Universal Vest Style Life Jacket",
+  "brand": "Kent",
+  "category": "life-jackets",
+  "photo": null,
+  "suitedTo": "Offshore abandon-ship stowage: a true Type I for every berth",
+  "specs": [
+    {
+      "label": "Approval",
+      "value": "U.S. Coast Guard approved Type I",
+      "source": "https://www.kentsafetyproducts.com/products/type-i-adult-universal-vest-style-life-jacket"
+    },
+    {
+      "label": "Minimum buoyancy",
+      "value": "22 lb",
+      "source": "https://www.kentsafetyproducts.com/products/type-i-adult-universal-vest-style-life-jacket"
+    },
+    {
+      "label": "Fits",
+      "value": "Adults 90 lb and over",
+      "source": "https://www.kentsafetyproducts.com/products/type-i-adult-universal-vest-style-life-jacket"
+    },
+    {
+      "label": "Equipment",
+      "value": "SOLAS grade reflective material, attached whistle, attachment loop for a safety light",
+      "source": "https://www.kentsafetyproducts.com/products/type-i-adult-universal-vest-style-life-jacket"
+    },
+    {
+      "label": "Child version",
+      "value": "Type I Child Vest Style: minimum 16 lb buoyancy, fits children less than 90 lb",
+      "source": "https://www.kentsafetyproducts.com/products/type-i-child-vest-style-life-jacket"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "makerUrl": "https://www.kentsafetyproducts.com",
+  "sources": [
+    {
+      "title": "Kent Type I Adult Universal Vest Style Life Jacket",
+      "url": "https://www.kentsafetyproducts.com/products/type-i-adult-universal-vest-style-life-jacket"
+    },
+    {
+      "title": "Kent Type I Child Vest Style Life Jacket",
+      "url": "https://www.kentsafetyproducts.com/products/type-i-child-vest-style-life-jacket"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

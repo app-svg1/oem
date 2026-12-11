@@ -1,0 +1,35 @@
+{
+  "slug": "sea-shield-sl-1000-shaft-anode",
+  "name": "SL-1000 Streamline Shaft Anode",
+  "brand": "Sea Shield Marine",
+  "category": "anodes",
+  "photo": null,
+  "specs": [
+    {
+      "label": "Alloy",
+      "value": "Zinc",
+      "source": "https://seashieldmarine.com/product/streamline-collars-shaft-anodes-zinc/"
+    },
+    {
+      "label": "Weight",
+      "value": "1.000 lb (454 g)",
+      "source": "https://seashieldmarine.com/product/streamline-collars-shaft-anodes-zinc/"
+    },
+    {
+      "label": "Alloy specification",
+      "value": "MIL-DTL-18001L",
+      "source": "https://seashieldmarine.com/product/streamline-collars-shaft-anodes-zinc/"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "sources": [
+    {
+      "title": "Sea Shield Marine streamline collar shaft anode (zinc)",
+      "url": "https://seashieldmarine.com/product/streamline-collars-shaft-anodes-zinc/"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

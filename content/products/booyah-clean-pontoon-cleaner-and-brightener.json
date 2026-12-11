@@ -1,0 +1,36 @@
+{
+  "slug": "booyah-clean-pontoon-cleaner-and-brightener",
+  "name": "Aluminum Pontoon Cleaner & Brightener",
+  "brand": "BOOYAH Clean",
+  "category": "boat-cleaners",
+  "photo": null,
+  "suitedTo": "Bare aluminum pontoons and jon boats",
+  "specs": [
+    {
+      "label": "Dwell time",
+      "value": "2 to 5 minutes, a 4 ft section at a time, bottom to top; rinse top down while still wet",
+      "source": "https://www.booyahclean.com/pages/tech-sheet"
+    },
+    {
+      "label": "Size",
+      "value": "Gallon",
+      "source": "https://www.booyahclean.com/products/aluminum-pontoon-cleaner-brightener"
+    }
+  ],
+  "specsCheckedOn": "2026-12-08",
+  "makerUrl": "https://www.booyahclean.com",
+  "sources": [
+    {
+      "title": "BOOYAH Clean technical data sheets",
+      "url": "https://www.booyahclean.com/pages/tech-sheet"
+    },
+    {
+      "title": "BOOYAH Clean Aluminum Pontoon Cleaner & Brightener product page",
+      "url": "https://www.booyahclean.com/products/aluminum-pontoon-cleaner-brightener"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

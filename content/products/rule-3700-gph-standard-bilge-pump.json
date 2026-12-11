@@ -1,0 +1,59 @@
+{
+  "slug": "rule-3700-gph-standard-bilge-pump",
+  "name": "3700 GPH Standard Bilge Pump (13A, 14A) with Super Switch 37A",
+  "brand": "Rule",
+  "category": "bilge-pumps",
+  "photo": null,
+  "suitedTo": "High-capacity backup pump, mounted above the primary on its own float switch",
+  "specs": [
+    {
+      "label": "Rated capacity",
+      "value": "3700 GPH (14010 LPH)",
+      "source": "https://www.xylem.com/siteassets/brand/rule/resources/technical-brochure/standard-bilge-pumps-model-number-table.pdf"
+    },
+    {
+      "label": "Output at 3.35 ft / 6.7 ft head",
+      "value": "2900 GPH / 2450 GPH",
+      "source": "https://www.xylem.com/siteassets/brand/rule/resources/manual/rule-360-2000-standard-bilge-iom.pdf"
+    },
+    {
+      "label": "Fuse",
+      "value": "25 A (12 V)",
+      "source": "https://www.xylem.com/siteassets/brand/rule/resources/technical-brochure/standard-bilge-pumps-model-number-table.pdf"
+    },
+    {
+      "label": "Hose diameter",
+      "value": "1-1/2 in (38 mm)",
+      "source": "https://www.xylem.com/siteassets/brand/rule/resources/technical-brochure/standard-bilge-pumps-model-number-table.pdf"
+    },
+    {
+      "label": "Float switch rating",
+      "value": "Super Switch 37A: pumps drawing up to 20 amps",
+      "source": "https://www.xylem.com/en-us/products--services/pumps-packaged-pump-systems/pumping-accessories/rule-accessories/general-accessories/bilge-pump-float-switches/"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "makerUrl": "https://www.xylem.com/rule",
+  "sources": [
+    {
+      "title": "Rule Standard Bilge Pumps model number table",
+      "url": "https://www.xylem.com/siteassets/brand/rule/resources/technical-brochure/standard-bilge-pumps-model-number-table.pdf"
+    },
+    {
+      "title": "Rule Standard Bilge Pump instruction manual: open flow output at head, 360-4000 GPH",
+      "url": "https://www.xylem.com/siteassets/brand/rule/resources/manual/rule-360-2000-standard-bilge-iom.pdf"
+    },
+    {
+      "title": "Rule Bilge Pump Float Switches (Xylem)",
+      "url": "https://www.xylem.com/en-us/products--services/pumps-packaged-pump-systems/pumping-accessories/rule-accessories/general-accessories/bilge-pump-float-switches/"
+    },
+    {
+      "title": "Rule brand page at Xylem",
+      "url": "https://www.xylem.com/en-us/brand/rule/"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

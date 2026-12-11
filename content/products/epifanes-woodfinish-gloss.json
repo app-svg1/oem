@@ -1,0 +1,46 @@
+{
+  "slug": "epifanes-woodfinish-gloss",
+  "name": "Woodfinish Gloss",
+  "brand": "Epifanes",
+  "category": "marine-varnish",
+  "photo": null,
+  "suitedTo": "Teak, iroco and oak, and fast build without sanding between coats",
+  "specs": [
+    {
+      "label": "Recoat without sanding",
+      "value": "Within 72 hours (recoatable after 24 hours at 20°C)",
+      "source": "https://www.epifanes.nl/uk/the-epifanes-range-of-paints-amp-varnishes/yachting/clear-finishes/epifanes-hardhoutolievernis-met-uv-filter-47"
+    },
+    {
+      "label": "Coverage",
+      "value": "1000 ml for 12 m2 at 35 µm dry (about 122 sq ft per US quart, our conversion)",
+      "source": "https://www.epifanes.nl/uk/the-epifanes-range-of-paints-amp-varnishes/yachting/clear-finishes/epifanes-hardhoutolievernis-met-uv-filter-47"
+    },
+    {
+      "label": "System on teak",
+      "value": "1 coat thinned 25%, then 5 coats thinned 0-5%",
+      "source": "https://www.epifanes.com/page/painting-wood"
+    },
+    {
+      "label": "Pack sizes",
+      "value": "500 ml, 1000 ml",
+      "source": "https://www.epifanes.nl/uk/the-epifanes-range-of-paints-amp-varnishes/yachting/clear-finishes/epifanes-hardhoutolievernis-met-uv-filter-47"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "makerUrl": "https://www.epifanes.com/",
+  "sources": [
+    {
+      "title": "Epifanes Woodfinish Gloss with UV filter (epifanes.nl)",
+      "url": "https://www.epifanes.nl/uk/the-epifanes-range-of-paints-amp-varnishes/yachting/clear-finishes/epifanes-hardhoutolievernis-met-uv-filter-47"
+    },
+    {
+      "title": "Epifanes: Painting Wood (varnish systems, thinning and maintenance)",
+      "url": "https://www.epifanes.com/page/painting-wood"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

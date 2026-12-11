@@ -1,0 +1,32 @@
+{
+  "slug": "kent-universal-vest",
+  "name": "Universal Vest (1500)",
+  "brand": "Kent",
+  "category": "life-jackets",
+  "photo": null,
+  "suitedTo": "Workboats and crew: Level 70 foam vest",
+  "specs": [
+    {
+      "label": "Approval",
+      "value": "U.S. Coast Guard and Transport Canada approved Level 70",
+      "source": "https://www.kentsafetyproducts.com/products/universal-vest"
+    },
+    {
+      "label": "Minimum buoyancy",
+      "value": "15.5 lb",
+      "source": "https://www.kentsafetyproducts.com/products/universal-vest"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "makerUrl": "https://www.kentsafetyproducts.com",
+  "sources": [
+    {
+      "title": "Kent Universal Vest",
+      "url": "https://www.kentsafetyproducts.com/products/universal-vest"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

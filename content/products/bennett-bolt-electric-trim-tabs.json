@@ -1,0 +1,61 @@
+{
+  "slug": "bennett-bolt-electric-trim-tabs",
+  "name": "BOLT Electric Trim Tab System",
+  "brand": "Bennett",
+  "category": "trim-tabs",
+  "photo": null,
+  "suitedTo": "Boats of about 15-31 ft where you want adjustable tabs without a hydraulic pump",
+  "specs": [
+    {
+      "label": "Sizes (span x chord)",
+      "value": "12 x 4, 12 x 9, 18 x 9, 24 x 9, 12 x 12, 18 x 12, 24 x 12 in",
+      "source": "https://bennetttrimtabs.com/product/bolt-electric-trim-tab-systems/"
+    },
+    {
+      "label": "Voltage",
+      "value": "12 V",
+      "source": "https://bennetttrimtabs.com/product/bolt-electric-trim-tab-systems/"
+    },
+    {
+      "label": "Actuation and return force",
+      "value": "750 lb each",
+      "source": "https://bennetttrimtabs.com/product/bolt-electric-trim-tab-systems/"
+    },
+    {
+      "label": "Stroke",
+      "value": "2.5 in",
+      "source": "https://bennetttrimtabs.com/product/bolt-electric-trim-tab-systems/"
+    },
+    {
+      "label": "Maximum current draw",
+      "value": "20 A (actuators)",
+      "source": "https://bennetttrimtabs.com/product/bolt-electric-trim-tab-systems/"
+    },
+    {
+      "label": "Vertical transom space",
+      "value": "13 in with fixed upper hinge (BEA2000), 6.39 in with adjustable upper hinge (BEA3000)",
+      "source": "https://bennetttrimtabs.com/product/bolt-electric-trim-tab-systems/"
+    },
+    {
+      "label": "Actuator warranty",
+      "value": "Limited lifetime",
+      "source": "https://bennetttrimtabs.com/tech-help/the-bennett-warranty/"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "makerUrl": "https://bennetttrimtabs.com",
+  "sources": [
+    {
+      "title": "Bennett BOLT Electric Trim Tab Systems",
+      "url": "https://bennetttrimtabs.com/product/bolt-electric-trim-tab-systems/"
+    },
+    {
+      "title": "The Bennett warranty",
+      "url": "https://bennetttrimtabs.com/tech-help/the-bennett-warranty/"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

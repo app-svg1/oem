@@ -1,0 +1,49 @@
+{
+  "slug": "full-throttle-rapid-dry-flex-back",
+  "name": "Rapid-Dry Flex-Back Life Jacket (men's and women's)",
+  "brand": "Full Throttle",
+  "category": "life-jackets",
+  "photo": null,
+  "suitedTo": "Waterskiing, tubing, wakeboarding and personal watercraft",
+  "models": [
+    "Men's Rapid-Dry Flex-Back Life Jacket",
+    "Women's Rapid-Dry Flex-Back Life Jacket"
+  ],
+  "specs": [
+    {
+      "label": "Approval",
+      "value": "U.S. Coast Guard approved and Transport Canada approved",
+      "source": "https://www.fullthrottlewatersports.com/products/mens-rapid-dry-flex-back-life-jacket"
+    },
+    {
+      "label": "Adult sizes",
+      "value": "X-Small (28-32 in) to 3X-Large (52-56 in), 90 lb and over",
+      "source": "https://www.fullthrottlewatersports.com/pages/sizing"
+    },
+    {
+      "label": "Closure",
+      "value": "Front zipper with adjustable belts",
+      "source": "https://www.fullthrottlewatersports.com/products/mens-rapid-dry-flex-back-life-jacket"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "makerUrl": "https://www.fullthrottlewatersports.com",
+  "sources": [
+    {
+      "title": "Full Throttle Men's Rapid-Dry Flex-Back Life Jacket",
+      "url": "https://www.fullthrottlewatersports.com/products/mens-rapid-dry-flex-back-life-jacket"
+    },
+    {
+      "title": "Full Throttle size chart",
+      "url": "https://www.fullthrottlewatersports.com/pages/sizing"
+    },
+    {
+      "title": "Full Throttle: Adult life jackets",
+      "url": "https://www.fullthrottlewatersports.com/"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

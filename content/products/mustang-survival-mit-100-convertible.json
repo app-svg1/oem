@@ -1,0 +1,45 @@
+{
+  "slug": "mustang-survival-mit-100-convertible",
+  "name": "MIT 100 Convertible A/M (MD2030)",
+  "brand": "Mustang Survival",
+  "category": "inflatable-pfds",
+  "photo": null,
+  "specs": [
+    {
+      "label": "Inflation",
+      "value": "Automatic/manual, convertible by swapping the inflator cap (both caps included)",
+      "source": "https://mustangsurvival.com/products/mit-100-convertible-a-m-inflatable-pfd-md2030"
+    },
+    {
+      "label": "Buoyancy",
+      "value": "28 lb on the product page; the owner's manual gives a minimum of 25.1 lb (11.4 kg, over 100 N)",
+      "source": "https://mustangsurvival.com/products/mit-100-convertible-a-m-inflatable-pfd-md2030"
+    },
+    {
+      "label": "USCG approval",
+      "value": "Type V with Type III performance",
+      "source": "https://mustangsurvival.com/products/mit-100-convertible-a-m-inflatable-pfd-md2030"
+    },
+    {
+      "label": "Chest size",
+      "value": "30-52 in (76-132 cm)",
+      "source": "https://mustangsurvival.com/products/mit-100-convertible-a-m-inflatable-pfd-md2030"
+    },
+    {
+      "label": "CO2 cylinder",
+      "value": "24 gram",
+      "source": "https://mustangsurvival.com/products/mit-100-convertible-a-m-inflatable-pfd-md2030"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "sources": [
+    {
+      "title": "Mustang Survival MIT 100 Convertible A/M Inflatable PFD (MD2030)",
+      "url": "https://mustangsurvival.com/products/mit-100-convertible-a-m-inflatable-pfd-md2030"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

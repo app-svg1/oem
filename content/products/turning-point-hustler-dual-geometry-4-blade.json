@@ -1,0 +1,37 @@
+{
+  "slug": "turning-point-hustler-dual-geometry-4-blade",
+  "name": "Hustler Dual Geometry (4 blade)",
+  "brand": "Turning Point",
+  "category": "propellers",
+  "photo": null,
+  "suitedTo": "Heavier runabouts, deck boats and sterndrives with 90-300+ hp that carry loads or tow",
+  "specs": [
+    {
+      "label": "Engine range",
+      "value": "90-300+ hp",
+      "source": "https://turningpointpropellers.com/_CONTENT/hustler-aluminum-boat-propellers.php"
+    },
+    {
+      "label": "Gearcase",
+      "value": "4.75 in",
+      "source": "https://turningpointpropellers.com/_CONTENT/hustler-aluminum-boat-propellers.php"
+    },
+    {
+      "label": "Blades",
+      "value": "4 (two geometries)",
+      "source": "https://turningpointpropellers.com/_CONTENT/hustler-aluminum-boat-propellers.php"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "makerUrl": "https://www.turningpointpropellers.com",
+  "sources": [
+    {
+      "title": "Turning Point Propellers: Hustler aluminum boat propellers",
+      "url": "https://turningpointpropellers.com/_CONTENT/hustler-aluminum-boat-propellers.php"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

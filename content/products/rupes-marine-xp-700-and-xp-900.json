@@ -1,0 +1,46 @@
+{
+  "slug": "rupes-marine-xp-700-and-xp-900",
+  "name": "MARINE XP-700 Nano Protection and XP-900 Polymer Spray Sealant",
+  "brand": "RUPES",
+  "category": "ceramic-coatings",
+  "photo": null,
+  "suitedTo": "Keeping the shine after polishing",
+  "specs": [
+    {
+      "label": "XP-700 stated durability",
+      "value": "Up to 6 months",
+      "source": "https://www.rupes.com/catalogue/marine/RUPES%20Marine_Brochure_EN.pdf"
+    },
+    {
+      "label": "XP-900 stated durability",
+      "value": "Up to 3 months",
+      "source": "https://www.rupes.com/catalogue/marine/RUPES%20Marine_Brochure_EN.pdf"
+    },
+    {
+      "label": "XP-900 surfaces",
+      "value": "Gelcoat, metal, glass, vinyl and painted surfaces",
+      "source": "https://www.rupes.com/catalogue/marine/RUPES%20Marine_Brochure_EN.pdf"
+    },
+    {
+      "label": "Sizes",
+      "value": "XP-700: 500 mL, 1000 mL. XP-900: 500 mL",
+      "source": "https://www.rupes.com/catalogue/marine/RUPES%20Marine_Brochure_EN.pdf"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "makerUrl": "https://rupes-marine.com/",
+  "sources": [
+    {
+      "title": "RUPES Marine brochure (EN)",
+      "url": "https://www.rupes.com/catalogue/marine/RUPES%20Marine_Brochure_EN.pdf"
+    },
+    {
+      "title": "RUPES Marine: Protection",
+      "url": "https://rupes-marine.com/surface-protection-solutions/"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

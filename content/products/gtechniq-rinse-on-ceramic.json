@@ -1,0 +1,41 @@
+{
+  "slug": "gtechniq-rinse-on-ceramic",
+  "name": "Rinse-On Ceramic",
+  "brand": "Gtechniq",
+  "category": "ceramic-coatings",
+  "photo": null,
+  "suitedTo": "Keeping protection topped up at every wash-down",
+  "specs": [
+    {
+      "label": "Published durability",
+      "value": "Up to 3 months per application",
+      "source": "https://www.gtechniq.co.uk/shop/marine/coating-sealants-marine/rinse-on-ceramic/"
+    },
+    {
+      "label": "Size",
+      "value": "500 ml",
+      "source": "https://www.gtechniq.co.uk/shop/marine/coating-sealants-marine/rinse-on-ceramic/"
+    },
+    {
+      "label": "Working area",
+      "value": "No more than 10 ft x 10 ft (3 m x 3 m) at a time",
+      "source": "https://www.gtechniq.co.uk/shop/marine/coating-sealants-marine/rinse-on-ceramic/"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "makerUrl": "https://www.gtechniq.co.uk/marine/",
+  "sources": [
+    {
+      "title": "Gtechniq Rinse-On Ceramic",
+      "url": "https://www.gtechniq.co.uk/shop/marine/coating-sealants-marine/rinse-on-ceramic/"
+    },
+    {
+      "title": "Gtechniq Marine Ceramic Fast Coat",
+      "url": "https://www.gtechniq.co.uk/shop/marine/coating-sealants-marine/ceramic-fast-coat/"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

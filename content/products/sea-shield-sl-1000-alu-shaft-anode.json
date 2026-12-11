@@ -1,0 +1,35 @@
+{
+  "slug": "sea-shield-sl-1000-alu-shaft-anode",
+  "name": "SL-1000-ALU Streamline Shaft Anode",
+  "brand": "Sea Shield Marine",
+  "category": "anodes",
+  "photo": null,
+  "specs": [
+    {
+      "label": "Alloy",
+      "value": "Aluminum",
+      "source": "https://seashieldmarine.com/product/streamline-collars-shaft-anodes-aluminum/"
+    },
+    {
+      "label": "Weight",
+      "value": "0.378 lb (171 g)",
+      "source": "https://seashieldmarine.com/product/streamline-collars-shaft-anodes-aluminum/"
+    },
+    {
+      "label": "Alloy specification",
+      "value": "MIL-DTL-24779D",
+      "source": "https://seashieldmarine.com/product/streamline-collars-shaft-anodes-aluminum/"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "sources": [
+    {
+      "title": "Sea Shield Marine streamline collar shaft anode (aluminum)",
+      "url": "https://seashieldmarine.com/product/streamline-collars-shaft-anodes-aluminum/"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

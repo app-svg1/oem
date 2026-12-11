@@ -1,0 +1,50 @@
+{
+  "slug": "kicker-km654-coaxial-speakers",
+  "name": "KM654 6.5 in 4 ohm Coaxial Speakers",
+  "brand": "KICKER",
+  "category": "marine-speakers",
+  "photo": null,
+  "specs": [
+    {
+      "label": "Continuous power",
+      "value": "65 W RMS recommended amplifier power (195 W peak)",
+      "source": "https://www.kicker.com/km-6-5-inch-4-ohm-coaxial"
+    },
+    {
+      "label": "Sensitivity (1 W/1 m)",
+      "value": "90 dB",
+      "source": "https://www.kicker.com/km-6-5-inch-4-ohm-coaxial"
+    },
+    {
+      "label": "Frequency response",
+      "value": "35 Hz - 21 kHz",
+      "source": "https://www.kicker.com/km-6-5-inch-4-ohm-coaxial"
+    },
+    {
+      "label": "Mounting depth",
+      "value": "2-3/8 in (59.9 mm)",
+      "source": "https://www.kicker.com/km-6-5-inch-4-ohm-coaxial"
+    },
+    {
+      "label": "Ingress rating",
+      "value": "IP66",
+      "source": "https://www.kicker.com/km-6-5-inch-4-ohm-coaxial"
+    },
+    {
+      "label": "Salt fog and UV statement",
+      "value": "ASTM B117 200 hr salt fog test; ASTM G154 400 hr accelerated UV test",
+      "source": "https://www.kicker.com/km-6-5-inch-4-ohm-coaxial"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "sources": [
+    {
+      "title": "KICKER KM 6.5 in 4 ohm coaxial (KM654) product page",
+      "url": "https://www.kicker.com/km-6-5-inch-4-ohm-coaxial"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

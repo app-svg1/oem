@@ -1,0 +1,32 @@
+{
+  "slug": "martyr-sterndrive-anode-kits",
+  "name": "Sterndrive Anode Kits (for example CMALPHAKITA)",
+  "brand": "Martyr",
+  "category": "anodes",
+  "photo": null,
+  "suitedTo": "A sterndrive runabout or cruiser",
+  "specs": [
+    {
+      "label": "Fits",
+      "value": "Alpha I Generation II, 1991 to present",
+      "source": "https://martyranodes.com/wp-content/uploads/sites/13/2026/08/Martyr-Catalogue-2026-v5.pdf"
+    },
+    {
+      "label": "Kit weight",
+      "value": "Aluminum 2.60 lb, magnesium 1.85 lb, zinc 5.66 lb",
+      "source": "https://martyranodes.com/wp-content/uploads/sites/13/2026/08/Martyr-Catalogue-2026-v5.pdf"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "makerUrl": "https://martyranodes.com/",
+  "sources": [
+    {
+      "title": "Martyr Anodes Catalog 2026 (part numbers, weights and dimensions)",
+      "url": "https://martyranodes.com/wp-content/uploads/sites/13/2026/08/Martyr-Catalogue-2026-v5.pdf"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

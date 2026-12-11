@@ -1,0 +1,47 @@
+{
+  "slug": "jabsco-lite-flush-electric-toilet",
+  "name": "Lite Flush Electric Toilet (58500 series)",
+  "brand": "Jabsco",
+  "category": "marine-toilets",
+  "photo": null,
+  "suitedTo": "Electric flush in a small head compartment, raw water only",
+  "specs": [
+    {
+      "label": "Weight",
+      "value": "24 lb (11 kg)",
+      "source": "https://www.xylem.com/siteassets/brand/jabsco/resources/manual/user-guide-lite-flush.pdf"
+    },
+    {
+      "label": "Amp draw and fuse",
+      "value": "20 A on a 25 A fuse at 12 V; 10 A on a 15 A fuse at 24 V",
+      "source": "https://www.xylem.com/siteassets/brand/jabsco/resources/manual/user-guide-lite-flush.pdf"
+    },
+    {
+      "label": "Ports",
+      "value": "3/4 in (19 mm) rinse inlet; 1-1/2 in (38 mm) discharge",
+      "source": "https://www.xylem.com/siteassets/brand/jabsco/resources/manual/user-guide-lite-flush.pdf"
+    },
+    {
+      "label": "Discharge height",
+      "value": "Up to 5 ft (1.5 m) above the base of the toilet",
+      "source": "https://www.xylem.com/siteassets/brand/jabsco/resources/manual/user-guide-lite-flush.pdf"
+    },
+    {
+      "label": "Models",
+      "value": "58500-0012, 58500-0024 (foot switch); 58500-1012, 58500-1024 (control panel)",
+      "source": "https://www.xylem.com/siteassets/brand/jabsco/resources/manual/user-guide-lite-flush.pdf"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "makerUrl": "https://www.xylem.com/jabsco",
+  "sources": [
+    {
+      "title": "Jabsco Lite Flush electric toilets, 58500 series: installation and operation manual",
+      "url": "https://www.xylem.com/siteassets/brand/jabsco/resources/manual/user-guide-lite-flush.pdf"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

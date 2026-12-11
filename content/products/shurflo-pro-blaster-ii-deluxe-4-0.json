@@ -1,0 +1,40 @@
+{
+  "slug": "shurflo-pro-blaster-ii-deluxe-4-0",
+  "name": "Pro Blaster II Deluxe 4.0 (4248-153-E09)",
+  "brand": "Shurflo",
+  "category": "washdown-pumps",
+  "photo": null,
+  "specs": [
+    {
+      "label": "Type",
+      "value": "Washdown, diaphragm",
+      "source": "https://www.pentair.com/en-us/flow/shurflo/shurflo-products/shurflo-marine-applications/freshwater-washdown-systems/shurflo-pro-blaster-ii-washdown-pumps.html"
+    },
+    {
+      "label": "Open flow",
+      "value": "4.0 GPM",
+      "source": "https://www.pentair.com/en-us/flow/shurflo/shurflo-products/shurflo-marine-applications/freshwater-washdown-systems/shurflo-pro-blaster-ii-washdown-pumps.html"
+    },
+    {
+      "label": "Shut-off pressure",
+      "value": "60 psi",
+      "source": "https://www.pentair.com/en-us/flow/shurflo/shurflo-products/shurflo-marine-applications/freshwater-washdown-systems/shurflo-pro-blaster-ii-washdown-pumps.html"
+    },
+    {
+      "label": "Current",
+      "value": "10 A max at 12 V",
+      "source": "https://www.pentair.com/en-us/flow/shurflo/shurflo-products/shurflo-marine-applications/freshwater-washdown-systems/shurflo-pro-blaster-ii-washdown-pumps.html"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "sources": [
+    {
+      "title": "Shurflo Pro Blaster II washdown pumps (Pentair)",
+      "url": "https://www.pentair.com/en-us/flow/shurflo/shurflo-products/shurflo-marine-applications/freshwater-washdown-systems/shurflo-pro-blaster-ii-washdown-pumps.html"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

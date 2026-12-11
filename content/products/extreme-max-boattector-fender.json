@@ -1,0 +1,40 @@
+{
+  "slug": "extreme-max-boattector-fender",
+  "name": "BoatTector Fender 8.5 x 27 (3006.7291)",
+  "brand": "Extreme Max",
+  "category": "fenders",
+  "photo": null,
+  "specs": [
+    {
+      "label": "Diameter",
+      "value": "8.5 in",
+      "source": "https://www.extrememax.com/product-p/3006.7291.htm"
+    },
+    {
+      "label": "Length",
+      "value": "27 in",
+      "source": "https://www.extrememax.com/product-p/3006.7291.htm"
+    },
+    {
+      "label": "Line attachment",
+      "value": "Molded eyelet",
+      "source": "https://www.extrememax.com/product-p/3006.7291.htm"
+    },
+    {
+      "label": "Valve",
+      "value": "Needle valve",
+      "source": "https://www.extrememax.com/product-p/3006.7291.htm"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "sources": [
+    {
+      "title": "Extreme Max 3006.7291 BoatTector inflatable fender, 8.5 x 27 in",
+      "url": "https://www.extrememax.com/product-p/3006.7291.htm"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

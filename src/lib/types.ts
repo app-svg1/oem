@@ -4,7 +4,7 @@
  */
 
 export type Department = {
-  /** Display number, 1–22. Shown as "01", "02"… */
+  /** Display number, 1 up. Shown as "01", "02"… */
   number: number;
   name: string;
   slug: string;
@@ -39,7 +39,15 @@ export type Category = {
   photo?: string;
 };
 
-export type Spec = { label: string; value: string };
+export type Spec = {
+  label: string;
+  value: string;
+  /** URL of the maker document the value comes from. */
+  source?: string;
+};
+
+/** A document a product's facts come from: a maker page, data sheet or manual. */
+export type ProductSource = { title: string; url: string };
 
 export type Product = {
   slug: string;
@@ -50,7 +58,20 @@ export type Product = {
   /** Path under /public, e.g. "/photos/products/x.jpg", or null until photographed. */
   photo: string | null;
   photoAlt?: string;
+  /** What it is, in the maker's terms. Facts only, no opinion. */
+  description?: string;
+  /** The kind of boat or job it is made for. */
+  suitedTo?: string;
+  /** Models, sizes or part numbers in the product or line. */
+  models?: string[];
+  /** Specs as the maker publishes them. Never used for a score. */
   specs: Spec[];
+  /** ISO date the specs were last checked against the sources. */
+  specsCheckedOn?: string;
+  /** The maker's website. */
+  makerUrl?: string;
+  /** Where the description, models and specs come from. */
+  sources?: ProductSource[];
   /**
    * Score out of 10. Only set after the product has been tested.
    * null means "not yet ranked" and the site never shows a number.

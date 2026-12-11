@@ -1,0 +1,25 @@
+{
+  "slug": "wera-joker-wrenches",
+  "name": "Joker wrenches",
+  "brand": "Wera",
+  "category": "hand-tools",
+  "photo": null,
+  "description": "Joker wrench family, including the Joker double open-end wrench and the Joker combination ratcheting wrench.",
+  "models": [
+    "Joker Double Open-End Wrench",
+    "Joker Combination Ratcheting Wrench"
+  ],
+  "specs": [],
+  "specsCheckedOn": "2026-11-10",
+  "makerUrl": "https://www.wera.de/en/",
+  "sources": [
+    {
+      "title": "Wera Tools: Kraftform screwdrivers",
+      "url": "https://www.wera.de/en/tools/wera-specials"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

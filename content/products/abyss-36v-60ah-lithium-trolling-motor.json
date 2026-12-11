@@ -1,0 +1,42 @@
+{
+  "slug": "abyss-36v-60ah-lithium-trolling-motor",
+  "name": "36V 60Ah Lithium Trolling Motor Battery",
+  "brand": "Abyss Battery",
+  "category": "lithium-batteries",
+  "photo": null,
+  "suitedTo": "36V trolling motor on a bass boat or light bay boat",
+  "specs": [
+    {
+      "label": "Nominal voltage and capacity",
+      "value": "38.4V, 60Ah (2304Wh)",
+      "source": "https://www.abyssbattery.com/products/36v-60ah-deep-cycle-lithium-battery"
+    },
+    {
+      "label": "Group size",
+      "value": "Group 31, 12.95 x 6.77 x 8.43 in",
+      "source": "https://www.abyssbattery.com/products/36v-60ah-deep-cycle-lithium-battery"
+    },
+    {
+      "label": "Approximate weight",
+      "value": "34.46 lbs (15.63 kg)",
+      "source": "https://www.abyssbattery.com/products/36v-60ah-deep-cycle-lithium-battery"
+    },
+    {
+      "label": "Discharge current",
+      "value": "100A continuous, 200A peak (10s)",
+      "source": "https://www.abyssbattery.com/products/36v-60ah-deep-cycle-lithium-battery"
+    }
+  ],
+  "specsCheckedOn": "2026-11-27",
+  "makerUrl": "https://www.abyssbattery.com",
+  "sources": [
+    {
+      "title": "ABYSS 36V 60Ah Lithium Trolling Motor Battery: product page and specifications",
+      "url": "https://www.abyssbattery.com/products/36v-60ah-deep-cycle-lithium-battery"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

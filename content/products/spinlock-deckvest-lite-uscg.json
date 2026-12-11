@@ -1,0 +1,45 @@
+{
+  "slug": "spinlock-deckvest-lite-uscg",
+  "name": "Deckvest LITE USCG",
+  "brand": "Spinlock",
+  "category": "inflatable-pfds",
+  "photo": null,
+  "specs": [
+    {
+      "label": "Inflation",
+      "value": "Automatic (Halkey Roberts Pro 1F Hydro inflator); a Hydro Manual Conversion Kit is sold as a spare",
+      "source": "https://www.spinlock.co.uk/en-GB/usa/products/new-deckvest-lite-uscg"
+    },
+    {
+      "label": "Buoyancy",
+      "value": "160N (36 lb)",
+      "source": "https://www.spinlock.co.uk/en-GB/usa/products/new-deckvest-lite-uscg"
+    },
+    {
+      "label": "USCG approval",
+      "value": "Type II performance",
+      "source": "https://www.spinlock.co.uk/en-GB/usa/products/new-deckvest-lite-uscg"
+    },
+    {
+      "label": "Chest size",
+      "value": "60-145 cm (23.5-57 in), from the size guide",
+      "source": "https://www.spinlock.co.uk/en-GB/usa/products/new-deckvest-lite-uscg"
+    },
+    {
+      "label": "CO2 cylinder",
+      "value": "33 gram",
+      "source": "https://www.spinlock.co.uk/en-GB/usa/products/new-deckvest-lite-uscg"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "sources": [
+    {
+      "title": "Spinlock USCG Deckvest LITE and LITE+",
+      "url": "https://www.spinlock.co.uk/en-GB/usa/products/new-deckvest-lite-uscg"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

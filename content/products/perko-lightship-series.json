@@ -1,0 +1,27 @@
+{
+  "slug": "perko-lightship-series",
+  "name": "Lightship Series LED lights",
+  "brand": "Perko",
+  "category": "spotlights-and-floodlights",
+  "photo": null,
+  "description": "LED lights; Perko lists flood and spot beam angles.",
+  "models": [
+    "Lightship 50",
+    "Lightship 100",
+    "Lightship 300",
+    "Lightship 300-DEC"
+  ],
+  "specs": [],
+  "specsCheckedOn": "2026-11-10",
+  "makerUrl": "https://www.perko.com",
+  "sources": [
+    {
+      "title": "Perko: Lightship Series",
+      "url": "https://www.perko.com/new_product/lightship_series/"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

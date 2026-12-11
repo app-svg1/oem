@@ -1,0 +1,56 @@
+{
+  "slug": "rupes-bigfoot-lhr21-mark-v-with-xf-500",
+  "name": "BigFoot LHR21 Mark V Dual-Action Polisher with MARINE XF-500 Fine Polish",
+  "brand": "RUPES",
+  "category": "polishers-and-compounds",
+  "photo": null,
+  "suitedTo": "The finishing pass on a larger boat (for example a 40 ft cruiser after rotary compounding)",
+  "specs": [
+    {
+      "label": "Backing pad",
+      "value": "150 mm (6 in)",
+      "source": "https://www.rupes.com/product/random-orbital-polisher-bigfoot-lhr21-mark-v/"
+    },
+    {
+      "label": "Orbit",
+      "value": "21 mm (13/16 in)",
+      "source": "https://www.rupes.com/product/random-orbital-polisher-bigfoot-lhr21-mark-v/"
+    },
+    {
+      "label": "Power and speed",
+      "value": "500 W, 3000-4500 rpm",
+      "source": "https://www.rupes.com/product/random-orbital-polisher-bigfoot-lhr21-mark-v/"
+    },
+    {
+      "label": "Weight",
+      "value": "2.44 kg (5.38 lb)",
+      "source": "https://www.rupes.com/product/random-orbital-polisher-bigfoot-lhr21-mark-v/"
+    },
+    {
+      "label": "Cord",
+      "value": "9 m (30 ft)",
+      "source": "https://www.rupes.com/product/random-orbital-polisher-bigfoot-lhr21-mark-v/"
+    },
+    {
+      "label": "Polish",
+      "value": "MARINE XF-500 Fine Polish: final finishing on gelcoat and painted boats; 500 mL, 1000 mL, 4 L",
+      "source": "https://www.rupes.com/product/marine-xf-500-fine-polish/"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "makerUrl": "https://rupes-marine.com/",
+  "sources": [
+    {
+      "title": "RUPES BigFoot LHR21 Mark V random orbital polisher: description and technical data",
+      "url": "https://www.rupes.com/product/random-orbital-polisher-bigfoot-lhr21-mark-v/"
+    },
+    {
+      "title": "RUPES MARINE XF-500 Fine Polish",
+      "url": "https://www.rupes.com/product/marine-xf-500-fine-polish/"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

@@ -1,0 +1,36 @@
+{
+  "slug": "full-throttle-infant-baby-safe",
+  "name": "Infant Baby-Safe Life Jacket",
+  "brand": "Full Throttle",
+  "category": "life-jackets",
+  "photo": null,
+  "suitedTo": "Infants under 30 lb",
+  "specs": [
+    {
+      "label": "Fits",
+      "value": "Infants less than 30 lb",
+      "source": "https://www.fullthrottlewatersports.com/products/infant-baby-safe-life-jacket"
+    },
+    {
+      "label": "Approval",
+      "value": "U.S. Coast Guard approved",
+      "source": "https://www.fullthrottlewatersports.com/products/infant-baby-safe-life-jacket"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "makerUrl": "https://www.fullthrottlewatersports.com",
+  "sources": [
+    {
+      "title": "Full Throttle Infant Baby-Safe Life Jacket",
+      "url": "https://www.fullthrottlewatersports.com/products/infant-baby-safe-life-jacket"
+    },
+    {
+      "title": "Full Throttle: Adult life jackets",
+      "url": "https://www.fullthrottlewatersports.com/"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

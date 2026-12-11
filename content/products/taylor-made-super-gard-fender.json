@@ -1,0 +1,45 @@
+{
+  "slug": "taylor-made-super-gard-fender",
+  "name": "Super Gard Fender 8-1/2 x 26",
+  "brand": "Taylor Made",
+  "category": "fenders",
+  "photo": null,
+  "specs": [
+    {
+      "label": "Diameter",
+      "value": "8-1/2 in",
+      "source": "https://www.taylormadeproducts.com/products/fenders-and-buoys/boat-fenders/super-gard-fenders/"
+    },
+    {
+      "label": "Length",
+      "value": "26 in",
+      "source": "https://www.taylormadeproducts.com/products/fenders-and-buoys/boat-fenders/super-gard-fenders/"
+    },
+    {
+      "label": "Boat length",
+      "value": "25-35 ft",
+      "source": "https://www.taylormadeproducts.com/products/fenders-and-buoys/boat-fenders/super-gard-fenders/"
+    },
+    {
+      "label": "Line attachment",
+      "value": "Eye, rope up to 5/8 in",
+      "source": "https://www.taylormadeproducts.com/products/fenders-and-buoys/boat-fenders/super-gard-fenders/"
+    },
+    {
+      "label": "Valve",
+      "value": "Rubber football needle valve",
+      "source": "https://www.taylormadeproducts.com/products/fenders-and-buoys/boat-fenders/super-gard-fenders/"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "sources": [
+    {
+      "title": "Taylor Made Super Gard inflatable vinyl fenders: size chart",
+      "url": "https://www.taylormadeproducts.com/products/fenders-and-buoys/boat-fenders/super-gard-fenders/"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

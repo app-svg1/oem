@@ -1,0 +1,50 @@
+{
+  "slug": "battle-born-100ah-12v-lifepo4",
+  "name": "100Ah 12V LiFePO4 Deep Cycle Battery (BB10012)",
+  "brand": "Battle Born",
+  "category": "lithium-batteries",
+  "photo": null,
+  "specs": [
+    {
+      "label": "Capacity",
+      "value": "100Ah",
+      "source": "https://battlebornbatteries.com/products/100ah-12v-lifepo4-deep-cycle-battery/"
+    },
+    {
+      "label": "Case size",
+      "value": "Group 27, Group 31",
+      "source": "https://battlebornbatteries.com/products/100ah-12v-lifepo4-deep-cycle-battery/"
+    },
+    {
+      "label": "Weight",
+      "value": "31 lb",
+      "source": "https://battlebornbatteries.com/products/100ah-12v-lifepo4-deep-cycle-battery/"
+    },
+    {
+      "label": "Cycle life",
+      "value": "3,000-5,000",
+      "source": "https://battlebornbatteries.com/products/100ah-12v-lifepo4-deep-cycle-battery/"
+    },
+    {
+      "label": "Ingress rating",
+      "value": "IP65",
+      "source": "https://battlebornbatteries.com/products/100ah-12v-lifepo4-deep-cycle-battery/"
+    },
+    {
+      "label": "Warranty",
+      "value": "10-year warranty",
+      "source": "https://battlebornbatteries.com/products/100ah-12v-lifepo4-deep-cycle-battery/"
+    }
+  ],
+  "specsCheckedOn": "2026-11-27",
+  "sources": [
+    {
+      "title": "Battle Born Batteries 100Ah 12V LiFePO4 Deep Cycle Battery (BB10012)",
+      "url": "https://battlebornbatteries.com/products/100ah-12v-lifepo4-deep-cycle-battery/"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

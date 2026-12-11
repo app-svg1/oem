@@ -114,7 +114,7 @@ export default function RankingsPage() {
         <RankingsSearchResults items={searchItems} />
       </Suspense>
 
-      {/* The index: one clean list, 01–22 */}
+      {/* The index: one clean numbered list */}
       <section aria-labelledby="department-index" className="bg-paper py-2xl">
         <div className="page-container flex flex-col gap-xl lg:gap-2xl">
           <h2 id="department-index" className="sr-only">

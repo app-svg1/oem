@@ -1,0 +1,21 @@
+{
+  "slug": "rule-bilge-pump-float-switches",
+  "name": "Bilge Pump Float Switches",
+  "brand": "Rule",
+  "category": "bilge-pumps",
+  "photo": null,
+  "description": "Float switches for pumps from 360 to 4000 GPH.",
+  "specs": [],
+  "specsCheckedOn": "2026-11-10",
+  "makerUrl": "https://www.xylem.com/rule",
+  "sources": [
+    {
+      "title": "Rule brand page at Xylem",
+      "url": "https://www.xylem.com/en-us/brand/rule/"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

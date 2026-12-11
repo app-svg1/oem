@@ -1,0 +1,31 @@
+{
+  "slug": "ritchie-magnetic-compasses",
+  "name": "Magnetic compasses",
+  "brand": "Ritchie",
+  "category": "compasses",
+  "photo": null,
+  "description": "Magnetic compasses in binnacle, bracket, bulkhead, dash, deck and surface, flush mount and yoke mount styles.",
+  "models": [
+    "Trek Flush Mount TR-35",
+    "Trek Surface Mount TR-33G",
+    "SuperSport Venture SS-PR2",
+    "Venture SR-2",
+    "Helmsman Flush Mount HF-742",
+    "SuperSport Helmsman SS-1002",
+    "SuperSport Navigator SS-2000",
+    "Explorer Flush Mount F-50"
+  ],
+  "specs": [],
+  "specsCheckedOn": "2026-11-10",
+  "makerUrl": "https://www.ritchienavigation.com",
+  "sources": [
+    {
+      "title": "Ritchie Navigation: Compasses and accessories",
+      "url": "https://www.ritchienavigation.com/shop-online/"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

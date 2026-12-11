@@ -6,7 +6,7 @@
 | --- | --- |
 | `design/index.html` | Home `/` |
 | `design/rankings.html` | Rankings hub `/rankings` |
-| `design/batteries-and-power.html` | Department template `/rankings/[department]` (all 22) |
+| `design/batteries-and-power.html` | Department template `/rankings/[department]` (every department) |
 | `design/featured-list.html` | Featured list `/rankings/featured` |
 | `design/field-studies.html` | Field Studies index `/field-studies` |
 | `design/field-study-ceramic-coatings.html` | Field Study post template `/field-studies/[post]` |
@@ -26,10 +26,10 @@ Screenshots of the exports (desktop 1440 and 390) are in `screenshots/stitch/` l
 ## Fixes the plan says to make (do not copy these from the exports)
 
 - **Photos:** replace all (see above).
-- **Made-up numbers:** remove the home stats (48 categories, 540 products, 1,280 pros). Any count shown must be computed from `/content` (e.g. "22 departments · 102 categories"). Placeholders like `[000]`, `[0.0] / 10`, `[DATE]`, `[Product name]`, `[Name]` never ship.
+- **Made-up numbers:** remove the home stats (48 categories, 540 products, 1,280 pros). Any count shown must be computed from `/content` (e.g. "10 departments · 43 categories"). Placeholders like `[000]`, `[0.0] / 10`, `[DATE]`, `[Product name]`, `[Name]` never ship.
 - **Real brands as #1 picks:** no product name, score, "#1" or rank appears unless that product has a tested score in `/content/products`. Until then show "Not yet ranked" / "Testing now" in the same slot.
 - **Fake listings:** the home "Detailers near you" cards are invented (and outside South Florida). Pros come only from `/content/pros` (empty at launch) and get an honest empty state with a List your shop link.
-- **Illustrations:** remove the line-drawing section plates on the Rankings hub (and any on department pages). The department index is one clean list, 01–22.
+- **Illustrations:** remove the line-drawing section plates on the Rankings hub (and any on department pages). The department index is one clean numbered list.
 - **Nav label:** "Field Studies" everywhere.
 - **Boot stripe:** under every navy header band and on top of every footer.
 - **Mobile:** phone layout for every page.

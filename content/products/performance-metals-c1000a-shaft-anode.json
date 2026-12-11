@@ -1,0 +1,40 @@
+{
+  "slug": "performance-metals-c1000a-shaft-anode",
+  "name": "C1000A Streamlined Shaft Anode",
+  "brand": "Performance Metals",
+  "category": "anodes",
+  "photo": null,
+  "specs": [
+    {
+      "label": "Alloy",
+      "value": "Aluminum (Navalloy)",
+      "source": "https://performancemetals.com/products/c1000a-streamlined-shaft-anode-1"
+    },
+    {
+      "label": "Weight",
+      "value": "0.4 lb (181 g)",
+      "source": "https://performancemetals.com/products/c1000a-streamlined-shaft-anode-1"
+    },
+    {
+      "label": "Alloy specification",
+      "value": "MIL-DTL-24779",
+      "source": "https://performancemetals.com/products/c1000a-streamlined-shaft-anode-1"
+    },
+    {
+      "label": "Water types",
+      "value": "Salt, brackish and fresh",
+      "source": "https://performancemetals.com/products/c1000a-streamlined-shaft-anode-1"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "sources": [
+    {
+      "title": "Performance Metals C1000A streamlined shaft anode, 1 in",
+      "url": "https://performancemetals.com/products/c1000a-streamlined-shaft-anode-1"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

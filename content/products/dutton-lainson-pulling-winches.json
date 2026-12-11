@@ -1,0 +1,29 @@
+{
+  "slug": "dutton-lainson-pulling-winches",
+  "name": "DLC and DLx pulling winches",
+  "brand": "Dutton-Lainson",
+  "category": "trailer-winches",
+  "photo": null,
+  "description": "Pulling winches for horizontal pulling applications in the DLC and DLx series, with stated capacities from 600 lb to 2,600 lb.",
+  "models": [
+    "DLC600",
+    "DLx1500",
+    "DLx1500FC",
+    "DLx1900",
+    "DLx1900FC",
+    "DLx2600FC"
+  ],
+  "specs": [],
+  "specsCheckedOn": "2026-11-10",
+  "makerUrl": "https://www.dutton-lainson.com",
+  "sources": [
+    {
+      "title": "Dutton-Lainson: Pulling winches",
+      "url": "https://www.dutton-lainson.com/products.php?cat=17"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

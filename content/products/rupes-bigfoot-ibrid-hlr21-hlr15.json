@@ -1,0 +1,56 @@
+{
+  "slug": "rupes-bigfoot-ibrid-hlr21-hlr15",
+  "name": "BigFoot iBrid HLR21 (150 mm) or HLR15 (125 mm) Dual-Action Polisher",
+  "brand": "RUPES",
+  "category": "polishers-and-compounds",
+  "photo": null,
+  "suitedTo": "No shore power: a boat on a trailer, in dry storage or on a mooring",
+  "specs": [
+    {
+      "label": "HLR21 pad and orbit",
+      "value": "150 mm (6 in) pad, 21 mm orbit, 3000-4200 rpm",
+      "source": "https://www.rupes.com/product/random-orbital-polisher-bigfoot-hlr21-ibrid/"
+    },
+    {
+      "label": "HLR15 pad and orbit",
+      "value": "125 mm (5 in) pad, 15 mm orbit, 3000-5000 rpm",
+      "source": "https://www.rupes.com/product/random-orbital-polisher-bigfoot-hlr15-ibrid/"
+    },
+    {
+      "label": "Battery",
+      "value": "18 V, 5 Ah lithium-ion",
+      "source": "https://www.rupes.com/product/random-orbital-polisher-bigfoot-hlr21-ibrid/"
+    },
+    {
+      "label": "Battery life",
+      "value": "30-40 min",
+      "source": "https://www.rupes.com/product/random-orbital-polisher-bigfoot-hlr21-ibrid/"
+    },
+    {
+      "label": "Charging time",
+      "value": "50-55 min",
+      "source": "https://www.rupes.com/product/random-orbital-polisher-bigfoot-hlr21-ibrid/"
+    },
+    {
+      "label": "Weight without battery",
+      "value": "HLR21 1.95 kg (4.3 lb); HLR15 1.75 kg (3.8 lb)",
+      "source": "https://www.rupes.com/product/random-orbital-polisher-bigfoot-hlr21-ibrid/"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "makerUrl": "https://rupes-marine.com/",
+  "sources": [
+    {
+      "title": "RUPES BigFoot iBrid HLR21 random orbital polisher: description and technical data",
+      "url": "https://www.rupes.com/product/random-orbital-polisher-bigfoot-hlr21-ibrid/"
+    },
+    {
+      "title": "RUPES BigFoot iBrid HLR15 random orbital polisher: description and technical data",
+      "url": "https://www.rupes.com/product/random-orbital-polisher-bigfoot-hlr15-ibrid/"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

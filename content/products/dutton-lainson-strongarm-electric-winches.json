@@ -1,0 +1,26 @@
+{
+  "slug": "dutton-lainson-strongarm-electric-winches",
+  "name": "StrongArm electric winches",
+  "brand": "Dutton-Lainson",
+  "category": "trailer-winches",
+  "photo": null,
+  "description": "StrongArm electric winches in 12-volt DC and 120-volt AC versions, with clutch and no-clutch options and stated capacities of 1,200 to 1,500 lb.",
+  "models": [
+    "SA5000DC",
+    "SA5015DC",
+    "SA5000AC"
+  ],
+  "specs": [],
+  "specsCheckedOn": "2026-11-10",
+  "makerUrl": "https://www.dutton-lainson.com",
+  "sources": [
+    {
+      "title": "Dutton-Lainson: Electric winches",
+      "url": "https://www.dutton-lainson.com/products.php?cat=16"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

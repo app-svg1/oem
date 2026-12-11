@@ -1,0 +1,56 @@
+{
+  "slug": "jabsco-hotshot-3-washdown-pump",
+  "name": "HotShot 3 Washdown Pump (32305-5012-3A)",
+  "brand": "Jabsco",
+  "category": "washdown-pumps",
+  "photo": null,
+  "suitedTo": "16 ft skiff or small bay boat: washdown on a small electrical system",
+  "specs": [
+    {
+      "label": "Open flow",
+      "value": "3 GPM (11.3 LPM)",
+      "source": "https://www.xylem.com/siteassets/brand/jabsco/resources/technical-brochure/hotshot-3-datasheet-32305-5012-3a.pdf"
+    },
+    {
+      "label": "Max operating pressure",
+      "value": "50 psi (3.4 bar)",
+      "source": "https://www.xylem.com/siteassets/brand/jabsco/resources/technical-brochure/hotshot-3-datasheet-32305-5012-3a.pdf"
+    },
+    {
+      "label": "Max current draw",
+      "value": "8 A at 50 psi (datasheet); 7.5 A (brochure)",
+      "source": "https://www.xylem.com/siteassets/brand/jabsco/resources/technical-brochure/hotshot-3-datasheet-32305-5012-3a.pdf"
+    },
+    {
+      "label": "Fuse",
+      "value": "15 A (not included)",
+      "source": "https://www.xylem.com/siteassets/brand/jabsco/resources/technical-brochure/hotshot-3-datasheet-32305-5012-3a.pdf"
+    },
+    {
+      "label": "Self-priming",
+      "value": "Up to 10 ft (3 m) dry prime",
+      "source": "https://www.xylem.com/siteassets/brand/jabsco/resources/technical-brochure/hotshot-3-datasheet-32305-5012-3a.pdf"
+    },
+    {
+      "label": "Pump weight",
+      "value": "3.2 lb (1.5 kg)",
+      "source": "https://www.xylem.com/siteassets/brand/jabsco/resources/technical-brochure/hotshot-3-datasheet-32305-5012-3a.pdf"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "makerUrl": "https://www.xylem.com/jabsco",
+  "sources": [
+    {
+      "title": "Jabsco HotShot 3 washdown pump 32305-5012-3A technical data sheet (Xylem)",
+      "url": "https://www.xylem.com/siteassets/brand/jabsco/resources/technical-brochure/hotshot-3-datasheet-32305-5012-3a.pdf"
+    },
+    {
+      "title": "Jabsco HotShot marine washdown pumps brochure 950-0793 Rev D, 05/2025 (Xylem)",
+      "url": "https://www.xylem.com/siteassets/brand/jabsco/resources/brochure/hotshot-series_brochure_en.pdf"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

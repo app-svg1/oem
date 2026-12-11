@@ -1,0 +1,27 @@
+{
+  "slug": "superior-halo-liferaft",
+  "name": "HALO Liferaft",
+  "brand": "Superior Life-Saving",
+  "category": "life-rafts",
+  "photo": null,
+  "description": "Compact vacuum-sealed liferaft for smaller vessels and coastal boaters, in 2, 4, 6 and 8 person sizes with heat-welded seams and an insulated floor.",
+  "models": [
+    "HALO 2 Person",
+    "HALO 4 Person",
+    "HALO 6 Person",
+    "HALO 8 Person"
+  ],
+  "specs": [],
+  "specsCheckedOn": "2026-11-10",
+  "makerUrl": "https://superiorlifesaving.com/",
+  "sources": [
+    {
+      "title": "Superior Life-Saving Equipment: HALO",
+      "url": "https://superiorlifesaving.com/pages/halo"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

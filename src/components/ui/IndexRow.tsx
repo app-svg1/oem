@@ -78,7 +78,7 @@ export function IndexRow({ number, title, subtitle, href, highlight = false, met
 }
 
 export type ListHeaderProps = {
-  /** Left label, e.g. "Department index · 01–22". */
+  /** Left label, e.g. "Department index · 01–10". */
   left: ReactNode;
   /** Right label, e.g. "#1 pick & overall score". */
   right?: ReactNode;

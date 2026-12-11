@@ -1,0 +1,27 @@
+{
+  "slug": "wera-zyklop-ratchets",
+  "name": "Zyklop ratchets",
+  "brand": "Wera",
+  "category": "hand-tools",
+  "photo": null,
+  "description": "Ratchet family including Zyklop Speed, Zyklop Metal and Zyklop Hybrid ratchets.",
+  "models": [
+    "Zyklop Speed",
+    "Zyklop Metal",
+    "Zyklop Hybrid",
+    "8005 Zyklop Mini 2"
+  ],
+  "specs": [],
+  "specsCheckedOn": "2026-11-10",
+  "makerUrl": "https://www.wera.de/en/",
+  "sources": [
+    {
+      "title": "Wera Tools: Kraftform screwdrivers",
+      "url": "https://www.wera.de/en/tools/wera-specials"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

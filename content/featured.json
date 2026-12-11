@@ -3,7 +3,7 @@
   "eyebrow": "#1",
   "bigWord": "Best.",
   "intro": "Only the single highest-scoring winner from each category. No runner-ups, no filler.",
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "items": [
     {
       "category": "lithium-batteries",
@@ -18,28 +18,28 @@
       "note": "Year-round UV is the fastest way to chalk a gelcoat. A coating is the first line of defense."
     },
     {
-      "category": "boat-covers",
-      "note": "A cover that fits and breathes keeps sun and afternoon storms off everything else."
+      "category": "marine-speakers",
+      "note": "Sandbar days are a big part of boating here. Speakers have to survive sun and spray."
     },
     {
-      "category": "vhf-radios",
-      "note": "Your best way to reach help offshore, where cell coverage drops out."
+      "category": "inflatable-pfds",
+      "note": "Light enough to wear all day in July heat, so it is on when it is needed."
     },
     {
-      "category": "shallow-water-anchors",
-      "note": "Built for the flats of Biscayne Bay and the Keys, where a hook isn't the right tool."
+      "category": "shore-power-cords",
+      "note": "Plugged in all summer through afternoon storms. A cool, tight connection keeps the boat safe at the dock."
     },
     {
-      "category": "fuel-water-separators",
-      "note": "Ethanol fuel and humid air mean water in the tank. A good separator protects the engine."
+      "category": "anodes",
+      "note": "Warm salt water eats underwater metal fast. The right anode alloy is what protects it."
     },
     {
-      "category": "marine-air-conditioners",
-      "note": "For cabin boats, cooling is what makes July usable."
+      "category": "trim-tabs",
+      "note": "Afternoon chop on the bay is where a level ride and a quick hole shot pay off."
     },
     {
-      "category": "tower-speakers",
-      "note": "Sandbar days are a big part of boating here. These have to survive sun and spray."
+      "category": "marine-varnish",
+      "note": "Florida sun breaks down brightwork faster than almost anywhere. Gloss life decides it."
     }
   ]
 }

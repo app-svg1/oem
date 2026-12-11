@@ -1,0 +1,42 @@
+{
+  "slug": "modus-gx-65-coaxial-speakers",
+  "name": "GX-65B / GX-65W 6.5 in Coaxial Speakers (Gateway series)",
+  "brand": "Modus",
+  "category": "marine-speakers",
+  "photo": null,
+  "suitedTo": "Small boat, speakers run straight off the receiver",
+  "specs": [
+    {
+      "label": "Power handling",
+      "value": "50 W RMS",
+      "source": "https://images.salsify.com/image/upload/s--zHAXO6vT--/oux6ydhgz5gatt22gfw3.pdf"
+    },
+    {
+      "label": "Sensitivity",
+      "value": "88 dB (1 watt/1 meter)",
+      "source": "https://images.salsify.com/image/upload/s--zHAXO6vT--/oux6ydhgz5gatt22gfw3.pdf"
+    },
+    {
+      "label": "Ingress protection",
+      "value": "IP65 (user manual)",
+      "source": "https://images.salsify.com/image/upload/s--zHAXO6vT--/oux6ydhgz5gatt22gfw3.pdf"
+    },
+    {
+      "label": "Cutout and depth",
+      "value": "5.16 in (131 mm) cutout, 2.44 in (62 mm) mounting depth",
+      "source": "https://images.salsify.com/image/upload/s--zHAXO6vT--/oux6ydhgz5gatt22gfw3.pdf"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "makerUrl": "https://modusglobal.com/",
+  "sources": [
+    {
+      "title": "Modus GX-65B / GX-65W user manual (official PDF linked from the Modus product page)",
+      "url": "https://images.salsify.com/image/upload/s--zHAXO6vT--/oux6ydhgz5gatt22gfw3.pdf"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

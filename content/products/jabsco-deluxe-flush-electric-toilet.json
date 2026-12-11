@@ -1,0 +1,47 @@
+{
+  "slug": "jabsco-deluxe-flush-electric-toilet",
+  "name": "Deluxe Flush Electric Toilet (58XX0 series)",
+  "brand": "Jabsco",
+  "category": "marine-toilets",
+  "photo": null,
+  "suitedTo": "A household-size seat on a larger cruiser, 14 in or 17 in tall",
+  "specs": [
+    {
+      "label": "Water per flush",
+      "value": "Quick Flush under 1 quart (1 litre) on the Dry setting; Flush 2.5 quarts (2.5 litres)",
+      "source": "https://www.xylem.com/siteassets/brand/jabsco/resources/manual/58xx0-technical-datasheet.pdf"
+    },
+    {
+      "label": "Amp draw and fuse",
+      "value": "20 A on a 25 A fuse at 12 V; 10 A on a 15 A fuse at 24 V",
+      "source": "https://www.xylem.com/siteassets/brand/jabsco/resources/manual/58xx0-technical-datasheet.pdf"
+    },
+    {
+      "label": "Gross weight",
+      "value": "14 in angled back 44 lb (20 kg); 14 in vertical back 46 lb (21 kg); 17 in angled back 48 lb (22 kg); 17 in vertical back 57 lb (26 kg)",
+      "source": "https://www.xylem.com/siteassets/brand/jabsco/resources/manual/58xx0-technical-datasheet.pdf"
+    },
+    {
+      "label": "Flush pump discharge",
+      "value": "1-1/2 in (38 mm) hose tail",
+      "source": "https://www.xylem.com/siteassets/brand/jabsco/resources/manual/58xx0-technical-datasheet.pdf"
+    },
+    {
+      "label": "Fresh water supply needed (580X0)",
+      "value": "Pressurised system capable of 3.0 gpm (11.4 lpm)",
+      "source": "https://www.xylem.com/siteassets/brand/jabsco/resources/manual/58xx0-technical-datasheet.pdf"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "makerUrl": "https://www.xylem.com/jabsco",
+  "sources": [
+    {
+      "title": "Jabsco Deluxe Flush electric toilets: instruction manual",
+      "url": "https://www.xylem.com/siteassets/brand/jabsco/resources/manual/58xx0-technical-datasheet.pdf"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

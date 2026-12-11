@@ -1,0 +1,41 @@
+{
+  "slug": "onyx-m-24-essential-manual-inflatable",
+  "name": "M-24 Essential Manual Inflatable Life Jacket",
+  "brand": "Onyx",
+  "category": "inflatable-pfds",
+  "photo": null,
+  "suitedTo": "Lowest-bulk inflatable for a careful adult: manual vest",
+  "specs": [
+    {
+      "label": "Inflation",
+      "value": "Manual pull cord",
+      "source": "https://www.onyxoutdoor.com/products/m-24-essential-manual-inflatable-life-jacket"
+    },
+    {
+      "label": "Minimum buoyancy",
+      "value": "22.5 lb",
+      "source": "https://issuu.com/absoluteoutdoor/docs/2025_onyx_outdoor_gear_and_full_throttle_waterspor/5"
+    },
+    {
+      "label": "Size",
+      "value": "Adult Universal, 30-52 in chest",
+      "source": "https://www.onyxoutdoor.com/products/m-24-essential-manual-inflatable-life-jacket"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "makerUrl": "https://www.onyxoutdoor.com",
+  "sources": [
+    {
+      "title": "Onyx M-24 Essential Manual Inflatable Life Jacket",
+      "url": "https://www.onyxoutdoor.com/products/m-24-essential-manual-inflatable-life-jacket"
+    },
+    {
+      "title": "2025 Onyx Outdoor Gear and Full Throttle Watersports catalog, page 5: inflatable life jackets, continued",
+      "url": "https://issuu.com/absoluteoutdoor/docs/2025_onyx_outdoor_gear_and_full_throttle_waterspor/5"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

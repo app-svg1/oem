@@ -1,0 +1,37 @@
+{
+  "slug": "turning-point-hustler-3-blade",
+  "name": "Hustler 3 Blade (6-74 hp)",
+  "brand": "Turning Point",
+  "category": "propellers",
+  "photo": null,
+  "suitedTo": "16 ft skiff, jon boat, RIB or tiller boat with a 6-74 hp outboard",
+  "specs": [
+    {
+      "label": "Engine range",
+      "value": "6-74 hp",
+      "source": "https://turningpointpropellers.com/_CONTENT/hustler-aluminum-boat-propellers.php"
+    },
+    {
+      "label": "Gearcase",
+      "value": "2.5 in, 3 in and 3.5 in",
+      "source": "https://turningpointpropellers.com/_CONTENT/hustler-aluminum-boat-propellers.php"
+    },
+    {
+      "label": "Blades",
+      "value": "3",
+      "source": "https://turningpointpropellers.com/_CONTENT/hustler-aluminum-boat-propellers.php"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "makerUrl": "https://www.turningpointpropellers.com",
+  "sources": [
+    {
+      "title": "Turning Point Propellers: Hustler aluminum boat propellers",
+      "url": "https://turningpointpropellers.com/_CONTENT/hustler-aluminum-boat-propellers.php"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

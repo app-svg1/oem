@@ -1,0 +1,37 @@
+{
+  "slug": "onyx-m-16-manual-inflatable-belt-pack",
+  "name": "M-16 Manual Inflatable Belt Pack",
+  "brand": "Onyx",
+  "category": "inflatable-pfds",
+  "photo": null,
+  "suitedTo": "Paddling, wading and stand-up boards: belt pack",
+  "specs": [
+    {
+      "label": "Buoyancy from the CO2 charge",
+      "value": "17 lb from the 16 gram cylinder",
+      "source": "https://www.onyxoutdoor.com/products/m-16-manual-inflatable-belt-pack"
+    },
+    {
+      "label": "Buoyancy with oral top-up",
+      "value": "Up to 26.5 lb using the oral inflation tube",
+      "source": "https://www.onyxoutdoor.com/products/m-16-manual-inflatable-belt-pack"
+    },
+    {
+      "label": "Donning",
+      "value": "Requires secondary donning",
+      "source": "https://www.onyxoutdoor.com/products/m-16-manual-inflatable-belt-pack"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "makerUrl": "https://www.onyxoutdoor.com",
+  "sources": [
+    {
+      "title": "Onyx M-16 Manual Inflatable Belt Pack",
+      "url": "https://www.onyxoutdoor.com/products/m-16-manual-inflatable-belt-pack"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

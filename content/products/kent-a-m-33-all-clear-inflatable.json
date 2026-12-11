@@ -1,0 +1,46 @@
+{
+  "slug": "kent-a-m-33-all-clear-inflatable",
+  "name": "A/M-33 All Clear Automatic/Manual Inflatable (132802)",
+  "brand": "Kent",
+  "category": "inflatable-pfds",
+  "photo": null,
+  "specs": [
+    {
+      "label": "Inflation",
+      "value": "Automatic/manual, converts to manual only",
+      "source": "https://cdn.shopify.com/s/files/1/0813/9423/7733/files/DS_KT_132802_AM-33_All_Clear_Auto_Man_Stole.pdf?v=1695832335"
+    },
+    {
+      "label": "Buoyancy",
+      "value": "35 lb minimum (156 newtons)",
+      "source": "https://cdn.shopify.com/s/files/1/0813/9423/7733/files/DS_KT_132802_AM-33_All_Clear_Auto_Man_Stole.pdf?v=1695832335"
+    },
+    {
+      "label": "USCG approval",
+      "value": "Type V; Type II armed in automatic mode, Type III armed in manual only mode",
+      "source": "https://cdn.shopify.com/s/files/1/0813/9423/7733/files/DS_KT_132802_AM-33_All_Clear_Auto_Man_Stole.pdf?v=1695832335"
+    },
+    {
+      "label": "Chest size",
+      "value": "30-65 in",
+      "source": "https://cdn.shopify.com/s/files/1/0813/9423/7733/files/DS_KT_132802_AM-33_All_Clear_Auto_Man_Stole.pdf?v=1695832335"
+    },
+    {
+      "label": "CO2 cylinder",
+      "value": "Not stated on the data sheet; uses the A/M 33 All Clear Rearming Kit",
+      "source": "https://cdn.shopify.com/s/files/1/0813/9423/7733/files/DS_KT_132802_AM-33_All_Clear_Auto_Man_Stole.pdf?v=1695832335"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "makerUrl": "https://www.kentsafetyproducts.com",
+  "sources": [
+    {
+      "title": "Kent data sheet: A/M 33 All Clear Inflatable Vest",
+      "url": "https://cdn.shopify.com/s/files/1/0813/9423/7733/files/DS_KT_132802_AM-33_All_Clear_Auto_Man_Stole.pdf?v=1695832335"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

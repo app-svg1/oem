@@ -1,0 +1,41 @@
+{
+  "slug": "martyr-outboard-anode-kits",
+  "name": "Outboard Anode Kits (for example CMY4060KITA)",
+  "brand": "Martyr",
+  "category": "anodes",
+  "photo": null,
+  "suitedTo": "A 16 ft skiff or other small boat with one outboard",
+  "specs": [
+    {
+      "label": "Fits",
+      "value": "Yamaha 4T 40-60 HP outboards",
+      "source": "https://martyranodes.com/wp-content/uploads/sites/13/2026/08/Martyr-Catalogue-2026-v5.pdf"
+    },
+    {
+      "label": "Kit weight",
+      "value": "Aluminum 0.92 lb, magnesium 0.74 lb, zinc 1.79 lb",
+      "source": "https://martyranodes.com/wp-content/uploads/sites/13/2026/08/Martyr-Catalogue-2026-v5.pdf"
+    },
+    {
+      "label": "Kit contents",
+      "value": "All anodes for the engine, installation hardware and instructions",
+      "source": "https://martyranodes.com/anode-kit-finder/"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "makerUrl": "https://martyranodes.com/",
+  "sources": [
+    {
+      "title": "Martyr Anodes Catalog 2026 (part numbers, weights and dimensions)",
+      "url": "https://martyranodes.com/wp-content/uploads/sites/13/2026/08/Martyr-Catalogue-2026-v5.pdf"
+    },
+    {
+      "title": "Martyr anode kit finder",
+      "url": "https://martyranodes.com/anode-kit-finder/"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

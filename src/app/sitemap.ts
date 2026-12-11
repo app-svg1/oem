@@ -19,7 +19,7 @@ const url = (path: string) => `${site.url}${path === "/" ? "" : path}`;
 const date = (iso: string | null | undefined) => (iso ? new Date(`${iso.slice(0, 10)}T00:00:00Z`) : undefined);
 
 /**
- * Every public page, built from /content at build time: the static pages, the 22 departments, every
+ * Every public page, built from /content at build time: the static pages, every department, every
  * category ranking, and each product, pro and Field Study. Dates come from the records
  * (lastUpdated, testedOn, verifiedDate, date) and are left out where a record has none.
  */

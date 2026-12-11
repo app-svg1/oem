@@ -1,0 +1,50 @@
+{
+  "slug": "pettit-flagship-high-build-varnish-2015",
+  "name": "Flagship High Build Varnish 2015",
+  "brand": "Pettit",
+  "category": "marine-varnish",
+  "photo": null,
+  "specs": [
+    {
+      "label": "Type and base",
+      "value": "1-component; phenolic and alkyd resins, tung and linseed oils",
+      "source": "https://www.pettitpaint.com/media/5854/pds-flagship-high-build-varnish-may-2024.pdf"
+    },
+    {
+      "label": "Solids by volume",
+      "value": "48%",
+      "source": "https://www.pettitpaint.com/media/5854/pds-flagship-high-build-varnish-may-2024.pdf"
+    },
+    {
+      "label": "VOC",
+      "value": "420 g/l",
+      "source": "https://www.pettitpaint.com/media/5854/pds-flagship-high-build-varnish-may-2024.pdf"
+    },
+    {
+      "label": "Dry film per coat",
+      "value": "37 µm (75 µm wet)",
+      "source": "https://www.pettitpaint.com/media/5854/pds-flagship-high-build-varnish-may-2024.pdf"
+    },
+    {
+      "label": "Coverage",
+      "value": "11 m2/litre",
+      "source": "https://www.pettitpaint.com/media/5854/pds-flagship-high-build-varnish-may-2024.pdf"
+    },
+    {
+      "label": "Application temperature",
+      "value": "7°C to 32°C",
+      "source": "https://www.pettitpaint.com/media/5854/pds-flagship-high-build-varnish-may-2024.pdf"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "sources": [
+    {
+      "title": "Pettit Flagship High Build Varnish product data sheet (May 2024, metric)",
+      "url": "https://www.pettitpaint.com/media/5854/pds-flagship-high-build-varnish-may-2024.pdf"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

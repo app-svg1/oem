@@ -1,0 +1,50 @@
+{
+  "slug": "seaflo-11-series-750-gph",
+  "name": "11 Series 750 GPH (SFBP1-G750-11)",
+  "brand": "SEAFLO",
+  "category": "bilge-pumps",
+  "photo": null,
+  "specs": [
+    {
+      "label": "Automatic control",
+      "value": "Built-in magnetic float switch",
+      "source": "https://seaflo.com/index.php?a=index&aid=533&c=View&m=home"
+    },
+    {
+      "label": "Rated flow",
+      "value": "750 GPH",
+      "source": "https://seaflo.com/index.php?a=index&aid=533&c=View&m=home"
+    },
+    {
+      "label": "Flow at about 1 m of head",
+      "value": "504 GPH at 1 m (12 V)",
+      "source": "https://seaflo.com/index.php?a=index&aid=533&c=View&m=home"
+    },
+    {
+      "label": "Outlet",
+      "value": "3/4 in (19 mm)",
+      "source": "https://seaflo.com/index.php?a=index&aid=533&c=View&m=home"
+    },
+    {
+      "label": "Current draw",
+      "value": "3.0 A",
+      "source": "https://seaflo.com/index.php?a=index&aid=533&c=View&m=home"
+    },
+    {
+      "label": "Fuse",
+      "value": "Not stated; 5.0 A maximum draw",
+      "source": "https://seaflo.com/index.php?a=index&aid=533&c=View&m=home"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "sources": [
+    {
+      "title": "SEAFLO 11 Series 750 GPH automatic bilge pump",
+      "url": "https://seaflo.com/index.php?a=index&aid=533&c=View&m=home"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

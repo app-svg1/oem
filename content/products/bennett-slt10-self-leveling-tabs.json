@@ -1,0 +1,41 @@
+{
+  "slug": "bennett-slt10-self-leveling-tabs",
+  "name": "Self-Leveling Tabs SLT10",
+  "brand": "Bennett",
+  "category": "trim-tabs",
+  "photo": null,
+  "suitedTo": "Small boats of 17-20 ft that want set-and-forget tabs",
+  "specs": [
+    {
+      "label": "Tab size",
+      "value": "10 x 10 in",
+      "source": "https://bennetttrimtabs.com/wp-content/uploads/Bennett-Catalog-2026.pdf"
+    },
+    {
+      "label": "Boat length",
+      "value": "17-20 ft",
+      "source": "https://bennetttrimtabs.com/wp-content/uploads/Bennett-Catalog-2026.pdf"
+    },
+    {
+      "label": "Spring",
+      "value": "90 lb",
+      "source": "https://bennetttrimtabs.com/wp-content/uploads/Bennett-Catalog-2026.pdf"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "makerUrl": "https://bennetttrimtabs.com",
+  "sources": [
+    {
+      "title": "Bennett Marine 2026 product catalog (PDF)",
+      "url": "https://bennetttrimtabs.com/wp-content/uploads/Bennett-Catalog-2026.pdf"
+    },
+    {
+      "title": "Bennett Self-Leveling Tabs",
+      "url": "https://bennetttrimtabs.com/product/self-leveling-tabs/"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

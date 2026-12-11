@@ -1,0 +1,45 @@
+{
+  "slug": "le-tonkinois-vernis",
+  "name": "Vernis",
+  "brand": "Le Tonkinois",
+  "category": "marine-varnish",
+  "photo": null,
+  "specs": [
+    {
+      "label": "Type and base",
+      "value": "1-component; linseed oil, tung oil, natural resins",
+      "source": "https://www.le-tonkinois.com/downloads-en.html?file=files/cto_layout/downloads/en/neue-version-17-09-2026-en/TM%20HS%20Le%20Tonkinois%20Vernis%20Engl%2009_2026.pdf"
+    },
+    {
+      "label": "VOC",
+      "value": "400 g/l maximum",
+      "source": "https://www.le-tonkinois.com/downloads-en.html?file=files/cto_layout/downloads/en/neue-version-17-09-2026-en/TM%20HS%20Le%20Tonkinois%20Vernis%20Engl%2009_2026.pdf"
+    },
+    {
+      "label": "Dry film per coat",
+      "value": "Not stated (30-50 ml/m2 wet)",
+      "source": "https://www.le-tonkinois.com/downloads-en.html?file=files/cto_layout/downloads/en/neue-version-17-09-2026-en/TM%20HS%20Le%20Tonkinois%20Vernis%20Engl%2009_2026.pdf"
+    },
+    {
+      "label": "Coverage",
+      "value": "20 m2/litre per coat",
+      "source": "https://www.le-tonkinois.com/downloads-en.html?file=files/cto_layout/downloads/en/neue-version-17-09-2026-en/TM%20HS%20Le%20Tonkinois%20Vernis%20Engl%2009_2026.pdf"
+    },
+    {
+      "label": "Application temperature",
+      "value": "Not below 12°C (no maximum stated)",
+      "source": "https://www.le-tonkinois.com/downloads-en.html?file=files/cto_layout/downloads/en/neue-version-17-09-2026-en/TM%20HS%20Le%20Tonkinois%20Vernis%20Engl%2009_2026.pdf"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "sources": [
+    {
+      "title": "Le Tonkinois Vernis technical data sheet (EN, 18.08.2026)",
+      "url": "https://www.le-tonkinois.com/downloads-en.html?file=files/cto_layout/downloads/en/neue-version-17-09-2026-en/TM%20HS%20Le%20Tonkinois%20Vernis%20Engl%2009_2026.pdf"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

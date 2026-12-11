@@ -1,0 +1,50 @@
+{
+  "slug": "raritan-seaera-toilet",
+  "name": "SeaEra (integral intake model)",
+  "brand": "Raritan",
+  "category": "marine-toilets",
+  "photo": null,
+  "specs": [
+    {
+      "label": "Type",
+      "value": "Electric macerating",
+      "source": "https://www.raritaneng.com/uploads/SeaEraPromo-bc2994e2.pdf"
+    },
+    {
+      "label": "Rinse water",
+      "value": "Raw water (integral intake pump)",
+      "source": "https://www.raritaneng.com/uploads/SeaEraPromo-bc2994e2.pdf"
+    },
+    {
+      "label": "Voltage",
+      "value": "12, 24 or 32 V DC, or 120/240 V AC",
+      "source": "https://www.raritaneng.com/uploads/SeaEraPromo-bc2994e2.pdf"
+    },
+    {
+      "label": "Fuse or breaker at 12 V",
+      "value": "25 A (18 A draw)",
+      "source": "https://www.raritaneng.com/uploads/SeaEraPromo-bc2994e2.pdf"
+    },
+    {
+      "label": "Water per flush",
+      "value": "As little as 1 quart",
+      "source": "https://www.raritaneng.com/uploads/SeaEraPromo-bc2994e2.pdf"
+    },
+    {
+      "label": "Discharge hose",
+      "value": "1-1/2 in or 1 in, no adaptor needed",
+      "source": "https://www.raritaneng.com/uploads/SeaEraPromo-bc2994e2.pdf"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "sources": [
+    {
+      "title": "Raritan SeaEra promotional sheet",
+      "url": "https://www.raritaneng.com/uploads/SeaEraPromo-bc2994e2.pdf"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

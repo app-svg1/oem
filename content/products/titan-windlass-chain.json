@@ -1,0 +1,29 @@
+{
+  "slug": "titan-windlass-chain",
+  "name": "Steel and stainless steel windlass chain",
+  "brand": "Titan Marine Products",
+  "category": "anchors",
+  "photo": null,
+  "description": "Calibrated windlass chain in G30, G43 and G60 stainless, plus general-purpose/anchor, long-link mooring and lashing chain.",
+  "models": [
+    "BBB Windlass Chain G30",
+    "Grade L Windlass Chain G30",
+    "DIN766 Windlass Chain G43",
+    "ISO High Test Windlass Chain G43",
+    "DIN766 Stainless Steel Windlass Chain G60",
+    "ISO4565 Windlass Chain G30"
+  ],
+  "specs": [],
+  "specsCheckedOn": "2026-11-10",
+  "makerUrl": "https://titanmarineproducts.com/",
+  "sources": [
+    {
+      "title": "Titan Marine Products: Steel and stainless steel chain",
+      "url": "https://titanmarineproducts.com/steel-chains/"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}

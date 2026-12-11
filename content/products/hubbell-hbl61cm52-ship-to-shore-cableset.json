@@ -1,0 +1,40 @@
+{
+  "slug": "hubbell-hbl61cm52-ship-to-shore-cableset",
+  "name": "HBL61CM52 Twist-Lock Ship to Shore Cableset",
+  "brand": "Hubbell",
+  "category": "shore-power-cords",
+  "photo": null,
+  "specs": [
+    {
+      "label": "Type",
+      "value": "Cordset",
+      "source": "https://www.hubbell.com/wiringdevice-kellems/en/products/locking-devices-twist-lock-marine-grade-ship-to-shore-cableset-50a-125250v-3-pole-4-wire-grounding-non-nema-yellow/p/19415218"
+    },
+    {
+      "label": "Rating",
+      "value": "50 A, 125/250 VAC",
+      "source": "https://www.hubbell.com/wiringdevice-kellems/en/products/locking-devices-twist-lock-marine-grade-ship-to-shore-cableset-50a-125250v-3-pole-4-wire-grounding-non-nema-yellow/p/19415218"
+    },
+    {
+      "label": "How it connects at the boat",
+      "value": "Twist-Lock (non-NEMA) with strain relief bull ring",
+      "source": "https://www.hubbell.com/wiringdevice-kellems/en/products/locking-devices-twist-lock-marine-grade-ship-to-shore-cableset-50a-125250v-3-pole-4-wire-grounding-non-nema-yellow/p/19415218"
+    },
+    {
+      "label": "Ingress rating",
+      "value": "IP56 suitability (boatside)",
+      "source": "https://www.hubbell.com/wiringdevice-kellems/en/products/locking-devices-twist-lock-marine-grade-ship-to-shore-cableset-50a-125250v-3-pole-4-wire-grounding-non-nema-yellow/p/19415218"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "sources": [
+    {
+      "title": "Hubbell HBL61CM52 Twist-Lock Marine Grade Ship to Shore Cableset, 50A 125/250V",
+      "url": "https://www.hubbell.com/wiringdevice-kellems/en/products/locking-devices-twist-lock-marine-grade-ship-to-shore-cableset-50a-125250v-3-pole-4-wire-grounding-non-nema-yellow/p/19415218"
+    }
+  ],
+  "score": null,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null
+}
