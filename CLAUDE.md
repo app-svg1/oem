@@ -1,85 +1,64 @@
 @AGENTS.md
 
-# Best for Boats: working rules for Claude sessions
+# Best for Boats
 
-A free, no-login site that ranks boat products on published criteria and links each product to local South Florida detailers and installers. The domain is **bestfor.boats**. Next.js 16 (App Router, static), Tailwind v4, JSON and MDX content in `/content`, hosted on Vercel.
+Free, no-login consumer site (bestfor.boats) that ranks boat products and links each one to local South Florida detailers and installers. No brand pays for placement.
 
-**Read `REPO-INDEX.md` next.** It maps every folder, route and content file, says what is built and what is open, and has the session log.
+This branch (`claude/best-for-boats`) is the only one that matters for the site. The default branch `claude/loving-newton-nrezkl` holds unrelated Modus OEM research with a separate git history: don't merge it in and don't base site work on it.
 
-## Several sessions work on this at once
+For a file-by-file map of the repo, read `REPO-INDEX.md`.
 
-More than one Claude session (cloud, phone, web) pushes to `claude/best-for-boats`. To avoid stepping on each other:
+## Stack
 
-1. **Start:** `git fetch origin && git merge --ff-only origin/claude/best-for-boats` (or a plain merge if you have local commits). Read the top of the **Session log** and **Work in progress** in `REPO-INDEX.md`.
-2. **Before editing a shared file** (`content/departments.json`, `categories.json`, `boat-diagram.json`, `featured.json`, `problems.json`, `src/app/page.tsx`, `src/components/site/Nav.tsx`, `src/components/ui/*`), check Work in progress. If another session has it, work around it or ask the user.
-3. **Commit small and push often.** If a push is rejected, `git fetch origin claude/best-for-boats && git merge --no-edit FETCH_HEAD`, fix conflicts, run `npm run check`, and push again. Never force-push or rebase this branch.
-4. **Finish:** add a line to the Session log, update Status and Work in progress, and push.
+Next.js 16 App Router (TypeScript, React 19), Tailwind CSS v4 via `@tailwindcss/turbopack`, MDX for Field Studies (`next-mdx-remote` + `gray-matter`), JSON content in `/content`, Formspree forms, Vercel hosting. Every page is statically generated at build time from `/content`; dynamic routes use `generateStaticParams` with `dynamicParams = false`.
 
-`claude/best-for-boats` is an orphan branch. The repo's default branch, `claude/loving-newton-nrezkl`, holds an unrelated project (Modus OEM audio research). Never merge between them. No pull requests unless the user asks.
-
-**The GitHub repo is public.** Never commit secrets, tokens, emails, phone numbers of real people, or private business details.
+Next 16 differs from what you were trained on. Per `AGENTS.md`, read the guide in `node_modules/next/dist/docs/` before writing Next code.
 
 ## Commands
 
 ```bash
 npm install
-npx next typegen        # once on a fresh clone; otherwise `npm run check` fails on LayoutProps
-npm run dev             # http://localhost:3000
-npm run check           # content rules + TypeScript + lint. Run before every commit.
-npm run build           # production build (all static, 141 pages today)
-CONTENT_INCLUDE_EXAMPLES=1 npm run dev   # show content/**/_example*.json locally; never on Vercel
-NEXT_DIST_DIR=.next-b npm run dev -- -p 3001   # a second dev server alongside the first
-node scripts/shoot.mjs http://localhost:3000 screenshots/x / /rankings   # desktop + 390px screenshots
+npx next typegen       # needed once on a fresh clone, or `npm run typecheck` fails on LayoutProps
+npm run dev            # http://localhost:3000
+npm run check          # content rules + tsc + eslint. Run before every commit.
+npm run check:content  # just the content rules (scripts/check-content.mjs)
+npm run build          # production build
+CONTENT_INCLUDE_EXAMPLES=1 npm run dev   # also load content/**/_example*.json locally
+node scripts/shoot.mjs http://localhost:3000 screenshots/<name> / /rankings   # desktop + 390px screenshots, console errors, overflow
 ```
 
-Gotchas:
+`NEXT_DIST_DIR=.next-preview` lets a second dev server run beside the first. `screenshots/` and `.next-*` are gitignored.
 
-- `next dev` and `next build` rewrite `tsconfig.json` (adds the dist dir's types) and `next-env.d.ts`. Don't commit those changes: `git checkout -- tsconfig.json`.
-- `next dev` rewrites `AGENTS.md`. Commit it as it is.
-- Playwright and Chromium are preinstalled in cloud sessions. Don't install them; `scripts/shoot.mjs` loads Playwright with `createRequire`.
-- When you replace an image, give it a new file name. Dev and Vercel cache images by path.
+## Where things go
 
-## Rules that never bend
+- **Pages:** `src/app/<route>/page.tsx`. Data comes only from the loaders in `src/lib/content.ts` (server-only). Client components get plain data as props and never import the loaders.
+- **Shared UI:** `src/components/ui`, imported from `@/components/ui`. Every one is shown in its states on `/components` (kept out of robots). Add new shared parts there and to that page.
+- **Site chrome:** `src/components/site` (Nav, Footer, BootStripe, Wordmark/logo). Page-specific pieces: `src/components/<area>`.
+- **Types:** `src/lib/types.ts`. Site settings, nav and Formspree IDs: `src/lib/site.ts`.
+- **Content:** `/content`. Read `content/README.md` before adding or changing records; it lists every field.
+- **Design tokens:** `src/app/globals.css` carries the Stitch theme, so Stitch classes (`bg-navy`, `text-ink-muted`, `px-xl`, `text-display-lg`…) work as-is.
 
-The content checker (`scripts/check-content.mjs`) enforces most of these. Don't weaken it to make content pass.
+## Rules that must hold
 
-- **No made-up numbers.** A product gets a score, rank or "#1" only after it has been tested (`score`, `verdict` and `testedOn` set together). Until then the site says "Not yet ranked". Every count on the site is computed from `/content`.
-- **Criteria live on the category.** Weights add up to 100. Ranking pages and `/how-we-rank` read them from `categories.json`, so the published method is always the one used.
-- **No paid placement.** There is no `sponsored`, `paid`, `promoted` or `placement` field anywhere. The site says "No paid rankings".
-- **No invented listings.** Pros come only from real, phone-confirmed businesses (`verifiedDate`). A rating only if it comes from a named source.
-- **No Stitch filler:** no Stitch or AI photos, no `[0.0] / 10` style placeholders, and no copy that describes a test that hasn't happened.
+These are product rules, and `npm run check:content` enforces most of them:
+
+- A product has no score, rank or "#1" until it has been tested (`score`, `verdict`, `testedOn` stay `null`). Show "Not yet ranked" instead.
+- Criteria and weights live on the category in `content/categories.json` and add up to 100. Set the category's `lastUpdated` whenever its ranking changes.
+- Never add a `sponsored` or paid-placement field.
+- No made-up numbers, listings, ratings or test claims. Counts are computed from `/content`; pros come only from `content/pros`; a rating needs a named source.
+- Files starting with `_` are examples or drafts and never ship.
+- Every page works at 390px wide: no horizontal scroll, tap targets ≥ 44px.
+- Boot stripe under every navy header band and on top of every footer. Nav label is "Field Studies".
+- Never use photos from the Stitch exports. Use `Photo`/`PhotoPlaceholder` until a real photo is in `public/photos/`. The current photos are placeholders not cleared for commercial use (`docs/placeholder-photos.md`).
 
 ## Design
 
-- **The Stitch exports in `/design` are the spec.** Copy their look closely; change only data and photos. Translation rules: `docs/DESIGN-SYSTEM.md`. Tokens are in `src/app/globals.css` (`@theme`). Shared parts are in `src/components/ui`, and all of them are shown at `/components`.
-- Navy `#0C1E24`, accent `#FF7F4D` (text on light: `#C45326`), stone `#ECEBE6`, fog `#F4F6F7`, hairline `#DCE1E3`. Barlow Condensed for headlines and big numbers, Barlow for body, tabular figures for every number. Mostly square corners: 4px buttons, 10px tiles, pills only for chips and badges.
-- 4px orange boot stripe under every navy header band and on top of every footer. The nav label is "Field Studies".
-- **Phones first:** people use it at the dock. Every page works at 390px, with no sideways scroll and tap targets of at least 44px.
-- Logo: `design/brand/README.md`. The dot is always `#FF7F4D`. `src/components/site/logo-paths.ts` is generated; don't hand-edit it.
-- Inline SVG icons, not icon fonts. Images go through `Photo` / `PhotoPlaceholder`.
-- Six pages have no Stitch design yet: category ranking, product, find a pro, pro profile, how we rank and list your shop. They are built in the same visual language until the designs arrive (milestone 7 in `docs/build-plan.md`).
+`/design/*.html` (the Stitch exports) is the visual spec, reference only; nothing there ships. `docs/DESIGN-SYSTEM.md` maps each export to its route and lists the fixes not to copy from them. Six pages (category ranking, product, find a pro, pro profile, how we rank, list your shop) have no Stitch design yet and follow the same visual language. Logo files and rules: `design/brand/README.md`.
 
-## Content
+## Not wired in yet
 
-All data is in `/content`; how to add each record is in `content/README.md`. Pages read it only through the loaders in `src/lib/content.ts`, with types in `src/lib/types.ts`. Moving to Supabase later means rewriting those loaders, not the pages. Files that start with `_` are examples or drafts and never ship.
+`content/library/` (611 source documents scraped from bestfor.boats/library on 2026-12-11, as .json/.csv/.md) is not read by `src/` yet.
 
-## Deploying
+## Environment variables (Vercel)
 
-The Vercel project `best-for-boats` is **not** linked to GitHub, so a push does not deploy. Production is https://best-for-boats.vercel.app. Deploy from a cloud session with the Vercel CLI. The proxy injects the real token for api.vercel.com, so pass a dummy one without dashes:
-
-```bash
-curl -s https://api.vercel.com/v2/teams | python3 -c "import json,sys; print([t['slug'] for t in json.load(sys.stdin)['teams']])"   # find the team slug
-npx -y vercel@68.9.0 deploy --prod --yes --scope <team-slug> --token dummytoken0000000000000000
-```
-
-Run `npm run check` and `npm run build` first. Deploy only what is committed and pushed, and send the user the link.
-
-Environment variables (Vercel): `NEXT_PUBLIC_SITE_URL`, `NEXT_PUBLIC_FORMSPREE_SIGNUP_ID`, `NEXT_PUBLIC_FORMSPREE_SHOP_ID`. None is set yet; the forms say "not connected yet" until they are.
-
-## Working with the user
-
-- They often write from a phone, briefly. Reply in plain, non-technical language: what changed, what's next, what you need from them. Send the preview link when work is done.
-- They care about time. Give a rough estimate for long work, and parallelise with agents when it helps ("ultra code" means multi-agent workflows with review).
-- "Come up with a plan then execute" means don't stop for approval. Say the plan in a line or two and do it.
-- They want close visual matches to the references they send (Stitch, screenshots, other sites). Use real photos over drawings, and use placeholder photos rather than block (log them in `docs/placeholder-photos.md`).
-- Ask only for real decisions, such as business rules, money, or anything public-facing like domains, deploys to a new place, or claims about testing or sponsorship. Never ask for secrets in chat; use the credential form.
+`NEXT_PUBLIC_SITE_URL` (defaults to `https://bestfor.boats`), `NEXT_PUBLIC_FORMSPREE_SIGNUP_ID`, `NEXT_PUBLIC_FORMSPREE_SHOP_ID`. Without the form IDs, the forms say they aren't connected. Never set `CONTENT_INCLUDE_EXAMPLES` on Vercel.
