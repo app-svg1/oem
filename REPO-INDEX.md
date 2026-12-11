@@ -1,0 +1,183 @@
+# Repo index
+
+A map of this repository for people and AI sessions picking up the work. `CLAUDE.md` has the working rules; this file says where everything is and what state it's in. When you start work, add yourself to **Work in progress**. When you finish, update **Status**, move your entry to the **Session log**, and push.
+
+## What lives here
+
+The repo `app-svg1/oem` holds two separate projects on two branches. They share no files.
+
+| Branch | Project | What's in it |
+| --- | --- | --- |
+| `claude/best-for-boats` | **Best for Boats**, the consumer site | Next.js site in the repo root. Everything below is about this branch. |
+| `claude/loving-newton-nrezkl` | Modus OEM audio research | `data/exports/modus-oem/` (builder doc .docx, results CSV/MD) and `data/runs/` (batch JSON). Not related to the site. |
+
+There is no `main` branch. The GitHub default branch is `claude/loving-newton-nrezkl`, and `claude/best-for-boats` is an orphan branch with its own history, so never merge between them. **The repo is public.**
+
+**Best for Boats** is a free, no-login site that ranks boat products on published criteria and links each product to local South Florida detailers and installers. No brand pays for placement. The logo and domain are `bestfor.boats`.
+
+**bestfor.boats today** is a separate site that is already live: "The one to buy, and why." It has 16 comparisons at `/best/<slug>`, 37 brand pages, a library of 613 source documents, and a data feed at `bestfor.boats/facts.json` (brands, product lines, comparisons with sourced specs). Its comparisons disclose a commercial relationship with each brand they recommend. This repo's site is not deployed to that domain yet; the library was copied into `content/library/` on 2026-12-11.
+
+## Status
+
+_As of 2026-12-11. Run `npm run check:content` for the current counts._
+
+- **Built:** all 12 routes in the build plan, milestones 1–6, plus first versions of the six milestone 7 pages (category ranking, product, find a pro, pro profile, how we rank, list your shop) in the same visual language. The six milestone 7 pages have no Stitch design yet.
+- **Design source:** the Stitch exports came from the claude.ai artifact "Best for Boats prototype" and are copied into `/design`. No `DESIGN.md` was ever supplied; `docs/DESIGN-SYSTEM.md` stands in for it.
+- **Content:** 10 departments, 43 categories (all with criteria and weights), 251 products imported from the bestfor.boats feed (maker specs and sources only, all untested and "Not yet ranked", no photos), 0 real pros, 2 Field Studies (both `tip` posts), 1 author ("Best for Boats Editors"). `content/library/` holds 611 source documents from bestfor.boats (not shown on any page yet).
+- **Deployed:** Vercel project `best-for-boats`, production at https://best-for-boats.vercel.app (public and indexable). It is deployed by the Vercel CLI from cloud sessions (see CLAUDE.md); the project is not linked to GitHub, so a push does not deploy. Last deploy: the home redesign (Arc-style video hero and nav, Thumbtack-style diagram tabs), 2026-12-11. No custom domain yet. No environment variables are set, so the forms show "not connected yet".
+- **Checks:** `npm run check` (content + TypeScript + lint) and `npm run build` pass. On a fresh clone run `npx next typegen` first (see CLAUDE.md).
+- **Placeholder photos:** the six photos in `public/photos/` are not cleared for commercial use; see `docs/placeholder-photos.md`.
+
+## Work in progress
+
+Who is changing what right now. Check this before you edit a shared file, add your own entry when you start, and remove it when you push.
+
+| Since (UTC) | Session | Doing | Files it will change |
+| --- | --- | --- | --- |
+
+## Docs: which one to read for what
+
+| File | What it covers | Authority |
+| --- | --- | --- |
+| `CLAUDE.md` | Working rules for AI sessions: commands, branch etiquette, data rules, deploy | Read first |
+| `REPO-INDEX.md` | This map, status and session log | Read second |
+| `docs/build-plan.md` | The product plan (Dec 9, 2026): pages, routes, data model, milestones, fixes to carry from design reviews, open decisions | Source of the requirements |
+| `docs/DESIGN-SYSTEM.md` | How to translate the Stitch exports, the fixes not to copy, data rules | Design spec for the build |
+| `content/README.md` | How to add or edit every content record, and the data rules | Content editing guide |
+| `README.md` | Stack, run commands, Vercel environment variables, layout | Overview |
+| `docs/placeholder-photos.md` | Which photos are stand-ins and where they came from | Must be cleared before going public |
+| `design/brand/README.md` | Logo files, colours, spacing, how to rebuild the logo | Brand rules |
+| `design/README.md` | Says the Stitch exports were not yet in the project. **Out of date:** they are now in `/design`. | Stale |
+| `AGENTS.md` | Next.js 16 notes, written by `next dev` | Keep as is |
+
+## Directory map
+
+```
+AGENTS.md                Next.js agent notes (auto-written by `next dev`; commit it as is)
+CLAUDE.md                Rules for AI sessions
+REPO-INDEX.md            This file
+README.md                Overview, run commands, Vercel settings
+
+assets/fonts/            Barlow TTFs used by the social card image (OFL)
+content/                 ALL site data. Pages fill themselves from here.
+  departments.json         10 departments: number, name, slug, bigWord, description, categories (ordered slugs)
+  categories.json          43 categories: name, slug, department, description, criteria [{name, weight, description}] (weights sum to 100), lastUpdated, photo?
+  products/*.json          One file per product (251, built by scripts/import-bestfor-boats). `_example*.json` are examples (hidden unless CONTENT_INCLUDE_EXAMPLES=1)
+  pros/*.json              One file per detailer/installer. `_example*.json` are examples
+  field-studies/*.mdx      Posts with front matter (type: tested | tip). Files starting with `_` are drafts
+  authors.json             Bylines
+  home.json                Home hero photo
+  boat-diagram.json        Home boat diagram: photo + 15 hotspots linking to categories
+  featured.json            Featured list (/rankings/featured and the hub): items of {category, note}
+  problems.json            "Something wrong on board?" rows: {problem, category}
+  library/                 bestfor.boats source documents (JSON, CSV, MD). Not used by any page yet
+design/                  Stitch exports (the visual spec, reference only; nothing ships)
+  index.html, rankings.html, batteries-and-power.html, featured-list.html,
+  field-studies.html, field-study-ceramic-coatings.html, coming-soon.html
+  brand/                   Logo SVG/PNG files and build-logo.py
+docs/                    build-plan.md, DESIGN-SYSTEM.md, placeholder-photos.md
+public/photos/           Photos served by the site (home/, categories/; products/, pros/, field-studies/ when they exist)
+scripts/
+  check-content.mjs        Enforces the data rules (npm run check:content)
+  import-bestfor-boats/    Python: rebuilds departments, categories and products from bestfor.boats/facts.json (see its README)
+  shoot.mjs                Playwright screenshots at desktop + phone widths, reports console errors and overflow
+src/app/                 Routes (App Router); see the route table below
+src/components/
+  ui/                      Shared components, import from "@/components/ui". Every one is shown at /components
+  site/                    Nav, Footer, BootStripe, Wordmark/Logo (logo-paths.ts is generated, don't hand-edit)
+  home/                    BoatDiagram, BoatSilhouette
+  rankings/                FeaturedRail, RankingsSearch
+  category-product/        CategoryHeader, CriteriaList, InstallBand, text helpers
+  field-studies/           FieldStudiesFeed, MDX components, metadata helper
+  pros/                    ProFinder, ShopForm, NumberedNotes, labels
+  method/                  OpenDetailsOnHash (deep links on /how-we-rank)
+src/lib/
+  content.ts               The only code that reads /content (server-only loaders). Swap these to move to Supabase
+  types.ts                 Types for every content record
+  site.ts                  Site name, domain, URL, tagline, nav, Formspree IDs
+  search.ts                Builds the search list (server-only)
+  format.ts                Pure formatting helpers
+```
+
+## Routes
+
+Every page is static, generated at build time. Dynamic routes set `dynamicParams = false`, so an unknown slug is a 404.
+
+| Route | File | Reads | Design |
+| --- | --- | --- | --- |
+| `/` | `src/app/page.tsx` | home.json, boat-diagram.json, featured.json, departments, categories, products, pros | `design/index.html` |
+| `/rankings` | `src/app/rankings/page.tsx` | departments, categories, products, featured.json, problems.json | `design/rankings.html` |
+| `/rankings/[department]` (×10) | `src/app/rankings/[department]/page.tsx` | departments, categories, products, pros | `design/batteries-and-power.html` |
+| `/rankings/featured` | `src/app/rankings/featured/page.tsx` | featured.json, departments, categories, products | `design/featured-list.html` |
+| `/rankings/[department]/[category]` (×43) | `src/app/rankings/[department]/[category]/page.tsx` | department, category criteria, products, pros, field studies | none yet (milestone 7) |
+| `/products/[product]` (×251) | `src/app/products/[product]/page.tsx` | products, department, category, pros, its test Field Study | none yet |
+| `/field-studies` | `src/app/field-studies/page.tsx` | field-studies/*.mdx, departments, categories | `design/field-studies.html` |
+| `/field-studies/[post]` | `src/app/field-studies/[post]/page.tsx` | one .mdx, authors, department, category, products, pros | `design/field-study-ceramic-coatings.html` |
+| `/find-a-pro` | `src/app/find-a-pro/page.tsx` | pros, departments, categories | none yet |
+| `/pros/[pro]` | `src/app/pros/[pro]/page.tsx` | pros, departments, categories | none yet |
+| `/how-we-rank` | `src/app/how-we-rank/page.tsx` | departments, every category's criteria, products | none yet |
+| `/list-your-shop` | `src/app/list-your-shop/page.tsx` | departments (form checkboxes), Formspree | none yet |
+| `/components` | `src/app/components/page.tsx` | sample-data.ts plus live content | Component check page; kept out of robots and the sitemap |
+| `sitemap.xml`, `robots.txt` | `src/app/sitemap.ts`, `robots.ts` | all content | |
+| Social card, icons | `src/app/opengraph-image.tsx`, `icon.svg`, `apple-icon.png` | `assets/fonts` | |
+
+Click path: Home or Rankings → Department → Category ranking → Product → Find a pro. Field Study posts link to their ranking and to local pros.
+
+## Commands
+
+```bash
+npm install
+npx next typegen                 # once on a fresh clone, before typecheck
+npm run dev                      # http://localhost:3000
+CONTENT_INCLUDE_EXAMPLES=1 npm run dev   # show the _example products and pros locally
+npm run check                    # content rules + TypeScript + lint
+npm run build                    # production build
+node scripts/shoot.mjs http://localhost:3000 screenshots/x / /rankings   # screenshots (screenshots/ is git-ignored)
+```
+
+## Open decisions and known gaps
+
+From `docs/build-plan.md` (still open unless noted):
+
+- Final name and domain (working name Best for Boats; the logo spells bestfor.boats)
+- How many rankings each department launches with, and which departments go live first
+- Where detailer listings come from, and how a detailer claims or updates theirs
+- Email signup provider (the code is wired for Formspree; IDs not set)
+- Who takes the photos for products, tests and Field Studies
+- Stitch designs for the six milestone 7 pages
+
+Waiting on the user:
+
+- **Sponsorship vs "no paid rankings":** bestfor.boats discloses a commercial relationship with every brand it recommends, but this site's core rule and copy say no brand pays for placement. The product import took facts only (specs, models, sources), not bestfor.boats' picks or its "why" text, so it doesn't depend on the answer. The answer still decides whether those picks may ever be shown here, and the home and how-we-rank copy.
+- **Which site goes on bestfor.boats:** does this Next.js site replace the live one, and when? Connect the domain in Vercel and set `NEXT_PUBLIC_SITE_URL`.
+- Formspree form IDs (signup, list your shop).
+- Page titles: "Best for Boats" or "bestfor.boats".
+- Logo: the current wordmark or the alternate single-weight version.
+- Home copy "We buy gear at retail": is it true?
+- Whether to keep the Vercel site public and indexable before launch.
+- Edits to the two draft Field Studies.
+- Whether to move the site into its own repo connected to Vercel, so pushes deploy.
+
+Other gaps:
+
+- No product has a tested score, so no ranking shows a #1 yet (by design).
+- The placeholder photos must be replaced before the site goes public (`docs/placeholder-photos.md`).
+- Reviewer leftovers: some tap targets are under 44px (breadcrumbs, the ProCard name); Field Studies `openGraph` merging; `site.description` says "tested in South Florida" before anything has been tested.
+- `design/README.md` is out of date (see the docs table).
+- Product lines left out of the import (pool lights, kitchen and laundry products, a golf cart flagpole, collection pages, and Scanstrut ATMOS and iCandy, whose feed entries say too little to place them) are listed with reasons in `scripts/import-bestfor-boats/catalog_products.py`. 84 products come from product lines only, so they have a description and models but no specs yet.
+- The `boat-covers.jpg` placeholder photo is unused since the boat covers category was dropped.
+- The bestfor.boats library is in `content/library/` but not shown on any page. It has 3 dead links (#38, #528, #587), and 339 entries have no document type.
+- The `tsconfig.json` `include` list carries `.next-shoottest` entries left by an earlier screenshot run; they are harmless.
+
+## Session log
+
+Newest first. One or two lines per piece of work: what changed, where, and what's left. Add an entry when you push.
+
+| Date (UTC) | Session | Work |
+| --- | --- | --- |
+| 2026-12-11 | Product library data extraction | Imported 251 products from bestfor.boats/facts.json (16 comparisons and 37 brands' product lines) and rebuilt the taxonomy around them: 10 departments, 43 categories, every one with products and criteria. All untested. Product page shows description, "Made for", a sourced spec sheet, models and sources. Featured list, problems, diagram hotspots 10 and 15, Field Studies and examples re-pointed. Rebuild with `scripts/import-bestfor-boats`. |
+| 2026-12-11 | New project setup | Home redesign after arcboats.com and thumbtack.com, at the user's request. Nav (all pages): uppercase letter-spaced links, a Rankings panel of all departments, an outlined "List your shop" (marked when active), a full-screen navy menu on phones; on the home page it floats transparent over the hero, goes solid on scroll and tucks away scrolling down. Hero: full-screen looping Pexels aerial video (`public/video/home`, placeholder) with the search bar and real counts; reduced motion keeps the still frame. Search list opens upward when the field sits low. Diagram: centred two-line heading, 6 icon tabs from `zones` in `content/boat-diagram.json`, label pills and cards; the numbered dots and 1–15 list are gone. These two home sections use Barlow (not Condensed) sentence-case headings and rounder cards on purpose, to match the references. |
+| 2026-12-11 | Project onboarding and documentation | Added `CLAUDE.md` and this index. No site code or content changed. |
+| 2026-12-11 | Product library data extraction | Pulled bestfor.boats/library into `content/library/` (611 documents; `ab0ac63`). |
+| 2026-12-11 | New project setup | New bestfor.boats logo: wordmark, "b." badge favicon, iPhone icon, social card (`8f33eaa`). Deployed. |
+| 2026-12-10 | New project setup | Built the site from the build plan, then rebuilt it from the Stitch exports: foundation, components, every page, home hero and diagram photos (`3dbe3f6` … `f7fe9a9`). First Vercel deploys. |

@@ -1,4 +1,7 @@
 {
+  "heroVideo": "/video/home/wake-1920.mp4",
+  "heroVideoSmall": "/video/home/wake-1280.mp4",
+  "heroPoster": "/video/home/wake-poster.jpg",
   "heroPhoto": "/photos/home/hero-florida.jpg",
   "heroPhotoAlt": "A light blue center console boat cruising on blue water past a palm-lined shore"
 }

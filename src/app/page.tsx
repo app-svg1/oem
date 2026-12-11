@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
 import Image from "next/image";
-import { Fragment } from "react";
-import { BoatDiagram, type DiagramHotspot } from "@/components/home/BoatDiagram";
+import type { CSSProperties } from "react";
+import { BoatDiagram, type DiagramPart, type DiagramZone } from "@/components/home/BoatDiagram";
 import { BoatSilhouette } from "@/components/home/BoatSilhouette";
+import { HeroVideo } from "@/components/home/HeroVideo";
 import {
   Button,
   JsonLd,
@@ -20,6 +21,7 @@ import {
   getBoatDiagram,
   getCategories,
   getCategory,
+  getDepartment,
   getDepartments,
   getFeaturedList,
   getHomeHero,
@@ -78,22 +80,35 @@ export default function Home() {
   const searchItems = buildSearchItems();
   const hero = getHomeHero();
 
+  // The diagram's tabs, each with its parts, in the order the content lists them.
   const diagram = getBoatDiagram();
-  const hotspots: DiagramHotspot[] = [...diagram.hotspots]
-    .sort((a, b) => a.number - b.number)
-    .map((h) => {
+  const parts = new Map<number, DiagramPart>(
+    diagram.hotspots.map((h) => {
       const category = getCategory(h.category);
-      return {
-        number: h.number,
-        label: h.label,
-        blurb: h.blurb,
-        href: category ? categoryHref(category) : "/rankings",
-        x: h.x,
-        y: h.y,
-        tx: h.tx,
-        ty: h.ty,
-      };
-    });
+      const department = category ? getDepartment(category.department) : undefined;
+      return [
+        h.number,
+        {
+          number: h.number,
+          label: h.label,
+          name: category?.name ?? h.label,
+          department: department?.name ?? "",
+          blurb: h.blurb,
+          href: category ? categoryHref(category) : "/rankings",
+          x: h.x,
+          y: h.y,
+          tx: h.tx,
+          ty: h.ty,
+        },
+      ];
+    }),
+  );
+  const zones: DiagramZone[] = diagram.zones.map((z) => ({
+    slug: z.slug,
+    label: z.label,
+    icon: z.icon,
+    parts: z.hotspots.map((n) => parts.get(n)).filter((p) => p !== undefined),
+  }));
 
   const tiles = getFeaturedList()
     .items.map((item) => getCategory(item.category))
@@ -142,62 +157,78 @@ export default function Home() {
     <>
       <JsonLd data={jsonLd} />
 
-      {/* Hero: as in the export, the photo fills the section under a flat navy scrim (no gradient),
-          so the white headline and trust line keep their contrast wherever the boat sits. */}
-      <section aria-labelledby="home-title" className="relative overflow-hidden bg-navy text-paper">
-        {hero.heroPhoto ? (
-          <>
-            <Image
-              src={hero.heroPhoto}
-              alt={hero.heroPhotoAlt}
-              fill
-              priority
-              sizes="100vw"
-              className="object-cover object-[62%_center] sm:object-[center_60%]"
-            />
-            <div aria-hidden="true" className="absolute inset-0 bg-navy/55" />
-          </>
+      {/* Hero, after arcboats.com: a full-screen looping aerial video (the photo if there is no video) under a
+          dark scrim, the nav floating over it, and the copy at the bottom left: an uppercase eyebrow, a large
+          sentence-case headline, and the search bar where Arc has its buttons. The copy rises in on load.
+          No overflow clipping here, so the search list can open past the bottom edge. */}
+      <section
+        aria-labelledby="home-title"
+        className="relative flex min-h-[640px] flex-col justify-end bg-navy text-paper h-svh max-h-[1080px] max-sm:min-h-[600px]"
+      >
+        {hero.heroVideo && hero.heroPoster ? (
+          <HeroVideo src={hero.heroVideo} srcSmall={hero.heroVideoSmall} poster={hero.heroPoster} />
+        ) : hero.heroPhoto ? (
+          <div aria-hidden="true" className="absolute inset-0 overflow-hidden">
+            <Image src={hero.heroPhoto} alt="" fill priority sizes="100vw" className="object-cover object-[62%_center] sm:object-[center_60%]" />
+          </div>
         ) : null}
-        {/* The export's hero padding is 64px (its py-3xl), not the 80px of the sections below. */}
-        <div className="page-container relative py-xl sm:py-2xl">
-          <div className="flex max-w-[760px] flex-col gap-lg">
+        {/* Scrim: dark at the top for the nav, clear through the middle, deep at the bottom behind the copy. */}
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-0 bg-[linear-gradient(to_bottom,rgba(8,21,25,0.55)_0%,rgba(8,21,25,0)_22%,rgba(8,21,25,0.05)_45%,rgba(8,21,25,0.72)_82%,rgba(8,21,25,0.85)_100%)]"
+        />
+        <div aria-hidden="true" className="pointer-events-none absolute inset-0 bg-[linear-gradient(to_right,rgba(8,21,25,0.45),rgba(8,21,25,0)_60%)]" />
+
+        <div className="page-container relative pt-[112px] pb-xl md:pb-2xl">
+          <div className="max-w-[1040px]">
+            <p
+              className="bfb-rise flex items-center gap-sm font-label text-[12px] leading-none font-semibold tracking-[0.16em] text-paper/90 uppercase md:text-[13px]"
+              style={{ "--rise-delay": "150ms" } as CSSProperties}
+            >
+              <LockIcon size={16} className="shrink-0" />
+              Free <span aria-hidden="true">·</span> No login <span aria-hidden="true">·</span> No paid rankings
+            </p>
             <h1
               id="home-title"
-              className="font-headline text-[40px] leading-[42px] font-bold tracking-[-0.5px] text-balance sm:text-[56px] sm:leading-[60px]"
+              className="bfb-rise mt-md font-body text-[40px] leading-[1.04] font-medium tracking-[-0.03em] sm:text-[56px] lg:text-[72px] lg:leading-[1.02]"
+              style={{ "--rise-delay": "250ms" } as CSSProperties}
             >
-              The right gear for your boat. The right pro to install it.
+              <span className="sm:block">The right gear for your boat.</span>{" "}
+              <span className="sm:block">The right pro to install it.</span>
             </h1>
-            <SearchField items={searchItems} variant="home" id="home-search" />
-            <div className="flex flex-col gap-md">
-              <p className="inline-flex items-center gap-sm font-body text-[15px] leading-[22px] text-paper">
-                <LockIcon size={18} className="shrink-0" />
-                Free. No login. No paid rankings.
-              </p>
-              {/* The export's stat row, with real counts only: tested products and pros appear once there are some. */}
-              <p className="flex flex-wrap items-center gap-x-md gap-y-xs border-t border-paper/25 pt-md font-body text-[15px] leading-[22px] text-paper tabular-nums">
-                {stats.map((s, i) => (
-                  <Fragment key={s.label}>
-                    {i > 0 ? <span aria-hidden="true">·</span> : null}
-                    <span>
-                      <strong className="font-semibold">{s.value.toLocaleString("en-US")}</strong> {s.label}
-                    </span>
-                  </Fragment>
-                ))}
-              </p>
+            <div className="bfb-rise relative z-20 mt-lg max-w-[780px] md:mt-xl" style={{ "--rise-delay": "380ms" } as CSSProperties}>
+              <SearchField items={searchItems} variant="home" id="home-search" />
             </div>
+            {/* Real counts only: tested products and pros appear once there are some. */}
+            <ul
+              className="bfb-rise mt-lg flex flex-wrap items-center gap-x-lg gap-y-xs font-label text-[12px] leading-5 font-semibold tracking-[0.14em] text-paper/75 uppercase tabular-nums md:text-[13px]"
+              style={{ "--rise-delay": "500ms" } as CSSProperties}
+            >
+              {stats.map((s) => (
+                <li key={s.label}>
+                  <span className="text-paper">{s.value.toLocaleString("en-US")}</span> {s.label}
+                </li>
+              ))}
+            </ul>
           </div>
         </div>
       </section>
 
-      {/* Boat diagram */}
-      <section id="boat-diagram" aria-labelledby="boat-diagram-title" className="bg-navy py-2xl text-paper lg:py-[80px]">
+      {/* Boat diagram, laid out like the category section on thumbtack.com: a centred two-line heading with
+          the second line in the accent, a row of icon tabs, then the boat with the open tab's parts and their cards. */}
+      <section id="boat-diagram" aria-labelledby="boat-diagram-title" className="bg-fog py-2xl lg:py-3xl">
         <div className="page-container">
-          <SectionHeader id="boat-diagram-title" title="Find it by where it goes on the boat" tone="dark" className="mb-lg sm:mb-xl" />
+          <h2
+            id="boat-diagram-title"
+            className="mx-auto mb-lg max-w-[900px] text-center font-body text-[34px] leading-[1.08] font-semibold tracking-[-0.02em] text-balance text-ink sm:mb-xl sm:text-[48px] sm:leading-[1.05]"
+          >
+            <span className="sm:block">Find it by where it goes</span> <span className="text-accent-ink sm:block">on your boat.</span>
+          </h2>
           <BoatDiagram
-            hotspots={hotspots}
+            zones={zones}
             art={
               diagram.photo ? (
-                <Photo src={diagram.photo} alt={diagram.photoAlt} shot={diagram.photoAlt} aspect="none" sizes="(min-width: 1376px) 1296px, 100vw" />
+                <Photo src={diagram.photo} alt={diagram.photoAlt} shot={diagram.photoAlt} aspect="none" sizes="(min-width: 1200px) 1120px, 100vw" />
               ) : (
                 <BoatSilhouette className="h-full w-full" />
               )

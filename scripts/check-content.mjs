@@ -166,14 +166,34 @@ for (const { file, data: p } of readDir("pros")) {
 const diagram = readJson("boat-diagram.json");
 if (diagram.hotspots.length !== 15) warn(`boat-diagram.json has ${diagram.hotspots.length} hotspots (plan says 15).`);
 for (const h of diagram.hotspots) if (!catBySlug.has(h.category)) err(`boat-diagram hotspot ${h.number}: category "${h.category}" does not exist`);
+// Tabs: every hotspot sits in exactly one tab, and each tab uses a known icon.
+const zoneIcons = ["propeller", "drop", "battery", "antenna", "lifebuoy", "sparkle"];
+const hotspotNumbers = new Set(diagram.hotspots.map((h) => h.number));
+const zoneOf = new Map();
+if (!Array.isArray(diagram.zones) || diagram.zones.length === 0) err("boat-diagram.json needs a zones list (the tabs above the boat)");
+for (const z of diagram.zones ?? []) {
+  if (!z.slug || !z.label) err(`boat-diagram zone ${JSON.stringify(z.label ?? z.slug)}: needs a slug and a label`);
+  if (!zoneIcons.includes(z.icon)) err(`boat-diagram zone "${z.slug}": icon must be one of ${zoneIcons.join(", ")}`);
+  if (!Array.isArray(z.hotspots) || z.hotspots.length === 0) err(`boat-diagram zone "${z.slug}": needs at least one hotspot`);
+  for (const n of z.hotspots ?? []) {
+    if (!hotspotNumbers.has(n)) err(`boat-diagram zone "${z.slug}": hotspot ${n} does not exist`);
+    else if (zoneOf.has(n)) err(`boat-diagram hotspot ${n} is in two zones ("${zoneOf.get(n)}" and "${z.slug}")`);
+    else zoneOf.set(n, z.slug);
+  }
+}
+for (const n of hotspotNumbers) if (!zoneOf.has(n)) err(`boat-diagram hotspot ${n} is in no zone, so it would never show`);
 // Home photos: a path that is set must point at a file in /public.
 const publicDir = path.join(root, "..", "public");
 const home = readJson("home.json");
 const photoRefs = [
   ["home.json heroPhoto", home.heroPhoto],
+  ["home.json heroVideo", home.heroVideo],
+  ["home.json heroVideoSmall", home.heroVideoSmall],
+  ["home.json heroPoster", home.heroPoster],
   ["boat-diagram.json photo", diagram.photo],
   ...categories.map((c) => [`categories.json ${c.slug} photo`, c.photo]),
 ];
+if (home.heroVideo && !home.heroPoster) err("home.json: heroVideo needs a heroPoster (the first frame, shown until the video plays)");
 for (const [file, photo] of photoRefs) {
   if (photo && !fs.existsSync(path.join(publicDir, photo))) err(`${file}: "${photo}" is not in /public`);
 }

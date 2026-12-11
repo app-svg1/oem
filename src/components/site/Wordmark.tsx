@@ -18,10 +18,10 @@ export function Logo({ className }: { className?: string }) {
   );
 }
 
-/** The logo linking home, as in the nav and footer. */
-export function Wordmark({ className = "" }: { className?: string }) {
+/** The logo linking home, as in the nav and footer. Pass a text colour class for the letters (default ink). */
+export function Wordmark({ className = "text-ink" }: { className?: string }) {
   return (
-    <Link href="/" className={`flex shrink-0 items-center text-ink ${className}`}>
+    <Link href="/" className={`flex shrink-0 items-center ${className}`}>
       <Logo className="block h-[24px] w-auto sm:h-[28px]" />
       <span className="sr-only">{site.domain}, home</span>
     </Link>

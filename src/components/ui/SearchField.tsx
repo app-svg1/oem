@@ -110,6 +110,9 @@ export function SearchField({
   const [zip, setZip] = useState("");
   const [open, setOpen] = useState(false);
   const [active, setActive] = useState(-1);
+  /** Where the list opens: under the field, or over it when the field sits low in the window. */
+  const [room, setRoom] = useState<{ up: boolean; max: number }>({ up: false, max: 352 });
+  const formRef = useRef<HTMLFormElement>(null);
   const inputRef = useRef<HTMLInputElement>(null);
   const listRef = useRef<HTMLUListElement>(null);
 
@@ -154,6 +157,18 @@ export function SearchField({
     setActive(-1);
   }
 
+  /** Opens the list, measuring first so it fits: below the field if there is room, else above it (clear of the site header). */
+  function openList() {
+    const rect = formRef.current?.getBoundingClientRect();
+    if (rect) {
+      const below = window.innerHeight - rect.bottom - 16;
+      const above = rect.top - 88;
+      const up = below < 260 && above > below;
+      setRoom({ up, max: Math.max(160, Math.min(352, up ? above : below)) });
+    }
+    setOpen(true);
+  }
+
   function go(href: string) {
     close();
     router.push(href);
@@ -166,7 +181,7 @@ export function SearchField({
         if (!results.length) return;
         e.preventDefault();
         if (!showList) {
-          setOpen(true);
+          openList();
           setActive(0);
         } else {
           setActive((i) => (i + 1) % results.length);
@@ -175,7 +190,7 @@ export function SearchField({
       case "ArrowUp":
         if (!results.length) return;
         e.preventDefault();
-        setOpen(true);
+        if (!showList) openList();
         setActive((i) => (i <= 0 ? results.length - 1 : i - 1));
         break;
       case "Escape":
@@ -227,10 +242,10 @@ export function SearchField({
       value={query}
       onChange={(e) => {
         setQuery(e.target.value);
-        setOpen(true);
+        openList();
         setActive(-1);
       }}
-      onFocus={() => setOpen(true)}
+      onFocus={openList}
       onKeyDown={onKeyDown}
       // 16px on phones: iOS zooms the page into any input set smaller than 16px.
       className={cx(inputClasses, home ? "text-[16px] leading-[22px] md:text-[15px]" : "text-body-md")}
@@ -244,6 +259,7 @@ export function SearchField({
 
   return (
     <form
+      ref={formRef}
       role="search"
       action="/rankings"
       method="get"
@@ -254,10 +270,11 @@ export function SearchField({
       className={cx("relative w-full", className)}
     >
       {home ? (
-        // design/index.html: bg-light-surface rounded-md p-sm shadow-sm border grid grid-cols-[1fr_160px_auto] gap-sm
+        // The home hero bar, after the buttons on arcboats.com: a square-cornered white bar with a deep shadow,
+        // and an uppercase letter-spaced button whose arrow slides on hover.
         <div
           className={cx(
-            "grid grid-cols-[minmax(0,1fr)_auto] items-center gap-x-sm rounded-md border border-hairline bg-paper p-[7px] shadow-xs md:h-16 md:grid-cols-[minmax(0,1fr)_160px_auto]",
+            "grid grid-cols-[minmax(0,1fr)_auto] items-center gap-x-sm rounded-sm bg-paper p-[6px] shadow-[0_24px_60px_-24px_rgba(0,0,0,0.55)] md:h-[68px] md:grid-cols-[minmax(0,1fr)_170px_auto]",
             fieldFocus,
           )}
         >
@@ -289,9 +306,12 @@ export function SearchField({
           </div>
           <button
             type="submit"
-            className="inline-flex h-12 items-center justify-center rounded-sm bg-navy px-lg font-label text-[15px] leading-5 font-semibold whitespace-nowrap text-paper transition-colors duration-150 ease-out hover:bg-navy-surface"
+            className="group inline-flex h-12 items-center justify-center gap-sm rounded-[3px] bg-navy px-md font-label text-[13px] leading-none font-semibold tracking-[0.14em] whitespace-nowrap text-paper uppercase transition-colors duration-200 ease-out hover:bg-accent hover:text-on-accent sm:px-lg md:h-14"
           >
             {buttonLabel ?? "Find the best"}
+            <span aria-hidden="true" className="transition-transform duration-200 ease-out group-hover:translate-x-1 motion-reduce:transition-none">
+              →
+            </span>
           </button>
         </div>
       ) : (
@@ -313,14 +333,18 @@ export function SearchField({
 
       <div
         hidden={!showList}
-        className="absolute inset-x-0 top-full z-40 mt-sm overflow-hidden rounded-md border border-hairline bg-paper text-left shadow-[0_24px_48px_-16px_rgba(12,30,36,0.35)]"
+        className={cx(
+          "absolute inset-x-0 z-40 overflow-hidden rounded-md border border-hairline bg-paper text-left shadow-[0_24px_48px_-16px_rgba(12,30,36,0.35)]",
+          room.up ? "bottom-full mb-sm" : "top-full mt-sm",
+        )}
       >
         <ul
           ref={listRef}
           id={listId}
           role="listbox"
           aria-label={inputLabel}
-          className={cx("max-h-[22rem] overflow-y-auto py-sm", results.length === 0 && "hidden")}
+          style={{ maxHeight: room.max }}
+          className={cx("overflow-y-auto py-sm", results.length === 0 && "hidden")}
         >
           {results.map((item, i) => (
             <li
