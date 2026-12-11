@@ -140,11 +140,11 @@ export type Author = {
 export type Hotspot = {
   number: number;
   label: string;
-  /** Short line under the label in the list, e.g. "what size and how many". */
+  /** Short line on the part's card, e.g. "what size and how many". */
   blurb: string;
   /** Category slug the hotspot links to. */
   category: string;
-  /** Position of the numbered dot, in percent of the diagram's width/height. */
+  /** Centre of the label pill on the photo, in percent of the diagram's width/height. Keep it off the boat. */
   x: number;
   y: number;
   /** Point on the boat the leader line runs to, in percent of width/height. */
@@ -154,15 +154,39 @@ export type Hotspot = {
 
 /** content/home.json: the home hero. */
 export type HomeHero = {
-  /** Photo path under /public, e.g. "/photos/home/hero.jpg"; null shows the plain navy hero. */
+  /**
+   * Looping background video under /public (muted, no sound needed), e.g. "/video/home/wake-1920.mp4";
+   * null shows the photo only. Visitors who ask for reduced motion or data saving get the poster.
+   */
+  heroVideo: string | null;
+  /** Smaller copy of the video for phones (about 1280 wide). Optional. */
+  heroVideoSmall?: string | null;
+  /** First frame of the video as a JPEG, shown until the video plays. Required with heroVideo. */
+  heroPoster?: string | null;
+  /** Photo path under /public, used when there is no video; null shows the plain navy hero. */
   heroPhoto: string | null;
   heroPhotoAlt: string;
+};
+
+/** Icons the diagram's tabs can use (drawn in src/components/home/ZoneIcon.tsx). */
+export type ZoneIconName = "propeller" | "drop" | "battery" | "antenna" | "lifebuoy" | "sparkle";
+
+/** A tab above the boat diagram: a group of parts shown together on the boat. */
+export type DiagramZone = {
+  slug: string;
+  /** Tab label, e.g. "Electronics". */
+  label: string;
+  icon: ZoneIconName;
+  /** Hotspot numbers in this tab, in the order their cards appear. Every hotspot is in exactly one tab. */
+  hotspots: number[];
 };
 
 export type BoatDiagram = {
   /** Photo path under /public, e.g. "/photos/home/boat-side.jpg"; null shows the drawn placeholder. */
   photo: string | null;
   photoAlt: string;
+  /** Tabs above the boat, in order. The first is open when the page loads. */
+  zones: DiagramZone[];
   hotspots: Hotspot[];
 };
 

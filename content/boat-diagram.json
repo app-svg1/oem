@@ -1,14 +1,52 @@
 {
   "photo": "/photos/home/boat-side.jpg",
-  "photoAlt": "Side view of a center console boat with a T-top and an outboard motor, with 15 numbered parts",
+  "photoAlt": "Side view of a light blue center console boat with a T-top and an outboard motor",
+  "zones": [
+    {
+      "slug": "engine",
+      "label": "Engine",
+      "icon": "propeller",
+      "hotspots": [1, 2, 3]
+    },
+    {
+      "slug": "plumbing",
+      "label": "Plumbing",
+      "icon": "drop",
+      "hotspots": [4, 5, 11]
+    },
+    {
+      "slug": "power",
+      "label": "Power",
+      "icon": "battery",
+      "hotspots": [12, 6]
+    },
+    {
+      "slug": "electronics",
+      "label": "Electronics",
+      "icon": "antenna",
+      "hotspots": [10, 9, 8]
+    },
+    {
+      "slug": "safety-and-docking",
+      "label": "Safety and docking",
+      "icon": "lifebuoy",
+      "hotspots": [14, 7]
+    },
+    {
+      "slug": "hull-care",
+      "label": "Hull care",
+      "icon": "sparkle",
+      "hotspots": [15, 13]
+    }
+  ],
   "hotspots": [
     {
       "number": 1,
       "label": "Propeller",
       "blurb": "aluminum or stainless, pitch and diameter",
       "category": "propellers",
-      "x": 4.5,
-      "y": 77.3,
+      "x": 7.0,
+      "y": 84.0,
       "tx": 16.8,
       "ty": 70.0
     },
@@ -17,8 +55,8 @@
       "label": "Anodes",
       "blurb": "zinc, aluminum or magnesium by water",
       "category": "anodes",
-      "x": 10.5,
-      "y": 85.3,
+      "x": 19.0,
+      "y": 92.0,
       "tx": 19.2,
       "ty": 67.5
     },
@@ -27,8 +65,8 @@
       "label": "Trim tabs",
       "blurb": "size, and hydraulic or electric",
       "category": "trim-tabs",
-      "x": 18.5,
-      "y": 86.2,
+      "x": 31.0,
+      "y": 84.0,
       "tx": 22.5,
       "ty": 63.5
     },
@@ -37,8 +75,8 @@
       "label": "Bilge pump",
       "blurb": "what size, automatic or manual",
       "category": "bilge-pumps",
-      "x": 39.5,
-      "y": 88.9,
+      "x": 40.0,
+      "y": 88.0,
       "tx": 36.0,
       "ty": 63.0
     },
@@ -47,7 +85,7 @@
       "label": "Livewell and washdown",
       "blurb": "sizing each pump",
       "category": "livewell-pumps",
-      "x": 28.5,
+      "x": 22.0,
       "y": 88.0,
       "tx": 28.0,
       "ty": 58.0
@@ -57,8 +95,8 @@
       "label": "Shore power",
       "blurb": "30 or 50 amp, and why plugs overheat",
       "category": "shore-power-cords",
-      "x": 22.0,
-      "y": 20.4,
+      "x": 10.0,
+      "y": 36.0,
       "tx": 26.5,
       "ty": 48.5
     },
@@ -67,8 +105,8 @@
       "label": "Fenders",
       "blurb": "what size and how many",
       "category": "fenders",
-      "x": 88.5,
-      "y": 23.1,
+      "x": 91.0,
+      "y": 30.0,
       "tx": 81.5,
       "ty": 44.5
     },
@@ -77,8 +115,8 @@
       "label": "Amplifier",
       "blurb": "watts, and what it draws from the battery",
       "category": "marine-amplifiers",
-      "x": 55.0,
-      "y": 12.4,
+      "x": 60.0,
+      "y": 10.0,
       "tx": 53.0,
       "ty": 40.0
     },
@@ -87,8 +125,8 @@
       "label": "Speakers",
       "blurb": "what marine-rated really means",
       "category": "marine-speakers",
-      "x": 45.5,
-      "y": 11.6,
+      "x": 45.0,
+      "y": 9.0,
       "tx": 45.0,
       "ty": 25.5
     },
@@ -97,8 +135,8 @@
       "label": "VHF antenna",
       "blurb": "choosing an antenna and mount",
       "category": "vhf-antennas",
-      "x": 34.5,
-      "y": 12.4,
+      "x": 30.0,
+      "y": 9.0,
       "tx": 37.5,
       "ty": 24.0
     },
@@ -107,7 +145,7 @@
       "label": "Marine toilet",
       "blurb": "manual, electric or macerating",
       "category": "marine-toilets",
-      "x": 67.0,
+      "x": 58.0,
       "y": 88.0,
       "tx": 56.0,
       "ty": 58.0
@@ -117,8 +155,8 @@
       "label": "Lithium battery",
       "blurb": "how many amp-hours you need",
       "category": "lithium-batteries",
-      "x": 51.5,
-      "y": 88.9,
+      "x": 48.0,
+      "y": 88.0,
       "tx": 48.5,
       "ty": 59.5
     },
@@ -127,8 +165,8 @@
       "label": "Teak and brightwork",
       "blurb": "marine varnish",
       "category": "marine-varnish",
-      "x": 76.5,
-      "y": 17.8,
+      "x": 80.0,
+      "y": 14.0,
       "tx": 72.0,
       "ty": 43.0
     },
@@ -137,8 +175,8 @@
       "label": "Life jackets",
       "blurb": "inflatable or foam, and the new labels",
       "category": "life-jackets",
-      "x": 64.5,
-      "y": 15.1,
+      "x": 62.0,
+      "y": 12.0,
       "tx": 63.5,
       "ty": 43.5
     },
@@ -147,8 +185,8 @@
       "label": "Hull and gelcoat",
       "blurb": "boat soap, polish and compound, ceramic coating",
       "category": "gelcoat-compounds",
-      "x": 85.0,
-      "y": 86.2,
+      "x": 82.0,
+      "y": 88.0,
       "tx": 73.0,
       "ty": 56.0
     }

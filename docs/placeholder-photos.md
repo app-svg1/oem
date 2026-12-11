@@ -1,16 +1,19 @@
-# Placeholder photos
+# Placeholder photos and video
 
-These photos stand in for the Stitch design's images until the real ones are shot or licensed. Replace each one before launch: drop the new file in the same folder, change the path in the content file, and keep the alt text accurate.
+These photos and the hero video stand in for the Stitch design's images until the real ones are shot or licensed. Replace each one before launch: drop the new file in the same folder, change the path in the content file, and keep the alt text accurate.
 
 | File | Used for | Set in | Source |
 | --- | --- | --- | --- |
-| `public/photos/home/hero-florida.jpg` | Home hero | `content/home.json` | Sportsman Boats product photo (Open 232), cropped |
+| `public/video/home/wake-1920.mp4`, `wake-1280.mp4`, `wake-poster.jpg` | Home hero video (16 s loop) and its first frame | `content/home.json` | Pexels video 8435981 (aerial speedboat wake), trimmed to a seamless loop and re-encoded |
+| `public/photos/home/hero-florida.jpg` | Home hero when there is no video | `content/home.json` | Sportsman Boats product photo (Open 232), cropped |
 | `public/photos/home/boat-side.jpg` | Boat diagram | `content/boat-diagram.json` | Sportsman Boats side-view render, placed on the navy stage |
 | `public/photos/categories/lithium-batteries.jpg` | Home tile | `content/categories.json` | Sportsman Boats product photo (battery install) |
 | `public/photos/categories/bilge-pumps.jpg` | Home tile | `content/categories.json` | BoatUS article photo |
 | `public/photos/categories/ceramic-coatings.jpg` | Home tile | `content/categories.json` | Sportsman Boats product photo |
 | `public/photos/categories/boat-covers.jpg` | Home tile | `content/categories.json` | Pexels photo 19750385 |
 
-None of these are cleared for commercial use. They show other companies' boats and branding, so swap them before the site goes public.
+Apart from the Pexels files (free to use under the Pexels licence), none of these are cleared for commercial use. They show other companies' boats and branding, so swap them before the site goes public.
 
-The diagram's dots follow the Stitch layout, mirrored because this boat faces the other way (motor on the left). With the Stitch boat photo (motor on the right), put the dots back to the Stitch positions in `design/index.html`.
+To replace the hero video: export a muted loop of 10–20 seconds at 1920 wide (H.264 MP4, about 2–4 MB) and a 1280-wide copy for phones, save its first frame as the poster JPEG, and set all three paths in `content/home.json`. Set `heroVideo` to null to fall back to `heroPhoto`.
+
+The boat diagram's label pills sit at each hotspot's `x`/`y` and point at `tx`/`ty` (percent of the stage) in `content/boat-diagram.json`; `zones` sets the tabs above the boat. With a different boat photo, move the targets onto the new parts and keep the pills off the boat.

@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Barlow, Barlow_Condensed } from "next/font/google";
 import { Footer } from "@/components/site/Footer";
 import { Nav } from "@/components/site/Nav";
+import { getCategories, getDepartments } from "@/lib/content";
 import { site } from "@/lib/site";
 import "./globals.css";
 
@@ -40,6 +41,10 @@ export const viewport: Viewport = {
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
+  // The nav's Rankings panel lists every department.
+  const navDepartments = getDepartments().map((d) => ({ name: d.name, href: `/rankings/${d.slug}`, count: d.categories.length }));
+  const categoryCount = getCategories().length;
+
   return (
     <html lang="en" className={`${barlow.variable} ${barlowCondensed.variable} h-full antialiased`}>
       <body className="flex min-h-full flex-col bg-paper font-body text-ink">
@@ -49,7 +54,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         >
           Skip to content
         </a>
-        <Nav />
+        <Nav departments={navDepartments} categoryCount={categoryCount} />
         <main id="main" className="flex-1">
           {children}
         </main>
