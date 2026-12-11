@@ -67,10 +67,15 @@ All data is in `/content`; how to add each record is in `content/README.md`. Pag
 
 The Vercel project `best-for-boats` is **not** linked to GitHub, so a push does not deploy. Production is https://best-for-boats.vercel.app. Deploy from a cloud session with the Vercel CLI. The proxy injects the real token for api.vercel.com, so pass a dummy one without dashes:
 
+On a fresh clone, point it at `best-for-boats` first. Without `.vercel/project.json` the CLI names a new project after the folder (`oem`), deploys there and connects it to GitHub. Don't use `vercel link` either; it can connect GitHub too.
+
 ```bash
 curl -s https://api.vercel.com/v2/teams | python3 -c "import json,sys; print([t['slug'] for t in json.load(sys.stdin)['teams']])"   # find the team slug
+mkdir -p .vercel && TEAM=$(curl -s https://api.vercel.com/v2/teams | python3 -c "import json,sys; print(json.load(sys.stdin)['teams'][0]['id'])") && curl -s "https://api.vercel.com/v9/projects/best-for-boats?teamId=$TEAM" | python3 -c "import json,sys; p=json.load(sys.stdin); print(json.dumps({'projectId':p['id'],'orgId':p['accountId'],'projectName':p['name']}))" > .vercel/project.json
 npx -y vercel@68.9.0 deploy --prod --yes --scope <team-slug> --token dummytoken0000000000000000
 ```
+
+The deploy output must say `Aliased https://best-for-boats.vercel.app`. If it names another project, stop and tell the user.
 
 Run `npm run check` and `npm run build` first. Deploy only what is committed and pushed, and send the user the link.
 
