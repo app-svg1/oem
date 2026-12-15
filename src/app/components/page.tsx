@@ -51,7 +51,6 @@ import {
   getTopPick,
 } from "@/lib/content";
 import { formatDate, pad2, plural } from "@/lib/format";
-import { buildSearchItems } from "@/lib/search";
 import { site } from "@/lib/site";
 import { AskAnswerView } from "@/components/search/AskAnswer";
 import { sampleAskAnswer, sampleAskNotCovered, sampleAskSafety } from "@/components/search/ask-samples";
@@ -179,7 +178,6 @@ function BleedLabel({ children }: { children: ReactNode }) {
 export default function ComponentsPage() {
   const departments = getDepartments();
   const categories = getCategories();
-  const searchItems = buildSearchItems();
   const testedProducts = getProducts().filter((p) => typeof p.score === "number");
   const featured = getFeaturedList();
 
@@ -246,7 +244,7 @@ export default function ComponentsPage() {
                 // "ranked lists" would overstate it before anything is tested: count categories (DESIGN-SYSTEM.md).
                 meta={`${plural(departments.length, "department")} · ${plural(categories.length, "category", "categories")}`}
               >
-                <SearchField items={searchItems} variant="rankings" id="demo-rankings-search" />
+                <SearchField variant="rankings" id="demo-rankings-search" />
               </BigWordHeader>
             </div>
             {dept && (
@@ -285,24 +283,21 @@ export default function ComponentsPage() {
         name="SearchField"
         note={
           <>
-            Client component. Typeahead over real departments, rankings and products (buildSearchItems). Arrow keys move, Enter
-            opens the highlighted (or first) match, Escape closes. Enter with no match goes to /rankings?q=…; a ZIP on its own
-            (home variant) goes to /find-a-pro?zip=…. A problem or question (&ldquo;my boat is hazy&rdquo;) adds a first row,
-            &ldquo;Get an answer for …&rdquo;, that opens the AI answer. Try &ldquo;batt&rdquo;, &ldquo;bilge&rdquo;,
-            &ldquo;why is my bilge pump running&rdquo; or &ldquo;zzz&rdquo;.
+            Client component. No suggestions list: submitting any query goes to /rankings?q=…, which shows the AI
+            summary on top and the matching rankings and products under it.
           </>
         }
         bleed={
           <>
             <div>
-              <BleedLabel>variant=&quot;home&quot; (index.html hero): query, divider, ZIP, navy &ldquo;Find the best&rdquo;</BleedLabel>
+              <BleedLabel>variant=&quot;home&quot; (home hero): large query field and navy &ldquo;Find the best&rdquo;</BleedLabel>
               <div className="bg-navy py-2xl">
                 <div className="page-container">
                   <div className="flex max-w-[760px] flex-col gap-lg">
                     <p className="font-headline text-display-lg text-balance text-paper max-sm:text-[40px]">
                       The right gear for your boat. The right pro to install it.
                     </p>
-                    <SearchField items={searchItems} variant="home" id="demo-home-search" />
+                    <SearchField variant="home" id="demo-home-search" />
                     <p className="inline-flex items-center gap-sm font-body text-body-md text-paper">
                       <LockIcon size={17} />
                       Free. No login. No paid rankings.
@@ -316,7 +311,7 @@ export default function ComponentsPage() {
               <div className="bg-navy py-2xl">
                 <div className="page-container">
                   <div className="max-w-[640px]">
-                    <SearchField items={searchItems} variant="rankings" id="demo-rankings-search-2" />
+                    <SearchField variant="rankings" id="demo-rankings-search-2" />
                   </div>
                 </div>
               </div>

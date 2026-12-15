@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import { useMemo } from "react";
 import { AskAnswer } from "@/components/search/AskAnswer";
-import { ASK_MAX_LENGTH, looksLikeQuestion } from "@/components/search/ask-rule";
+import { ASK_MAX_LENGTH, looksLikeQuestion, normalizeAskQuery } from "@/components/search/ask-rule";
 import { Arrow } from "@/components/ui/icons";
 import { SearchField, type SearchItem } from "@/components/ui/SearchField";
 import { useSearchItems } from "@/components/ui/useSearchItems";
@@ -76,16 +76,10 @@ function search(items: SearchItem[], query: string): SearchItem[] {
     .map((r) => r.item);
 }
 
-/**
- * The AI summary for ?q=, above the keyword results. Only asks when the query reads as a problem or
- * a question (see looksLikeQuestion), or when nothing matched; "bilge pump" shows keyword results only.
- */
+/** The AI summary for ?q=, above the keyword results. Every search gets one. */
 export function RankingsAsk() {
   const q = useQuery();
-  const { items } = useSearchItems(q !== "");
-  const matches = useMemo(() => (items ? search(items, q).length : 0), [items, q]);
-  // Wait for the list: "bilge pump" with the matches not yet counted would look like a question.
-  if (!q || !items || !looksLikeQuestion(q, matches)) return null;
+  if (normalizeAskQuery(q).length < 2) return null;
   return <AskAnswer q={q} />;
 }
 

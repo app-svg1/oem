@@ -55,7 +55,7 @@ The content checker (`scripts/check-content.mjs`) enforces most of these. Don't 
 
 ## AI search answer
 
-Questions typed in the search bar get an AI summary from `GET /api/ask` (one Claude call per query, cached by URL on Vercel's CDN). Rules: the model only returns category and product IDs, and `src/lib/ask/validate.ts` drops anything not in `/content`; names, photos and "why" lines always come from our files. Safety situations are answered by fixed copy in `src/lib/ask/safety.ts` before any AI call; add a test in `src/lib/ask/__tests__` with every new rule. Answers draw on `content/problem-guides.json` and `content/category-guides.json`: improve those before touching the prompt. Re-run `npm test` and, with a key, `npm run eval:ask` after any change to the guides or the prompt.
+Every search (home and Rankings) goes to `/rankings?q=` and gets an AI summary on top of the keyword results; the search bar has no typeahead dropdown and no ZIP field (owner's call, 2026-12-15). The summary comes from `GET /api/ask` (one Claude call per query, cached by URL on Vercel's CDN). Rules: the model only returns category and product IDs, and `src/lib/ask/validate.ts` drops anything not in `/content`; names, photos and "why" lines always come from our files. Safety situations are answered by fixed copy in `src/lib/ask/safety.ts` before any AI call; add a test in `src/lib/ask/__tests__` with every new rule. Answers draw on `content/problem-guides.json` and `content/category-guides.json`: improve those before touching the prompt. Re-run `npm test` and, with a key, `npm run eval:ask` after any change to the guides or the prompt.
 
 ## Design
 
@@ -75,7 +75,7 @@ Review and measurements: https://claude.ai/artifact/97GqBTZbgxsybgiRigr9mB. Keep
 - Never start the page's largest element (a headline or hero image) invisible: no fade-in from opacity 0. Use `.bfb-rise-move` (slide only) for it.
 - Above-the-fold hero image: `preload` + `fetchPriority="high"` (`priority` is deprecated in Next.js 16). Everything else lazy-loads through `Photo`.
 - Heavy media (video) loads after the page, as `HeroVideo` does.
-- Don't pass big lists from the server into client components. The search list is served as `/search-index.json` and fetched on first use (`useSearchItems`); give `SearchField` no `items`.
+- Don't pass big lists from the server into client components. The search list is served as `/search-index.json` and fetched on first use (`useSearchItems`, used only by the Rankings results).
 - Check with Lighthouse (phone preset) before and after a change to the home page; real-visitor numbers are in Vercel Speed Insights once it is turned on.
 
 ## Content
