@@ -18,42 +18,9 @@
       "url": "https://dockedge.com/"
     }
   ],
-  "score": 2.1,
+  "score": null,
   "verdict": null,
   "testedOn": null,
   "testLink": null,
-  "photoAlt": "Dock Edge+ Solar dock and deck lights",
-  "scoreBasis": "specs",
-  "scoreBreakdown": [
-    {
-      "criterion": "Cushioning",
-      "points": 1,
-      "fact": "Not a bumper: a solar light with no cushioning function",
-      "source": null
-    },
-    {
-      "criterion": "Sun and salt durability",
-      "points": 3,
-      "fact": "1-year solar lighting warranty; IP68 waterproof rating; no UV claim",
-      "source": "https://dockedge.com/product/dock-deck-light-thin/"
-    },
-    {
-      "criterion": "Abrasion",
-      "points": 1,
-      "fact": "Not a hull-protection product",
-      "source": null
-    },
-    {
-      "criterion": "Install",
-      "points": 5,
-      "fact": "'Installs easily in minutes'; mounting method and hardware not described",
-      "source": "https://dockedge.com/product/dock-deck-light-thin/"
-    },
-    {
-      "criterion": "Value",
-      "points": 1,
-      "fact": "Not found: no US retailer price for the Thin light; protects no length",
-      "source": null
-    }
-  ]
+  "photoAlt": "Dock Edge+ Solar dock and deck lights"
 }

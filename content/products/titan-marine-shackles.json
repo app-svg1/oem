@@ -18,54 +18,9 @@
       "url": "https://titanmarineproducts.com/marine-shackles/"
     }
   ],
-  "score": 4.2,
+  "score": null,
   "verdict": null,
   "testedOn": null,
   "testLink": null,
-  "photoAlt": "Titan Marine Products Marine shackles",
-  "scoreBasis": "specs",
-  "scoreBreakdown": [
-    {
-      "criterion": "Setting",
-      "points": 2,
-      "fact": "Not an anchor: no setting claim",
-      "source": null
-    },
-    {
-      "criterion": "Holding power",
-      "points": 2,
-      "fact": "Not an anchor: no holding figure",
-      "source": null
-    },
-    {
-      "criterion": "Resetting",
-      "points": 2,
-      "fact": "Not an anchor: no reset claim",
-      "source": null
-    },
-    {
-      "criterion": "Chain, rope and shackle strength",
-      "points": 9,
-      "fact": "WLL 1,100-29,700 lbf by size; RR-C-271 Type IV Grade A; proof tested, certificate on request",
-      "source": "https://titanmarineproducts.com/product/hot-dip-galvanized-shackles/"
-    },
-    {
-      "criterion": "Stowing and retrieval",
-      "points": 7,
-      "fact": "Pin, body and width dimensions published per size",
-      "source": "https://titanmarineproducts.com/product/hot-dip-galvanized-shackles/"
-    },
-    {
-      "criterion": "Build and corrosion",
-      "points": 7,
-      "fact": "Forged, hot-dip galvanized shackle and pin; proof tested",
-      "source": "https://titanmarineproducts.com/product/hot-dip-galvanized-shackles/"
-    },
-    {
-      "criterion": "Value",
-      "points": 3,
-      "fact": "1-year limited warranty",
-      "source": "https://titanmarineproducts.com/warranty-policy/"
-    }
-  ]
+  "photoAlt": "Titan Marine Products Marine shackles"
 }

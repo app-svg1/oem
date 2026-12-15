@@ -15,47 +15,8 @@
       "url": "https://www.kentsafetyproducts.com/collections/immersion-suits"
     }
   ],
-  "score": 2.8,
+  "score": null,
   "verdict": null,
   "testedOn": null,
-  "testLink": null,
-  "scoreBasis": "specs",
-  "scoreBreakdown": [
-    {
-      "criterion": "Deployment and inflation",
-      "points": 1,
-      "fact": "Immersion suit, not a liferaft.",
-      "source": "https://www.kentsafetyproducts.com/products/uscg-solas-med-immersion-suit"
-    },
-    {
-      "criterion": "Stability and boarding",
-      "points": 1,
-      "fact": "Immersion suit, not a liferaft.",
-      "source": "https://www.kentsafetyproducts.com/products/uscg-solas-med-immersion-suit"
-    },
-    {
-      "criterion": "Equipment and protection",
-      "points": 8,
-      "fact": "USCG/SOLAS/MED suit, IMO RES 207(81); 5mm FR neoprene; whistle, SOLAS reflective, PLB pocket.",
-      "source": "https://www.kentsafetyproducts.com/products/uscg-solas-med-immersion-suit"
-    },
-    {
-      "criterion": "Packing and stowage",
-      "points": 2,
-      "fact": "Packed weight not published.",
-      "source": null
-    },
-    {
-      "criterion": "Service cost",
-      "points": 2,
-      "fact": "No service interval published.",
-      "source": null
-    },
-    {
-      "criterion": "Value",
-      "points": 3,
-      "fact": "$739.99 for one person.",
-      "source": "https://www.kentsafetyproducts.com/products/uscg-solas-med-immersion-suit"
-    }
-  ]
+  "testLink": null
 }
