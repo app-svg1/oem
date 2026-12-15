@@ -43,6 +43,15 @@ export function loadQuestions() {
 }
 
 export async function ask(base, q, timeoutMs = 60000) {
+  // The live site limits each visitor to about 20 questions a minute: wait and retry on 429.
+  for (let attempt = 0; ; attempt++) {
+    const r = await askOnce(base, q, timeoutMs);
+    if (r.status !== 429 || attempt >= 3) return r;
+    await new Promise((done) => setTimeout(done, 61000));
+  }
+}
+
+async function askOnce(base, q, timeoutMs) {
   const url = `${base.replace(/\/$/, "")}/api/ask?q=${encodeURIComponent(q)}`;
   const t0 = performance.now();
   try {
