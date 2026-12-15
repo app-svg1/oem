@@ -40,7 +40,7 @@ Gotchas:
 - `next dev` and `next build` rewrite `tsconfig.json` (adds the dist dir's types) and `next-env.d.ts`. Don't commit those changes: `git checkout -- tsconfig.json`.
 - `next dev` rewrites `AGENTS.md`. Commit it as it is.
 - Playwright and Chromium are preinstalled in cloud sessions. Don't install them; `scripts/shoot.mjs` loads Playwright with `createRequire`.
-- When you replace an image, give it a new file name. Dev and Vercel cache images by path.
+- When you replace an image or video, give it a new file name. Dev, Vercel and visitors' browsers cache them by path (`/photos/*` and `/video/*` are kept for 30 days, resized images for 31 days; see `next.config.ts`).
 
 ## Rules that never bend
 
@@ -50,6 +50,7 @@ The content checker (`scripts/check-content.mjs`) enforces most of these. Don't 
 - **Criteria live on the category.** Weights add up to 100. Ranking pages and `/how-we-rank` read them from `categories.json`, so the published method is always the one used.
 - **No paid placement.** There is no `sponsored`, `paid`, `promoted` or `placement` field anywhere. The site says "No paid rankings".
 - **No invented listings.** Pros come only from real, phone-confirmed businesses (`verifiedDate`). A rating only if it comes from a named source.
+- **Brand facts are sourced.** `content/brands.json` holds only what a listed source says (about, founded, HQ, parent), and logos come from the maker's own site. Leave a field out rather than guess.
 - **No Stitch filler:** no Stitch or AI photos, no `[0.0] / 10` style placeholders, and no copy that describes a test that hasn't happened.
 
 ## AI search answer
@@ -63,8 +64,18 @@ Questions typed in the search bar get an AI summary from `GET /api/ask` (one Cla
 - 4px orange boot stripe under every navy header band and on top of every footer. The nav label is "Field Studies".
 - **Phones first:** people use it at the dock. Every page works at 390px, with no sideways scroll and tap targets of at least 44px.
 - Logo: `design/brand/README.md`. The dot is always `#FF7F4D`. `src/components/site/logo-paths.ts` is generated; don't hand-edit it.
-- Inline SVG icons, not icon fonts. Images go through `Photo` / `PhotoPlaceholder`.
+- Inline SVG icons, not icon fonts. Images go through `Photo` / `PhotoPlaceholder`; maker logos through `BrandLogo` (from `content/brands.json`).
 - Six pages have no Stitch design yet: category ranking, product, find a pro, pro profile, how we rank and list your shop. They are built in the same visual language until the designs arrive (milestone 7 in `docs/build-plan.md`).
+
+## Speed
+
+Review and measurements: https://claude.ai/artifact/97GqBTZbgxsybgiRigr9mB. Keep it fast on phones:
+
+- Every page stays static. Don't add per-request data to a page without a reason.
+- Never start the page's largest element (a headline or hero image) invisible: no fade-in from opacity 0. Use `.bfb-rise-move` (slide only) for it.
+- Above-the-fold hero image: `preload` + `fetchPriority="high"` (`priority` is deprecated in Next.js 16). Everything else lazy-loads through `Photo`.
+- Heavy media (video) loads after the page, as `HeroVideo` does.
+- Check with Lighthouse (phone preset) before and after a change to the home page; real-visitor numbers are in Vercel Speed Insights once it is turned on.
 
 ## Content
 

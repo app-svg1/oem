@@ -191,6 +191,8 @@ const photoRefs = [
   ["home.json heroPhoto", home.heroPhoto],
   ["home.json heroVideo", home.heroVideo],
   ["home.json heroVideoSmall", home.heroVideoSmall],
+  ["home.json heroVideoWebm", home.heroVideoWebm],
+  ["home.json heroVideoSmallWebm", home.heroVideoSmallWebm],
   ["home.json heroPoster", home.heroPoster],
   ["boat-diagram.json photo", diagram.photo],
   ...categories.map((c) => [`categories.json ${c.slug} photo`, c.photo]),
@@ -199,6 +201,29 @@ if (home.heroVideo && !home.heroPoster) err("home.json: heroVideo needs a heroPo
 for (const [file, photo] of photoRefs) {
   if (photo && !fs.existsSync(path.join(publicDir, photo))) err(`${file}: "${photo}" is not in /public`);
 }
+// Brands: one entry per maker, matched to products by name. Facts need sources.
+const brands = fs.existsSync(path.join(root, "brands.json")) ? readJson("brands.json") : [];
+const brandNames = new Set();
+const brandSlugs = new Set();
+for (const b of brands) {
+  const where = `brands.json "${b.name}"`;
+  scanBannedKeys(b, where);
+  if (!b.name) err(`brands.json: an entry has no name`);
+  if (brandNames.has(b.name)) err(`${where}: listed twice`);
+  brandNames.add(b.name);
+  if (!SLUG.test(b.slug ?? "")) err(`${where}: bad slug`);
+  if (brandSlugs.has(b.slug)) err(`${where}: duplicate slug "${b.slug}"`);
+  brandSlugs.add(b.slug);
+  if (b.logo && !fs.existsSync(path.join(root, "..", "public", b.logo))) err(`${where}: logo ${b.logo} not found in /public`);
+  if (b.logoOn !== undefined && b.logoOn !== "light" && b.logoOn !== "dark") err(`${where}: logoOn must be "light" or "dark"`);
+  const hasFacts = b.about || b.founded || b.headquarters || b.parent;
+  if (hasFacts && !(Array.isArray(b.sources) && b.sources.length > 0)) err(`${where}: about, founded, headquarters and parent need sources`);
+  for (const src of b.sources ?? []) if (!/^https?:\/\//.test(src.url ?? "")) err(`${where}: every source needs a URL`);
+  if (b.checkedOn !== undefined && !ISO.test(b.checkedOn)) err(`${where}: checkedOn must be YYYY-MM-DD`);
+}
+for (const { file, data: p } of products)
+  if (p.brand && brands.length > 0 && !brandNames.has(p.brand)) warn(`${file}: brand "${p.brand}" has no entry in brands.json`);
+
 const featured = readJson("featured.json");
 for (const i of featured.items) if (!catBySlug.has(i.category)) err(`featured.json: category "${i.category}" does not exist`);
 const problems = readJson("problems.json");
@@ -271,5 +296,5 @@ if (errors.length) {
   process.exit(1);
 }
 console.log(
-  `Content OK: ${departments.length} departments, ${categories.length} categories, ${products.length} products, ${posts.length} Field Studies, ${problemGuideCount} problem guides, ${categoryGuideCount} category guides.`
+  `Content OK: ${departments.length} departments, ${categories.length} categories, ${products.length} products, ${brands.length} brands, ${posts.length} Field Studies, ${problemGuideCount} problem guides, ${categoryGuideCount} category guides.`
 );
