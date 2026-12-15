@@ -75,6 +75,7 @@ Review and measurements: https://claude.ai/artifact/97GqBTZbgxsybgiRigr9mB. Keep
 - Never start the page's largest element (a headline or hero image) invisible: no fade-in from opacity 0. Use `.bfb-rise-move` (slide only) for it.
 - Above-the-fold hero image: `preload` + `fetchPriority="high"` (`priority` is deprecated in Next.js 16). Everything else lazy-loads through `Photo`.
 - Heavy media (video) loads after the page, as `HeroVideo` does.
+- Don't pass big lists from the server into client components. The search list is served as `/search-index.json` and fetched on first use (`useSearchItems`); give `SearchField` no `items`.
 - Check with Lighthouse (phone preset) before and after a change to the home page; real-visitor numbers are in Vercel Speed Insights once it is turned on.
 
 ## Content

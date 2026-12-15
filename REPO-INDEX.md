@@ -35,7 +35,6 @@ Who is changing what right now. Check this before you edit a shared file, add yo
 
 | Since (UTC) | Session | Doing | Files it will change |
 | --- | --- | --- | --- |
-| 2026-12-15 17:00 | Review site speed | Edit 3 only: load the search list on first use instead of baking it into the home and Rankings pages. Waiting on Make site search smarter, which owns those files. | src/components/ui/SearchField.tsx, src/app/page.tsx (searchItems), src/app/rankings/page.tsx, new search-list route |
 
 ## Docs: which one to read for what
 
@@ -104,7 +103,7 @@ src/lib/
   content.ts               The only code that reads /content (server-only loaders). Swap these to move to Supabase
   types.ts                 Types for every content record
   site.ts                  Site name, domain, URL, tagline, nav, Formspree IDs
-  search.ts                Builds the search list (server-only)
+  search.ts                Builds the search list (server-only): buildSearchItems, and buildSearchIndex (plus problem phrases) served as /search-index.json
   ask/                     AI search answer: types.ts (shared contract), safety.ts (fixed copy before any AI call), catalog*.ts (catalog sent to Claude), prompt.ts, schema.ts, validate.ts (real products only), limits.ts, answer.ts. Tests in __tests__ (npm test)
 src/app/api/ask/         GET /api/ask?q= : the only server route. Claude Haiku 5.5 by default (ASK_MODEL), key ANTHROPIC_API_KEY, ASK_MOCK=1 for a fixed answer without a key
   format.ts                Pure formatting helpers
@@ -129,6 +128,7 @@ Every page is static, generated at build time. Dynamic routes set `dynamicParams
 | `/how-we-rank` | `src/app/how-we-rank/page.tsx` | departments, every category's criteria, products | none yet |
 | `/list-your-shop` | `src/app/list-your-shop/page.tsx` | departments (form checkboxes), Formspree | none yet |
 | `/components` | `src/app/components/page.tsx` | sample-data.ts plus live content | Component check page; kept out of robots and the sitemap |
+| `/search-index.json` | `src/app/search-index.json/route.ts` | departments, categories, products, problems.json | Static JSON for the search fields, fetched on first focus or when there is a ?q= (`useSearchItems`), so it isn't baked into the home and Rankings pages |
 | `sitemap.xml`, `robots.txt` | `src/app/sitemap.ts`, `robots.ts` | all content | |
 | Social card, icons | `src/app/opengraph-image.tsx`, `icon.svg`, `apple-icon.png` | `assets/fonts` | |
 
@@ -186,6 +186,7 @@ Newest first. One or two lines per piece of work: what changed, where, and what'
 
 | Date (UTC) | Session | Work |
 | --- | --- | --- |
+| 2026-12-15 | Review site speed | Search list is no longer baked into the home and Rankings pages: `SearchField` (with no `items`) and the Rankings results/AI-answer parts fetch `/search-index.json` on first focus or when there is a `?q=` (`src/components/ui/useSearchItems.ts`). Home HTML 184 KB to 131 KB, Rankings 182 KB to 126 KB. Problem phrases now match on the home field too. All 7 speed edits done. |
 | 2026-12-15 | Make site search smarter | AI answers in the search bar. Questions and problems ("my boat is hazy") typed in the search get an "AI summary" above the results on `/rankings?q=`: a short answer, ordered steps with category links and product cards, clarifying chips, and a pro line. `GET /api/ask` makes one Claude Haiku 5.5 call with the whole catalog (cached) and returns only real category/product IDs, checked on the server; dangerous situations (fuel smell, taking on water, hot shore plug, shock in the water, CO, fire, swelling battery) get fixed copy before any AI call. New content: 77 problem guides and 43 category guides (need the owner's review). Open: set `ANTHROPIC_API_KEY` in Vercel, run `npm run eval:ask` with a key, owner review of guides and safety copy. |
 | 2026-12-15 | Plan how product scores work | Scores from maker specs for the 158 products in the 16 categories bestfor.boats has guides for: a `rule` per criterion in `categories.json`, `scoreBreakdown` (points, fact, source) and `scoreBasis` on each product, `lastUpdated` 2026-12-15. The checker recomputes every score from its breakdown. New `ScoreBreakdown` section on product pages, rules on category pages and How we rank, the ribbon renamed from "#1 Pick" to "Top score", tie-aware ranks (`ranksWithTies`). Gtechniq Ceramic Base and Ceramic Top merged into one product, `gtechniq-marine-ceramic-base-and-top`. Not deployed. |
 | 2026-12-15 | Review site speed | Speed edits from the review doc (https://claude.ai/artifact/97GqBTZbgxsybgiRigr9mB). Home headline slides up without fading (`.bfb-rise-move` in `globals.css`; it is the phone LCP element). `HeroVideo` fetches the video only after page load and an idle moment, and plays new AV1 WebM copies (`heroVideoWebm`, `heroVideoSmallWebm` in `content/home.json`, about 30% smaller) where supported. `next.config.ts`: images capped at 2048 wide, WebP only, quality 75, 31-day image cache; 30-day browser cache for `/photos/*` and `/video/*`. `<SpeedInsights />` in the root layout. Image `priority` replaced with `preload` + `fetchPriority="high"`. Open: edit 3 (search list loaded on first use) waits on the search work. |

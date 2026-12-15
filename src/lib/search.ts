@@ -3,7 +3,7 @@
  * loaders): call it in a page and pass the result to <SearchField items={...} />.
  */
 import type { SearchItem } from "@/components/ui/SearchField";
-import { categoryHref, getCategories, getDepartments, getProducts } from "./content";
+import { categoryHref, getCategories, getDepartments, getProblems, getProducts } from "./content";
 
 export type { SearchItem };
 
@@ -44,4 +44,23 @@ export function buildSearchItems(): SearchItem[] {
   }
 
   return items;
+}
+
+/**
+ * What /search-index.json serves to every search field: buildSearchItems(), with each problem phrase
+ * ("My hull looks chalky") added to the second line of the ranking it points to, since the fields
+ * promise "a product, your boat or a problem". Loaded by the browser the first time someone searches,
+ * so it isn't baked into every page that has a search field.
+ */
+export function buildSearchIndex(): SearchItem[] {
+  const catBySlug = new Map(getCategories().map((c) => [c.slug, c]));
+  const problemsByHref = new Map<string, string[]>();
+  for (const p of getProblems()) {
+    const c = catBySlug.get(p.category);
+    if (c) problemsByHref.set(categoryHref(c), [...(problemsByHref.get(categoryHref(c)) ?? []), p.problem]);
+  }
+  return buildSearchItems().map((item) => {
+    const extra = item.kind === "category" ? problemsByHref.get(item.href) : undefined;
+    return extra ? { ...item, sublabel: [item.sublabel, ...extra].filter(Boolean).join(" · ") } : item;
+  });
 }

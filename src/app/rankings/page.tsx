@@ -25,7 +25,6 @@ import {
   getTopPick,
 } from "@/lib/content";
 import { formatDate, pad2, plural } from "@/lib/format";
-import { buildSearchItems } from "@/lib/search";
 import { site } from "@/lib/site";
 
 export function generateMetadata(): Metadata {
@@ -47,18 +46,6 @@ export default function RankingsPage() {
   const categories = getCategories();
   const catBySlug = new Map(categories.map((c) => [c.slug, c]));
   const deptBySlug = new Map(departments.map((d) => [d.slug, d]));
-  // Problems ("My hull looks chalky") are searchable too: the field promises "a product, your boat
-  // or a problem", so each problem phrase joins the second line of the ranking it points to.
-  const problemsByHref = new Map<string, string[]>();
-  for (const p of getProblems()) {
-    const c = catBySlug.get(p.category);
-    if (c) problemsByHref.set(categoryHref(c), [...(problemsByHref.get(categoryHref(c)) ?? []), p.problem]);
-  }
-  const searchItems = buildSearchItems().map((item) => {
-    const extra = item.kind === "category" ? problemsByHref.get(item.href) : undefined;
-    return extra ? { ...item, sublabel: [item.sublabel, ...extra].filter(Boolean).join(" · ") } : item;
-  });
-
   // Meta line: real counts only.
   const rankedLists = categories.filter((c) => getTopPick(c.slug)).length;
   const tested = getProducts().filter((p) => typeof p.score === "number" && Number.isFinite(p.score));
@@ -105,18 +92,18 @@ export default function RankingsPage() {
 
       {/* Navy band: cropped "Ranked.", headline, search, meta */}
       <BigWordHeader word="Ranked." title="Every product that goes on a boat, ranked by the same rules." meta={meta}>
-        <Suspense fallback={<SearchField items={searchItems} variant="rankings" id="rankings-search" />}>
-          <RankingsSearchField items={searchItems} />
+        <Suspense fallback={<SearchField variant="rankings" id="rankings-search" />}>
+          <RankingsSearchField />
         </Suspense>
       </BigWordHeader>
 
       {/* AI summary for /rankings?q=… when it reads as a problem or question, then the keyword results
           (both client-side, so the page stays static) */}
       <Suspense fallback={null}>
-        <RankingsAsk items={searchItems} />
+        <RankingsAsk />
       </Suspense>
       <Suspense fallback={null}>
-        <RankingsSearchResults items={searchItems} />
+        <RankingsSearchResults />
       </Suspense>
 
       {/* The index: one clean numbered list */}

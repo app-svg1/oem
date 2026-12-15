@@ -30,7 +30,6 @@ import {
   getPros,
   getRankedProducts,
 } from "@/lib/content";
-import { buildSearchItems } from "@/lib/search";
 import { listYourShop, site } from "@/lib/site";
 
 const title = `${site.name}: the right boat gear, and the right pro to install it`;
@@ -78,7 +77,6 @@ const principles = [
 ];
 
 export default function Home() {
-  const searchItems = buildSearchItems();
   const hero = getHomeHero();
 
   // The diagram's tabs, each with its parts, in the order the content lists them.
@@ -204,7 +202,7 @@ export default function Home() {
               <span className="sm:block">The right pro to install it.</span>
             </h1>
             <div className="bfb-rise relative z-20 mt-lg max-w-[780px] md:mt-xl" style={{ "--rise-delay": "380ms" } as CSSProperties}>
-              <SearchField items={searchItems} variant="home" id="home-search" />
+              <SearchField variant="home" id="home-search" />
             </div>
             {/* Real counts only: tested products and pros appear once there are some. */}
             <ul

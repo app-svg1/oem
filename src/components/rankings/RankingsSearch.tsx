@@ -7,10 +7,12 @@ import { AskAnswer } from "@/components/search/AskAnswer";
 import { ASK_MAX_LENGTH, looksLikeQuestion } from "@/components/search/ask-rule";
 import { Arrow } from "@/components/ui/icons";
 import { SearchField, type SearchItem } from "@/components/ui/SearchField";
+import { useSearchItems } from "@/components/ui/useSearchItems";
 
 /**
  * /rankings?q=… support. The page stays static: these read the query in the browser, so the
  * page wraps each one in <Suspense> (the fallback is the same field without a prefilled query).
+ * The search list comes from /search-index.json, fetched only when there is a ?q= (or someone searches).
  */
 
 function useQuery(): string {
@@ -18,9 +20,9 @@ function useQuery(): string {
 }
 
 /** The hub's search field, prefilled with ?q= when there is one. */
-export function RankingsSearchField({ items }: { items: SearchItem[] }) {
+export function RankingsSearchField() {
   const q = useQuery();
-  return <SearchField key={q} items={items} variant="rankings" defaultQuery={q} id="rankings-search" />;
+  return <SearchField key={q} variant="rankings" defaultQuery={q} id="rankings-search" />;
 }
 
 const kindLabels: Record<SearchItem["kind"], string> = {
@@ -78,20 +80,23 @@ function search(items: SearchItem[], query: string): SearchItem[] {
  * The AI summary for ?q=, above the keyword results. Only asks when the query reads as a problem or
  * a question (see looksLikeQuestion), or when nothing matched; "bilge pump" shows keyword results only.
  */
-export function RankingsAsk({ items }: { items: SearchItem[] }) {
+export function RankingsAsk() {
   const q = useQuery();
-  const matches = useMemo(() => search(items, q).length, [items, q]);
-  if (!q || !looksLikeQuestion(q, matches)) return null;
+  const { items } = useSearchItems(q !== "");
+  const matches = useMemo(() => (items ? search(items, q).length : 0), [items, q]);
+  // Wait for the list: "bilge pump" with the matches not yet counted would look like a question.
+  if (!q || !items || !looksLikeQuestion(q, matches)) return null;
   return <AskAnswer q={q} />;
 }
 
 const MAX_RESULTS = 12;
 
 /** Results for ?q= above the department index. Renders nothing without a query. */
-export function RankingsSearchResults({ items }: { items: SearchItem[] }) {
+export function RankingsSearchResults() {
   const q = useQuery();
-  const results = useMemo(() => search(items, q), [items, q]);
-  if (!q) return null;
+  const { items } = useSearchItems(q !== "");
+  const results = useMemo(() => (items ? search(items, q) : []), [items, q]);
+  if (!q || !items) return null;
 
   const shown = results.slice(0, MAX_RESULTS);
   return (
