@@ -26,6 +26,7 @@ _As of 2026-12-11. Run `npm run check:content` for the current counts._
 - **Content:** 10 departments, 43 categories (all with criteria and weights), 251 products imported from the bestfor.boats feed (maker specs and sources only, all untested and "Not yet ranked"; 105 have the maker's own product photo, 146 show a brand tile), 0 real pros, 2 Field Studies (both `tip` posts), 1 author ("Best for Boats Editors"). `content/library/` holds 611 source documents from bestfor.boats (not shown on any page yet).
 - **Deployed:** Vercel project `best-for-boats`, production at https://best-for-boats.vercel.app (public and indexable). It is deployed by the Vercel CLI from cloud sessions (see CLAUDE.md); the project is not linked to GitHub, so a push does not deploy. Last deploy: nav without the List your shop button, 2026-12-15. A stray Vercel project `oem` was created by mistake that day (a deploy from a clone with no `.vercel/project.json`); its GitHub connection was removed and it only holds two login-protected deploys. Delete it in Vercel if no one needs it. No custom domain yet. No environment variables are set, so the forms show "not connected yet".
 - **Checks:** `npm run check` (content + TypeScript + lint) and `npm run build` pass. On a fresh clone run `npx next typegen` first (see CLAUDE.md).
+- **Speed (2026-12-15):** all pages static. Phone Lighthouse on the home page went from 85 (LCP 4.1 s) to 99 (LCP 0.9 s) in a local before/after run; computers score 100. Review and remaining ideas: https://claude.ai/artifact/97GqBTZbgxsybgiRigr9mB. Vercel Speed Insights is in the code; turn it on in the Vercel dashboard (Speed Insights tab) after the next deploy. The speed edits are pushed but not deployed until the Vercel sign-in is fixed.
 - **Placeholder photos:** the six photos in `public/photos/` and the 105 product photos in `public/photos/products/` (the makers' own images) are not cleared for commercial use; see `docs/placeholder-photos.md`.
 
 ## Work in progress
@@ -34,7 +35,7 @@ Who is changing what right now. Check this before you edit a shared file, add yo
 
 | Since (UTC) | Session | Doing | Files it will change |
 | --- | --- | --- | --- |
-| 2026-12-15 17:00 | Review site speed | Speed edits: hero headline animation, hero video loading, image config + cache headers, Speed Insights, priority→preload | src/app/page.tsx (hero only), src/components/home/HeroVideo.tsx, src/components/ui/Photo.tsx, next.config.ts, src/app/layout.tsx, package.json, public/video/home/* |
+| 2026-12-15 17:00 | Review site speed | Edit 3 only: load the search list on first use instead of baking it into the home and Rankings pages. Waiting on Make site search smarter, which owns those files. | src/components/ui/SearchField.tsx, src/app/page.tsx (searchItems), src/app/rankings/page.tsx, new search-list route |
 | 2026-12-15 16:55 | Make site search smarter | AI answers in the search bar (/api/ask, answer box on /rankings?q=, problem guides) | new: src/lib/ask/*, src/app/api/ask/*, src/components/search/*, content/problem-guides.json, content/category-guides.json; edits: SearchField.tsx, RankingsSearch.tsx, rankings/page.tsx, check-content.mjs, types/content loaders, content/README.md |
 
 ## Docs: which one to read for what
@@ -78,6 +79,7 @@ design/                  Stitch exports (the visual spec, reference only; nothin
   field-studies.html, field-study-ceramic-coatings.html, coming-soon.html
   brand/                   Logo SVG/PNG files and build-logo.py
 docs/                    build-plan.md, DESIGN-SYSTEM.md, placeholder-photos.md
+public/video/home/       Hero video: MP4 (1920, 1280), AV1 WebM copies, poster JPEG. Browsers cache /photos and /video 30 days (next.config.ts)
 public/photos/           Photos served by the site (home/, categories/; products/, pros/, field-studies/ when they exist)
 scripts/
   check-content.mjs        Enforces the data rules (npm run check:content)
@@ -177,6 +179,7 @@ Newest first. One or two lines per piece of work: what changed, where, and what'
 
 | Date (UTC) | Session | Work |
 | --- | --- | --- |
+| 2026-12-15 | Review site speed | Speed edits from the review doc (https://claude.ai/artifact/97GqBTZbgxsybgiRigr9mB). Home headline slides up without fading (`.bfb-rise-move` in `globals.css`; it is the phone LCP element). `HeroVideo` fetches the video only after page load and an idle moment, and plays new AV1 WebM copies (`heroVideoWebm`, `heroVideoSmallWebm` in `content/home.json`, about 30% smaller) where supported. `next.config.ts`: images capped at 2048 wide, WebP only, quality 75, 31-day image cache; 30-day browser cache for `/photos/*` and `/video/*`. `<SpeedInsights />` in the root layout. Image `priority` replaced with `preload` + `fetchPriority="high"`. Open: edit 3 (search list loaded on first use) waits on the search work. |
 | 2026-12-15 | Remove List your shop from nav | Removed the "List your shop" button from the nav bar (desktop button and the phone menu button) in `src/components/site/Nav.tsx`. The /list-your-shop page and its other links (footer, home, 404, find a pro, how we rank) are unchanged. |
 | 2026-12-11 | Product library data extraction | Polish pass for phones and desktop. While a category has no tested product, it is pictured by a lineup of its products (`ProductLineup` + `getLineup`: photos first, one per brand) on department rows ("N products listed"), the rankings hub cards, the Featured List and the home tiles without a photo, instead of a grey camera block. A product without a photo shows a studio tile with its brand (`PhotoPlaceholder` `label`). Product photos re-processed: flat light backgrounds turned white and margins trimmed, new hashed file names. Both shown at /components. |
 | 2026-12-11 | Product library data extraction | Product photos: 105 of 251 products now show the maker's own image (WebP in `public/photos/products/`, listed with source page in `scripts/import-bestfor-boats/photos.json`, logged in `docs/placeholder-photos.md`). `Photo` with `fit="contain"` multiplies white backgrounds into the studio grey; ranking-row thumbnails now fit the whole product. 146 products still need a photo (their pages cite only PDFs or dealer listings). |
