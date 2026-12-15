@@ -51,6 +51,33 @@ export type Spec = {
 /** A document a product's facts come from: a maker page, data sheet or manual. */
 export type ProductSource = { title: string; url: string };
 
+/**
+ * A maker, from content/brands.json. Products link to it by `brand` (the brand's `name`).
+ * Facts only, each from a listed source: no opinion, no claims we can't point to.
+ */
+export type Brand = {
+  /** Exactly as products spell it in `brand`. */
+  name: string;
+  slug: string;
+  /** Path under /public to the maker's own logo (SVG or PNG), or null until we have one. */
+  logo: string | null;
+  /** "dark" when the logo is white or light and needs a navy tile behind it. Default "light". */
+  logoOn?: "light" | "dark";
+  /** One to three sentences: what the company makes and for whom. */
+  about: string | null;
+  /** Year founded, as the maker or a cited source gives it. */
+  founded?: string;
+  /** Where it is based, e.g. "Morganton, North Carolina, USA". */
+  headquarters?: string;
+  /** Owner or parent company, if it is part of a group. */
+  parent?: string;
+  website?: string;
+  /** Where the about text, founded, HQ and logo come from. */
+  sources?: ProductSource[];
+  /** ISO date the facts were last checked. */
+  checkedOn?: string;
+};
+
 export type Product = {
   slug: string;
   name: string;
@@ -205,6 +232,9 @@ export type HomeHero = {
   heroVideo: string | null;
   /** Smaller copy of the video for phones (about 1280 wide). Optional. */
   heroVideoSmall?: string | null;
+  /** AV1 WebM copies of heroVideo and heroVideoSmall (about 30% smaller), used by browsers that can play them. Optional. */
+  heroVideoWebm?: string | null;
+  heroVideoSmallWebm?: string | null;
   /** First frame of the video as a JPEG, shown until the video plays. Required with heroVideo. */
   heroPoster?: string | null;
   /** Photo path under /public, used when there is no video; null shows the plain navy hero. */
