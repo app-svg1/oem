@@ -26,6 +26,9 @@ npm install
 npx next typegen        # once on a fresh clone; otherwise `npm run check` fails on LayoutProps
 npm run dev             # http://localhost:3000
 npm run check           # content rules + TypeScript + lint. Run before every commit.
+npm test                # unit tests (node:test) for the AI search answer in src/lib/ask
+ASK_MOCK=1 npm run dev  # AI search answer with a fixed reply, no API key needed
+npm run eval:ask        # 120-question test of the AI answer (needs ANTHROPIC_API_KEY and a running dev server)
 npm run build           # production build (all static, 321 pages today)
 CONTENT_INCLUDE_EXAMPLES=1 npm run dev   # show content/**/_example*.json locally; never on Vercel
 NEXT_DIST_DIR=.next-b npm run dev -- -p 3001   # a second dev server alongside the first
@@ -48,6 +51,10 @@ The content checker (`scripts/check-content.mjs`) enforces most of these. Don't 
 - **No paid placement.** There is no `sponsored`, `paid`, `promoted` or `placement` field anywhere. The site says "No paid rankings".
 - **No invented listings.** Pros come only from real, phone-confirmed businesses (`verifiedDate`). A rating only if it comes from a named source.
 - **No Stitch filler:** no Stitch or AI photos, no `[0.0] / 10` style placeholders, and no copy that describes a test that hasn't happened.
+
+## AI search answer
+
+Questions typed in the search bar get an AI summary from `GET /api/ask` (one Claude call per query, cached by URL on Vercel's CDN). Rules: the model only returns category and product IDs, and `src/lib/ask/validate.ts` drops anything not in `/content`; names, photos and "why" lines always come from our files. Safety situations are answered by fixed copy in `src/lib/ask/safety.ts` before any AI call; add a test in `src/lib/ask/__tests__` with every new rule. Answers draw on `content/problem-guides.json` and `content/category-guides.json`: improve those before touching the prompt. Re-run `npm test` and, with a key, `npm run eval:ask` after any change to the guides or the prompt.
 
 ## Design
 
@@ -79,7 +86,7 @@ The deploy output must say `Aliased https://best-for-boats.vercel.app`. If it na
 
 Run `npm run check` and `npm run build` first. Deploy only what is committed and pushed, and send the user the link.
 
-Environment variables (Vercel): `NEXT_PUBLIC_SITE_URL`, `NEXT_PUBLIC_FORMSPREE_SIGNUP_ID`, `NEXT_PUBLIC_FORMSPREE_SHOP_ID`. None is set yet; the forms say "not connected yet" until they are.
+Environment variables (Vercel): `ANTHROPIC_API_KEY` (server only, for the AI search answer; without it the answer box stays hidden), optional `ASK_MODEL` (default `claude-haiku-5-5`), `NEXT_PUBLIC_SITE_URL`, `NEXT_PUBLIC_FORMSPREE_SIGNUP_ID`, `NEXT_PUBLIC_FORMSPREE_SHOP_ID`. None is set yet; the forms say "not connected yet" until they are.
 
 ## Working with the user
 

@@ -34,7 +34,6 @@ Who is changing what right now. Check this before you edit a shared file, add yo
 
 | Since (UTC) | Session | Doing | Files it will change |
 | --- | --- | --- | --- |
-| 2026-12-15 16:55 | Make site search smarter | AI answers in the search bar (/api/ask, answer box on /rankings?q=, problem guides) | new: src/lib/ask/*, src/app/api/ask/*, src/components/search/*, content/problem-guides.json, content/category-guides.json; edits: SearchField.tsx, RankingsSearch.tsx, rankings/page.tsx, check-content.mjs, types/content loaders, content/README.md |
 
 ## Docs: which one to read for what
 
@@ -71,6 +70,8 @@ content/                 ALL site data. Pages fill themselves from here.
   boat-diagram.json        Home boat diagram: photo + 15 hotspots linking to categories
   featured.json            Featured list (/rankings/featured and the hub): items of {category, note}
   problems.json            "Something wrong on board?" rows: {problem, category}
+  problem-guides.json      77 owner-reviewed problem guides (phrases, causes, ordered steps -> categories, level diy/pro/safety). Feed the AI search answer
+  category-guides.json     One per category: fixes, doesntFix, chooseBy. Feed the AI search answer
   library/                 bestfor.boats source documents (JSON, CSV, MD). Not used by any page yet
 design/                  Stitch exports (the visual spec, reference only; nothing ships)
   index.html, rankings.html, batteries-and-power.html, featured-list.html,
@@ -81,13 +82,15 @@ public/photos/           Photos served by the site (home/, categories/; products
 scripts/
   check-content.mjs        Enforces the data rules (npm run check:content)
   import-bestfor-boats/    Python: rebuilds departments, categories and products from bestfor.boats/facts.json (see its README)
+  ask-eval/                120-question test set + scorer for the AI search answer (npm run eval:ask; needs ANTHROPIC_API_KEY on the server)
   shoot.mjs                Playwright screenshots at desktop + phone widths, reports console errors and overflow
 src/app/                 Routes (App Router); see the route table below
 src/components/
   ui/                      Shared components, import from "@/components/ui". Every one is shown at /components
   site/                    Nav, Footer, BootStripe, Wordmark/Logo (logo-paths.ts is generated, don't hand-edit)
   home/                    BoatDiagram, BoatSilhouette
-  rankings/                FeaturedRail, RankingsSearch
+  rankings/                FeaturedRail, RankingsSearch (+ RankingsAsk, the AI answer above ?q= results)
+  search/                  AskAnswer (AI summary box), ask-rule.ts (when a query gets an AI answer), samples for /components
   category-product/        CategoryHeader, CriteriaList, InstallBand, text helpers
   field-studies/           FieldStudiesFeed, MDX components, metadata helper
   pros/                    ProFinder, ShopForm, NumberedNotes, labels
@@ -97,6 +100,8 @@ src/lib/
   types.ts                 Types for every content record
   site.ts                  Site name, domain, URL, tagline, nav, Formspree IDs
   search.ts                Builds the search list (server-only)
+  ask/                     AI search answer: types.ts (shared contract), safety.ts (fixed copy before any AI call), catalog*.ts (catalog sent to Claude), prompt.ts, schema.ts, validate.ts (real products only), limits.ts, answer.ts. Tests in __tests__ (npm test)
+src/app/api/ask/         GET /api/ask?q= : the only server route. Claude Haiku 5.5 by default (ASK_MODEL), key ANTHROPIC_API_KEY, ASK_MOCK=1 for a fixed answer without a key
   format.ts                Pure formatting helpers
 ```
 
@@ -176,6 +181,7 @@ Newest first. One or two lines per piece of work: what changed, where, and what'
 
 | Date (UTC) | Session | Work |
 | --- | --- | --- |
+| 2026-12-15 | Make site search smarter | AI answers in the search bar. Questions and problems ("my boat is hazy") typed in the search get an "AI summary" above the results on `/rankings?q=`: a short answer, ordered steps with category links and product cards, clarifying chips, and a pro line. `GET /api/ask` makes one Claude Haiku 5.5 call with the whole catalog (cached) and returns only real category/product IDs, checked on the server; dangerous situations (fuel smell, taking on water, hot shore plug, shock in the water, CO, fire, swelling battery) get fixed copy before any AI call. New content: 77 problem guides and 43 category guides (need the owner's review). Open: set `ANTHROPIC_API_KEY` in Vercel, run `npm run eval:ask` with a key, owner review of guides and safety copy. |
 | 2026-12-15 | Remove List your shop from nav | Removed the "List your shop" button from the nav bar (desktop button and the phone menu button) in `src/components/site/Nav.tsx`. The /list-your-shop page and its other links (footer, home, 404, find a pro, how we rank) are unchanged. |
 | 2026-12-11 | Product library data extraction | Polish pass for phones and desktop. While a category has no tested product, it is pictured by a lineup of its products (`ProductLineup` + `getLineup`: photos first, one per brand) on department rows ("N products listed"), the rankings hub cards, the Featured List and the home tiles without a photo, instead of a grey camera block. A product without a photo shows a studio tile with its brand (`PhotoPlaceholder` `label`). Product photos re-processed: flat light backgrounds turned white and margins trimmed, new hashed file names. Both shown at /components. |
 | 2026-12-11 | Product library data extraction | Product photos: 105 of 251 products now show the maker's own image (WebP in `public/photos/products/`, listed with source page in `scripts/import-bestfor-boats/photos.json`, logged in `docs/placeholder-photos.md`). `Photo` with `fit="contain"` multiplies white backgrounds into the studio grey; ranking-row thumbnails now fit the whole product. 146 products still need a photo (their pages cite only PDFs or dealer listings). |
