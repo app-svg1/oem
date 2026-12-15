@@ -53,6 +53,8 @@ import {
 import { formatDate, pad2, plural } from "@/lib/format";
 import { buildSearchItems } from "@/lib/search";
 import { site } from "@/lib/site";
+import { AskAnswerView } from "@/components/search/AskAnswer";
+import { sampleAskAnswer, sampleAskNotCovered, sampleAskSafety } from "@/components/search/ask-samples";
 import { ChipToggleDemo } from "./ChipToggleDemo";
 import {
   SAMPLE_NOTE,
@@ -75,6 +77,7 @@ export const metadata: Metadata = {
 const sections = [
   { id: "big-word-header", name: "BigWordHeader" },
   { id: "search-field", name: "SearchField" },
+  { id: "ask-answer", name: "AskAnswer" },
   { id: "index-list", name: "IndexList + IndexRow + ListHeader" },
   { id: "rank-row", name: "RankList + RankRow" },
   { id: "product-rank-row", name: "ProductRankRow" },
@@ -284,7 +287,9 @@ export default function ComponentsPage() {
           <>
             Client component. Typeahead over real departments, rankings and products (buildSearchItems). Arrow keys move, Enter
             opens the highlighted (or first) match, Escape closes. Enter with no match goes to /rankings?q=…; a ZIP on its own
-            (home variant) goes to /find-a-pro?zip=…. Try &ldquo;batt&rdquo;, &ldquo;bilge&rdquo; or &ldquo;zzz&rdquo;.
+            (home variant) goes to /find-a-pro?zip=…. A problem or question (&ldquo;my boat is hazy&rdquo;) adds a first row,
+            &ldquo;Get an answer for …&rdquo;, that opens the AI answer. Try &ldquo;batt&rdquo;, &ldquo;bilge&rdquo;,
+            &ldquo;why is my bilge pump running&rdquo; or &ldquo;zzz&rdquo;.
           </>
         }
         bleed={
@@ -319,6 +324,36 @@ export default function ComponentsPage() {
           </>
         }
       />
+
+      {/* AskAnswer */}
+      <Section
+        id="ask-answer"
+        name="AskAnswer"
+        sample
+        note={
+          <>
+            Client component. The AI summary above the keyword results on /rankings?q=…, shown only for problems and questions
+            (looksLikeQuestion in src/components/search/ask-rule.ts). AskAnswer fetches /api/ask; these demos render
+            AskAnswerView with fixed data, no network. &ldquo;unavailable&rdquo; renders nothing (a one-line note when rate limited).
+          </>
+        }
+      >
+        <Demo label="Answer: steps, product cards (Top score, score, Not yet ranked), clarify chips, pro line">
+          <AskAnswerView q="my boat is hazy" state={{ status: "done", data: sampleAskAnswer }} />
+        </Demo>
+        <Demo label="Loading (skeleton, same frame as the answer)">
+          <AskAnswerView q="my boat is hazy" state={{ status: "loading" }} />
+        </Demo>
+        <Demo label="Safety: fixed copy, no product cards">
+          <AskAnswerView q="i smell gas in the bilge" state={{ status: "done", data: sampleAskSafety }} />
+        </Demo>
+        <Demo label="Not covered: the answer, no cards">
+          <AskAnswerView q="sample" state={{ status: "done", data: sampleAskNotCovered }} />
+        </Demo>
+        <Demo label="Unavailable, rate limited">
+          <AskAnswerView q="sample" state={{ status: "done", data: { kind: "unavailable", reason: "rate_limited" } }} />
+        </Demo>
+      </Section>
 
       {/* IndexList */}
       <Section

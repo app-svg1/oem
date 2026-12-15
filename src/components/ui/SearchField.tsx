@@ -2,6 +2,8 @@
 
 import { useRouter } from "next/navigation";
 import { useEffect, useId, useMemo, useRef, useState, type FormEvent, type KeyboardEvent } from "react";
+import { askHref, looksLikeQuestion } from "@/components/search/ask-rule";
+import { SparkleIcon } from "@/components/search/icons";
 import { cx } from "./cx";
 import { LocationIcon, SearchIcon } from "./icons";
 
@@ -103,8 +105,9 @@ export function SearchField({
   const listId = `${inputId}-list`;
   const optionId = (i: number) => `${inputId}-opt-${i}`;
   const placeholderText =
-    placeholder ?? (home ? "What do you need? e.g. bilge pump, boat wash, batteries" : "Search a product, your boat or a problem");
-  const inputLabel = label ?? (home ? "What do you need?" : "Search a product, your boat or a problem");
+    placeholder ??
+    (home ? "Search a product or describe a problem, e.g. my boat is hazy" : "Search a product, your boat or a problem");
+  const inputLabel = label ?? (home ? "Search a product or describe a problem" : "Search a product, your boat or a problem");
 
   const [query, setQuery] = useState(defaultQuery);
   const [zip, setZip] = useState("");
@@ -143,8 +146,14 @@ export function SearchField({
       .map((r) => r.entry.item);
   }, [index, q, maxResults]);
 
+  // Problems and questions ("my boat is hazy") get a first row that opens the AI answer on /rankings?q=.
+  const ask = q.length > 0 && looksLikeQuestion(query, results.length);
+  const offset = ask ? 1 : 0;
+  const total = results.length + offset;
+  const askTarget = askHref(query);
+
   const showList = open && q.length > 0;
-  const expanded = showList && results.length > 0;
+  const expanded = showList && total > 0;
 
   // Keep the highlighted option in view when moving with the arrow keys.
   useEffect(() => {
@@ -178,20 +187,20 @@ export function SearchField({
     if (e.nativeEvent.isComposing) return;
     switch (e.key) {
       case "ArrowDown":
-        if (!results.length) return;
+        if (!total) return;
         e.preventDefault();
         if (!showList) {
           openList();
           setActive(0);
         } else {
-          setActive((i) => (i + 1) % results.length);
+          setActive((i) => (i + 1) % total);
         }
         break;
       case "ArrowUp":
-        if (!results.length) return;
+        if (!total) return;
         e.preventDefault();
         if (!showList) openList();
-        setActive((i) => (i <= 0 ? results.length - 1 : i - 1));
+        setActive((i) => (i <= 0 ? total - 1 : i - 1));
         break;
       case "Escape":
         if (showList) {
@@ -213,8 +222,14 @@ export function SearchField({
     const typed = query.trim();
     const zipValue = zip.trim();
     if (q) {
-      const target = results[active >= 0 && active < results.length ? active : 0];
-      go(target ? target.href : `/rankings?q=${encodeURIComponent(typed)}`);
+      if (active >= 0 && active < total) {
+        go(ask && active === 0 ? askTarget : results[active - offset].href);
+      } else if (ask && !results.some((item) => normalize(item.label).startsWith(q))) {
+        // A question with no match that starts like it: the answer, not the first loose match.
+        go(askTarget);
+      } else {
+        go(results[0] ? results[0].href : `/rankings?q=${encodeURIComponent(typed)}`);
+      }
     } else if (home && zipValue) {
       go(`/find-a-pro?zip=${encodeURIComponent(zipValue)}`);
     } else {
@@ -344,38 +359,67 @@ export function SearchField({
           role="listbox"
           aria-label={inputLabel}
           style={{ maxHeight: room.max }}
-          className={cx("overflow-y-auto py-sm", results.length === 0 && "hidden")}
+          className={cx("overflow-y-auto py-sm", total === 0 && "hidden")}
         >
-          {results.map((item, i) => (
+          {ask && (
             <li
-              key={`${item.kind}-${item.href}`}
-              id={optionId(i)}
-              data-index={i}
+              id={optionId(0)}
+              data-index={0}
               role="option"
-              aria-selected={i === active}
+              aria-selected={active === 0}
               onMouseDown={(e) => e.preventDefault()}
-              onMouseMove={() => active !== i && setActive(i)}
-              onClick={() => go(item.href)}
+              onMouseMove={() => active !== 0 && setActive(0)}
+              onClick={() => go(askTarget)}
               className={cx(
                 "relative flex min-h-12 cursor-pointer items-center gap-md px-lg py-sm",
-                i === active ? "bg-fog" : "bg-paper",
+                results.length > 0 && "border-b border-hairline",
+                active === 0 ? "bg-fog" : "bg-paper",
               )}
             >
               <span
                 aria-hidden="true"
-                className={cx("absolute inset-y-sm left-0 w-xs bg-accent", i === active ? "opacity-100" : "opacity-0")}
+                className={cx("absolute inset-y-sm left-0 w-xs bg-accent", active === 0 ? "opacity-100" : "opacity-0")}
               />
-              <span className="min-w-0 flex-1">
-                <span className="block truncate font-body text-body-md font-semibold text-ink">{item.label}</span>
-                {item.sublabel && (
-                  <span className="block truncate font-body text-[13px] leading-[18px] text-ink-muted">{item.sublabel}</span>
-                )}
+              <SparkleIcon size={20} className="shrink-0 text-accent-ink" />
+              <span className="min-w-0 flex-1 truncate font-body text-body-md font-semibold text-ink">
+                Get an answer for &ldquo;{query.trim()}&rdquo;
               </span>
-              <span className="shrink-0 font-label text-label-caps uppercase text-ink-muted">{kindLabels[item.kind]}</span>
+              <span className="shrink-0 font-label text-label-caps uppercase text-ink-muted max-sm:hidden">AI answer</span>
             </li>
-          ))}
+          )}
+          {results.map((item, j) => {
+            const i = j + offset;
+            return (
+              <li
+                key={`${item.kind}-${item.href}`}
+                id={optionId(i)}
+                data-index={i}
+                role="option"
+                aria-selected={i === active}
+                onMouseDown={(e) => e.preventDefault()}
+                onMouseMove={() => active !== i && setActive(i)}
+                onClick={() => go(item.href)}
+                className={cx(
+                  "relative flex min-h-12 cursor-pointer items-center gap-md px-lg py-sm",
+                  i === active ? "bg-fog" : "bg-paper",
+                )}
+              >
+                <span
+                  aria-hidden="true"
+                  className={cx("absolute inset-y-sm left-0 w-xs bg-accent", i === active ? "opacity-100" : "opacity-0")}
+                />
+                <span className="min-w-0 flex-1">
+                  <span className="block truncate font-body text-body-md font-semibold text-ink">{item.label}</span>
+                  {item.sublabel && (
+                    <span className="block truncate font-body text-[13px] leading-[18px] text-ink-muted">{item.sublabel}</span>
+                  )}
+                </span>
+                <span className="shrink-0 font-label text-label-caps uppercase text-ink-muted">{kindLabels[item.kind]}</span>
+              </li>
+            );
+          })}
         </ul>
-        {results.length === 0 && (
+        {total === 0 && (
           <p className="px-lg py-md font-body text-body-md text-ink-muted">
             No match for <span className="font-semibold text-ink">&ldquo;{query.trim()}&rdquo;</span>. Press Enter to search all
             rankings, or try a product type, like &ldquo;batteries&rdquo; or &ldquo;wax&rdquo;.
@@ -384,7 +428,14 @@ export function SearchField({
       </div>
 
       <p className="sr-only" aria-live="polite" aria-atomic="true">
-        {showList ? (results.length ? `${results.length} ${results.length === 1 ? "match" : "matches"}` : "No matches") : ""}
+        {showList
+          ? [
+              results.length ? `${results.length} ${results.length === 1 ? "match" : "matches"}` : ask ? "" : "No matches",
+              ask ? "Answer available" : "",
+            ]
+              .filter(Boolean)
+              .join(", ")
+          : ""}
       </p>
     </form>
   );

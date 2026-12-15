@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Suspense, type CSSProperties } from "react";
-import { RankingsSearchField, RankingsSearchResults } from "@/components/rankings/RankingsSearch";
+import { RankingsAsk, RankingsSearchField, RankingsSearchResults } from "@/components/rankings/RankingsSearch";
 import {
   Arrow,
   BigWordHeader,
@@ -110,7 +110,11 @@ export default function RankingsPage() {
         </Suspense>
       </BigWordHeader>
 
-      {/* Results for /rankings?q=… (client-side, so the page stays static) */}
+      {/* AI summary for /rankings?q=… when it reads as a problem or question, then the keyword results
+          (both client-side, so the page stays static) */}
+      <Suspense fallback={null}>
+        <RankingsAsk items={searchItems} />
+      </Suspense>
       <Suspense fallback={null}>
         <RankingsSearchResults items={searchItems} />
       </Suspense>

@@ -3,6 +3,8 @@
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import { useMemo } from "react";
+import { AskAnswer } from "@/components/search/AskAnswer";
+import { ASK_MAX_LENGTH, looksLikeQuestion } from "@/components/search/ask-rule";
 import { Arrow } from "@/components/ui/icons";
 import { SearchField, type SearchItem } from "@/components/ui/SearchField";
 
@@ -12,7 +14,7 @@ import { SearchField, type SearchItem } from "@/components/ui/SearchField";
  */
 
 function useQuery(): string {
-  return (useSearchParams().get("q") ?? "").trim().slice(0, 100);
+  return (useSearchParams().get("q") ?? "").trim().slice(0, ASK_MAX_LENGTH);
 }
 
 /** The hub's search field, prefilled with ?q= when there is one. */
@@ -72,6 +74,17 @@ function search(items: SearchItem[], query: string): SearchItem[] {
     .map((r) => r.item);
 }
 
+/**
+ * The AI summary for ?q=, above the keyword results. Only asks when the query reads as a problem or
+ * a question (see looksLikeQuestion), or when nothing matched; "bilge pump" shows keyword results only.
+ */
+export function RankingsAsk({ items }: { items: SearchItem[] }) {
+  const q = useQuery();
+  const matches = useMemo(() => search(items, q).length, [items, q]);
+  if (!q || !looksLikeQuestion(q, matches)) return null;
+  return <AskAnswer q={q} />;
+}
+
 const MAX_RESULTS = 12;
 
 /** Results for ?q= above the department index. Renders nothing without a query. */
@@ -91,7 +104,7 @@ export function RankingsSearchResults({ items }: { items: SearchItem[] }) {
                 {results.length === 1 ? "1 match" : `${results.length} matches`} for &ldquo;{q}&rdquo;
               </>
             ) : (
-              <>Nothing matched &ldquo;{q}&rdquo;</>
+              <>{looksLikeQuestion(q, 0) ? "No product names match" : "Nothing matched"} &ldquo;{q}&rdquo;</>
             )}
           </h2>
           <Link
