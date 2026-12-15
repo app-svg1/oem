@@ -292,3 +292,19 @@ test("products the model picked are kept as they are, not topped up", () => {
   const out = answer(raw({ steps: [{ text: "Pick a battery.", categories: ["lithium-batteries"], products: ["litime-100"] }] }));
   assert.deepEqual(out.steps[0].categories[0].products.map((p) => p.slug), ["litime-100"]);
 });
+
+test("a category repeated in a later step keeps its link but doesn't repeat its product cards", () => {
+  const out = answer(
+    raw({
+      steps: [
+        { text: "Compound it.", categories: ["polishers-and-compounds"], products: [] },
+        { text: "Polish and protect it.", categories: ["polishers-and-compounds", "ceramic-coatings"], products: [] },
+      ],
+    }),
+  );
+  assert.ok(out.steps[0].categories[0].products.length > 0);
+  const again = out.steps[1].categories.find((c) => c.slug === "polishers-and-compounds");
+  assert.ok(again);
+  assert.equal(again.products.length, 0);
+  assert.ok(out.steps[1].categories.find((c) => c.slug === "ceramic-coatings")!.products.length > 0);
+});
