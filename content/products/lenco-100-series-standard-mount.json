@@ -43,8 +43,41 @@
       "url": "https://lencomarine.navico.com/trim/100-series-trim-tab-kits/"
     }
   ],
-  "score": null,
+  "score": 7.9,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Running attitude",
+      "points": 8,
+      "fact": "Adjustable electric tabs; Lenco sells Auto Glide automatic control",
+      "source": "https://defender.com/en_us/lenco-digital-auto-glide-kit-without-gps-antenna-or-network-single-actuator-15504-101"
+    },
+    {
+      "criterion": "Actuator speed",
+      "points": 7,
+      "fact": "Deploys 1 in every 2 s; 2-1/4 in stroke = about 4.5 s",
+      "source": "https://lencomarine.navico.com/trim/actuators/"
+    },
+    {
+      "criterion": "Durability",
+      "points": 8,
+      "fact": "5-year limited warranty",
+      "source": "https://lencomarine.navico.com/trim/100-series-trim-tab-kits/"
+    },
+    {
+      "criterion": "Install and controls",
+      "points": 7,
+      "fact": "Wiring only (4); LED indicator switch kit sold separately (3)",
+      "source": "https://defender.com/en_us/lenco-led-integrated-single-switch-kit-with-leds-15170-001"
+    },
+    {
+      "criterion": "Value and warranty",
+      "points": 9,
+      "fact": "12x24 kit $808.73 + switch $211.99, rated 30-44 ft = $23/ft (9); 5 yr (8)",
+      "source": "https://wateryachtsolutions.com/lenco-12-x24-standard-mount-trim-tab-kit-12v-requires-switch-15009-101/"
+    }
+  ]
 }

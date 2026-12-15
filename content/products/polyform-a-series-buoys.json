@@ -36,8 +36,47 @@
       "url": "https://polyformus.com/products/a-series-buoy-a-2-standard-blue-ropehold"
     }
   ],
-  "score": null,
+  "score": 4.0,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Cushioning",
+      "points": 5,
+      "fact": "No maker publishes compression or resisting-force figures",
+      "source": null
+    },
+    {
+      "criterion": "Air retention",
+      "points": 5,
+      "fact": "No maker publishes pressure-loss figures",
+      "source": null
+    },
+    {
+      "criterion": "Abrasion resistance",
+      "points": 5,
+      "fact": "No maker publishes rubbing-cycle or skin-abrasion figures",
+      "source": null
+    },
+    {
+      "criterion": "Hull marking",
+      "points": 5,
+      "fact": "No maker publishes a gelcoat marking test",
+      "source": null
+    },
+    {
+      "criterion": "Sun and salt durability",
+      "points": 2,
+      "fact": "Polyform's ownership warranty names F, G, HTM and NF fenders; A-Series not named",
+      "source": "https://polyformus.com/pages/warranty"
+    },
+    {
+      "criterion": "Value",
+      "points": 1,
+      "fact": "Price not checked: our lookup budget ran out",
+      "source": null
+    }
+  ]
 }

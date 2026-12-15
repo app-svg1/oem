@@ -18,8 +18,47 @@
       "url": "https://www.kentsafetyproducts.com/products/a-33-all-clear-automatic-inflatable-work-vest"
     }
   ],
-  "score": null,
+  "score": 3.1,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Inflation",
+      "points": 3,
+      "fact": "Automatic-only work vest (1344); buoyancy not in the product record or pages read",
+      "source": null
+    },
+    {
+      "criterion": "Comfort",
+      "points": 5,
+      "fact": "No maker publishes comparable heat, weight-on-body or range-of-motion data",
+      "source": null
+    },
+    {
+      "criterion": "False-fire resistance",
+      "points": 4,
+      "fact": "Automatic only; no manual conversion published",
+      "source": null
+    },
+    {
+      "criterion": "Rearming and checks",
+      "points": 2,
+      "fact": "Indicator and rearm kit not found",
+      "source": null
+    },
+    {
+      "criterion": "Durability and leaks",
+      "points": 2,
+      "fact": "Warranty not found",
+      "source": null
+    },
+    {
+      "criterion": "Value",
+      "points": 1,
+      "fact": "Price not checked: our lookup budget ran out",
+      "source": null
+    }
+  ]
 }

@@ -39,8 +39,47 @@
       "url": "https://issuu.com/absoluteoutdoor/docs/2025_onyx_outdoor_gear_and_full_throttle_waterspor/5"
     }
   ],
-  "score": null,
+  "score": 5.5,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Inflation",
+      "points": 7,
+      "fact": "Type V/Type III performance, 22.5 lb minimum; automatic/manual",
+      "source": "https://issuu.com/absoluteoutdoor/docs/2025_onyx_outdoor_gear_and_full_throttle_waterspor/5"
+    },
+    {
+      "criterion": "Comfort",
+      "points": 5,
+      "fact": "No maker publishes comparable heat, weight-on-body or range-of-motion data",
+      "source": null
+    },
+    {
+      "criterion": "False-fire resistance",
+      "points": 6,
+      "fact": "Automatic/manual, converts to manual only",
+      "source": "https://issuu.com/absoluteoutdoor/docs/2025_onyx_outdoor_gear_and_full_throttle_waterspor/5"
+    },
+    {
+      "criterion": "Rearming and checks",
+      "points": 6,
+      "fact": "Status indicator visibility not stated (1); A/M-24 rearm kit 1352 sold (5)",
+      "source": "https://shop.hamiltonmarine.com/products/onyx-automatic-manual-co2-rearm-kit-am-24-24-gram-for-1320b-20548.html"
+    },
+    {
+      "criterion": "Durability and leaks",
+      "points": 5,
+      "fact": "Onyx one-year warranty",
+      "source": "https://www.onyxoutdoor.com/pages/warranty-registration"
+    },
+    {
+      "criterion": "Value",
+      "points": 1,
+      "fact": "Price not checked: our lookup budget ran out",
+      "source": null
+    }
+  ]
 }

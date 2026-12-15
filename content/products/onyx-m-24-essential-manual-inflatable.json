@@ -35,8 +35,47 @@
       "url": "https://issuu.com/absoluteoutdoor/docs/2025_onyx_outdoor_gear_and_full_throttle_waterspor/5"
     }
   ],
-  "score": null,
+  "score": 5.5,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Inflation",
+      "points": 5,
+      "fact": "Type III performance, 22.5 lb minimum; manual pull cord only",
+      "source": "https://www.onyxoutdoor.com/products/m-24-essential-manual-inflatable-life-jacket"
+    },
+    {
+      "criterion": "Comfort",
+      "points": 5,
+      "fact": "No maker publishes comparable heat, weight-on-body or range-of-motion data",
+      "source": null
+    },
+    {
+      "criterion": "False-fire resistance",
+      "points": 10,
+      "fact": "Manual only: cannot fire from spray or humidity",
+      "source": "https://www.onyxoutdoor.com/products/m-24-essential-manual-inflatable-life-jacket"
+    },
+    {
+      "criterion": "Rearming and checks",
+      "points": 6,
+      "fact": "Status indicator not stated (1); Onyx M-24 rearm kit sold (5)",
+      "source": "https://www.the-house.com/706144.html"
+    },
+    {
+      "criterion": "Durability and leaks",
+      "points": 5,
+      "fact": "Onyx one-year warranty",
+      "source": "https://www.onyxoutdoor.com/pages/warranty-registration"
+    },
+    {
+      "criterion": "Value",
+      "points": 1,
+      "fact": "Price not checked: our lookup budget ran out",
+      "source": null
+    }
+  ]
 }

@@ -18,8 +18,47 @@
       "url": "https://www.kentsafetyproducts.com/products/a-m-24-automatic-manual-inflatable-life-jacket"
     }
   ],
-  "score": null,
+  "score": 5.2,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Inflation",
+      "points": 7,
+      "fact": "Type V/Type III performance, 22.5 lb minimum; auto/manual, pull handle",
+      "source": "https://cdn.shopify.com/s/files/1/0813/9423/7733/files/DS_KT_132002_AM-24_Auto_Man_Stole.pdf"
+    },
+    {
+      "criterion": "Comfort",
+      "points": 5,
+      "fact": "No maker publishes comparable heat, weight-on-body or range-of-motion data",
+      "source": null
+    },
+    {
+      "criterion": "False-fire resistance",
+      "points": 6,
+      "fact": "Convertible from auto/manual to manual only",
+      "source": "https://cdn.shopify.com/s/files/1/0813/9423/7733/files/DS_KT_132002_AM-24_Auto_Man_Stole.pdf"
+    },
+    {
+      "criterion": "Rearming and checks",
+      "points": 6,
+      "fact": "Status indicator not listed (1); A/M-24 Rearming Kit #1352 (5)",
+      "source": "https://defender.com/en_us/kent-a-m-24-automatic-manual-inflatable-life-jacket-pfd-132002-200-004-19"
+    },
+    {
+      "criterion": "Durability and leaks",
+      "points": 2,
+      "fact": "Warranty not found on data sheet or retailer page",
+      "source": "https://cdn.shopify.com/s/files/1/0813/9423/7733/files/DS_KT_132002_AM-24_Auto_Man_Stole.pdf"
+    },
+    {
+      "criterion": "Value",
+      "points": 1,
+      "fact": "$132.99 at Defender, but rearm-kit price not found",
+      "source": null
+    }
+  ]
 }

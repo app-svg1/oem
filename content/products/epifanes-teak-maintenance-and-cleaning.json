@@ -13,8 +13,47 @@
       "url": "https://www.epifanes.com/teak/teak-maintenance"
     }
   ],
-  "score": null,
+  "score": 1.8,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "UV durability",
+      "points": 1,
+      "fact": "Teak cleaning and maintenance range; not a clear exterior varnish",
+      "source": null
+    },
+    {
+      "criterion": "Moisture resistance",
+      "points": 5,
+      "fact": "No maker publishes a water, blush or blister test; not judgeable",
+      "source": null
+    },
+    {
+      "criterion": "Application",
+      "points": 1,
+      "fact": "No application data for a varnish in this listing",
+      "source": null
+    },
+    {
+      "criterion": "Build per coat",
+      "points": 2,
+      "fact": "Not published",
+      "source": null
+    },
+    {
+      "criterion": "Upkeep",
+      "points": 2,
+      "fact": "Not published",
+      "source": null
+    },
+    {
+      "criterion": "Value",
+      "points": 1,
+      "fact": "No single product, price or coverage to compare",
+      "source": null
+    }
+  ]
 }

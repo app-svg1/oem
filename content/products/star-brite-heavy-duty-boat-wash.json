@@ -34,8 +34,41 @@
       "url": "https://www.starbrite.com/products/star-brite-concentrated-boat-wash-fresh-blueberry-scent"
     }
   ],
-  "score": null,
+  "score": 6.3,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Cleaning power",
+      "points": 5,
+      "fact": "No maker publishes a measured cleaning test; not judgeable",
+      "source": null
+    },
+    {
+      "criterion": "Wax and coating safety",
+      "points": 7,
+      "fact": "'Won't strip your boat's gelcoat, wax or polish'; ceramic not mentioned",
+      "source": "https://www.starbrite.com/products/star-brite-concentrated-boat-wash-fresh-blueberry-scent"
+    },
+    {
+      "criterion": "Rinsing and spotting",
+      "points": 7,
+      "fact": "Cleans 'without streaks or residue'",
+      "source": "https://www.starbrite.com/products/star-brite-concentrated-boat-wash-fresh-blueberry-scent"
+    },
+    {
+      "criterion": "Cost per wash",
+      "points": 9,
+      "fact": "$53.99/gal (Defender, 2026-12-15; maker shows no price); 1 oz per gallon = $0.42",
+      "source": "https://defender.com/en_us/star-brite-concentrated-boat-wash"
+    },
+    {
+      "criterion": "Label and ingredients",
+      "points": 4,
+      "fact": "1 oz per gallon; SDS download only, no ingredient list; phosphate-free, no certification",
+      "source": "https://www.starbrite.com/products/star-brite-concentrated-boat-wash-fresh-blueberry-scent"
+    }
+  ]
 }

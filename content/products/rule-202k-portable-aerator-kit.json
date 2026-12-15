@@ -30,8 +30,47 @@
       "url": "https://www.xylem.com/siteassets/brand/rule/resources/manual/livewell-pump-portable-aerator-kit-202k.pdf"
     }
   ],
-  "score": null,
+  "score": 3.1,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Flow",
+      "points": 2,
+      "fact": "360 GPH pump rating only; no head figure.",
+      "source": "https://www.xylem.com/siteassets/brand/rule/resources/manual/livewell-pump-portable-aerator-kit-202k.pdf"
+    },
+    {
+      "criterion": "Priming underway",
+      "points": 2,
+      "fact": "Portable bucket aerator; no underway priming claim (not applicable).",
+      "source": "https://www.xylem.com/siteassets/brand/rule/resources/manual/livewell-pump-portable-aerator-kit-202k.pdf"
+    },
+    {
+      "criterion": "Durability",
+      "points": 5,
+      "fact": "Not published (no maker publishes durability data).",
+      "source": null
+    },
+    {
+      "criterion": "Debris handling",
+      "points": 6,
+      "fact": "Foam debris filter supplied; no cartridge access.",
+      "source": "https://www.xylem.com/siteassets/brand/rule/resources/manual/livewell-pump-portable-aerator-kit-202k.pdf"
+    },
+    {
+      "criterion": "Noise and current draw",
+      "points": 1,
+      "fact": "Draw not published (2.5 A fuse only).",
+      "source": "https://www.xylem.com/siteassets/brand/rule/resources/manual/livewell-pump-portable-aerator-kit-202k.pdf"
+    },
+    {
+      "criterion": "Value",
+      "points": 2,
+      "fact": "No head flow to price against; warranty not stated in the kit manual.",
+      "source": "https://www.xylem.com/siteassets/brand/rule/resources/manual/livewell-pump-portable-aerator-kit-202k.pdf"
+    }
+  ]
 }

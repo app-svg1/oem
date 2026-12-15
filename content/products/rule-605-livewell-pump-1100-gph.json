@@ -39,8 +39,47 @@
       "url": "https://www.xylem.com/siteassets/brand/rule/resources/brochure/rule-livewell-sales-flyer-950-0040-rev-a.pdf"
     }
   ],
-  "score": null,
+  "score": 7.6,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Flow",
+      "points": 7,
+      "fact": "825 GPH at 3.3 ft vs 1100 GPH open: 75%.",
+      "source": "https://www.xylem.com/siteassets/brand/rule/resources/manual/user-guide---livewell-pumps.pdf"
+    },
+    {
+      "criterion": "Priming underway",
+      "points": 10,
+      "fact": "Rule: withstands high-speed intake scoop pressure; anti-airlock protection.",
+      "source": "https://www.xylem.com/siteassets/brand/rule/resources/brochure/rule-livewell-sales-flyer-950-0040-rev-a.pdf"
+    },
+    {
+      "criterion": "Durability",
+      "points": 5,
+      "fact": "Not published (no maker publishes durability data).",
+      "source": null
+    },
+    {
+      "criterion": "Debris handling",
+      "points": 10,
+      "fact": "Strainer Model 73 named; cartridge gives full impeller access.",
+      "source": "https://www.xylem.com/siteassets/brand/rule/resources/manual/user-guide---livewell-pumps.pdf"
+    },
+    {
+      "criterion": "Noise and current draw",
+      "points": 6,
+      "fact": "825 GPH at 1 m on 4.7 A: 176 GPH/A; noise not published.",
+      "source": "https://www.xylem.com/siteassets/brand/rule/resources/brochure/rule-livewell-sales-flyer-950-0040-rev-a.pdf"
+    },
+    {
+      "criterion": "Value",
+      "points": 7,
+      "fact": "605FC $79.71 + 67DR $58.98 (Fisheries, 15 Dec 2026): $0.168/GPH at 1 m; 1-year warranty.",
+      "source": "https://www.fisheriessupply.com/rule-livewell-pump-straight-seacock-fc-series/605fc"
+    }
+  ]
 }

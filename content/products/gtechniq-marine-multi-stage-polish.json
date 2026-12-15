@@ -26,8 +26,53 @@
       "url": "https://www.gtechniq.co.uk/shop/marine/wash-decon-polish-marine/multi-stage-polish/"
     }
   ],
-  "score": null,
+  "score": 6.1,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Cut",
+      "points": 6,
+      "fact": "Restores gloss to gelcoat; cutting pad for heavy oxidation; no sanding-mark grade",
+      "source": "https://www.gtechniq.co.uk/shop/marine/wash-decon-polish-marine/multi-stage-polish/"
+    },
+    {
+      "criterion": "Finish",
+      "points": 7,
+      "fact": "Same polish taken to finish with the Finishing Pad, buffed streak-free",
+      "source": "https://www.gtechniq.co.uk/shop/marine/wash-decon-polish-marine/multi-stage-polish/"
+    },
+    {
+      "criterion": "Machine handling",
+      "points": 5,
+      "fact": "Not applicable: listing has no machine (neutral 5)",
+      "source": null
+    },
+    {
+      "criterion": "Open time",
+      "points": 5,
+      "fact": "Not published by any maker in the category",
+      "source": null
+    },
+    {
+      "criterion": "Dust and cleanup",
+      "points": 9,
+      "fact": "'Low dusting', 'non-sling'",
+      "source": "https://www.gtechniq.co.uk/shop/marine/wash-decon-polish-marine/multi-stage-polish/"
+    },
+    {
+      "criterion": "Durability",
+      "points": 5,
+      "fact": "Not applicable: liquid only (neutral 5)",
+      "source": null
+    },
+    {
+      "criterion": "Value",
+      "points": 5,
+      "fact": "Coverage per bottle or per hour not published by any maker",
+      "source": null
+    }
+  ]
 }

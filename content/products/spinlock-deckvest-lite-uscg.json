@@ -39,8 +39,47 @@
       "url": "https://www.spinlock.co.uk/en-GB/usa/products/new-deckvest-lite-uscg"
     }
   ],
-  "score": null,
+  "score": 7.5,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Inflation",
+      "points": 9,
+      "fact": "Type II performance, 160 N (36 lb); automatic (manual conversion sold separately)",
+      "source": "https://www.spinlock.co.uk/en-GB/usa/products/new-deckvest-lite-uscg"
+    },
+    {
+      "criterion": "Comfort",
+      "points": 5,
+      "fact": "No maker publishes comparable heat, weight-on-body or range-of-motion data",
+      "source": null
+    },
+    {
+      "criterion": "False-fire resistance",
+      "points": 9,
+      "fact": "Halkey Roberts Pro 1F Hydro hydrostatic automatic inflator",
+      "source": "https://www.spinlock.co.uk/en-GB/usa/products/new-deckvest-lite-uscg"
+    },
+    {
+      "criterion": "Rearming and checks",
+      "points": 6,
+      "fact": "Status window not stated (1); Deckvest re-arming kit DW-RAR/33G (5)",
+      "source": "https://www.spinlock.co.uk/en-GB/usa/products/new-deckvest-lite-uscg"
+    },
+    {
+      "criterion": "Durability and leaks",
+      "points": 10,
+      "fact": "5-year warranty on registration; honeycomb ripstop cover",
+      "source": "https://www.spinlock.co.uk/en-GB/usa/products/new-deckvest-lite-uscg"
+    },
+    {
+      "criterion": "Value",
+      "points": 5,
+      "fact": "$229 + 3 x $40 kits = $349 / 36 lb = $9.7/lb (4); 5-yr warranty +1",
+      "source": "https://www.spinlock.co.uk/en-GB/usa/products/new-deckvest-lite-uscg"
+    }
+  ]
 }

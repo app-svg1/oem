@@ -18,8 +18,47 @@
       "url": "https://polyformus.com/products/elite-boat-fender-cover-efc-1"
     }
   ],
-  "score": null,
+  "score": 5.0,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Cushioning",
+      "points": 5,
+      "fact": "No maker publishes compression or resisting-force figures",
+      "source": null
+    },
+    {
+      "criterion": "Air retention",
+      "points": 5,
+      "fact": "No maker publishes pressure-loss figures",
+      "source": null
+    },
+    {
+      "criterion": "Abrasion resistance",
+      "points": 5,
+      "fact": "No maker publishes rubbing-cycle or skin-abrasion figures",
+      "source": null
+    },
+    {
+      "criterion": "Hull marking",
+      "points": 5,
+      "fact": "No maker publishes a gelcoat marking test",
+      "source": null
+    },
+    {
+      "criterion": "Sun and salt durability",
+      "points": 7,
+      "fact": "Limited three-year warranty (covers made in Taiwan)",
+      "source": "https://polyformus.com/products/elite-boat-fender-cover-efc-1"
+    },
+    {
+      "criterion": "Value",
+      "points": 1,
+      "fact": "Price not checked: our lookup budget ran out",
+      "source": null
+    }
+  ]
 }

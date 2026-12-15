@@ -34,8 +34,41 @@
       "url": "https://smartplug.com/articles/smartplug-cordsets-are-easier-more-efficient-to-use/"
     }
   ],
-  "score": null,
+  "score": 7.7,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Connection heat",
+      "points": 8,
+      "fact": "Boat end: over 27x metal-to-metal contact vs standard twist-type (maker's claim)",
+      "source": "https://smartplug.com/articles/smartplug-cordsets-are-easier-more-efficient-to-use/"
+    },
+    {
+      "criterion": "Locking and strain relief",
+      "points": 8,
+      "fact": "Dual side-locking levers on push-in (6); clips reduce stress from cord movement (+2)",
+      "source": "https://smartplug.com/dual-configuration-smartplug-cordset-w-shore-power-twist-type-connector/"
+    },
+    {
+      "criterion": "Water and corrosion",
+      "points": 7,
+      "fact": "IP56-rated seals (6); fully tinned wire (+1)",
+      "source": "https://smartplug.com/articles/smartplug-cordsets-are-easier-more-efficient-to-use/"
+    },
+    {
+      "criterion": "Jacket durability",
+      "points": 7,
+      "fact": "Outer casing 'highly resistant to abrasion and UV damage'; material not named",
+      "source": "https://smartplug.com/articles/smartplug-cordsets-are-easier-more-efficient-to-use/"
+    },
+    {
+      "criterion": "Handling",
+      "points": 9,
+      "fact": "One-handed push-in, no ring (8); stays flexible to coil in freezing weather (+1)",
+      "source": "https://smartplug.com/articles/smartplug-cordsets-are-easier-more-efficient-to-use/"
+    }
+  ]
 }

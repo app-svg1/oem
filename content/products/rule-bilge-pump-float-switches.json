@@ -14,8 +14,47 @@
       "url": "https://www.xylem.com/en-us/brand/rule/"
     }
   ],
-  "score": null,
+  "score": 1.8,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Real-world flow",
+      "points": 1,
+      "fact": "Not a pump: a float switch moves no water.",
+      "source": null
+    },
+    {
+      "criterion": "Endurance",
+      "points": 2,
+      "fact": "Not a pump; no motor protections apply.",
+      "source": null
+    },
+    {
+      "criterion": "Debris handling",
+      "points": 2,
+      "fact": "A float sits in the bilge; no fouling safeguard stated for the switch.",
+      "source": null
+    },
+    {
+      "criterion": "Current draw",
+      "points": 1,
+      "fact": "Not a pump.",
+      "source": null
+    },
+    {
+      "criterion": "Install and service",
+      "points": 1,
+      "fact": "Not a pump.",
+      "source": null
+    },
+    {
+      "criterion": "Value and warranty",
+      "points": 5,
+      "fact": "Scored on Rule-A-Matic 35A: $50.77 at Fisheries Supply (15 Dec 2026); 2-year limited warranty.",
+      "source": "https://images.homedepot-static.com/catalog/pdfImages/9f/9f26c8e7-3c49-418b-b3d5-d073956d69cf.pdf"
+    }
+  ]
 }

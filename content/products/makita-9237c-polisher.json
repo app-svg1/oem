@@ -44,8 +44,53 @@
       "url": "https://makitatools.com/products/details/9237C"
     }
   ],
-  "score": null,
+  "score": 4.7,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Cut",
+      "points": 6,
+      "fact": "Machine only, no compound; rotary, 0-3,200 RPM",
+      "source": "https://makitatools.com/products/details/9237C"
+    },
+    {
+      "criterion": "Finish",
+      "points": 3,
+      "fact": "Machine only; rotary",
+      "source": "https://makitatools.com/products/details/9237C"
+    },
+    {
+      "criterion": "Machine handling",
+      "points": 3,
+      "fact": "Net weight 7 lbs (3.2 kg); rotary",
+      "source": "https://makitatools.com/products/details/9237C"
+    },
+    {
+      "criterion": "Open time",
+      "points": 5,
+      "fact": "Not published by any maker in the category",
+      "source": null
+    },
+    {
+      "criterion": "Dust and cleanup",
+      "points": 7,
+      "fact": "Soft start 'for less fling off of polish, wax or paste'",
+      "source": "https://makitatools.com/products/details/9237C"
+    },
+    {
+      "criterion": "Durability",
+      "points": 4,
+      "fact": "Makita 1 year warranty",
+      "source": "https://makitatools.com/products/details/9237C"
+    },
+    {
+      "criterion": "Value",
+      "points": 5,
+      "fact": "Coverage per bottle or per hour not published by any maker",
+      "source": null
+    }
+  ]
 }

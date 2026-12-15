@@ -30,8 +30,47 @@
       "url": "https://www.epifanes.nl/uk/the-epifanes-range-of-paints-amp-varnishes/yachting/clear-finishes/epifanes-woodfinish-matte-180"
     }
   ],
-  "score": null,
+  "score": 2.9,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "UV durability",
+      "points": 3,
+      "fact": "Not in PS tests; maker: 'with UV Filter'",
+      "source": "https://www.epifanes.nl/uk/the-epifanes-range-of-paints-amp-varnishes/yachting/clear-finishes/epifanes-woodfinish-matte-180"
+    },
+    {
+      "criterion": "Moisture resistance",
+      "points": 5,
+      "fact": "No maker publishes a water, blush or blister test; not judgeable",
+      "source": null
+    },
+    {
+      "criterion": "Application",
+      "points": 2,
+      "fact": "Recoat after 12 h at 20 C; no temperature, humidity, sanding window or thinning ratio",
+      "source": "https://www.epifanes.nl/uk/the-epifanes-range-of-paints-amp-varnishes/yachting/clear-finishes/epifanes-woodfinish-matte-180"
+    },
+    {
+      "criterion": "Build per coat",
+      "points": 2,
+      "fact": "Not published",
+      "source": "https://www.epifanes.nl/uk/the-epifanes-range-of-paints-amp-varnishes/yachting/clear-finishes/epifanes-woodfinish-matte-180"
+    },
+    {
+      "criterion": "Upkeep",
+      "points": 2,
+      "fact": "Not stated on product page",
+      "source": "https://www.epifanes.nl/uk/the-epifanes-range-of-paints-amp-varnishes/yachting/clear-finishes/epifanes-woodfinish-matte-180"
+    },
+    {
+      "criterion": "Value",
+      "points": 3,
+      "fact": "$69.59/1000 ml (Hamilton Marine), 12 m2/L; finish coat over another varnish",
+      "source": "https://shop.hamiltonmarine.com/departments/varnish--amp--coatings-|PN|PTV.html"
+    }
+  ]
 }

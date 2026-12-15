@@ -16,12 +16,12 @@ const toneClasses: Record<BadgeTone, string> = {
 const defaultLabels: Record<BadgeTone, string> = {
   tested: "Tested",
   tip: "Tip",
-  top: "#1 pick",
+  top: "Top score",
   pending: "Not yet ranked",
 };
 
 type BadgeBase = {
-  /** Defaults: tested "Tested", tip "Tip", top "#1 pick", pending "Not yet ranked". */
+  /** Defaults: tested "Tested", tip "Tip", top "Top score", pending "Not yet ranked". */
   children?: ReactNode;
   className?: string;
 };
@@ -31,7 +31,7 @@ export type BadgeProps =
   | (BadgeBase & {
       tone: "top";
       /**
-       * The product the "#1 pick" badge is for: the first of getRankedProducts(). Required, so the
+       * The product the "Top score" badge is for: the first of getRankedProducts(). Required, so the
        * badge can check it: it renders nothing unless the product has a tested score.
        */
       product: Pick<Product, "score"> | null | undefined;

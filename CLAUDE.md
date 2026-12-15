@@ -43,9 +43,9 @@ Gotchas:
 
 The content checker (`scripts/check-content.mjs`) enforces most of these. Don't weaken it to make content pass.
 
-- **No made-up numbers.** A product gets a score, rank or "#1" only after it has been tested (`score`, `verdict` and `testedOn` set together). Until then the site says "Not yet ranked". Every count on the site is computed from `/content`.
+- **No made-up numbers.** Every score is the weighted average of a `scoreBreakdown` (0–10 points per criterion, each with its fact and source); the checker recomputes it. `scoreBasis: "specs"` means the points come from makers' published facts by each criterion's `rule`, and the site labels the score "from maker specs"; only real test results may use `"tests"`. Never set points or weights to make a chosen product win: the Top score ribbon goes to whatever actually scores highest. Products without a breakdown say "Not yet ranked". Every count on the site is computed from `/content`.
 - **Criteria live on the category.** Weights add up to 100. Ranking pages and `/how-we-rank` read them from `categories.json`, so the published method is always the one used.
-- **No paid placement.** There is no `sponsored`, `paid`, `promoted` or `placement` field anywhere. The site says "No paid rankings".
+- **No paid placement.** There is no `sponsored`, `paid`, `promoted`, `placement` or editorial-pick field anywhere. The site says "No paid rankings".
 - **No invented listings.** Pros come only from real, phone-confirmed businesses (`verifiedDate`). A rating only if it comes from a named source.
 - **No Stitch filler:** no Stitch or AI photos, no `[0.0] / 10` style placeholders, and no copy that describes a test that hasn't happened.
 

@@ -44,8 +44,41 @@
       "url": "https://zipwake.com/series-s/"
     }
   ],
-  "score": null,
+  "score": 7.4,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Running attitude",
+      "points": 9,
+      "fact": "Interceptors with automatic pitch and roll control in the kit box",
+      "source": "https://zipwake.com/series-s/"
+    },
+    {
+      "criterion": "Actuator speed",
+      "points": 10,
+      "fact": "1.5 s blade stroke as stated by Zipwake",
+      "source": "https://bestfor.boats/best/best-trim-tabs"
+    },
+    {
+      "criterion": "Durability",
+      "points": 5,
+      "fact": "2 years from date of purchase",
+      "source": "https://zipwake.com/series-s/"
+    },
+    {
+      "criterion": "Install and controls",
+      "points": 8,
+      "fact": "Wiring only (4); included panel with sunlight-readable display, no stated position readout (4)",
+      "source": "https://zipwake.com/series-s/"
+    },
+    {
+      "criterion": "Value and warranty",
+      "points": 5,
+      "fact": "KB450-S $3,500 (Ripping It Outdoors), series 20-50 ft = $70/ft (4); 2 yr (5)",
+      "source": "https://rippingitoutdoors.com/products/zipwake-kit-box-450-s-17-72-450mm"
+    }
+  ]
 }

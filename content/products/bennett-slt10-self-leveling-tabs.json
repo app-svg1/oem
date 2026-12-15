@@ -34,8 +34,41 @@
       "url": "https://bennetttrimtabs.com/product/self-leveling-tabs/"
     }
   ],
-  "score": null,
+  "score": 6.4,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Running attitude",
+      "points": 4,
+      "fact": "Spring-loaded, no helm control: cannot correct a list underway",
+      "source": "https://bestfor.boats/best/best-trim-tabs"
+    },
+    {
+      "criterion": "Actuator speed",
+      "points": 2,
+      "fact": "No powered actuator; no travel time published",
+      "source": "https://bennetttrimtabs.com/wp-content/uploads/Bennett-Catalog-2026.pdf"
+    },
+    {
+      "criterion": "Durability",
+      "points": 10,
+      "fact": "SLT actuators: limited lifetime warranty",
+      "source": "https://bennetttrimtabs.com/tech-help/the-bennett-warranty/"
+    },
+    {
+      "criterion": "Install and controls",
+      "points": 6,
+      "fact": "Nothing inside the boat (5); no helm control (1)",
+      "source": "https://bestfor.boats/best/best-trim-tabs"
+    },
+    {
+      "criterion": "Value and warranty",
+      "points": 10,
+      "fact": "$158.99 at Defender for 17-20 ft = $8/ft (10); lifetime actuator, no other parts (10)",
+      "source": "https://defender.com/en_us/bennett-self-leveling-trim-tab-kit-slt10"
+    }
+  ]
 }

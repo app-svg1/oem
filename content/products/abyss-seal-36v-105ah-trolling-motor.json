@@ -45,8 +45,47 @@
       "url": "https://www.abyssbattery.com"
     }
   ],
-  "score": null,
+  "score": 8.3,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Usable capacity",
+      "points": 7,
+      "fact": "FN4: 4.03 kWh / 73.85 lb = 54.6 Wh/lb; no reserve",
+      "source": "https://www.abyssbattery.com/products/seal-36v-105ah-trolling-motor-battery"
+    },
+    {
+      "criterion": "Battery protection",
+      "points": 9,
+      "fact": "Overvoltage, overcurrent, overheating, 34.8 V low-voltage protection, heater (5 = 8); built-in fire suppression (+1)",
+      "source": "https://www.abyssbattery.com/products/seal-36v-105ah-trolling-motor-battery"
+    },
+    {
+      "criterion": "Heat tolerance",
+      "points": 10,
+      "fact": "FN4 cells: charge 2-63 C, discharge -30 to 63 C (9); IP67 (+1)",
+      "source": "https://www.abyssbattery.com/products/seal-36v-105ah-trolling-motor-battery"
+    },
+    {
+      "criterion": "Capacity fade",
+      "points": 9,
+      "fact": "4000 cycles at 80% DOD to 80% end of life",
+      "source": "https://www.abyssbattery.com/products/seal-36v-105ah-trolling-motor-battery"
+    },
+    {
+      "criterion": "Monitoring accuracy",
+      "points": 7,
+      "fact": "CRYSTAL X3 monitor in the box, with display and Bluetooth app",
+      "source": "https://www.abyssbattery.com/products/seal-36v-105ah-trolling-motor-battery"
+    },
+    {
+      "criterion": "Value and warranty",
+      "points": 8,
+      "fact": "$2,999.99 / 4032 Wh = $0.74/Wh (5); 10-yr repair/replace if registered (10)",
+      "source": "https://www.abyssbattery.com/pages/warranty-policy"
+    }
+  ]
 }

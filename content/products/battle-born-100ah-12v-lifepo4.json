@@ -44,8 +44,47 @@
       "url": "https://battlebornbatteries.com/products/100ah-12v-lifepo4-deep-cycle-battery/"
     }
   ],
-  "score": null,
+  "score": 7.1,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Usable capacity",
+      "points": 5,
+      "fact": "1280 Wh (100 Ah x 12.8 V) / 31 lb = 41.3 Wh/lb; 100% usable DOD",
+      "source": "https://cdn.shopify.com/s/files/1/0981/3924/2777/files/BB10012_Data_Sheet.pdf"
+    },
+    {
+      "criterion": "Battery protection",
+      "points": 10,
+      "fact": "High/low voltage, overcurrent limits, short circuit, high/low temp, cold-charge cutoff (9); pack ETL-listed to UL 2054 (+1)",
+      "source": "https://cdn.shopify.com/s/files/1/0981/3924/2777/files/BB10012_Data_Sheet.pdf"
+    },
+    {
+      "criterion": "Heat tolerance",
+      "points": 8,
+      "fact": "Charge and discharge to 135 F / 57.2 C (8); IP65, non-submersible (0)",
+      "source": "https://cdn.shopify.com/s/files/1/0981/3924/2777/files/BB10012_Data_Sheet.pdf"
+    },
+    {
+      "criterion": "Capacity fade",
+      "points": 8,
+      "fact": "3,000-5,000 cycles at 100% DOD (low end 3000)",
+      "source": "https://cdn.shopify.com/s/files/1/0981/3924/2777/files/BB10012_Data_Sheet.pdf"
+    },
+    {
+      "criterion": "Monitoring accuracy",
+      "points": 2,
+      "fact": "None on standard BB10012; Bluetooth only on optional Smart models",
+      "source": "https://cdn.shopify.com/s/files/1/0981/3924/2777/files/BB10012_Data_Sheet.pdf"
+    },
+    {
+      "criterion": "Value and warranty",
+      "points": 8,
+      "fact": "$799 / 1280 Wh = $0.62/Wh (6); 10 yr, but years 9-10 are 30% off only (9); 7.5 rounds to 8",
+      "source": "https://battlebornbatteries.com/blogs/articles/lithium-battery-warranties"
+    }
+  ]
 }

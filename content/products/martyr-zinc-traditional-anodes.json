@@ -48,8 +48,41 @@
       "url": "https://martyranodes.com/wp-content/uploads/sites/13/2026/08/Martyr-Catalogue-2026-v5.pdf"
     }
   ],
-  "score": null,
+  "score": 8.6,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Protection level",
+      "points": 10,
+      "fact": "Rated for salt water; -1050 mV vs Cu/CuSO4.",
+      "source": "https://martyranodes.com/understanding-alloy-specifications/"
+    },
+    {
+      "criterion": "Alloy purity",
+      "points": 10,
+      "fact": "MIL-DTL-18001; composition limits published; each alloy batch lab-tested.",
+      "source": "https://martyranodes.com/understanding-alloy-specifications/"
+    },
+    {
+      "criterion": "Even wear",
+      "points": 5,
+      "fact": "Not published (no maker publishes wear data).",
+      "source": null
+    },
+    {
+      "criterion": "Fit and contact",
+      "points": 10,
+      "fact": "Scored on CMX03 (1 in shaft): sized bore; full shaft contact, retaining washers.",
+      "source": "https://martyranodes.com/wp-content/uploads/sites/13/2026/08/Martyr-Catalogue-2026-v5.pdf"
+    },
+    {
+      "criterion": "Value",
+      "points": 7,
+      "fact": "CMX03 $15.23 (Fisheries, 15 Dec 2026) / 1.0 lb = $15.2/lb; 355 Ah/lb.",
+      "source": "https://www.fisheriessupply.com/martyr-streamlined-shaft-anodes-zinc/cmx03"
+    }
+  ]
 }

@@ -43,8 +43,47 @@
       "url": "https://www.miwheel.com/propellers/outboard/vortex/"
     }
   ],
-  "score": null,
+  "score": 5.4,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Hole shot",
+      "points": 5,
+      "fact": "Representative Series A 3-blade aluminum; no acceleration feature named",
+      "source": "https://www.miwheel.com/propellers/outboard/vortex/"
+    },
+    {
+      "criterion": "Top speed",
+      "points": 6,
+      "fact": "Aluminum, 3 blades",
+      "source": "https://www.miwheel.com/propellers/outboard/vortex/"
+    },
+    {
+      "criterion": "Cruise efficiency",
+      "points": 5,
+      "fact": "No fuel-flow data published by any propeller maker",
+      "source": null
+    },
+    {
+      "criterion": "Grip in turns",
+      "points": 5,
+      "fact": "Aluminum 3-blade",
+      "source": "https://www.miwheel.com/propellers/outboard/vortex/"
+    },
+    {
+      "criterion": "Durability",
+      "points": 6,
+      "fact": "Powder-coated aluminum; separate XHS hub kit; hub parts 1-year warranty",
+      "source": "https://www.miwheel.com/wp-content/uploads/2022/05/Form_990445-C.pdf"
+    },
+    {
+      "criterion": "Value",
+      "points": 6,
+      "fact": "14.5x19 $269.09 list + XHS 203 $74.89 = $344, 1.54x cheapest",
+      "source": "https://www.deepblueyachtsupply.com/products/michigan-wheel-vortex-14-1-2-x-19-rh-992004-boat-prop"
+    }
+  ]
 }

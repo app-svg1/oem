@@ -64,8 +64,47 @@
       "url": "https://www.garmin.com/en-US/p/1707541/pn/010-03339-00/"
     }
   ],
-  "score": null,
+  "score": 6.2,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Measured power",
+      "points": 8,
+      "fact": "75 W x 8 at 4 ohm, 14.4 V, <1% THD (7); also rated at 12.5 V: 60 W x 8 (+1)",
+      "source": "https://www.garmin.com/en-US/p/1707541/pn/010-03339-00/"
+    },
+    {
+      "criterion": "Efficiency and draw",
+      "points": 5,
+      "fact": "No max current; 600 W / 80 A fuse = 7.5 W/A (6); fuse used instead (-1); idle not published",
+      "source": "https://www.garmin.com/en-US/p/1707541/pn/010-03339-00/"
+    },
+    {
+      "criterion": "Heat handling",
+      "points": 4,
+      "fact": "Operating temperature not published (3); thermal rollback protection named (+1)",
+      "source": "https://www.garmin.com/en-US/p/1707541/pn/010-03339-00/"
+    },
+    {
+      "criterion": "Noise and distortion",
+      "points": 8,
+      "fact": "S/N 99 dB referred to rated power, A-weighted",
+      "source": "https://www.garmin.com/en-US/p/1707541/pn/010-03339-00/"
+    },
+    {
+      "criterion": "Corrosion resistance",
+      "points": 6,
+      "fact": "IPX2 mounted vertically, connections down (5); stainless mounting screws (+1)",
+      "source": "https://www.garmin.com/en-US/p/1707541/pn/010-03339-00/"
+    },
+    {
+      "criterion": "Value and warranty",
+      "points": 5,
+      "fact": "$1,649.99 (Garmin US list) / 600 W = $2.75/W (2); 3-yr warranty (8)",
+      "source": "https://www.garmin.com/en-US/p/1707541/pn/010-03339-00/"
+    }
+  ]
 }

@@ -35,8 +35,47 @@
       "url": "https://www.xylem.com/en-us/products--services/pumps-packaged-pump-systems/pumps/submersible-pumps/bilge-pumps/standard-bilge-pumps/"
     }
   ],
-  "score": null,
+  "score": 7.1,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Real-world flow",
+      "points": 10,
+      "fact": "Scored on 27DA (1100): 1005 GPH at 3.3 ft vs 1100 rated, 91% (360-1100 manual).",
+      "source": "https://www.xylem.com/siteassets/brand/rule/resources/manual/bilge-pump-standard-360-1100-gph.pdf"
+    },
+    {
+      "criterion": "Endurance",
+      "points": 2,
+      "fact": "No thermal cut-off or run-dry rating found for the DA standard pumps in sources checked.",
+      "source": "https://www.xylem.com/en-us/products--services/pumps-packaged-pump-systems/pumps/submersible-pumps/bilge-pumps/standard-bilge-pumps/"
+    },
+    {
+      "criterion": "Debris handling",
+      "points": 6,
+      "fact": "Pump lifts off strainer base by push tabs; needs a separate float switch.",
+      "source": "https://www.xylem.com/siteassets/brand/rule/resources/manual/bilge-pump-standard-360-1100-gph.pdf"
+    },
+    {
+      "criterion": "Current draw",
+      "points": 10,
+      "fact": "27DA: 1005 GPH at 1 m on 3.7 A at 12 V: 272 GPH/A.",
+      "source": "https://www.xylem.com/siteassets/brand/rule/resources/technical-brochure/standard-bilge-pumps-model-number-table.pdf"
+    },
+    {
+      "criterion": "Install and service",
+      "points": 7,
+      "fact": "Needs separate float/panel switch; push-tab removal; 7.5 A fuse published.",
+      "source": "https://www.xylem.com/siteassets/brand/rule/resources/technical-brochure/standard-bilge-pumps-model-number-table.pdf"
+    },
+    {
+      "criterion": "Value and warranty",
+      "points": 10,
+      "fact": "27DA $69.32 at Fisheries Supply (15 Dec 2026): $0.069 per GPH at 1 m; limited 3-year warranty.",
+      "source": "https://www.fisheriessupply.com/rule-1100-gph-low-voltage-bilge-pump-with-check-valve/27da"
+    }
+  ]
 }

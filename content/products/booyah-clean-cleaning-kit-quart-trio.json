@@ -25,8 +25,41 @@
       "url": "https://www.booyahclean.com/pages/safer-choice"
     }
   ],
-  "score": null,
+  "score": 6.2,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Cleaning power",
+      "points": 5,
+      "fact": "No maker publishes a measured cleaning test; not judgeable",
+      "source": null
+    },
+    {
+      "criterion": "Wax and coating safety",
+      "points": 9,
+      "fact": "Kit page: 'can be used on all surfaces' incl. ceramic coatings; Boat Wash lists pre-waxed",
+      "source": "https://www.booyahclean.com/products/quart-trio"
+    },
+    {
+      "criterion": "Rinsing and spotting",
+      "points": 7,
+      "fact": "Boat Wash: 'streak-free' (tech sheet)",
+      "source": "https://www.booyahclean.com/pages/tech-sheet"
+    },
+    {
+      "criterion": "Cost per wash",
+      "points": 2,
+      "fact": "$54.63 kit (maker site); its 1 qt Boat Wash at 1 oz/gal = $1.71 per gallon of wash water",
+      "source": "https://www.booyahclean.com/products/quart-trio"
+    },
+    {
+      "criterion": "Label and ingredients",
+      "points": 9,
+      "fact": "Boat Wash label as above; kit page: EPA Safer Choice certified direct release",
+      "source": "https://www.booyahclean.com/products/quart-trio"
+    }
+  ]
 }

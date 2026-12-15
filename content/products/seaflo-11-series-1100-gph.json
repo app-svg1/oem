@@ -43,8 +43,47 @@
       "url": "https://www.seaflo.com/index.php?m=home&c=View&a=index&aid=534"
     }
   ],
-  "score": null,
+  "score": 6.1,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Real-world flow",
+      "points": 7,
+      "fact": "806 GPH at 1 m (12 V) vs 1100 GPH rated: 73%.",
+      "source": "https://www.seaflo.com/index.php?m=home&c=View&a=index&aid=534"
+    },
+    {
+      "criterion": "Endurance",
+      "points": 2,
+      "fact": "No thermal cut-off or run-dry rating stated; 'enclosed construction' only.",
+      "source": "https://www.seaflo.com/index.php?m=home&c=View&a=index&aid=534"
+    },
+    {
+      "criterion": "Debris handling",
+      "points": 6,
+      "fact": "Snap-off strainer base; built-in magnetic float switch.",
+      "source": "https://www.seaflo.com/index.php?m=home&c=View&a=index&aid=534"
+    },
+    {
+      "criterion": "Current draw",
+      "points": 10,
+      "fact": "806 GPH at 1 m on 3.0 A rated draw: 269 GPH/A (page shows 3.78 A at 1 m).",
+      "source": "https://www.seaflo.com/index.php?m=home&c=View&a=index&aid=534"
+    },
+    {
+      "criterion": "Install and service",
+      "points": 7,
+      "fact": "All-in-one with float; strainer base and power lead disconnect in seconds; fuse not stated.",
+      "source": "https://www.seaflo.com/index.php?m=home&c=View&a=index&aid=534"
+    },
+    {
+      "criterion": "Value and warranty",
+      "points": 9,
+      "fact": "$49.99 at Overton's (15 Dec 2026; not listed at Fisheries): $0.062 per GPH at 1 m; 2-year warranty.",
+      "source": "https://www.overtons.com/seaflos-1100-gph-11-series-automatic-bilge-pump-12v-122839.html"
+    }
+  ]
 }

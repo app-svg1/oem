@@ -30,8 +30,41 @@
       "url": "https://www.booyahclean.com/pages/safer-choice"
     }
   ],
-  "score": null,
+  "score": 6.3,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Cleaning power",
+      "points": 5,
+      "fact": "No maker publishes a measured cleaning test; not judgeable",
+      "source": null
+    },
+    {
+      "criterion": "Wax and coating safety",
+      "points": 9,
+      "fact": "Contains BOOYAH Boat Wash, listed for ceramic coatings and pre-waxed surfaces",
+      "source": "https://www.booyahclean.com/products/booyah-boat-wash"
+    },
+    {
+      "criterion": "Rinsing and spotting",
+      "points": 7,
+      "fact": "Boat Wash: 'streak-free' (tech sheet)",
+      "source": "https://www.booyahclean.com/pages/tech-sheet"
+    },
+    {
+      "criterion": "Cost per wash",
+      "points": 3,
+      "fact": "$138.00 kit (maker site); its 1 gal Boat Wash at 1 oz/gal = $1.08 per gallon of wash water",
+      "source": "https://www.booyahclean.com/products/gallon-trio"
+    },
+    {
+      "criterion": "Label and ingredients",
+      "points": 9,
+      "fact": "Boat Wash label as above; kit page: EPA Safer Choice certified direct release",
+      "source": "https://www.booyahclean.com/products/gallon-trio"
+    }
+  ]
 }

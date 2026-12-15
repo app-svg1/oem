@@ -35,8 +35,47 @@
       "url": "https://www.xylem.com/siteassets/brand/rule/resources/technical-brochure/standard-bilge-pumps-model-number-table.pdf"
     }
   ],
-  "score": null,
+  "score": 5.0,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Real-world flow",
+      "points": 3,
+      "fact": "900 GPH rated; flow at head shown only as a curve in the manual, no figures.",
+      "source": "https://prod.xylem.com/siteassets/brand/rule/resources/manual/rule-lopro-lp900s-iom-m-1171_rev-d.pdf"
+    },
+    {
+      "criterion": "Endurance",
+      "points": 6,
+      "fact": "Fouled sensor puts pump in timer mode 'to protect the pump'; no thermal claim found.",
+      "source": "https://prod.xylem.com/siteassets/brand/rule/resources/manual/rule-lopro-lp900s-iom-m-1171_rev-d.pdf"
+    },
+    {
+      "criterion": "Debris handling",
+      "points": 6,
+      "fact": "Sensor build-up triggers timed-check fallback; no tool-free strainer claim.",
+      "source": "https://prod.xylem.com/siteassets/brand/rule/resources/manual/rule-lopro-lp900s-iom-m-1171_rev-d.pdf"
+    },
+    {
+      "criterion": "Current draw",
+      "points": 1,
+      "fact": "LP900S draw not published (7.5 A fuse only).",
+      "source": "https://prod.xylem.com/siteassets/brand/rule/resources/manual/rule-lopro-lp900s-iom-m-1171_rev-d.pdf"
+    },
+    {
+      "criterion": "Install and service",
+      "points": 10,
+      "fact": "Automatic; motor cartridge turns out of housing; 7.5 A fuse published.",
+      "source": "https://prod.xylem.com/siteassets/brand/rule/resources/manual/rule-lopro-lp900s-iom-m-1171_rev-d.pdf"
+    },
+    {
+      "criterion": "Value and warranty",
+      "points": 6,
+      "fact": "$102.86 at Fisheries Supply (15 Dec 2026); no head flow to price against; 3 years from manufacture.",
+      "source": "https://www.fisheriessupply.com/rule-lopro-series-900-gph-bilge-pumps-low-profile/lp900s"
+    }
+  ]
 }

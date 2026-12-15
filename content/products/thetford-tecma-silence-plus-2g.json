@@ -43,8 +43,47 @@
       "url": "https://www.thetfordmarine.com/us/product/silence-plus-2g/"
     }
   ],
-  "score": null,
+  "score": 6.5,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Flushing",
+      "points": 10,
+      "fact": "MAC 11 outlet pump: max vertical head 11 m (36.1 ft).",
+      "source": "https://www.thetfordmarine.com/us/product/silence-plus-2g/"
+    },
+    {
+      "criterion": "Odor control",
+      "points": 7,
+      "fact": "Inlet solenoid for centralised fresh water offered; no dry-bowl claim found.",
+      "source": "https://www.thetfordmarine.com/us/product/silence-plus-2g/"
+    },
+    {
+      "criterion": "Water and power use",
+      "points": 6,
+      "fact": "0.5-2.7 L per flush; 40 A fuse recommended at 12 V (draw not given).",
+      "source": "https://www.thetfordmarine.com/us/product/silence-plus-2g/"
+    },
+    {
+      "criterion": "Reliability",
+      "points": 5,
+      "fact": "Not published (no maker publishes failure data).",
+      "source": null
+    },
+    {
+      "criterion": "Serviceability",
+      "points": 2,
+      "fact": "No service kit or tool-free removal stated on the maker page.",
+      "source": "https://www.thetfordmarine.com/us/product/silence-plus-2g/"
+    },
+    {
+      "criterion": "Value and warranty",
+      "points": 5,
+      "fact": "Toilet from $1,747.50 + solenoid kit $51.31 (Fisheries, 15 Dec 2026); Tecma 2-year limited warranty.",
+      "source": "https://www.thetfordmarine.com/wp-content/uploads/2014/08/TecmaWarranty4-6-09.pdf"
+    }
+  ]
 }

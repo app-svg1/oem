@@ -45,8 +45,47 @@
       "url": "https://turningpointpropellers.com/_CONTENT/express-stainless-steel-boat-propellers.php"
     }
   ],
-  "score": null,
+  "score": 6.6,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Hole shot",
+      "points": 6,
+      "fact": "Scored on the Mach3 3-blade; stainless",
+      "source": "https://turningpointpropellers.com/_CONTENT/express-stainless-steel-boat-propellers.php"
+    },
+    {
+      "criterion": "Top speed",
+      "points": 9,
+      "fact": "Stainless 3-blade; aggressive pitch angles and sharp cup profiles",
+      "source": "https://turningpointpropellers.com/_CONTENT/express-stainless-steel-boat-propellers.php"
+    },
+    {
+      "criterion": "Cruise efficiency",
+      "points": 5,
+      "fact": "No fuel-flow data published by any propeller maker",
+      "source": null
+    },
+    {
+      "criterion": "Grip in turns",
+      "points": 7,
+      "fact": "Stainless 3-blade with sharp cup profiles",
+      "source": "https://turningpointpropellers.com/_CONTENT/express-stainless-steel-boat-propellers.php"
+    },
+    {
+      "criterion": "Durability",
+      "points": 9,
+      "fact": "TP17 stainless; MasterGuard hub kit with lifetime consumer warranty; finish not stated",
+      "source": "https://turningpointpropellers.com/_CONTENT/express-stainless-steel-boat-propellers.php"
+    },
+    {
+      "criterion": "Value",
+      "points": 3,
+      "fact": "Mach3 EX-1419 $595 (Modern Bike) + $56.99 hub = $652, 2.9x cheapest aluminum",
+      "source": "https://www.modernbike.com/turning-point-expressreg-mach3trade---right-hand---stainless-steel-propeller---ex-1419---3-blade---14.25-x-19-pitch"
+    }
+  ]
 }

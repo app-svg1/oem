@@ -30,8 +30,47 @@
       "url": "https://turningpointpropellers.com/_CONTENT/express-stainless-steel-boat-propellers.php"
     }
   ],
-  "score": null,
+  "score": 6.6,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Hole shot",
+      "points": 6,
+      "fact": "Stainless 3-blade Mach3",
+      "source": "https://turningpointpropellers.com/_CONTENT/express-stainless-steel-boat-propellers.php"
+    },
+    {
+      "criterion": "Top speed",
+      "points": 9,
+      "fact": "Stainless 3-blade Mach3 with sharp cup profiles",
+      "source": "https://turningpointpropellers.com/_CONTENT/express-stainless-steel-boat-propellers.php"
+    },
+    {
+      "criterion": "Cruise efficiency",
+      "points": 5,
+      "fact": "No fuel-flow data published by any propeller maker",
+      "source": null
+    },
+    {
+      "criterion": "Grip in turns",
+      "points": 7,
+      "fact": "Stainless 3-blade with cup",
+      "source": "https://turningpointpropellers.com/_CONTENT/express-stainless-steel-boat-propellers.php"
+    },
+    {
+      "criterion": "Durability",
+      "points": 9,
+      "fact": "TP17 stainless; MasterGuard hub kit with lifetime consumer warranty; finish not stated",
+      "source": "https://turningpointpropellers.com/_CONTENT/express-stainless-steel-boat-propellers.php"
+    },
+    {
+      "criterion": "Value",
+      "points": 3,
+      "fact": "10.5x13 $326.99 (Defender) + hub, about 2.8x the Hustler 10.5x13",
+      "source": "https://defender.com/en_us/turning-point-express-mach3-stainless-steel-propeller-31301312"
+    }
+  ]
 }

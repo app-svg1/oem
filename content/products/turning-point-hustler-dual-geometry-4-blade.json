@@ -30,8 +30,47 @@
       "url": "https://turningpointpropellers.com/_CONTENT/hustler-aluminum-boat-propellers.php"
     }
   ],
-  "score": null,
+  "score": 7.2,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Hole shot",
+      "points": 8,
+      "fact": "4 blades; two with variable rake and aggressive pitch for hole shot",
+      "source": "https://turningpointpropellers.com/_CONTENT/hustler-aluminum-boat-propellers.php"
+    },
+    {
+      "criterion": "Top speed",
+      "points": 6,
+      "fact": "Aluminum 4-blade; two offshore-style blades for speed",
+      "source": "https://turningpointpropellers.com/_CONTENT/hustler-aluminum-boat-propellers.php"
+    },
+    {
+      "criterion": "Cruise efficiency",
+      "points": 5,
+      "fact": "No fuel-flow data published by any propeller maker",
+      "source": null
+    },
+    {
+      "criterion": "Grip in turns",
+      "points": 8,
+      "fact": "4 blades; variable rake for cornering",
+      "source": "https://turningpointpropellers.com/_CONTENT/hustler-aluminum-boat-propellers.php"
+    },
+    {
+      "criterion": "Durability",
+      "points": 8,
+      "fact": "Squeeze-cast, Ultracoat powder coat, MasterGuard hub kit with lifetime consumer warranty",
+      "source": "https://turningpointpropellers.com/warranty/TP-Limited-Warranty.pdf"
+    },
+    {
+      "criterion": "Value",
+      "points": 10,
+      "fact": "LE-1515 $182 (Modern Bike) + $56.99 hub = $239, 1.07x cheapest 14 in aluminum",
+      "source": "https://www.modernbike.com/turning-point-hustlerreg---right-hand---aluminum-propeller---le-1515--4-blade---15-x-15-pitch"
+    }
+  ]
 }

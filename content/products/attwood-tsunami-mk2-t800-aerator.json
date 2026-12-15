@@ -38,8 +38,47 @@
       "url": "https://docs.navico.com/view/436738815/16/"
     }
   ],
-  "score": null,
+  "score": 5.4,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Flow",
+      "points": 7,
+      "fact": "ISO 12.0 V: 2142 LPH at 1 m vs 2694 LPH open, 79.5% (ABYC 13.6 V: 498/793 GPH).",
+      "source": "https://docs.navico.com/view/436738815/16/"
+    },
+    {
+      "criterion": "Priming underway",
+      "points": 2,
+      "fact": "No scoop, priming or airlock claim published.",
+      "source": "https://docs.navico.com/view/436738815/16/"
+    },
+    {
+      "criterion": "Durability",
+      "points": 5,
+      "fact": "Not published ('cooler-running motors' only).",
+      "source": "https://navico.com/news/attwood-launches-new-tsunami-aerator-mk2"
+    },
+    {
+      "criterion": "Debris handling",
+      "points": 6,
+      "fact": "Single-handed serviceable motor cartridge; no intake screen named.",
+      "source": "https://navico.com/news/attwood-launches-new-tsunami-aerator-mk2"
+    },
+    {
+      "criterion": "Noise and current draw",
+      "points": 8,
+      "fact": "2142 LPH (566 GPH) at 1 m on 2.5 A at 12.0 V: 226 GPH/A; noise not published.",
+      "source": "https://docs.navico.com/view/436738815/16/"
+    },
+    {
+      "criterion": "Value",
+      "points": 5,
+      "fact": "5650-4 $59.99 at Sportsman's Warehouse + 5622-6 cartridge $39.07 at Fisheries (15 Dec 2026): $0.175/GPH; warranty not published.",
+      "source": "https://www.sportsmans.com/fishing-gear-supplies/boat-accessories/attwood-tsunami-mk2-t800-aerator-straight-inlet-12v/p/1934343"
+    }
+  ]
 }

@@ -44,8 +44,41 @@
       "url": "https://www.garmin.com/en-US/p/709227/"
     }
   ],
-  "score": null,
+  "score": 6.1,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Sound quality",
+      "points": 5,
+      "fact": "Not judged: no published measure of sound quality",
+      "source": null
+    },
+    {
+      "criterion": "Output over noise",
+      "points": 8,
+      "fact": "90 dB + 75 W RMS = 108.8 dB",
+      "source": "https://www.garmin.com/en-US/p/709227/"
+    },
+    {
+      "criterion": "Sun, salt and water",
+      "points": 6,
+      "fact": "IP65 (5); 'tested... against salt fog, temperature, vibration and UV', no hours (+1)",
+      "source": "https://www.garmin.com/en-US/p/709227/"
+    },
+    {
+      "criterion": "Fit and install",
+      "points": 6,
+      "fact": "3.11 in depth clearance / 6.5 in = 0.48 (5); 5.35 in mounting diameter published (+1)",
+      "source": "https://www.garmin.com/en-US/p/709227/"
+    },
+    {
+      "criterion": "Value and warranty",
+      "points": 6,
+      "fact": "$369.99/pair (Garmin list) / 150 W = $2.47/W (4); 3-yr warranty (8)",
+      "source": "https://www.garmin.com/en-US/p/709227/"
+    }
+  ]
 }

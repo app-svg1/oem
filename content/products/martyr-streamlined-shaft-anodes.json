@@ -30,8 +30,41 @@
       "url": "https://martyranodes.com/wp-content/uploads/sites/13/2026/08/Martyr-Catalogue-2026-v5.pdf"
     }
   ],
-  "score": null,
+  "score": 8.7,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Protection level",
+      "points": 10,
+      "fact": "Rated for salt and brackish water; -1100 mV vs Cu/CuSO4.",
+      "source": "https://martyranodes.com/understanding-alloy-specifications/"
+    },
+    {
+      "criterion": "Alloy purity",
+      "points": 10,
+      "fact": "MIL-DTL-24779C(SH); composition limits published; each alloy batch lab-tested, traceable.",
+      "source": "https://martyranodes.com/understanding-alloy-specifications/"
+    },
+    {
+      "criterion": "Even wear",
+      "points": 5,
+      "fact": "Not published (no maker publishes wear data).",
+      "source": null
+    },
+    {
+      "criterion": "Fit and contact",
+      "points": 10,
+      "fact": "Scored on CMX07AL (1-1/2 in): sized bore; full shaft contact, retaining washers, stainless hardware.",
+      "source": "https://martyranodes.com/wp-content/uploads/sites/13/2026/08/Martyr-Catalogue-2026-v5.pdf"
+    },
+    {
+      "criterion": "Value",
+      "points": 8,
+      "fact": "CMX07AL $20.23 (Fisheries, 15 Dec 2026) / 0.66 lb = $30.7/lb; aluminum 1,225 Ah/lb.",
+      "source": "https://www.fisheriessupply.com/martyr-streamlined-shaft-anodes-aluminum/cmx07al"
+    }
+  ]
 }

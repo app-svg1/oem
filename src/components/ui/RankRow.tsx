@@ -114,7 +114,7 @@ export function RankRow({
                     large ? "text-accent-ink group-hover:text-accent-ink-deep" : "text-ink-muted",
                   )}
                 >
-                  #1 Pick
+                  Top score
                 </span>
                 <span className="font-body text-body-md font-semibold text-ink">{pick.name}</span>
               </div>
@@ -234,7 +234,7 @@ export function ProductRankRow({ product, rank, href, large }: ProductRankRowPro
             <span className="font-label text-label-caps uppercase text-ink-muted">
               {isTop && (
                 <>
-                  <span className="text-accent-ink group-hover:text-accent-ink-deep">#1 Pick</span>
+                  <span className="text-accent-ink group-hover:text-accent-ink-deep">Top score</span>
                   <span aria-hidden="true"> · </span>
                 </>
               )}
@@ -248,6 +248,8 @@ export function ProductRankRow({ product, rank, href, large }: ProductRankRowPro
         <div className="col-start-2 min-w-0 lg:col-span-4 lg:col-start-auto">
           {tested && product.verdict ? (
             <p className="font-body text-body-md text-pretty text-ink-muted">{product.verdict}</p>
+          ) : tested && product.scoreBasis === "specs" ? (
+            <p className="font-body text-body-md text-ink-muted">Score from maker specs, criterion by criterion.</p>
           ) : !tested ? (
             <p className="font-body text-body-md text-ink-muted">Not tested yet, so it has no score or rank.</p>
           ) : null}

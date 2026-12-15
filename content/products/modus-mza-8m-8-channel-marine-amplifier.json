@@ -87,8 +87,47 @@
       "url": "https://modusglobal.com/pages/warranty"
     }
   ],
-  "score": null,
+  "score": 7.5,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Measured power",
+      "points": 7,
+      "fact": "125 W x 8 at 4 ohm (9); supply voltage and THD at rated power not stated (-2)",
+      "source": "https://images.salsify.com/image/upload/s--k7-dGmkI--/po8wiqbopqrp87lldtdf.pdf"
+    },
+    {
+      "criterion": "Efficiency and draw",
+      "points": 9,
+      "fact": "1000 W total / 26 A max at 12 V = 38 W/A (maker's PREACT claim; internal battery covers peaks); idle not published",
+      "source": "https://images.salsify.com/image/upload/s--k7-dGmkI--/po8wiqbopqrp87lldtdf.pdf"
+    },
+    {
+      "criterion": "Heat handling",
+      "points": 9,
+      "fact": "Operating -20 to 70 C (8); thermal protection named (+1)",
+      "source": "https://images.salsify.com/image/upload/s--k7-dGmkI--/po8wiqbopqrp87lldtdf.pdf"
+    },
+    {
+      "criterion": "Noise and distortion",
+      "points": 8,
+      "fact": "S/N >100 dB (9); reference level not stated (-1)",
+      "source": "https://images.salsify.com/image/upload/s--k7-dGmkI--/po8wiqbopqrp87lldtdf.pdf"
+    },
+    {
+      "criterion": "Corrosion resistance",
+      "points": 5,
+      "fact": "'Weatherproof' mounted vertically, no IP code (4); sealed Deutsch-style connectors (+1)",
+      "source": "https://images.salsify.com/image/upload/s--k7-dGmkI--/po8wiqbopqrp87lldtdf.pdf"
+    },
+    {
+      "criterion": "Value and warranty",
+      "points": 6,
+      "fact": "$1,549.99 / 1000 W = $1.55/W (5); 2-yr warranty (6); 5.5 rounds to 6",
+      "source": "https://modusglobal.com/products/mza8m"
+    }
+  ]
 }

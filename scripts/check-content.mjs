@@ -118,8 +118,14 @@ for (const { file, data: p } of products) {
   if (!catBySlug.has(p.category)) err(`${file}: category "${p.category}" does not exist`);
   if (p.score !== null && p.score !== undefined) {
     if (typeof p.score !== "number" || p.score < 0 || p.score > 10) err(`${file}: score must be a number from 0 to 10`);
-    if (!p.testedOn) err(`${file}: has a score but no testedOn date. Only tested products get a score.`);
-    if (!p.verdict) err(`${file}: tested products need a verdict`);
+    // A score from maker specs carries its breakdown and needs no test date or verdict; a score from tests needs both.
+    if (p.scoreBasis === "specs") {
+      if (!Array.isArray(p.scoreBreakdown)) err(`${file}: a score from maker specs needs its scoreBreakdown`);
+    } else {
+      if (!p.testedOn) err(`${file}: has a score but no testedOn date. Only tested products get a score.`);
+      if (!p.verdict) err(`${file}: tested products need a verdict`);
+    }
+    if (p.scoreBasis !== undefined && !["specs", "tests"].includes(p.scoreBasis)) err(`${file}: scoreBasis must be "specs" or "tests"`);
     // How we rank promises every ranking shows when it was last updated.
     const cat = catBySlug.get(p.category);
     if (cat && !cat.lastUpdated) err(`${file}: is tested, so category "${p.category}" needs a lastUpdated date in categories.json`);
@@ -127,6 +133,29 @@ for (const { file, data: p } of products) {
       warn(`${file}: tested ${p.testedOn}, after category "${p.category}" lastUpdated ${cat.lastUpdated}`);
   } else if (p.verdict) {
     warn(`${file}: has a verdict but no score`);
+  }
+  // Score breakdown: one entry per criterion, 0–10 whole points, and the score must be their weighted average.
+  if (p.scoreBreakdown !== undefined && p.scoreBreakdown !== null) {
+    const cat = catBySlug.get(p.category);
+    if (!Array.isArray(p.scoreBreakdown)) err(`${file}: scoreBreakdown must be a list`);
+    else if (cat) {
+      const names = cat.criteria.map((k) => k.name);
+      const given = p.scoreBreakdown.map((b) => b.criterion);
+      for (const n of names) if (!given.includes(n)) err(`${file}: scoreBreakdown is missing criterion "${n}"`);
+      for (const g of given) if (!names.includes(g)) err(`${file}: scoreBreakdown criterion "${g}" is not in category "${p.category}"`);
+      if (new Set(given).size !== given.length) err(`${file}: scoreBreakdown repeats a criterion`);
+      let total = 0;
+      for (const b of p.scoreBreakdown) {
+        if (!Number.isInteger(b.points) || b.points < 0 || b.points > 10) err(`${file}: "${b.criterion}" points must be a whole number from 0 to 10`);
+        if (!b.fact) err(`${file}: "${b.criterion}" needs the fact its points come from`);
+        if (b.source !== null && !/^https?:\/\//.test(b.source ?? "")) err(`${file}: "${b.criterion}" source must be a URL or null`);
+        const k = cat.criteria.find((c) => c.name === b.criterion);
+        if (k) total += b.points * k.weight;
+      }
+      const expected = Math.round(total / 10) / 10;
+      if (p.score === null || p.score === undefined) err(`${file}: has a scoreBreakdown but no score (it should be ${expected})`);
+      else if (Math.abs(p.score - expected) > 1e-9) err(`${file}: score ${p.score} does not match its breakdown (${expected})`);
+    }
   }
   if (p.testLink && !postSlugs.has(p.testLink)) err(`${file}: testLink "${p.testLink}" is not a Field Study`);
   if (p.photo && !fs.existsSync(path.join(root, "..", "public", p.photo))) err(`${file}: photo ${p.photo} not found in /public`);

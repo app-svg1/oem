@@ -15,8 +15,47 @@
       "url": "https://www.abyssbattery.com"
     }
   ],
-  "score": null,
+  "score": 6.0,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Usable capacity",
+      "points": 10,
+      "fact": "Scored on PAB-9000 Deep-Drop: 148 Wh / 1.6 lb = 92.5 Wh/lb (4S lithium-ion, not LiFePO4)",
+      "source": "https://cdn.shopify.com/s/files/1/0473/7895/6441/files/ABYSS_Reel_Battery_User_Manual_Rev3_web.pdf"
+    },
+    {
+      "criterion": "Battery protection",
+      "points": 8,
+      "fact": "Overcharge, over-discharge, overcurrent, short circuit, temperature; no battery-side cold-charge cutoff (charger only)",
+      "source": "https://cdn.shopify.com/s/files/1/0473/7895/6441/files/ABYSS_Reel_Battery_User_Manual_Rev3_web.pdf"
+    },
+    {
+      "criterion": "Heat tolerance",
+      "points": 4,
+      "fact": "Charge 0-45 C (5); housing spray-sealed, connector not waterproof, no whole-unit IP (-1)",
+      "source": "https://cdn.shopify.com/s/files/1/0473/7895/6441/files/ABYSS_Reel_Battery_User_Manual_Rev3_web.pdf"
+    },
+    {
+      "criterion": "Capacity fade",
+      "points": 3,
+      "fact": "500+ cycles to 80% capacity",
+      "source": "https://cdn.shopify.com/s/files/1/0473/7895/6441/files/ABYSS_Reel_Battery_User_Manual_Rev3_web.pdf"
+    },
+    {
+      "criterion": "Monitoring accuracy",
+      "points": 4,
+      "fact": "Four-segment LED charge gauge only",
+      "source": "https://cdn.shopify.com/s/files/1/0473/7895/6441/files/ABYSS_Reel_Battery_User_Manual_Rev3_web.pdf"
+    },
+    {
+      "criterion": "Value and warranty",
+      "points": 3,
+      "fact": "$299.99 / 148 Wh = $2.03/Wh (2); 2-yr free replacement, then 35% off to year 5 (3); 2.5 rounds to 3",
+      "source": "https://www.abyssbattery.com/products/deep-drop-electric-fishing-reel-battery"
+    }
+  ]
 }

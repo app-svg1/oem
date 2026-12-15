@@ -43,8 +43,41 @@
       "url": "https://lencomarine.navico.com/trim/100-series-trim-tab-kits/"
     }
   ],
-  "score": null,
+  "score": 7.6,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Running attitude",
+      "points": 8,
+      "fact": "Adjustable electric tabs; Lenco sells Auto Glide automatic control",
+      "source": "https://defender.com/en_us/lenco-digital-auto-glide-kit-without-gps-antenna-or-network-single-actuator-15504-101"
+    },
+    {
+      "criterion": "Actuator speed",
+      "points": 7,
+      "fact": "Deploys 1 in every 2 s; 2-1/4 in stroke = about 4.5 s",
+      "source": "https://lencomarine.navico.com/trim/actuators/"
+    },
+    {
+      "criterion": "Durability",
+      "points": 8,
+      "fact": "5-year limited warranty",
+      "source": "https://lencomarine.navico.com/trim/100-series-trim-tab-kits/"
+    },
+    {
+      "criterion": "Install and controls",
+      "points": 7,
+      "fact": "Wiring only (4); LED indicator switch kit sold separately (3)",
+      "source": "https://defender.com/en_us/lenco-led-integrated-single-switch-kit-with-leds-15170-001"
+    },
+    {
+      "criterion": "Value and warranty",
+      "points": 7,
+      "fact": "17x12 kit $1,361.06 (Powerboat Supply) + switch $211.99 (Defender), 20-40 ft = $39/ft (6); 5 yr (8)",
+      "source": "https://powerboatsupply.com/trim-tabs/trim-tab-kits/lenco-17-x-12-extreme-duty-performance-trim-tab-kit-w-o-switch-kit-12v-15045101/"
+    }
+  ]
 }

@@ -34,8 +34,47 @@
       "url": "https://www.ittflowtechnologies.com/johnson-pump-marine/products/aqua-o2-cartridge-aerator-pumps/"
     }
   ],
-  "score": null,
+  "score": 3.7,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Flow",
+      "points": 2,
+      "fact": "800 GPH open flow only; no figure at any head.",
+      "source": "https://www.ittflowtechnologies.com/johnson-pump-marine/products/aqua-o2-cartridge-aerator-pumps/"
+    },
+    {
+      "criterion": "Priming underway",
+      "points": 2,
+      "fact": "No scoop, priming or airlock claim published.",
+      "source": "https://www.ittflowtechnologies.com/johnson-pump-marine/products/aqua-o2-cartridge-aerator-pumps/"
+    },
+    {
+      "criterion": "Durability",
+      "points": 5,
+      "fact": "Not published ('water-cooled motor for long service intervals' only).",
+      "source": "https://www.ittflowtechnologies.com/johnson-pump-marine/products/aqua-o2-cartridge-aerator-pumps/"
+    },
+    {
+      "criterion": "Debris handling",
+      "points": 6,
+      "fact": "All-in-one motor/impeller cartridge, easy to remove; no strainer named.",
+      "source": "https://www.ittflowtechnologies.com/johnson-pump-marine/products/aqua-o2-cartridge-aerator-pumps/"
+    },
+    {
+      "criterion": "Noise and current draw",
+      "points": 3,
+      "fact": "3.7 A at 12 V published, but no head-flow figure; noise not published.",
+      "source": "https://www.ittflowtechnologies.com/johnson-pump-marine/products/aqua-o2-cartridge-aerator-pumps/"
+    },
+    {
+      "criterion": "Value",
+      "points": 6,
+      "fact": "$75.78 + 800 GPH cartridge $61.09 (Fisheries, 15 Dec 2026); no head flow to price against; limited 3-year warranty.",
+      "source": "https://www.fisheriessupply.com/johnson-pump-aqua-o2-cartridge-aerator-pump-12v/10-13643-01"
+    }
+  ]
 }

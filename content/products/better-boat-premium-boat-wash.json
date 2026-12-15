@@ -34,8 +34,41 @@
       "url": "https://betterboat.com/products/premium-boat-soap-concentrate"
     }
   ],
-  "score": null,
+  "score": 6.8,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Cleaning power",
+      "points": 5,
+      "fact": "No maker publishes a measured cleaning test; not judgeable",
+      "source": null
+    },
+    {
+      "criterion": "Wax and coating safety",
+      "points": 9,
+      "fact": "Won't strip wax or sealant; gentle on cured wax, sealants and ceramic coatings",
+      "source": "https://betterboat.com/products/premium-boat-soap-concentrate"
+    },
+    {
+      "criterion": "Rinsing and spotting",
+      "points": 7,
+      "fact": "Rinses clean without film; 'formulated to be streak-free and spot-free'",
+      "source": "https://betterboat.com/products/premium-boat-soap-concentrate"
+    },
+    {
+      "criterion": "Cost per wash",
+      "points": 10,
+      "fact": "$47.99/gallon on maker site; 1 capful (about 1 oz) per gallon = $0.37 per gallon of wash water",
+      "source": "https://betterboat.com/products/premium-boat-soap-concentrate"
+    },
+    {
+      "criterion": "Label and ingredients",
+      "points": 3,
+      "fact": "1 capful (about 1 oz) per gallon; no ingredients or SDS; 'non-toxic' with no standard",
+      "source": "https://betterboat.com/products/premium-boat-soap-concentrate"
+    }
+  ]
 }

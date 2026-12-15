@@ -44,8 +44,53 @@
       "url": "https://www.rupes.com/product/marine-xc-300-fast-cut-compound/"
     }
   ],
-  "score": null,
+  "score": 6.5,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Cut",
+      "points": 8,
+      "fact": "XC-300 removes P1200/P1500 or finer marks on oxidized gelcoat and painted boats",
+      "source": "https://www.rupes.com/product/marine-xc-300-fast-cut-compound/"
+    },
+    {
+      "criterion": "Finish",
+      "points": 5,
+      "fact": "'Restores a brilliant gloss', but RUPES procedure ends with XF-500; on a dual-action",
+      "source": "https://www.rupes.com/product/marine-xc-300-fast-cut-compound/"
+    },
+    {
+      "criterion": "Machine handling",
+      "points": 8,
+      "fact": "LHR15 Mark V 2.35 kg (5.18 lb); dual-action",
+      "source": "https://www.rupes.com/product/random-orbital-polisher-bigfoot-lhr15-mark-v/"
+    },
+    {
+      "criterion": "Open time",
+      "points": 5,
+      "fact": "Not published by any maker in the category",
+      "source": null
+    },
+    {
+      "criterion": "Dust and cleanup",
+      "points": 3,
+      "fact": "No dust, sling or residue claim",
+      "source": "https://www.rupes.com/product/marine-xc-300-fast-cut-compound/"
+    },
+    {
+      "criterion": "Durability",
+      "points": 10,
+      "fact": "5-year extended warranty when registered after purchase",
+      "source": "https://www.rupes.com/product/random-orbital-polisher-bigfoot-lhr15-mark-v/"
+    },
+    {
+      "criterion": "Value",
+      "points": 5,
+      "fact": "Coverage per bottle or per hour not published by any maker",
+      "source": null
+    }
+  ]
 }

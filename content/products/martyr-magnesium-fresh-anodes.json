@@ -51,8 +51,41 @@
       "url": "https://martyranodes.com/martyr-zinc-less-smarter-corrosion-protection/"
     }
   ],
-  "score": null,
+  "score": 5.4,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Protection level",
+      "points": 2,
+      "fact": "Fresh water only; not recommended in salt or brackish water.",
+      "source": "https://martyranodes.com/anode-kit-finder/"
+    },
+    {
+      "criterion": "Alloy purity",
+      "points": 10,
+      "fact": "AZ91D; composition limits published; each alloy batch lab-tested.",
+      "source": "https://martyranodes.com/understanding-alloy-specifications/"
+    },
+    {
+      "criterion": "Even wear",
+      "points": 5,
+      "fact": "Not published (no maker publishes wear data).",
+      "source": null
+    },
+    {
+      "criterion": "Fit and contact",
+      "points": 10,
+      "fact": "Scored on CMX03M (1 in shaft): sized bore; full shaft contact, retaining washers.",
+      "source": "https://martyranodes.com/wp-content/uploads/sites/13/2026/08/Martyr-Catalogue-2026-v5.pdf"
+    },
+    {
+      "criterion": "Value",
+      "points": 2,
+      "fact": "CMX03M $30.78 (Fisheries, 15 Dec 2026) / 0.25 lb = $123/lb; capacity not published.",
+      "source": "https://www.fisheriessupply.com/martyr-streamlined-shaft-anodes-magnesium/cmx03m"
+    }
+  ]
 }

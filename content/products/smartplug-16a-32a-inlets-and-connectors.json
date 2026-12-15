@@ -20,8 +20,41 @@
       "url": "https://smartplug.com/harmonized-cord-w-smartplug-boat-side-connector-w-blunt-end/"
     }
   ],
-  "score": null,
+  "score": 6.4,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Connection heat",
+      "points": 8,
+      "fact": "Scored on harmonized cord C16123 (16 A, 12.5 m) with SmartPlug boat connector; 27x contact claim",
+      "source": "https://smartplug.com/faqs/"
+    },
+    {
+      "criterion": "Locking and strain relief",
+      "points": 8,
+      "fact": "Multi-point locking clips hold plug firmly (6); reduce movement (+2)",
+      "source": "https://smartplug.com/harmonized-cord-w-smartplug-boat-side-connector-w-blunt-end/"
+    },
+    {
+      "criterion": "Water and corrosion",
+      "points": 4,
+      "fact": "Integrated weatherproof seals, no IP rating for 16/32 A models; plain copper conductors",
+      "source": "https://smartplug.com/harmonized-cord-w-smartplug-boat-side-connector-w-blunt-end/"
+    },
+    {
+      "criterion": "Jacket durability",
+      "points": 3,
+      "fact": "'Heavy-duty harmonized cable, flexible, durable'; no jacket type or UV/abrasion claim",
+      "source": "https://smartplug.com/harmonized-cord-w-smartplug-boat-side-connector-w-blunt-end/"
+    },
+    {
+      "criterion": "Handling",
+      "points": 9,
+      "fact": "Push-in, no twisting (8); flexible cable claimed (+1)",
+      "source": "https://smartplug.com/harmonized-cord-w-smartplug-boat-side-connector-w-blunt-end/"
+    }
+  ]
 }

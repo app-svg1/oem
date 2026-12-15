@@ -34,8 +34,41 @@
       "url": "https://bennetttrimtabs.com/tech-help/faq/"
     }
   ],
-  "score": null,
+  "score": 5.0,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Running attitude",
+      "points": 8,
+      "fact": "Adjustable hydraulic tabs; AutoTrim Pro sets listed (ST12ATP)",
+      "source": "https://bennetttrimtabs.com/product/performance-sport-tab-systems/"
+    },
+    {
+      "criterion": "Actuator speed",
+      "points": 4,
+      "fact": "Bennett hydraulic manual: 8-10 s both tabs (two-actuator ST12 used)",
+      "source": "https://bennetttrimtabs.com/installManuals/owners_manual-052123.pdf"
+    },
+    {
+      "criterion": "Durability",
+      "points": 2,
+      "fact": "Actuator A1101ARC not named in Bennett's warranty table (only 'Classic hydraulic actuator')",
+      "source": "https://bennetttrimtabs.com/tech-help/the-bennett-warranty/"
+    },
+    {
+      "criterion": "Install and controls",
+      "points": 6,
+      "fact": "Pump and tubing inside (3); OBI indicator control option (3)",
+      "source": "https://bennetttrimtabs.com/product/performance-sport-tab-systems/"
+    },
+    {
+      "criterion": "Value and warranty",
+      "points": 4,
+      "fact": "No price found and no boat length published (2); controls 3 yr (6)",
+      "source": "https://bennetttrimtabs.com/product/performance-sport-tab-systems/"
+    }
+  ]
 }

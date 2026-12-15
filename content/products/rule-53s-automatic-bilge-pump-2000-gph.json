@@ -35,8 +35,47 @@
       "url": "https://www.xylem.com/siteassets/brand/rule/resources/specification/automatic-bilge-pumps-model-number-table-072424.pdf.pdf"
     }
   ],
-  "score": null,
+  "score": 5.5,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Real-world flow",
+      "points": 2,
+      "fact": "Only rated 2000 GPH published for the 53S; no head figure found.",
+      "source": "https://www.xylem.com/siteassets/brand/rule/resources/specification/automatic-bilge-pumps-model-number-table-072424.pdf.pdf"
+    },
+    {
+      "criterion": "Endurance",
+      "points": 6,
+      "fact": "Rule Automatic family: built-in thermal cut-off; no separate run-dry rating.",
+      "source": "https://www.xylem.com/en-us/products--services/pumps-packaged-pump-systems/pumps/submersible-pumps/bilge-pumps/automatic-bilge-pumps/"
+    },
+    {
+      "criterion": "Debris handling",
+      "points": 10,
+      "fact": "Rule Automatic family: snap-off strainer bases; no float.",
+      "source": "https://www.xylem.com/en-us/products--services/pumps-packaged-pump-systems/pumps/submersible-pumps/bilge-pumps/automatic-bilge-pumps/"
+    },
+    {
+      "criterion": "Current draw",
+      "points": 3,
+      "fact": "8.4 A at 12 V published, but no head-flow figure.",
+      "source": "https://www.xylem.com/siteassets/brand/rule/resources/specification/automatic-bilge-pumps-model-number-table-072424.pdf.pdf"
+    },
+    {
+      "criterion": "Install and service",
+      "points": 10,
+      "fact": "Automatic, no float; snap-off strainer base (family claim); 15 A fuse published.",
+      "source": "https://www.xylem.com/siteassets/brand/rule/resources/specification/automatic-bilge-pumps-model-number-table-072424.pdf.pdf"
+    },
+    {
+      "criterion": "Value and warranty",
+      "points": 6,
+      "fact": "$349.49 at Fisheries Supply (15 Dec 2026); no head flow to price against; 3-year warranty.",
+      "source": "https://www.fisheriessupply.com/rule-2000-gph-bilge-pump-automatic-model/53s"
+    }
+  ]
 }

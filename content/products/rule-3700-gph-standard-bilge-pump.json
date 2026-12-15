@@ -52,8 +52,47 @@
       "url": "https://www.xylem.com/en-us/brand/rule/"
     }
   ],
-  "score": null,
+  "score": 4.7,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Real-world flow",
+      "points": 7,
+      "fact": "2900 GPH at 3.35 ft (13.6 V, after break-in) vs 3700 rated: 78%.",
+      "source": "https://www.xylem.com/siteassets/brand/rule/resources/manual/rule-360-2000-standard-bilge-iom.pdf"
+    },
+    {
+      "criterion": "Endurance",
+      "points": 2,
+      "fact": "No thermal cut-off or run-dry rating found for 13A/14A.",
+      "source": "https://www.xylem.com/siteassets/brand/rule/resources/manual/rule-360-2000-standard-bilge-iom.pdf"
+    },
+    {
+      "criterion": "Debris handling",
+      "points": 2,
+      "fact": "Needs a float switch; no tool-free strainer claim found.",
+      "source": "https://www.xylem.com/siteassets/brand/rule/resources/technical-brochure/standard-bilge-pumps-model-number-table.pdf"
+    },
+    {
+      "criterion": "Current draw",
+      "points": 6,
+      "fact": "2900 GPH on 15.5 A at 12 V (IOM; current table says 10.1 A, higher used): 187 GPH/A.",
+      "source": "https://www.xylem.com/siteassets/brand/rule/resources/manual/rule-360-2000-standard-bilge-iom.pdf"
+    },
+    {
+      "criterion": "Install and service",
+      "points": 4,
+      "fact": "Separate Super Switch needed; 25 A fuse published.",
+      "source": "https://www.xylem.com/siteassets/brand/rule/resources/technical-brochure/standard-bilge-pumps-model-number-table.pdf"
+    },
+    {
+      "criterion": "Value and warranty",
+      "points": 8,
+      "fact": "13A pump $381.20 at Fisheries Supply (15 Dec 2026; 37A switch $75.53 extra): $0.131 per GPH; 3-year warranty.",
+      "source": "https://www.fisheriessupply.com/rule-3700-gph-gold-series-bilge-pump/13a"
+    }
+  ]
 }

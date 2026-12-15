@@ -34,8 +34,41 @@
       "url": "https://performancemetals.com/products/c1000a-streamlined-shaft-anode-1"
     }
   ],
-  "score": null,
+  "score": 6.2,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Protection level",
+      "points": 7,
+      "fact": "Rated for salt, brackish and fresh water; potential not published.",
+      "source": "https://performancemetals.com/products/c1000a-streamlined-shaft-anode-1"
+    },
+    {
+      "criterion": "Alloy purity",
+      "points": 4,
+      "fact": "Navalloy to MIL-DTL-24779; no composition limits or batch testing on the page.",
+      "source": "https://performancemetals.com/products/c1000a-streamlined-shaft-anode-1"
+    },
+    {
+      "criterion": "Even wear",
+      "points": 5,
+      "fact": "Not published (no maker publishes wear data).",
+      "source": null
+    },
+    {
+      "criterion": "Fit and contact",
+      "points": 10,
+      "fact": "1 in shaft; stainless hardware included, captured bolts.",
+      "source": "https://performancemetals.com/products/c1000a-streamlined-shaft-anode-1"
+    },
+    {
+      "criterion": "Value",
+      "points": 5,
+      "fact": "Maker list $8.99 (sold out, 15 Dec 2026) / 0.4 lb = $22.5/lb; no Ah/lb published.",
+      "source": "https://performancemetals.com/products/c1000a-streamlined-shaft-anode-1"
+    }
+  ]
 }

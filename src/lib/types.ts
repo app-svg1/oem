@@ -22,6 +22,8 @@ export type Criterion = {
   weight: number;
   /** What we measure and how, in a sentence. */
   description: string;
+  /** How evidence turns into 0–10 points on this criterion, shown on How we rank. */
+  rule?: string;
 };
 
 export type Category = {
@@ -83,6 +85,27 @@ export type Product = {
   testedOn: string | null;
   /** Slug of the Field Study that documents the test, or null. */
   testLink: string | null;
+  /**
+   * Points behind the score: one entry per category criterion, 0–10, with the fact and its source.
+   * When set, `score` must equal the weighted average of these points (the content checker enforces it).
+   */
+  scoreBreakdown?: ScorePoint[];
+  /**
+   * Where the breakdown's points come from: "specs" (the makers' published facts, scored by each
+   * criterion's rule) or "tests" (our test results). The site labels a "specs" score as such.
+   */
+  scoreBasis?: "specs" | "tests";
+};
+
+export type ScorePoint = {
+  /** A criterion name from the product's category, exactly as written in categories.json. */
+  criterion: string;
+  /** Whole points from 0 to 10, set by the criterion's rule. */
+  points: number;
+  /** The fact the points come from, in a short sentence. */
+  fact: string;
+  /** Where the fact was read, or null when the maker doesn't publish it. */
+  source: string | null;
 };
 
 export type ProType = "mobile" | "shop" | "both";

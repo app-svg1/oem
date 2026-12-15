@@ -107,6 +107,18 @@ export function getRankedProducts(categorySlug: string): Product[] {
   return getProductsForCategory(categorySlug).filter((p) => typeof p.score === "number" && Number.isFinite(p.score));
 }
 
+/**
+ * Rank numbers for products already in score order, with ties sharing a place (8.7, 8.7, 8.5 -> 1, 1, 3),
+ * so every product tied for the highest score is shown as the top score.
+ */
+export function ranksWithTies(products: Pick<Product, "score">[]): number[] {
+  return products.map((p, i) => {
+    let r = i;
+    while (r > 0 && products[r - 1].score === p.score) r--;
+    return r + 1;
+  });
+}
+
 /** The #1 pick, or undefined until at least one product has been tested. */
 export function getTopPick(categorySlug: string): Product | undefined {
   return getRankedProducts(categorySlug)[0];

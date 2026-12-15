@@ -87,8 +87,47 @@
       "url": "https://www.xylem.com/en-us/brand/rule/"
     }
   ],
-  "score": null,
+  "score": 8.7,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Real-world flow",
+      "points": 10,
+      "fact": "1005 GPH at 3.3 ft (1 m) vs 1100 GPH rated: 91%.",
+      "source": "https://www.xylem.com/siteassets/brand/rule/resources/manual/bilge-pump-standard-360-1100-gph.pdf"
+    },
+    {
+      "criterion": "Endurance",
+      "points": 6,
+      "fact": "Built-in thermal cut-off stated; no run-dry rating beyond normal auto switch-off.",
+      "source": "https://www.xylem.com/en-us/products--services/pumps-packaged-pump-systems/pumps/submersible-pumps/bilge-pumps/automatic-bilge-pumps/"
+    },
+    {
+      "criterion": "Debris handling",
+      "points": 10,
+      "fact": "Snap-off strainer base; no float, checks water by impeller load every 2.5 min.",
+      "source": "https://www.xylem.com/en-us/products--services/pumps-packaged-pump-systems/pumps/submersible-pumps/bilge-pumps/automatic-bilge-pumps/"
+    },
+    {
+      "criterion": "Current draw",
+      "points": 10,
+      "fact": "1005 GPH at 1 m on 3.7 A at 12 V: 272 GPH/A.",
+      "source": "https://www.xylem.com/siteassets/brand/rule/resources/manual/bilge-pump-standard-360-1100-gph.pdf"
+    },
+    {
+      "criterion": "Install and service",
+      "points": 10,
+      "fact": "Automatic, no float switch; push tabs to lift pump off base; 7.5 A fuse published.",
+      "source": "https://www.xylem.com/siteassets/brand/rule/resources/manual/bilge-pump-standard-360-1100-gph.pdf"
+    },
+    {
+      "criterion": "Value and warranty",
+      "points": 7,
+      "fact": "$161.57 at Fisheries Supply (15 Dec 2026): $0.161 per GPH at 1 m; Rule Automatic 3-year limited warranty.",
+      "source": "https://www.fisheriessupply.com/rule-1100-gph-low-voltage-automatic-bilge-pump-with-electronic-sensing-and-check-valve/27sa"
+    }
+  ]
 }

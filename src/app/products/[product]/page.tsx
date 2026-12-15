@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { InstallBand } from "@/components/category-product/InstallBand";
+import { ScoreBreakdown } from "@/components/category-product/ScoreBreakdown";
 import { inSentence } from "@/components/category-product/text";
 import {
   Arrow,
@@ -26,6 +27,7 @@ import {
   getProducts,
   getProductsForCategory,
   getProsForCategory,
+  ranksWithTies,
 } from "@/lib/content";
 import { formatDate, formatScore, pad2, plural } from "@/lib/format";
 import { site } from "@/lib/site";
@@ -87,7 +89,8 @@ export default async function ProductPage({ params }: Props) {
   // Same rule as the category page: only products with a tested score are ranked.
   const rankedInCategory = getProductsForCategory(category.slug).filter((p) => testedScore(p) !== null);
   const rankIndex = tested ? rankedInCategory.findIndex((p) => p.slug === product.slug) : -1;
-  const rank = rankIndex >= 0 ? rankIndex + 1 : null;
+  const ranks = ranksWithTies(rankedInCategory);
+  const rank = rankIndex >= 0 ? ranks[rankIndex] : null;
   const study = tested && product.testLink ? getFieldStudy(product.testLink) : undefined;
   const pros = getProsForCategory(category.slug);
   const catHref = categoryHref(category);
@@ -105,8 +108,8 @@ export default async function ProductPage({ params }: Props) {
   const longName = product.name.length > 40;
   // "Where it ranks": the top of the category's ranking, plus this product's own row if it ranks lower.
   const TOP = 3;
-  const rankWindow = rankedInCategory.slice(0, TOP).map((p, i) => ({ product: p, rank: i + 1 }));
-  if (rank !== null && rank > TOP) rankWindow.push({ product, rank });
+  const rankWindow = rankedInCategory.slice(0, TOP).map((p, i) => ({ product: p, rank: ranks[i] }));
+  if (rank !== null && rankIndex >= TOP) rankWindow.push({ product, rank });
 
   const productLd: Record<string, unknown> = {
     "@context": "https://schema.org",
@@ -207,7 +210,10 @@ export default async function ProductPage({ params }: Props) {
               <Ledger
                 columns={3}
                 items={[
-                  { label: "Score", value: tested ? <Score score={score} /> : "Not yet ranked" },
+                  {
+                    label: product.scoreBasis === "specs" ? "Score · from maker specs" : "Score",
+                    value: tested ? <Score score={score} /> : "Not yet ranked",
+                  },
                   {
                     label: "Tested on",
                     value: tested ? (product.testedOn ? formatDate(product.testedOn) : "Date not listed") : "Not tested yet",
@@ -256,6 +262,8 @@ export default async function ProductPage({ params }: Props) {
         </div>
       </section>
 
+      <ScoreBreakdown product={product} category={category} />
+
       {/* Specs, models and sources */}
       <section aria-labelledby="specs-title" className="bg-stone py-2xl">
         <div className="page-container grid grid-cols-1 gap-lg lg:grid-cols-12">
@@ -263,8 +271,10 @@ export default async function ProductPage({ params }: Props) {
             <SectionHeader id="specs-title" title="Specs" />
             <p className="max-w-[28rem] font-body text-body-md text-pretty text-ink-muted">
               As the maker publishes them
-              {product.specsCheckedOn ? `, checked ${formatDate(product.specsCheckedOn)}` : ""}. A score comes only from
-              testing, never from the spec sheet.
+              {product.specsCheckedOn ? `, checked ${formatDate(product.specsCheckedOn)}` : ""}.
+              {product.scoreBasis === "specs"
+                ? " The score above is set from the sourced facts in its breakdown, by the published rule for each criterion."
+                : " A score comes only from testing, never from the spec sheet."}
             </p>
           </div>
           <div className="flex flex-col gap-xl lg:col-span-8">

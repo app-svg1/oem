@@ -30,8 +30,41 @@
       "url": "https://images.salsify.com/image/upload/s--ESPsNnIX--/s32vav84mo6wlbvswz2f.pdf"
     }
   ],
-  "score": null,
+  "score": 6.8,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Sound quality",
+      "points": 5,
+      "fact": "Not judged: no published measure of sound quality",
+      "source": null
+    },
+    {
+      "criterion": "Output over noise",
+      "points": 10,
+      "fact": "90 dB + 150 W RMS = 111.8 dB",
+      "source": "https://images.salsify.com/image/upload/s--ESPsNnIX--/s32vav84mo6wlbvswz2f.pdf"
+    },
+    {
+      "criterion": "Sun, salt and water",
+      "points": 7,
+      "fact": "IP66 (6); water/salt spray resistance claimed, no test hours (+1)",
+      "source": "https://images.salsify.com/image/upload/s--ESPsNnIX--/s32vav84mo6wlbvswz2f.pdf"
+    },
+    {
+      "criterion": "Fit and install",
+      "points": 8,
+      "fact": "3.62 in depth / 8.8 in = 0.41 (7); 7.13 in cutout published (+1)",
+      "source": "https://images.salsify.com/image/upload/s--ESPsNnIX--/s32vav84mo6wlbvswz2f.pdf"
+    },
+    {
+      "criterion": "Value and warranty",
+      "points": 5,
+      "fact": "$699.99/pair / 300 W RMS = $2.33/W (4); 2-yr warranty (6)",
+      "source": "https://modusglobal.com/pages/warranty"
+    }
+  ]
 }

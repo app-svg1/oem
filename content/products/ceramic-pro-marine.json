@@ -38,8 +38,41 @@
       "url": "https://ceramicpro.com/marine-industry/"
     }
   ],
-  "score": null,
+  "score": 6.3,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Durability",
+      "points": 10,
+      "fact": "1-3 years above the waterline; warranty 3 years for new vessels (Platinum, Gold)",
+      "source": "https://ceramicpro.com/marine-industry/"
+    },
+    {
+      "criterion": "UV protection",
+      "points": 8,
+      "fact": "Uses 'UV inhibiting minerals' against aging and fading",
+      "source": "https://ceramicpro.com/marine-industry/"
+    },
+    {
+      "criterion": "Easy cleaning",
+      "points": 5,
+      "fact": "Hydrophobic, water carries dirt away; no measured figure",
+      "source": "https://ceramicpro.com/marine-industry/"
+    },
+    {
+      "criterion": "Application",
+      "points": 2,
+      "fact": "Trained and certified professionals only; owners cannot apply it",
+      "source": "https://ceramicpro.com/marine-industry/"
+    },
+    {
+      "criterion": "Value",
+      "points": 1,
+      "fact": "Not published: no price, usage or size; quote from installer only",
+      "source": null
+    }
+  ]
 }

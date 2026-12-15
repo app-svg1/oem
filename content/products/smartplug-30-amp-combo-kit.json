@@ -80,8 +80,41 @@
       "url": "https://smartplug.com/warranty/"
     }
   ],
-  "score": null,
+  "score": 7.6,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Connection heat",
+      "points": 8,
+      "fact": "Pins give over 27 times the contact area of twist-type connectors (maker's claim)",
+      "source": "https://smartplug.com/faqs/"
+    },
+    {
+      "criterion": "Locking and strain relief",
+      "points": 8,
+      "fact": "Push-in, side clips lock automatically (6); clips 'preventing pin stress from cord movement' (+2)",
+      "source": "https://smartplug.com/smartplug-combokit/"
+    },
+    {
+      "criterion": "Water and corrosion",
+      "points": 8,
+      "fact": "30A/125V inlet IP56 (6); 316 stainless (+1); nickel-plated brass pins (+1)",
+      "source": "https://smartplug.com/articles/smartplug-inlets-embody-safety-and-technology/"
+    },
+    {
+      "criterion": "Jacket durability",
+      "points": 5,
+      "fact": "No cord in the kit (fits the owner's existing cable): not applicable",
+      "source": "https://smartplug.com/smartplug-combokit/"
+    },
+    {
+      "criterion": "Handling",
+      "points": 8,
+      "fact": "Push-in, no twisting, fits only one way 'even in the dark'",
+      "source": "https://smartplug.com/smartplug-combokit/"
+    }
+  ]
 }

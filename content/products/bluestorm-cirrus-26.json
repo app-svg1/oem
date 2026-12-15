@@ -39,8 +39,47 @@
       "url": "https://bluestormusa.com/products/cirrus-27"
     }
   ],
-  "score": null,
+  "score": 5.7,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Inflation",
+      "points": 8,
+      "fact": "Type III performance, 26 lb; automatic plus jerk-to-inflate cord",
+      "source": "https://bluestormusa.com/products/cirrus-27"
+    },
+    {
+      "criterion": "Comfort",
+      "points": 5,
+      "fact": "No maker publishes comparable heat, weight-on-body or range-of-motion data",
+      "source": null
+    },
+    {
+      "criterion": "False-fire resistance",
+      "points": 6,
+      "fact": "Water-activated automatic; manual override cap included",
+      "source": "https://bluestormusa.com/products/cirrus-27"
+    },
+    {
+      "criterion": "Rearming and checks",
+      "points": 7,
+      "fact": "Manual: must open the cover to check arming (2); Cirrus/Cirro 26 rearm kit (5)",
+      "source": "https://cdn.shopify.com/s/files/1/0264/7130/1154/files/SL6F_Owners_Manual.pdf"
+    },
+    {
+      "criterion": "Durability and leaks",
+      "points": 2,
+      "fact": "Warranty term not found",
+      "source": "https://bluestormusa.com/products/cirrus-27"
+    },
+    {
+      "criterion": "Value",
+      "points": 1,
+      "fact": "$134.99 list, but rearm-kit price not found",
+      "source": null
+    }
+  ]
 }

@@ -29,8 +29,41 @@
       "url": "https://www.starbrite.com/products/star-brite-direct-release-boat-wash-plant-based-biodegradable-formula"
     }
   ],
-  "score": null,
+  "score": 3.7,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Cleaning power",
+      "points": 5,
+      "fact": "No maker publishes a measured cleaning test; not judgeable",
+      "source": null
+    },
+    {
+      "criterion": "Wax and coating safety",
+      "points": 3,
+      "fact": "No mention of waxed or ceramic-coated surfaces",
+      "source": "https://www.starbrite.com/products/star-brite-direct-release-boat-wash-plant-based-biodegradable-formula"
+    },
+    {
+      "criterion": "Rinsing and spotting",
+      "points": 3,
+      "fact": "No rinse or spot claim; says dry with a chamois to avoid water spots",
+      "source": "https://www.starbrite.com/products/star-brite-direct-release-boat-wash-plant-based-biodegradable-formula"
+    },
+    {
+      "criterion": "Cost per wash",
+      "points": 2,
+      "fact": "Dose in capfuls only (2-4 per gallon); no price on maker page",
+      "source": "https://www.starbrite.com/products/star-brite-direct-release-boat-wash-plant-based-biodegradable-formula"
+    },
+    {
+      "criterion": "Label and ingredients",
+      "points": 4,
+      "fact": "Capful dose; no ingredient list, 'no SDS available'; EPA Safer Choice Outdoor/Direct Release",
+      "source": "https://www.starbrite.com/products/star-brite-direct-release-boat-wash-plant-based-biodegradable-formula"
+    }
+  ]
 }

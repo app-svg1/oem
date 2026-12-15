@@ -39,8 +39,47 @@
       "url": "https://www.taylormadeproducts.com/products/fenders-and-buoys/boat-fenders/super-gard-fenders/"
     }
   ],
-  "score": null,
+  "score": 4.6,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Cushioning",
+      "points": 5,
+      "fact": "No maker publishes compression or resisting-force figures",
+      "source": null
+    },
+    {
+      "criterion": "Air retention",
+      "points": 5,
+      "fact": "No maker publishes pressure-loss figures",
+      "source": null
+    },
+    {
+      "criterion": "Abrasion resistance",
+      "points": 5,
+      "fact": "No maker publishes rubbing-cycle or skin-abrasion figures",
+      "source": null
+    },
+    {
+      "criterion": "Hull marking",
+      "points": 5,
+      "fact": "No maker publishes a gelcoat marking test",
+      "source": null
+    },
+    {
+      "criterion": "Sun and salt durability",
+      "points": 5,
+      "fact": "FAQ covers fenders that split or burst from normal use; no time limit stated",
+      "source": "https://www.taylormadeproducts.com/support/faqs/"
+    },
+    {
+      "criterion": "Value",
+      "points": 1,
+      "fact": "Price not checked: our lookup budget ran out",
+      "source": null
+    }
+  ]
 }

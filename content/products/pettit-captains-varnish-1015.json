@@ -43,8 +43,47 @@
       "url": "https://pettitpaint.com/media/5634/captians-varnish-product-data-sheet.pdf"
     }
   ],
-  "score": null,
+  "score": 6.4,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "UV durability",
+      "points": 5,
+      "fact": "PS latest 2 yr: gloss Very Good, colour Very Good; 2008-10 test 2 yr: integrity Fair-, gloss Poor (avg 5.25)",
+      "source": "https://www.practical-sailor.com/boat-maintenance/paints/exterior-wood-finish-update-at-2-years"
+    },
+    {
+      "criterion": "Moisture resistance",
+      "points": 5,
+      "fact": "No maker publishes a water, blush or blister test; not judgeable",
+      "source": null
+    },
+    {
+      "criterion": "Application",
+      "points": 6,
+      "fact": "40-90 F, recoat overnight, thin 5-10% on warm days; no numeric humidity limit; sand between coats",
+      "source": "https://pettitpaint.com/media/5634/captians-varnish-product-data-sheet.pdf"
+    },
+    {
+      "criterion": "Build per coat",
+      "points": 9,
+      "fact": "1.5 mils (38 um) dry per coat",
+      "source": "https://pettitpaint.com/media/5634/captians-varnish-product-data-sheet.pdf"
+    },
+    {
+      "criterion": "Upkeep",
+      "points": 8,
+      "fact": "Over sound varnish: wipe with 120 thinner, sand 180-220, at least two coats",
+      "source": "https://pettitpaint.com/media/5634/captians-varnish-product-data-sheet.pdf"
+    },
+    {
+      "criterion": "Value",
+      "points": 10,
+      "fact": "$68.95/quart (Hamilton Marine); 585 ft2/gal (14.4 m2/L) x 4 coats = $20.30 per m2",
+      "source": "https://shop.hamiltonmarine.com/products/pettit-paint-captain-s-varnish-with-ultra-violet-shield-quart-34694.html"
+    }
+  ]
 }

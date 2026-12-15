@@ -44,8 +44,41 @@
       "url": "https://images.salsify.com/image/upload/s--0_ulidpv--/jqk2pqxwcwxcnom2q4o0.pdf"
     }
   ],
-  "score": null,
+  "score": 4.0,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Sound quality",
+      "points": 5,
+      "fact": "Not judged: no published measure of sound quality",
+      "source": null
+    },
+    {
+      "criterion": "Output over noise",
+      "points": 4,
+      "fact": "90 dB sensitivity; only 'max 200 W' published, no RMS",
+      "source": "https://images.salsify.com/image/upload/s--0_ulidpv--/jqk2pqxwcwxcnom2q4o0.pdf"
+    },
+    {
+      "criterion": "Sun, salt and water",
+      "points": 3,
+      "fact": "'Water resistant, but never submerge'; no IP code or salt/UV statement",
+      "source": "https://images.salsify.com/image/upload/s--0_ulidpv--/jqk2pqxwcwxcnom2q4o0.pdf"
+    },
+    {
+      "criterion": "Fit and install",
+      "points": 8,
+      "fact": "2.63 in depth / 6.5 in = 0.40 (7); 5.59 in hole published (+1)",
+      "source": "https://images.salsify.com/image/upload/s--0_ulidpv--/jqk2pqxwcwxcnom2q4o0.pdf"
+    },
+    {
+      "criterion": "Value and warranty",
+      "points": 1,
+      "fact": "$90.99/pair, no RMS rating (1); warranty length not found on maker pages (1)",
+      "source": "https://bossaudio.com/products/791489250115"
+    }
+  ]
 }

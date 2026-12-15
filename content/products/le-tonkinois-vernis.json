@@ -38,8 +38,47 @@
       "url": "https://www.le-tonkinois.com/downloads-en.html?file=files/cto_layout/downloads/en/neue-version-17-09-2026-en/TM%20HS%20Le%20Tonkinois%20Vernis%20Engl%2009_2026.pdf"
     }
   ],
-  "score": null,
+  "score": 3.7,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "UV durability",
+      "points": 4,
+      "fact": "PS 2008-10 test 2 yr: integrity Fair+, gloss Fair- (avg 4.0); not in latest test",
+      "source": "https://www.practical-sailor.com/boat-maintenance/paints/the-best-marine-varnish-exterior-wood-finish-tests/"
+    },
+    {
+      "criterion": "Moisture resistance",
+      "points": 5,
+      "fact": "No maker publishes a water, blush or blister test; not judgeable",
+      "source": null
+    },
+    {
+      "criterion": "Application",
+      "points": 4,
+      "fact": "Recoat after 6-8 h (24 h preferred), brush undiluted; min 12 C, no max or humidity limit",
+      "source": "https://eco-logisch.nl/pdfupload/TM EN Le Tonkinois Vernis 7-2024.pdf"
+    },
+    {
+      "criterion": "Build per coat",
+      "points": 2,
+      "fact": "Not published: 30-50 ml/m2 wet, no dry film or solids",
+      "source": "https://www.le-tonkinois.com/downloads-en.html?file=files/cto_layout/downloads/en/neue-version-17-09-2026-en/TM%20HS%20Le%20Tonkinois%20Vernis%20Engl%2009_2026.pdf"
+    },
+    {
+      "criterion": "Upkeep",
+      "points": 2,
+      "fact": "Maintenance recoat not stated on data sheet",
+      "source": "https://eco-logisch.nl/pdfupload/TM EN Le Tonkinois Vernis 7-2024.pdf"
+    },
+    {
+      "criterion": "Value",
+      "points": 3,
+      "fact": "$59.99/L Original (Hamilton Marine), 20 m2/L per coat; coat count not stated",
+      "source": "https://shop.hamiltonmarine.com/departments/varnish--amp--coatings-|PN|PTV.html"
+    }
+  ]
 }

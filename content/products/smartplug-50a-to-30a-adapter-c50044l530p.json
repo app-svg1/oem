@@ -21,8 +21,41 @@
       "url": "https://smartplug.com/50a-smartplug-female-connector-to-30a-male-twist-type-connector/"
     }
   ],
-  "score": null,
+  "score": 7.2,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Connection heat",
+      "points": 8,
+      "fact": "Boat end is a 50A SmartPlug female connector (27x contact area claim)",
+      "source": "https://smartplug.com/faqs/"
+    },
+    {
+      "criterion": "Locking and strain relief",
+      "points": 9,
+      "fact": "Side-clip lock with stainless locking tips (6); clips cut cord-movement stress + strain-relief design (+3)",
+      "source": "https://smartplug.com/50a-smartplug-female-connector-to-30a-male-twist-type-connector/"
+    },
+    {
+      "criterion": "Water and corrosion",
+      "points": 5,
+      "fact": "Weatherproof, 'resists moisture, UV and corrosion', no IP rating (4); stainless locking tips (+1)",
+      "source": "https://smartplug.com/50a-smartplug-female-connector-to-30a-male-twist-type-connector/"
+    },
+    {
+      "criterion": "Jacket durability",
+      "points": 6,
+      "fact": "4 ft heavy-duty cable; construction 'resists UV exposure'; no abrasion claim or material",
+      "source": "https://smartplug.com/50a-smartplug-female-connector-to-30a-male-twist-type-connector/"
+    },
+    {
+      "criterion": "Handling",
+      "points": 8,
+      "fact": "SmartPlug push-in at the boat end",
+      "source": "https://smartplug.com/50a-smartplug-female-connector-to-30a-male-twist-type-connector/"
+    }
+  ]
 }

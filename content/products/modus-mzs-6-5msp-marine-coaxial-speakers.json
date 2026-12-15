@@ -92,8 +92,41 @@
       "url": "https://modusglobal.com/pages/warranty"
     }
   ],
-  "score": null,
+  "score": 6.4,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Sound quality",
+      "points": 5,
+      "fact": "Not judged: no published measure of sound quality",
+      "source": null
+    },
+    {
+      "criterion": "Output over noise",
+      "points": 8,
+      "fact": "87 dB + 100 W RMS = 107.0 dB max continuous",
+      "source": "https://images.salsify.com/image/upload/s--ESPsNnIX--/s32vav84mo6wlbvswz2f.pdf"
+    },
+    {
+      "criterion": "Sun, salt and water",
+      "points": 7,
+      "fact": "IP66 (6); 'resistant to water and salt spray', UV-resistant grille, no test hours (+1)",
+      "source": "https://images.salsify.com/image/upload/s--ESPsNnIX--/s32vav84mo6wlbvswz2f.pdf"
+    },
+    {
+      "criterion": "Fit and install",
+      "points": 8,
+      "fact": "2.68 in depth / 6.5 in = 0.41 (7); 5.08 in cutout published (+1)",
+      "source": "https://images.salsify.com/image/upload/s--ESPsNnIX--/s32vav84mo6wlbvswz2f.pdf"
+    },
+    {
+      "criterion": "Value and warranty",
+      "points": 5,
+      "fact": "$499.99/pair / 200 W RMS = $2.50/W (4); 2-yr limited warranty (6)",
+      "source": "https://modusglobal.com/pages/warranty"
+    }
+  ]
 }
