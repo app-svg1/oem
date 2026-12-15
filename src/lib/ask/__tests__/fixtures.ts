@@ -88,7 +88,7 @@ const problemGuides: ProblemGuide[] = [
     phrases: ["my boat is hazy", "chalky hull"],
     causes: ["Oxidized gelcoat from sun."],
     steps: [
-      { text: "Wash and test a small spot.", categories: [] },
+      { text: "Wash and test a small spot, about 2 feet square.", categories: [] },
       { text: "Cut the oxidation with compound.", categories: ["polishers-and-compounds"] },
       { text: "Protect it.", categories: ["ceramic-coatings"] },
     ],
@@ -106,6 +106,16 @@ const problemGuides: ProblemGuide[] = [
     pro: "a marine electrician",
   },
 ];
+
+problemGuides.push({
+  slug: "fuel-smell",
+  title: "Fuel smell",
+  phrases: ["smell gas"],
+  causes: ["A leak."],
+  steps: [{ text: "Don't start the engine.", categories: [] }],
+  level: "safety",
+  pro: "a marine mechanic",
+});
 
 const categoryGuides: CategoryGuide[] = [
   { category: "polishers-and-compounds", fixes: "Haze, chalk, light scratches.", doesntFix: "Deep gouges.", chooseBy: "Cut level and pad type." },

@@ -43,6 +43,7 @@ export function getCatalog(): Catalog {
   const schema = buildAnswerSchema(
     input.categories.map((c) => c.slug),
     input.problemGuides.map((g) => g.slug),
+    index.pros,
   );
   cached = { text, index, schema, tokenEstimate: estimateTokens(text) };
   return cached;

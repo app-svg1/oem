@@ -14,8 +14,11 @@ export type ModelAnswer = {
   guide: string;
 };
 
-/** Category and guide slugs are enums, so the model can't invent one. Products are checked after. */
-export function buildAnswerSchema(categorySlugs: string[], guideSlugs: string[]) {
+/**
+ * Category slugs, guide slugs and "who to hire" are enums, so the model can't invent one.
+ * Products are checked after.
+ */
+export function buildAnswerSchema(categorySlugs: string[], guideSlugs: string[], pros: string[]) {
   return {
     type: "object",
     additionalProperties: false,
@@ -55,7 +58,7 @@ export function buildAnswerSchema(categorySlugs: string[], guideSlugs: string[])
           options: { type: "array", description: "2 to 4 short tap-to-search answers.", items: { type: "string" } },
         },
       },
-      pro: { type: "string", description: 'Who to hire, e.g. "a marine electrician", or "".' },
+      pro: { type: "string", description: 'Who to hire, from the list, or "".', enum: ["", ...pros] },
       guide: {
         type: "string",
         description: 'Slug of the problem guide used, or "".',

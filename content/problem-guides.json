@@ -1019,11 +1019,11 @@
     ],
     "steps": [
       {
-        "text": "Get out of the water right away, swimming away from the dock or boat, and warn others.",
+        "text": "Get out of the water right away: swim away from the dock and boats, and climb out at the shore or a spot with no metal. Don't grab a metal ladder. Warn others to stay out.",
         "categories": []
       },
       {
-        "text": "Never jump in to help someone who may be shocked. Turn off shore power at the pedestal, throw them something that floats, and call 911.",
+        "text": "Don't jump in after someone who is being shocked. Throw them something that floats, cut the shore power at the pedestal or the dock's main breaker, and call 911.",
         "categories": []
       },
       {
@@ -1038,7 +1038,7 @@
       }
     ],
     "level": "safety",
-    "pro": "911 in an emergency, then a marine electrician"
+    "pro": "a marine electrician"
   },
   {
     "slug": "electrical-burning-smell",
@@ -1446,7 +1446,7 @@
         "categories": []
       },
       {
-        "text": "Taste a drop: salty water points to a leak from the sea; fresh water points to rain or the freshwater tank.",
+        "text": "Look and sniff first: a fuel smell means stop and see the fuel smell guide, and an oil or fuel sheen means don't pump it overboard. To tell sea water from rain or freshwater-tank water, use a salinity test strip or ask your marina to test a sample.",
         "categories": []
       },
       {
@@ -1551,7 +1551,7 @@
     ],
     "steps": [
       {
-        "text": "Taste it: salty means sea water, fresh means rain or the freshwater system.",
+        "text": "Look and sniff first: a fuel smell means stop and see the fuel smell guide, and an oil or fuel sheen means don't pump it overboard. To tell sea water from rain or freshwater-tank water, use a salinity test strip or ask your marina to test a sample.",
         "categories": []
       },
       {
@@ -2301,15 +2301,15 @@
         "categories": []
       },
       {
-        "text": "On inboard and sterndrive boats, run the bilge blower at least four minutes before starting, and sniff the engine space every time.",
-        "categories": [
-          "blowers"
-        ]
-      },
-      {
         "text": "Have a mechanic find and fix the leak before using the boat. Fuel hoses and fittings need marine-rated parts.",
         "categories": [
           "plumbing-parts"
+        ]
+      },
+      {
+        "text": "Once the leak is found and fixed, on inboard and sterndrive boats run the bilge blower at least 4 minutes before every start, and sniff the engine space each time.",
+        "categories": [
+          "blowers"
         ]
       },
       {
@@ -2437,7 +2437,7 @@
         ]
       },
       {
-        "text": "In Florida, children under 6 must wear a life jacket while a boat under 26 ft is underway.",
+        "text": "In Florida, children under 6 must wear a USCG-approved life jacket on a boat under 26 ft while it's underway. In a state with no rule of its own, the federal rule says children under 13 must wear one on a moving boat unless they're in an enclosed cabin.",
         "categories": [
           "life-jackets"
         ]
@@ -2589,7 +2589,7 @@
         "categories": []
       }
     ],
-    "level": "safety",
+    "level": "pro",
     "pro": "a marine electronics installer for VHF and beacons",
     "notCovered": [
       "VHF radios",
@@ -2631,7 +2631,7 @@
         ]
       },
       {
-        "text": "Have someone besides the driver watch the rider. Florida requires an observer and doesn't allow towing at night.",
+        "text": "Watch the rider at all times. Florida law requires either an observer on board besides the driver or a wide-angle rear-view mirror, and doesn't allow towing from 30 minutes after sunset to 30 minutes before sunrise. Check the FWC rules before you go.",
         "categories": []
       },
       {

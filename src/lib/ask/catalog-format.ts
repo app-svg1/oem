@@ -4,6 +4,7 @@
  */
 import type { Category, Department, Product } from "../types";
 import type { CategoryGuide, ProblemGuide } from "./types";
+import { SAFETY_PROS } from "./safety.ts";
 
 export type CatalogFieldStudy = { slug: string; title: string; shortAnswer: string };
 
@@ -16,7 +17,13 @@ export type CatalogInput = {
   fieldStudies: CatalogFieldStudy[];
 };
 
-export type IndexedCategory = { slug: string; name: string; href: string };
+export type IndexedCategory = {
+  slug: string;
+  name: string;
+  href: string;
+  /** The category's catalog block, so numbers the model takes from it can be checked. */
+  text: string;
+};
 
 export type IndexedProduct = {
   slug: string;
@@ -28,9 +35,17 @@ export type IndexedProduct = {
   why?: string;
   score: number | null;
   topScore: boolean;
+  /** The product's catalog line, so numbers the model takes from it can be checked. */
+  line: string;
 };
 
-export type IndexedGuide = { slug: string; level: ProblemGuide["level"]; pro?: string };
+export type IndexedGuide = {
+  slug: string;
+  level: ProblemGuide["level"];
+  pro?: string;
+  /** The guide's catalog text, so numbers the model takes from it can be checked. */
+  text: string;
+};
 
 export type CatalogIndex = {
   categories: Map<string, IndexedCategory>;
@@ -40,6 +55,8 @@ export type CatalogIndex = {
   brands: string[];
   /** True when at least one product has a published score. */
   anyScores: boolean;
+  /** Every "who to hire" the answer may name: the guides' pros and the safety copy's. Sorted. */
+  pros: string[];
 };
 
 const MAX_SPECS = 6;
@@ -148,8 +165,12 @@ export function buildCatalogIndex(
   input: CatalogInput,
   hrefFor: (c: Pick<Category, "slug" | "department">) => string,
 ): CatalogIndex {
+  const guideBy = new Map(input.categoryGuides.map((g) => [g.category, g]));
   const categories = new Map<string, IndexedCategory>(
-    input.categories.map((c) => [c.slug, { slug: c.slug, name: c.name, href: hrefFor(c) }]),
+    input.categories.map((c) => [
+      c.slug,
+      { slug: c.slug, name: c.name, href: hrefFor(c), text: formatCategoryBlock(c, guideBy.get(c.slug)) },
+    ]),
   );
   const best = new Map<string, number>();
   for (const p of input.products) {
@@ -167,13 +188,18 @@ export function buildCatalogIndex(
       photo: p.photo ?? null,
       score,
       topScore: score !== null && best.get(p.category) === score,
+      line: formatProductLine(p),
     };
     if (p.photoAlt) item.photoAlt = p.photoAlt;
     if (why) item.why = why.length > 220 ? `${why.slice(0, 217).trimEnd()}...` : why;
     products.set(p.slug, item);
   }
   const guides = new Map<string, IndexedGuide>(
-    input.problemGuides.map((g) => [g.slug, g.pro ? { slug: g.slug, level: g.level, pro: g.pro } : { slug: g.slug, level: g.level }]),
+    input.problemGuides.map((g) => {
+      const text = formatProblemGuide(g);
+      return [g.slug, g.pro ? { slug: g.slug, level: g.level, pro: g.pro, text } : { slug: g.slug, level: g.level, text }];
+    }),
   );
-  return { categories, products, guides, brands: brandsOf(input.products), anyScores: best.size > 0 };
+  const pros = [...new Set([...input.problemGuides.map((g) => flat(g.pro)), ...SAFETY_PROS].filter(Boolean))].sort();
+  return { categories, products, guides, brands: brandsOf(input.products), anyScores: best.size > 0, pros };
 }

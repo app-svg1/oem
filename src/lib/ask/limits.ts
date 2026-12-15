@@ -56,3 +56,23 @@ export function clientIp(headers: Headers): string {
   const first = fwd?.split(",")[0]?.trim();
   return first || headers.get("x-real-ip")?.trim() || "unknown";
 }
+
+/**
+ * Requests per minute per IP from ASK_RATE_LIMIT: a positive number sets it, "0" turns the limit
+ * off (for evals against a local server), anything else keeps the default.
+ */
+export function rateLimitFromEnv(value: string | undefined, fallback: number): number | null {
+  const v = value?.trim();
+  if (!v || !/^\d+$/.test(v)) return fallback;
+  const n = Number(v);
+  return n === 0 ? null : n;
+}
+
+/** The work's result, or the fallback when it takes longer than ms or fails. Never rejects. */
+export function withDeadline<T>(work: Promise<T>, ms: number, fallback: T): Promise<T> {
+  let timer: ReturnType<typeof setTimeout> | undefined;
+  const late = new Promise<T>((resolve) => {
+    timer = setTimeout(() => resolve(fallback), ms);
+  });
+  return Promise.race([work.catch(() => fallback), late]).finally(() => clearTimeout(timer));
+}

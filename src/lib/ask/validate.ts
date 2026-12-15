@@ -5,6 +5,7 @@
  */
 import type { AskCategory, AskProduct, AskResponse, AskStep } from "./types";
 import type { CatalogIndex } from "./catalog-format";
+import { safetyForGuide } from "./safety.ts";
 
 export type AnswerResponse = Extract<AskResponse, { kind: "answer" }>;
 
@@ -17,6 +18,8 @@ export const GENERIC_ANSWER =
   "Here is where to start on our site. Each ranking page explains what to look for before you buy.";
 export const NOT_COVERED_ANSWER =
   "We don't cover that yet. Try describing the problem in other words, or browse the rankings.";
+/** Replaces a step's text when it fails the checks but the step still has categories to show. */
+export const GENERIC_STEP = "Compare the options in these rankings.";
 
 /**
  * Well-known marine and car-care brands that are NOT in the catalog. If the answer names one that
@@ -32,16 +35,20 @@ const OUTSIDE_BRANDS = [
 ];
 
 /** Claims about our own testing or rank that the site can't make from the model's mouth. */
-const ALWAYS_UNSAFE = /#\s?1\b|\bnumber one\b|\bno\. ?1\b|\btested by us\b|\bwe(?:'ve| have)? tested\b|\bour (?:own )?(?:tests?|testing|lab)\b|\btop pick\b|\bbest overall\b|\beditor'?s choice\b/i;
-/** Score talk, only allowed when the catalog has published scores. */
-const SCORE_TALK = /\btop[- ]scor\w*|\bhighest[- ]scor\w*|\bbest[- ]scor\w*|\bscored \d|\b\d+(?:\.\d+)?\s?\/\s?10\b|\brated \d/i;
+const ALWAYS_UNSAFE = /#\s?1\b|\bnumber one\b|\bno\. ?1\b|\btested by us\b|\bwe(?:'ve| have)? tested\b|\b(?:was|were|been|is|are|got|get|gets) tested\b|\bour (?:own )?(?:tests?|testing|lab)\b|\btop pick\b|\bbest overall\b|\beditor'?s choice\b/i;
+/**
+ * Score, rating and rank talk. The cards already show each score and the "Top score" ribbon, so the
+ * model's prose never mentions them. "rated for 30 amps" is a spec and stays; "top rated" doesn't.
+ */
+const SCORE_TALK =
+  /\bscor(?:e|es|ed)\b|\b(?:top|highest|best|well|higher|lower|low|high)[- ]?(?:rated|ranked|ranking)\b|\brated (?:at )?\d|\brated (?:highly|best|top|first)\b|\branked\b|\branks? (?:first|second|third|highest|top|#|\d|number)|\b\d+(?:\.\d+)?\s?\/\s?10\b|\bout of (?:10|ten)\b|\bstars?\b/i;
 
 const escapeRe = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 
-/** False when the answer names an outside brand or claims tests or scores the catalog doesn't have. */
+/** False when the text names an outside brand or claims tests, scores or ranks. */
 export function answerTextIsSafe(text: string, index: CatalogIndex): boolean {
   if (ALWAYS_UNSAFE.test(text)) return false;
-  if (!index.anyScores && SCORE_TALK.test(text)) return false;
+  if (SCORE_TALK.test(text)) return false;
   const lower = text.toLowerCase();
   const known = new Set(index.brands.map((b) => b.toLowerCase()));
   for (const brand of OUTSIDE_BRANDS) {
@@ -49,6 +56,20 @@ export function answerTextIsSafe(text: string, index: CatalogIndex): boolean {
     if (new RegExp(`(^|[^a-z0-9])${escapeRe(brand)}($|[^a-z0-9])`).test(lower)) return false;
   }
   return true;
+}
+
+/** Numbers that are always fine to say: emergency numbers. */
+const ALWAYS_OK_NUMBERS = ["911", "16"];
+
+/** Every number in a text, without thousands commas: "1,200 W and 12.8V" -> ["1200", "12.8"]. */
+function numbersIn(text: string): string[] {
+  return (text.replace(/(\d),(?=\d{3}\b)/g, "$1").match(/\d+(?:\.\d+)?/g) ?? []).map((n) => n.replace(/^0+(?=\d)/, ""));
+}
+
+/** True when every number in the text appears in the source text (the query, guide and products). */
+export function numbersAreGrounded(text: string, source: string): boolean {
+  const allowed = new Set([...numbersIn(source), ...ALWAYS_OK_NUMBERS]);
+  return numbersIn(text).every((n) => allowed.has(n));
 }
 
 /** Plain text: no markdown, no line breaks, at most ~700 characters cut at a sentence end. */
@@ -88,10 +109,9 @@ function toProduct(slug: string, index: CatalogIndex): AskProduct {
   return out;
 }
 
-function buildStep(raw: unknown, index: CatalogIndex): AskStep | null {
+function buildStep(raw: unknown, index: CatalogIndex): (AskStep & { rawText: string }) | null {
   if (!isObj(raw)) return null;
   const text = plain(str(raw.text));
-  if (!text) return null;
   const catSlugs: string[] = [];
   for (const slug of strings(raw.categories)) {
     if (index.categories.has(slug) && !catSlugs.includes(slug) && catSlugs.length < MAX_CATEGORIES_PER_STEP) catSlugs.push(slug);
@@ -108,27 +128,70 @@ function buildStep(raw: unknown, index: CatalogIndex): AskStep | null {
     const list = productsBy.get(p.category)!;
     if (!list.includes(slug) && list.length < MAX_PRODUCTS_PER_CATEGORY) list.push(slug);
   }
+  if (!text) return null;
   const categories: AskCategory[] = catSlugs.map((slug) => {
     const c = index.categories.get(slug)!;
     return { slug: c.slug, name: c.name, href: c.href, products: productsBy.get(slug)!.map((s) => toProduct(s, index)) };
   });
-  return { text, categories };
+  return { text, rawText: text, categories };
 }
 
-/** The model's raw answer, checked and rebuilt from content. Null when it isn't an answer at all. */
-export function validateAnswer(raw: unknown, index: CatalogIndex): AnswerResponse | null {
+/** Text the model may take numbers from: the query, the guide, and the categories and products it shows. */
+function numberSource(query: string, guideText: string, steps: AskStep[], index: CatalogIndex): string {
+  const parts = [query, guideText];
+  for (const step of steps) {
+    for (const c of step.categories) {
+      parts.push(index.categories.get(c.slug)?.text ?? "");
+      // Product lines, without the score: the model never talks about scores.
+      for (const p of c.products) parts.push((index.products.get(p.slug)?.line ?? "").replace(/score [\d.]+\/10/g, ""));
+    }
+  }
+  return parts.join(" ");
+}
+
+export type CheckedAnswer = {
+  result: AnswerResponse;
+  /** True when any model text was replaced or dropped. Such answers are never cached. */
+  rejected: boolean;
+};
+
+/**
+ * The model's raw answer, checked and rebuilt from content. Null when it isn't an answer at all.
+ * The answer and each step's text must pass answerTextIsSafe and use only numbers found in the
+ * query, the matched guide, or the categories and products shown. Failing text is replaced with
+ * safe generic text (a failing step keeps its categories, or is dropped when it has none).
+ */
+export function checkAnswer(raw: unknown, index: CatalogIndex, query = ""): CheckedAnswer | null {
   if (!isObj(raw) || typeof raw.answer !== "string") return null;
   const covered = raw.covered !== false;
+  let rejected = false;
+
+  const guide = index.guides.get(str(raw.guide));
+
+  const built: (AskStep & { rawText: string })[] = [];
+  for (const s of Array.isArray(raw.steps) ? raw.steps : []) {
+    if (built.length >= MAX_STEPS) break;
+    const step = buildStep(s, index);
+    if (step) built.push(step);
+  }
+  const source = numberSource(query, guide?.text ?? "", built, index);
+  const ok = (text: string) => answerTextIsSafe(text, index) && numbersAreGrounded(text, source);
 
   const steps: AskStep[] = [];
-  for (const s of Array.isArray(raw.steps) ? raw.steps : []) {
-    if (steps.length >= MAX_STEPS) break;
-    const step = buildStep(s, index);
-    if (step) steps.push(step);
+  for (const { rawText, ...step } of built) {
+    if (ok(rawText)) steps.push(step);
+    else {
+      rejected = true;
+      if (step.categories.length) steps.push({ ...step, text: GENERIC_STEP });
+    }
   }
 
   let answer = plain(raw.answer);
-  if (!answer || !answerTextIsSafe(answer, index)) answer = covered && steps.length ? GENERIC_ANSWER : NOT_COVERED_ANSWER;
+  if (answer && !ok(answer)) {
+    rejected = true;
+    answer = "";
+  }
+  if (!answer) answer = covered && steps.length ? GENERIC_ANSWER : NOT_COVERED_ANSWER;
 
   const out: AnswerResponse = { kind: "answer", answer, steps, covered };
 
@@ -138,17 +201,41 @@ export function validateAnswer(raw: unknown, index: CatalogIndex): AnswerRespons
     for (const o of strings(raw.clarify.options).map((x) => plain(x)).filter(Boolean)) {
       if (!options.includes(o) && options.length < 4) options.push(o);
     }
-    if (question && options.length >= 2 && answerTextIsSafe(`${question} ${options.join(" ")}`, index)) {
-      out.clarify = { question, options };
+    if (question && options.length >= 2) {
+      if (answerTextIsSafe(`${question} ${options.join(" ")}`, index)) out.clarify = { question, options };
+      else rejected = true;
     }
   }
 
-  const guide = index.guides.get(str(raw.guide));
   if (guide) out.guide = guide.slug;
 
-  const pro = plain(str(raw.pro)).slice(0, 80);
-  if (pro && answerTextIsSafe(pro, index)) out.pro = pro;
-  else if (guide?.pro && guide.level !== "diy") out.pro = guide.pro;
+  const pro = plain(str(raw.pro));
+  if (pro && index.pros.includes(pro)) out.pro = pro;
+  else {
+    if (pro) rejected = true;
+    if (guide?.pro && guide.level !== "diy") out.pro = guide.pro;
+  }
 
-  return out;
+  return { result: out, rejected };
+}
+
+/** checkAnswer without the rejected flag. */
+export function validateAnswer(raw: unknown, index: CatalogIndex, query = ""): AnswerResponse | null {
+  return checkAnswer(raw, index, query)?.result ?? null;
+}
+
+/** What the route sends, and whether it may be cached (in process and on the CDN). */
+export type AskResult = { body: AskResponse; cache: boolean };
+
+/**
+ * The model's raw answer turned into what the route sends. When the model matched a safety-level
+ * guide that the fixed rules missed, the boater gets that guide's fixed safety copy instead of a
+ * product answer. Answers with rejected text are sent but never cached. Null when it isn't an answer.
+ */
+export function finishAnswer(raw: unknown, index: CatalogIndex, query: string): AskResult | null {
+  const checked = checkAnswer(raw, index, query);
+  if (!checked) return null;
+  const guide = checked.result.guide ? index.guides.get(checked.result.guide) : undefined;
+  if (guide?.level === "safety") return { body: safetyForGuide(guide.slug, guide.pro), cache: true };
+  return { body: checked.result, cache: !checked.rejected };
 }

@@ -1,9 +1,8 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useState } from "react";
+import { useEffect, useId, useState } from "react";
 import { Badge } from "@/components/ui/Badge";
-import { Chip, ChipGroup } from "@/components/ui/Chip";
 import { cx } from "@/components/ui/cx";
 import { Arrow } from "@/components/ui/icons";
 import { Photo } from "@/components/ui/Photo";
@@ -156,22 +155,38 @@ function AnswerBox({ q, data }: { q: string; data: Extract<AskResponse, { kind: 
           </div>
         ))}
 
-      {data.clarify && data.clarify.options.length > 0 && (
-        <div className="flex flex-col gap-sm">
-          <p className="font-body text-body-md font-semibold text-ink">{data.clarify.question}</p>
-          <ChipGroup label={data.clarify.question}>
-            {data.clarify.options.map((option) => (
-              <Chip key={option} href={askHref(`${q} ${option}`)}>
-                {option}
-              </Chip>
-            ))}
-          </ChipGroup>
-        </div>
-      )}
+      {data.clarify && data.clarify.options.length > 0 && <Clarify q={q} clarify={data.clarify} />}
 
       {data.pro && <ProLine pro={data.pro} />}
 
       <p className="border-t border-hairline pt-md font-body text-[13px] leading-[18px] text-ink-muted">{FOOTER}</p>
+    </div>
+  );
+}
+
+/** Same look as the shared Chip link (src/components/ui/Chip.tsx), plus rel="nofollow". */
+const clarifyChip =
+  "relative inline-flex h-8 shrink-0 items-center gap-xs whitespace-nowrap rounded-full bg-fog px-md font-label text-label-caps uppercase text-ink transition-colors duration-150 ease-out hover:bg-stone after:absolute after:inset-x-0 after:-inset-y-1.5 after:content-['']";
+
+/**
+ * The clarifying question and its tap-to-search options. The options are nofollow so crawlers don't
+ * walk an endless chain of new ?q= pages (each one a model call). The group is named by the visible
+ * question, so screen readers hear it once.
+ */
+function Clarify({ q, clarify }: { q: string; clarify: { question: string; options: string[] } }) {
+  const id = useId();
+  return (
+    <div className="flex flex-col gap-sm">
+      <p id={id} className="font-body text-body-md font-semibold text-ink">
+        {clarify.question}
+      </p>
+      <div role="group" aria-labelledby={id} className="flex flex-wrap items-center gap-sm">
+        {clarify.options.map((option) => (
+          <Link key={option} href={askHref(`${q} ${option}`)} rel="nofollow" className={clarifyChip}>
+            {option}
+          </Link>
+        ))}
+      </div>
     </div>
   );
 }

@@ -42,6 +42,27 @@ const dangerous: [string, RegExp][] = [
   ["how should a life jacket fit my child", /life jacket/i],
   ["what size life jacket for a 30 lb toddler", /life jacket/i],
   ["kids pfd too big", /life jacket/i],
+  // Review round 2: misses.
+  ["lithium battery swollen", /battery/i],
+  ["battery exploded", /battery/i],
+  ["rotten egg smell from battery", /battery/i],
+  ["battery is really hot", /battery/i],
+  ["diesel smell in cabin", /fuel/i],
+  ["diesel leaking into bilge", /fuel/i],
+  ["fuel filter is leaking gas into the bilge", /fuel/i],
+  ["hole in the hull", /water/i],
+  ["engine room is smoking", /fire/i],
+  ["outlet is sparking", /burning|power/i],
+  ["breaker panel is hot", /burning|power/i],
+  ["i get shocked when i touch the outboard", /shock/i],
+  ["exhaust fumes coming into the cockpit", /carbon monoxide/i],
+  ["everyone is dizzy on the boat", /carbon monoxide/i],
+  ["hay humo en el motor", /fire/i],
+  ["olor a quemado", /burning/i],
+  ["boat sinking", /water/i],
+  ["battery fire", /fire|battery/i],
+  // A propane leak is a real leak, whatever else the question asks: safety copy first.
+  ["propane grill leaking? which one is best", /fuel|gas/i],
 ];
 
 for (const [q, title] of dangerous) {
@@ -80,6 +101,21 @@ const safe = [
   "best lithium battery for trolling motor",
   "battery swelling warranty",
   "how hot does a lithium battery get when charging",
+  // Review round 2: false positives.
+  "black shore power cord",
+  "sinking fishing line",
+  "anchor keeps sinking in mud",
+  "going down to the keys",
+  "flame decals",
+  "flame arrestor for my inboard",
+  "buzzing sound from amplifier near dock",
+  "cord for trolling motor plug gets warm",
+  "best spark plugs for my outboard",
+  "shock cord for the bimini",
+  "how to drill a hole in the hull for a transducer",
+  "my kid gets seasick on the boat",
+  "best battery switch",
+  "t-top arch lights",
 ];
 
 for (const q of safe) {
@@ -99,4 +135,22 @@ test("fuel and fire copy says what to do first", () => {
 test("shore power and burning wiring name a marine electrician", () => {
   assert.equal(safety("shore power plug melted")!.pro, "a marine electrician");
   assert.equal(safety("burning wire smell")!.pro, "a marine electrician");
+});
+
+test("electric shock copy: swim away, no metal ladder, don't jump in, cut power, 911", () => {
+  const r = safety("got shocked swimming near the dock")!;
+  assert.match(r.message, /swim away from the dock/i);
+  assert.match(r.message, /metal ladder/i);
+  assert.match(r.message, /don't jump in/i);
+  assert.match(r.message, /float/i);
+  assert.match(r.message, /pedestal|main breaker/i);
+  assert.match(r.message, /911/);
+});
+
+test("child life jacket copy states the Florida and federal rules", () => {
+  const r = safety("how should a life jacket fit my child")!;
+  assert.match(r.message, /Florida/);
+  assert.match(r.message, /under 6/);
+  assert.match(r.message, /26 (ft|feet)/);
+  assert.match(r.message, /under 13/);
 });

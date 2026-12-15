@@ -1,14 +1,16 @@
 /**
- * When the search should ask for an AI answer, and how the query is sent. Pure functions with no
- * imports, so the search field, the /rankings results and a quick node check can all share them.
+ * When the search should ask for an AI answer, and how the query is sent. Pure functions (relative
+ * imports only, no "@/"), so the search field, the /rankings results and `npm test` can share them.
  */
+import { MAX_QUERY_LENGTH, normalizeText } from "../../lib/ask/normalize.ts";
+import { matchSafety } from "../../lib/ask/safety.ts";
 
 /** Longest query sent to /api/ask (the server applies the same cap). */
-export const ASK_MAX_LENGTH = 200;
+export const ASK_MAX_LENGTH = MAX_QUERY_LENGTH;
 
-/** Same normalisation as the server: trim, collapse whitespace, straighten curly apostrophes, lowercase, max 200 characters. */
+/** The server's normalisation (src/lib/ask/normalize.ts), cut to 200 characters instead of rejected. */
 export function normalizeAskQuery(q: string): string {
-  return q.trim().replace(/\s+/g, " ").replace(/[\u2018\u2019]/g, "'").toLowerCase().slice(0, ASK_MAX_LENGTH).trim();
+  return normalizeText(q).slice(0, ASK_MAX_LENGTH).trim();
 }
 
 /** /rankings?q=… for a query, as typed (the page normalises it before asking). */
@@ -37,7 +39,8 @@ const QUESTION_WORDS = new Set([
 /**
  * True when the query looks like a problem or a question, so the search asks for an AI answer:
  * 3 or more words, a "?", a question or symptom word (how, why, best, my, won't, keeps, smells,
- * leaking, hazy…), or no keyword matches at all (for queries of 3+ characters).
+ * leaking, hazy…), a danger the server answers with safety copy ("boat sinking", "battery fire"),
+ * or no keyword matches at all (for queries of 3+ characters).
  * Plain product searches like "bilge pump" or "Gtechniq" return false.
  *
  * @param keywordMatches How many keyword results the query has, when known.
@@ -46,6 +49,7 @@ export function looksLikeQuestion(query: string, keywordMatches?: number): boole
   const q = normalizeAskQuery(query);
   if (q.length < 3) return false;
   if (q.includes("?")) return true;
+  if (matchSafety(q)) return true;
   const words = q.split(/[^a-z0-9']+/).filter(Boolean);
   if (words.length >= 3) return true;
   if (words.some((w) => QUESTION_WORDS.has(w))) return true;

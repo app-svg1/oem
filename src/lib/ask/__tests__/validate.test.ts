@@ -1,7 +1,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { buildCatalogIndex } from "../catalog-format.ts";
-import { answerTextIsSafe, validateAnswer, GENERIC_ANSWER, NOT_COVERED_ANSWER } from "../validate.ts";
+import { answerTextIsSafe, checkAnswer, finishAnswer, numbersAreGrounded, validateAnswer, GENERIC_ANSWER, GENERIC_STEP, NOT_COVERED_ANSWER } from "../validate.ts";
 import type { ModelAnswer } from "../schema.ts";
 import { hrefFor, input } from "./fixtures.ts";
 
@@ -131,7 +131,7 @@ test("unknown guide is dropped; a pro guide supplies its pro", () => {
   assert.equal(answer(raw({ guide: "nope" })).guide, undefined);
   const out = answer(raw({ guide: "battery-dies-overnight", pro: "" }));
   assert.equal(out.pro, "a marine electrician");
-  assert.equal(answer(raw({ pro: "a gelcoat repair shop" })).pro, "a gelcoat repair shop");
+  assert.equal(answer(raw({ pro: "a gelcoat repair shop" })).pro, undefined, "not a known pro");
 });
 
 test("covered false keeps the answer and allows no steps", () => {
@@ -153,13 +153,100 @@ test("answer text check", () => {
   assert.equal(answerTextIsSafe("Shurhold makes a good one.", idx), false);
   assert.equal(answerTextIsSafe("Minn Kota trolling motors drain it.", idx), false);
   assert.equal(answerTextIsSafe("The 3M compound works.", idx), false);
-  // Scores exist in idx, so "top score" is allowed there but "#1" claims never are.
-  assert.equal(answerTextIsSafe("Battle Born has the top score.", idx), true);
   assert.equal(answerTextIsSafe("It's our #1 pick.", idx), false);
   assert.equal(answerTextIsSafe("We tested it for months.", idx), false);
   assert.equal(answerTextIsSafe("Tested by us on a 24 ft boat.", idx), false);
-  assert.equal(answerTextIsSafe("Battle Born has the top score.", unscoredIdx), false);
   assert.equal(answerTextIsSafe("Check the charging first.", unscoredIdx), true);
+});
+
+test("score and rank talk is rejected even when the catalog has scores (the cards show them)", () => {
+  for (const text of [
+    "Battle Born has the top score.",
+    "It has the highest score in the category.",
+    "It scored 8.7 in our ranking.",
+    "It scored well.",
+    "It gets an 8.7/10.",
+    "It's rated 9 out of 10.",
+    "This is the highest rated battery.",
+    "It's top-rated.",
+    "It ranks first.",
+    "It's ranked number one.",
+    "It's #1.",
+    "We tested three of them.",
+    "It was tested on a 24 ft boat.",
+    "Its score is the best.",
+  ]) {
+    assert.equal(answerTextIsSafe(text, idx), false, text);
+    assert.equal(answerTextIsSafe(text, unscoredIdx), false, text);
+  }
+  for (const text of [
+    "Pick a pump rated for your boat's size.",
+    "Use a cord rated for 30 amps.",
+    "Browse the rankings for compounds.",
+    "Test the battery with a meter first.",
+  ]) {
+    assert.equal(answerTextIsSafe(text, idx), true, text);
+  }
+});
+
+test("numbers must come from the query, the guide or the products shown", () => {
+  assert.equal(numbersAreGrounded("Use 1,200 or 12.8.", "1200 and 12.8 V"), true);
+  assert.equal(numbersAreGrounded("Use 13.", "12 and 3"), false);
+  const out = (answerText: string, q: string, over: Partial<ModelAnswer> = {}) =>
+    checkAnswer(raw({ answer: answerText, ...over }), idx, q)!;
+  // From the query, whatever the unit spacing.
+  assert.equal(out("A 24 ft boat on a 12V system needs a starting battery.", "battery for 24ft boat 12 v").rejected, false);
+  // Invented.
+  const bad = out("Charge it to 14.4 volts for 6 hours.", "how do i charge it");
+  assert.equal(bad.rejected, true);
+  assert.equal(bad.result.answer, GENERIC_ANSWER);
+  // From a referenced product's catalog line.
+  assert.equal(
+    out("A 120Ah battery in a Group 24 case fits.", "battery", {
+      steps: [{ text: "Pick one.", categories: ["lithium-batteries"], products: ["abyss-120"] }],
+    }).rejected,
+    false,
+  );
+  // A product that isn't referenced doesn't count.
+  assert.equal(out("A 120Ah battery fits.", "battery", { steps: [] }).rejected, true);
+  // From the matched guide's text.
+  assert.equal(out("Test a 2 foot square first.", "hazy", { guide: "hazy-gelcoat" }).rejected, false);
+  // No numbers: fine.
+  assert.equal(out("Wash it first, then compound it.", "hazy").rejected, false);
+  // Emergency numbers are always fine.
+  assert.equal(out("If it gets worse, call 911 or VHF channel 16.", "hazy").rejected, false);
+});
+
+test("step text goes through the same check; the step keeps its categories", () => {
+  const r = checkAnswer(
+    raw({
+      steps: [
+        { text: "Use Meguiar's compound, our #1 pick.", categories: ["polishers-and-compounds"], products: ["rupes-lhr"] },
+        { text: "Charge it for 9 hours.", categories: [], products: [] },
+        { text: "Protect it.", categories: ["ceramic-coatings"], products: [] },
+      ],
+    }),
+    idx,
+    "my boat is hazy",
+  )!;
+  assert.equal(r.rejected, true);
+  assert.equal(r.result.steps.length, 2, "a rejected step with no categories is dropped");
+  assert.equal(r.result.steps[0].text, GENERIC_STEP);
+  assert.deepEqual(r.result.steps[0].categories[0].products.map((p) => p.slug), ["rupes-lhr"]);
+  assert.equal(r.result.steps[1].text, "Protect it.");
+});
+
+test("a clean answer is not marked rejected", () => {
+  assert.equal(checkAnswer(raw(), idx, "my boat is hazy")!.rejected, false);
+});
+
+test("pro must be one of the guide or safety pros", () => {
+  assert.equal(answer(raw({ pro: "a marine electrician" })).pro, "a marine electrician");
+  assert.equal(answer(raw({ pro: "Bob's Marine at 555-0100" })).pro, undefined);
+  const r = checkAnswer(raw({ pro: "Bob's Marine at 555-0100", guide: "battery-dies-overnight" }), idx, "battery")!;
+  assert.equal(r.result.pro, "a marine electrician", "falls back to the guide's pro");
+  assert.equal(r.rejected, true);
+  assert.ok(idx.pros.includes("a marine electrician"));
 });
 
 test("markdown is stripped from the answer", () => {
@@ -176,4 +263,20 @@ test("garbage input returns null", () => {
 test("tolerates missing optional fields", () => {
   const out = answer({ answer: "Hi there.", covered: true, steps: [{ text: "x", categories: ["ceramic-coatings"] }] });
   assert.equal(out.steps[0].categories[0].slug, "ceramic-coatings");
+});
+
+test("finishAnswer: a safety-level guide gets the fixed safety copy, never a product answer", () => {
+  const r = finishAnswer(raw({ guide: "fuel-smell" }), idx, "weird smell near the tank");
+  assert.ok(r);
+  assert.equal(r.body.kind, "safety");
+  assert.ok(r.body.kind === "safety" && /^Don't start/.test(r.body.message));
+  assert.equal(r.cache, true);
+});
+
+test("finishAnswer: rejected text is never cached; clean answers are", () => {
+  assert.deepEqual(finishAnswer(raw(), idx, "my boat is hazy")!.cache, true);
+  const bad = finishAnswer(raw({ answer: "It has the top score." }), idx, "my boat is hazy")!;
+  assert.equal(bad.cache, false);
+  assert.equal(bad.body.kind, "answer");
+  assert.equal(finishAnswer(null, idx, "x"), null);
 });
