@@ -109,6 +109,29 @@ function toProduct(slug: string, index: CatalogIndex): AskProduct {
   return out;
 }
 
+const fillCache = new WeakMap<CatalogIndex, Map<string, string[]>>();
+
+/**
+ * Products to show for a category the model named without picking any: highest published score
+ * first (Top score leads), then products with a photo, then A to Z. The order comes from our
+ * files, never from the model.
+ */
+export function defaultProducts(category: string, index: CatalogIndex): string[] {
+  let byCat = fillCache.get(index);
+  if (!byCat) {
+    byCat = new Map();
+    const all = [...index.products.values()].sort(
+      (a, b) =>
+        (b.score ?? -1) - (a.score ?? -1) ||
+        Number(Boolean(b.photo)) - Number(Boolean(a.photo)) ||
+        `${a.brand} ${a.name}`.localeCompare(`${b.brand} ${b.name}`),
+    );
+    for (const p of all) byCat.set(p.category, [...(byCat.get(p.category) ?? []), p.slug]);
+    fillCache.set(index, byCat);
+  }
+  return (byCat.get(category) ?? []).slice(0, MAX_PRODUCTS_PER_CATEGORY);
+}
+
 function buildStep(raw: unknown, index: CatalogIndex): (AskStep & { rawText: string }) | null {
   if (!isObj(raw)) return null;
   const text = plain(str(raw.text));
@@ -129,6 +152,7 @@ function buildStep(raw: unknown, index: CatalogIndex): (AskStep & { rawText: str
     if (!list.includes(slug) && list.length < MAX_PRODUCTS_PER_CATEGORY) list.push(slug);
   }
   if (!text) return null;
+  for (const slug of catSlugs) if (productsBy.get(slug)!.length === 0) productsBy.set(slug, defaultProducts(slug, index));
   const categories: AskCategory[] = catSlugs.map((slug) => {
     const c = index.categories.get(slug)!;
     return { slug: c.slug, name: c.name, href: c.href, products: productsBy.get(slug)!.map((s) => toProduct(s, index)) };

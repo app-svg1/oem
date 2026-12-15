@@ -280,3 +280,15 @@ test("finishAnswer: rejected text is never cached; clean answers are", () => {
   assert.equal(bad.body.kind, "answer");
   assert.equal(finishAnswer(null, idx, "x"), null);
 });
+
+test("a category the model named without products is filled from our files, highest score first", () => {
+  const out = answer(raw({ steps: [{ text: "Pick a battery.", categories: ["lithium-batteries"], products: [] }] }));
+  const slugs = out.steps[0].categories[0].products.map((p) => p.slug);
+  assert.deepEqual(slugs.slice(0, 2), ["bb-100", "abyss-120"]);
+  assert.ok(slugs.length <= 3);
+});
+
+test("products the model picked are kept as they are, not topped up", () => {
+  const out = answer(raw({ steps: [{ text: "Pick a battery.", categories: ["lithium-batteries"], products: ["litime-100"] }] }));
+  assert.deepEqual(out.steps[0].categories[0].products.map((p) => p.slug), ["litime-100"]);
+});
