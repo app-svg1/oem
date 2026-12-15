@@ -14,9 +14,42 @@
       "url": "https://dockedge.com/"
     }
   ],
-  "score": null,
+  "score": 5.0,
   "verdict": null,
   "testedOn": null,
   "testLink": null,
-  "photoAlt": "Dock Edge+ Fiberglass mooring whips"
+  "photoAlt": "Dock Edge+ Fiberglass mooring whips",
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Cushioning",
+      "points": 5,
+      "fact": "Not published: whips 'act as a spring' to hold boat off the dock; no figures",
+      "source": null
+    },
+    {
+      "criterion": "Sun and salt durability",
+      "points": 5,
+      "fact": "3-year warranty; stainless steel mounting hardware, cast aluminum base",
+      "source": "https://dockedge.com/warranty/"
+    },
+    {
+      "criterion": "Abrasion",
+      "points": 5,
+      "fact": "Not published: 'low abrasion braided polyester whip lines', no test",
+      "source": null
+    },
+    {
+      "criterion": "Install",
+      "points": 7,
+      "fact": "Cast aluminum base with built-in cleat; stainless mounting hardware included",
+      "source": "https://dockedge.com/mooring/"
+    },
+    {
+      "criterion": "Value",
+      "points": 3,
+      "fact": "Premium 12 ft pair (craft to 23 ft) $465.99 at Wholesale Marine: $20.26 per ft",
+      "source": "https://www.wholesalemarine.com/dock-edge-premium-mooring-whips-2pc-12ft-5-000-lbs-up-to-23ft"
+    }
+  ]
 }

@@ -44,8 +44,47 @@
       "url": "https://www.onyxoutdoor.com/products/throwable-foam-cushion"
     }
   ],
-  "score": null,
+  "score": 6.0,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Fit and flotation",
+      "points": 6,
+      "fact": "USCG/TC approved, buoyancy not published; chest strap 'to keep vest from riding up'; 30-52 in, 90 lb+.",
+      "source": "https://www.onyxoutdoor.com/products/adult-general-purpose-life-jacket-4-pack"
+    },
+    {
+      "criterion": "Comfort in heat",
+      "points": 6,
+      "fact": "Open-sided styling, large armholes, lightweight foam.",
+      "source": "https://www.onyxoutdoor.com/products/adult-general-purpose-life-jacket-4-pack"
+    },
+    {
+      "criterion": "Putting it on",
+      "points": 6,
+      "fact": "Adjustable belts and chest strap; foam vest.",
+      "source": "https://www.onyxoutdoor.com/products/adult-general-purpose-life-jacket-4-pack"
+    },
+    {
+      "criterion": "Durability",
+      "points": 4,
+      "fact": "One-year warranty; only 'durable flotation foam' stated.",
+      "source": "https://www.onyxoutdoor.com/pages/warranty-registration"
+    },
+    {
+      "criterion": "Visibility",
+      "points": 5,
+      "fact": "Two of four vests red; no reflective material stated.",
+      "source": "https://www.onyxoutdoor.com/products/adult-general-purpose-life-jacket-4-pack"
+    },
+    {
+      "criterion": "Value",
+      "points": 10,
+      "fact": "$119.99 for four = $30 per vest, cheapest adult foam vest.",
+      "source": "https://www.onyxoutdoor.com/products/adult-general-purpose-life-jacket-4-pack"
+    }
+  ]
 }

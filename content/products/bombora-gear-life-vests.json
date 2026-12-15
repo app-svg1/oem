@@ -13,9 +13,48 @@
       "url": "https://www.ritchienavigation.com"
     }
   ],
-  "score": null,
+  "score": 3.8,
   "verdict": null,
   "testedOn": null,
   "testLink": null,
-  "photoAlt": "Bombora Gear Life vests"
+  "photoAlt": "Bombora Gear Life vests",
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Fit and flotation",
+      "points": 4,
+      "fact": "Adult Life Vest: Type III; page lists 16.5 lb buoyancy from CO2 pull-cord. No ride-up feature or size range stated.",
+      "source": "https://bomboragear.com/product/adult-life-vest/"
+    },
+    {
+      "criterion": "Comfort in heat",
+      "points": 5,
+      "fact": "Product weight 1 lb; FAQ says inflatables are among the least bulky designs.",
+      "source": "https://bomboragear.com/faqs/"
+    },
+    {
+      "criterion": "Putting it on",
+      "points": 4,
+      "fact": "Buckle closure; not armed on purchase, inflates by pull cord only, must be worn.",
+      "source": "https://bomboragear.com/product/adult-life-vest/"
+    },
+    {
+      "criterion": "Durability",
+      "points": 1,
+      "fact": "No warranty terms found (warranty page link returns not found); no fabric named.",
+      "source": null
+    },
+    {
+      "criterion": "Visibility",
+      "points": 2,
+      "fact": "No reflective material or bright colour stated (styles 'Sunrise', 'Tidal').",
+      "source": "https://bomboragear.com/product/adult-life-vest/"
+    },
+    {
+      "criterion": "Value",
+      "points": 6,
+      "fact": "$64.00; only adult inflatable in the category, so no same-type rival.",
+      "source": "https://bomboragear.com/product/adult-life-vest/"
+    }
+  ]
 }

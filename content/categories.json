@@ -93,35 +93,41 @@
       {
         "name": "Current handling",
         "weight": 30,
-        "description": "Terminal temperature logged with thermocouples at the rated continuous current on a bench rig, plus voltage drop across the contacts or charger output measured against the rating."
+        "description": "Terminal temperature logged with thermocouples at the rated continuous current on a bench rig, plus voltage drop across the contacts or charger output measured against the rating.",
+        "rule": "No maker publishes contact temperature rise or contact resistance, which would add 2. Points: continuous current or output rating published = 6 (not published = 2); plus 2 for a published intermittent/surge rating or a stated built-in over-current, fuse or thermal protection; plus 2 for a published contact-heat or contact-resistance figure."
       },
       {
         "name": "Sealing and corrosion",
         "weight": 25,
-        "description": "Contacts, studs, ports and housings checked for water inside and corrosion after months of spray and salt air on a South Florida boat."
+        "description": "Contacts, studs, ports and housings checked for water inside and corrosion after months of spray and salt air on a South Florida boat.",
+        "rule": "Maker's ingress rating for the installed product: IP68/IP69K = 8, IP67 = 7, IP66 = 6, IP56/IPX6 = 5, no IP code but ignition-protected or 'weatherproof' stated = 3, nothing = 2; plus 1 for 316 stainless hardware or plated/sealed contacts stated, plus 1 for a published salt-spray test (hours). Cap 10."
       },
       {
         "name": "Switching durability",
         "weight": 15,
-        "description": "Repeated switching or plug-in cycles at a set load, with contact resistance remeasured at set intervals and any sticking or failure logged."
+        "description": "Repeated switching or plug-in cycles at a set load, with contact resistance remeasured at set intervals and any sticking or failure logged.",
+        "rule": "Published mechanical or electrical cycle life: 100,000 or more = 10, 50,000-99,999 = 8, 10,000-49,999 = 6, under 10,000 = 4; no cycle figure but a cycle/wear test or make-before-break contact design stated = 3; nothing = 2."
       },
       {
         "name": "Ease of use",
         "weight": 10,
-        "description": "How clearly the on-off state or charge reads at a glance, and how easily testers switch, plug in or pair with wet hands, app-controlled models included."
+        "description": "How clearly the on-off state or charge reads at a glance, and how easily testers switch, plug in or pair with wet hands, app-controlled models included.",
+        "rule": "2 points, plus 3 if the maker states a clear on/off or position indication (illumination, marked positions you can feel), plus 3 for a stated easy-operation feature (large knob, push-button, lid that holds open, push-in lock), plus 2 for app or remote control."
       },
       {
         "name": "Install and wiring",
         "weight": 10,
-        "description": "Cutout size, mounting depth and room to reach studs and terminals, checked during install by the same tech."
+        "description": "Cutout size, mounting depth and room to reach studs and terminals, checked during install by the same tech.",
+        "rule": "2 points, plus 3 if the cutout/hole size or footprint is published, plus 3 if mounting depth is published, plus 2 for published installation instructions, drilling template or dimensioned drawing."
       },
       {
         "name": "Value and warranty",
         "weight": 10,
-        "description": "Price, counting parts sold separately, plus warranty length and what it covers."
+        "description": "Price, counting parts sold separately, plus warranty length and what it covers.",
+        "rule": "Half price, half warranty (5 + 5). Price per rated amp of output (maker store price, or a major US marine retailer's listed price on 15 Dec 2026): $0.50 or less = 5, $0.51-2.00 = 4, $2.01-5.00 = 3, $5.01-10.00 = 2, over $10 or no public price = 1. Written warranty: 5 years or more = 5, 3-4 years = 4, 2 years = 3, 1 year = 2, not published = 1."
       }
     ],
-    "lastUpdated": null
+    "lastUpdated": "2026-12-15"
   },
   {
     "name": "Marine wire and cable",
@@ -132,30 +138,35 @@
       {
         "name": "True gauge",
         "weight": 25,
-        "description": "Conductor resistance per foot measured with a micro-ohmmeter and strand count checked against the stated gauge, since undersized copper runs hot."
+        "description": "Conductor resistance per foot measured with a micro-ohmmeter and strand count checked against the stated gauge, since undersized copper runs hot.",
+        "rule": "No maker publishes measured DC resistance per foot, which would score 10. Otherwise: strand count and strand gauge both published for the representative size = 8; strand count only = 7; conductor class only (e.g. 'Class K') = 5; only the AWG size or UL style named = 3; nothing = 1. Not a wire = 1."
       },
       {
         "name": "Corrosion resistance",
         "weight": 25,
-        "description": "Stripped ends and crimped samples left in salt fog and humid South Florida air, then cut open to check for corrosion creeping up the strands."
+        "description": "Stripped ends and crimped samples left in salt fog and humid South Florida air, then cut open to check for corrosion creeping up the strands.",
+        "rule": "2 points, plus 5 if the representative conductor is stated as tinned copper, plus 3 if the maker states a boat-cable listing (UL 1426 / BC-5W2) or ABYC compliance. Bare copper or conductor not stated = 2. Not a wire = 1."
       },
       {
         "name": "Insulation toughness",
         "weight": 20,
-        "description": "Abrasion cycles over a sharp edge, plus the jacket checked for cracking and softening after oven heat aging and months in engine-room heat."
+        "description": "Abrasion cycles over a sharp edge, plus the jacket checked for cracking and softening after oven heat aging and months in engine-room heat.",
+        "rule": "2 points, plus the published dry temperature rating (105 C = 3, 90 C = 2, 75 C = 1, not published = 0), plus 2 if oil resistance is stated, plus 2 if abrasion resistance is stated, plus 1 if insulation thickness is published. Not a wire = 1."
       },
       {
         "name": "Flexibility and handling",
         "weight": 15,
-        "description": "Force to bend a set length around a set radius, and how cleanly it strips and crimps with the same tools by the same tech."
+        "description": "Force to bend a set length around a set radius, and how cleanly it strips and crimps with the same tools by the same tech.",
+        "rule": "Published strand size: 34 AWG strands or finer (Class M) = 10; 30 AWG strands or 'Class K' = 9; 26-29 AWG strands = 7; coarser (Class B/C) = 5; described as flexible with no strand data = 4; nothing published = 2. Not a wire = 1."
       },
       {
         "name": "Value",
         "weight": 15,
-        "description": "Price per foot for the same gauge and conductor count, in the spool size most owners buy."
+        "description": "Price per foot for the same gauge and conductor count, in the spool size most owners buy.",
+        "rule": "Price per foot divided by total copper cross-section in kcmil (so different gauges and conductor counts compare fairly), at the lowest-cost size with a public per-foot price at a US marine retailer, read 15 Dec 2026 (makers here sell on quote only): $0.040 or less = 10, $0.041-0.055 = 8, $0.056-0.070 = 6, $0.071-0.090 = 4, over $0.090 = 3; no public price found = 2; not a wire = 1."
       }
     ],
-    "lastUpdated": null
+    "lastUpdated": "2026-12-15"
   },
   {
     "name": "Navigation lights",
@@ -166,35 +177,41 @@
       {
         "name": "Visibility",
         "weight": 30,
-        "description": "Only lights certified to Coast Guard rules for the boat's length qualify; each is then viewed at night from set distances against its rated range."
+        "description": "Only lights certified to Coast Guard rules for the boat's length qualify; each is then viewed at night from set distances against its rated range.",
+        "rule": "Certified range for the light's role and the boat length it is sold for: USCG range certified with a published third-party approval (e.g. NMMA type-accepted number or a declaration of conformity) and meeting the requirement for the largest boat length it is sold for = 8, +2 if the certified range exceeds that requirement; range claimed without published certification = 6; certified only for smaller boats than marketed = 4; no range published = 2."
       },
       {
         "name": "Color and cutoff angles",
         "weight": 15,
-        "description": "Color and the arc where the light shows and cuts off, checked from a second boat circling at a set distance."
+        "description": "Color and the arc where the light shows and cuts off, checked from a second boat circling at a set distance.",
+        "rule": "Published compliance with standards that set colour and arc limits (COLREGS 72 Annex I, ABYC C-5, EN/ISO 19009) backed by a published certificate or declaration = 7, +3 if the maker publishes measured chromaticity or cutoff data; claimed without a certificate = 5; nothing = 2."
       },
       {
         "name": "Sealing and corrosion",
         "weight": 25,
-        "description": "Housings, lenses and wire entries checked for leaks, fogging and corrosion after months of spray and summer storms on a South Florida boat."
+        "description": "Housings, lenses and wire entries checked for leaks, fogging and corrosion after months of spray and summer storms on a South Florida boat.",
+        "rule": "2 points, plus ingress rating: IP67 or higher +4, IP66 +3, lower IP +2, none +0; +2 sealed or potted LED modules stated; +2 corrosion-resistant housing or hardware material stated (e.g. stainless, marine-grade)."
       },
       {
         "name": "UV resistance",
         "weight": 10,
-        "description": "Lenses and housings checked for yellowing, crazing and fading after the same long-term sun exposure."
+        "description": "Lenses and housings checked for yellowing, crazing and fading after the same long-term sun exposure.",
+        "rule": "UV-stabilised lens and housing material stated, or a published UV exposure test = 8 (+2 if a test standard and duration are given); not stated = 2."
       },
       {
         "name": "Radio interference",
         "weight": 10,
-        "description": "VHF and AIS reception checked with the light on and off on the same boat, since some LED lights add radio noise."
+        "description": "VHF and AIS reception checked with the light on and off on the same boat, since some LED lights add radio noise.",
+        "rule": "Maker states a VHF/AIS no-interference test result = 10; an EMC standard for marine equipment (IEC/EN 60945, FCC Part 15 or similar) named in a published declaration = 8; a general 'low EMI' claim only = 5; nothing = 2."
       },
       {
         "name": "Value and warranty",
         "weight": 10,
-        "description": "Price for the certified range and build, plus warranty length and what it covers."
+        "description": "Price for the certified range and build, plus warranty length and what it covers.",
+        "rule": "Half price, half warranty (5 + 5). Major US retailer price (Fisheries Supply, 15 Dec 2026) divided by certified range in nm: $25 or less per nm = 5, $25-40 = 4, $40-60 = 3, $60-90 = 2, over $90 = 1. Warranty for a retail purchase: 5 years or more = 5, 3-4 = 4, 2 = 3, 1 = 2, none found = 1."
       }
     ],
-    "lastUpdated": null
+    "lastUpdated": "2026-12-15"
   },
   {
     "name": "Spotlights and floodlights",
@@ -205,35 +222,41 @@
       {
         "name": "Light output",
         "weight": 25,
-        "description": "Lumens measured in an integrating sphere when first switched on and again after an hour of running, to catch output that sags as the housing heats up."
+        "description": "Lumens measured in an integrating sphere when first switched on and again after an hour of running, to catch output that sags as the housing heats up.",
+        "rule": "Efficacy from the maker's own figures, so small and large lights compete fairly: published lumens at 12 V divided by published watts at 12 V. 120 lm/W or more = 10, 100-119 = 9, 80-99 = 7, 60-79 = 5, 40-59 = 4, under 40 = 3; lumens without power or power without lumens = 3; no output figure (e.g. bulb sold separately, output unstated) = 1."
       },
       {
         "name": "Beam reach and glare",
         "weight": 20,
-        "description": "Light meter readings at set distances ahead of the boat and on a grid across the deck, plus glare at the helm compared side by side at night."
+        "description": "Light meter readings at set distances ahead of the boat and on a grid across the deck, plus glare at the helm compared side by side at night.",
+        "rule": "2 points, plus 3 if beam angle is published, plus 2 if both spot and flood optics are offered or the focus is adjustable, plus 3 if candela or beam distance is published."
       },
       {
         "name": "Sealing and corrosion",
         "weight": 25,
-        "description": "Housings, lens seals, brackets and wire entries checked for leaks, fogging and corrosion after months of spray and storms on a South Florida boat."
+        "description": "Housings, lens seals, brackets and wire entries checked for leaks, fogging and corrosion after months of spray and storms on a South Florida boat.",
+        "rule": "Maker's ingress rating: IP68 = 8, IP67 = 7, IP66 = 6, IPX6 or lower = 5, 'weatherproof'/sealed with no IP code = 3, nothing = 2; plus 1 for named corrosion-resistant housing/bracket material or marine finish, plus 1 for a published vibration or shock test standard. Cap 10."
       },
       {
         "name": "Mount and aim",
         "weight": 10,
-        "description": "Whether mounts and remote controls hold their aim through runs in chop, and how the light fits common hardtop and bow mounts."
+        "description": "Whether mounts and remote controls hold their aim through runs in chop, and how the light fits common hardtop and bow mounts.",
+        "rule": "2 points, plus 3 if a mount or bracket is included, plus 3 if a remote or helm aiming control is offered for the model, plus 2 if mounting dimensions or a technical drawing is published."
       },
       {
         "name": "Power and radio noise",
         "weight": 10,
-        "description": "Current draw at 12 volts, whether output drops as voltage falls, and VHF and AIS reception checked with the light on and off."
+        "description": "Current draw at 12 volts, whether output drops as voltage falls, and VHF and AIS reception checked with the light on and off.",
+        "rule": "2 points, plus 4 if current draw at 12 V is published, plus 2 for stated multi-voltage/auto-detect or regulated output, plus 2 for a stated EMI/RFI (radio noise) compliance or test."
       },
       {
         "name": "Value and warranty",
         "weight": 10,
-        "description": "Price per measured lumen, counting any bracket or remote sold separately, plus warranty length."
+        "description": "Price per measured lumen, counting any bracket or remote sold separately, plus warranty length.",
+        "rule": "Half price, half warranty (5 + 5). Price per published lumen (maker price, or a major US marine retailer's listed price on 15 Dec 2026, counting any required bulb or bracket): $0.03 or less = 5, $0.031-0.060 = 4, $0.061-0.100 = 3, $0.101-0.150 = 2, over $0.150 or no lumen/price figure = 1. Written warranty: 5 years or more = 5, 3-4 = 4, 2 = 3, 1 = 2, not published = 1."
       }
     ],
-    "lastUpdated": null
+    "lastUpdated": "2026-12-15"
   },
   {
     "name": "Underwater lights",
@@ -244,30 +267,35 @@
       {
         "name": "Output in water",
         "weight": 30,
-        "description": "Brightness measured with an underwater light meter at set distances, from the same mount on the same hull, in the same water on the same night."
+        "description": "Brightness measured with an underwater light meter at set distances, from the same mount on the same hull, in the same water on the same night.",
+        "rule": "Efficacy from the maker's figures, fair across sizes: published lumens divided by watts at 12 V (12 x published current). 120 lm/W or more = 9, 100-119 = 8, 80-99 = 7, 60-79 = 5, under 60 = 4; plus 1 if beam/lens angle is published. Lumens without power = 4; no output figure = 1. Cap 10."
       },
       {
         "name": "Heat management",
         "weight": 15,
-        "description": "Housing temperature logged while running in water and for short periods out of water, as on a trailered boat."
+        "description": "Housing temperature logged while running in water and for short periods out of water, as on a trailered boat.",
+        "rule": "2 points, plus 4 for a stated built-in thermal protection with its cut-out temperature (2 if stated without a temperature), plus 2 if the operating temperature range is published, plus 2 if the maker states how long it may run out of water."
       },
       {
         "name": "Sealing",
         "weight": 20,
-        "description": "Submersion checks before install, and inspection for water intrusion after a season in the water."
+        "description": "Submersion checks before install, and inspection for water intrusion after a season in the water.",
+        "rule": "Maker's rating: IP68 = 7, IP67 = 5, lower or none = 2; plus 2 for a stated sealed cable gland or potted electronics with sealing instructions, plus 1 for a published depth/pressure rating."
       },
       {
         "name": "Fouling and corrosion",
         "weight": 20,
-        "description": "Lens growth, ease of cleaning, and corrosion of housing and fasteners after months in South Florida salt water."
+        "description": "Lens growth, ease of cleaning, and corrosion of housing and fasteners after months in South Florida salt water.",
+        "rule": "2 points, plus 3 for a named corrosion-resistant housing (bronze or 316 stainless), plus 2 for bonding/cathodic-protection instructions, plus 2 if antifouling paint compatibility is stated, plus 1 for published lens-cleaning guidance."
       },
       {
         "name": "Value and warranty",
         "weight": 15,
-        "description": "Price for the measured output plus the install work, such as a haul-out for through-hull models, and warranty terms."
+        "description": "Price for the measured output plus the install work, such as a haul-out for through-hull models, and warranty terms.",
+        "rule": "Half price, half warranty (5 + 5). Maker list price per published lumen: $0.15 or less = 5, $0.151-0.25 = 4, $0.251-0.40 = 3, $0.401-0.60 = 2, over $0.60 or no figure = 1 (surface-mount and through-hull lights both need a haul-out; through-hull models that need a large hull hole lose 1). Written warranty: 3 years or more = 5, 2 years = 4, 1 year = 3, not published = 1."
       }
     ],
-    "lastUpdated": null
+    "lastUpdated": "2026-12-15"
   },
   {
     "name": "Compasses",
@@ -278,30 +306,35 @@
       {
         "name": "Accuracy",
         "weight": 30,
-        "description": "Heading compared with a calibrated reference on set headings after compensation, on the same boat and mount."
+        "description": "Heading compared with a calibrated reference on set headings after compensation, on the same boat and mount.",
+        "rule": "Maker's published heading accuracy: within 1 degree = 10, 2 degrees = 8, 3 degrees = 6; no figure but built-in compensators to correct deviation stated = 4; neither = 2."
       },
       {
         "name": "Damping",
         "weight": 20,
-        "description": "How quickly the card settles after a turn and how far it swings in chop, filmed underway on the same boat."
+        "description": "How quickly the card settles after a turn and how far it swings in chop, filmed underway on the same boat.",
+        "rule": "Published settling time or swing figure if any (3 s or less = 10, 3-5 s = 8, over 5 s = 6). Otherwise design statements: 2 points, +2 fluid-filled/damped card stated, +2 an anti-oscillation feature (damping skirt or similar), +2 jewel-and-pivot bearing, +1 a stated strong-magnet fast lock-on design."
       },
       {
         "name": "Readability",
         "weight": 20,
-        "description": "Card read at a glance in midday sun, with polarized sunglasses and at night under the compass light, by the same testers."
+        "description": "Card read at a glance in midday sun, with polarized sunglasses and at night under the compass light, by the same testers.",
+        "rule": "Card/dial diameter: 5 in or more = 6, 4-4.9 in = 5, 3.5-3.9 in = 4, 2.5-3.4 in = 3, under 2.5 in = 2; +2 built-in night lighting, +1 sun shield or hood, +1 stated high-visibility dial or large numerals; capped at 10."
       },
       {
         "name": "Sun and salt durability",
         "weight": 20,
-        "description": "Dome, fluid and housing checked for yellowing, bubbles, crazing and corrosion after months exposed on a South Florida boat."
+        "description": "Dome, fluid and housing checked for yellowing, bubbles, crazing and corrosion after months exposed on a South Florida boat.",
+        "rule": "Written warranty: 5 years or more = 5, 3-4 years = 4, 2 years = 3, 1 year = 2, not found = 1; +2 a stated heat- or UV-resistant housing/dome material, +2 factory repair or reconditioning offered (100% repairable), +1 stated corrosion-resistant hardware; capped at 10."
       },
       {
         "name": "Value and warranty",
         "weight": 10,
-        "description": "Price, counting parts sold separately, plus warranty length and what it covers."
+        "description": "Price, counting parts sold separately, plus warranty length and what it covers.",
+        "rule": "Half price, half warranty (5 + 5). Maker's list price (15 Dec 2026), plus any part needed to compensate or mount it that is sold separately, divided by dial diameter in inches: $40 or less per inch = 5, $40-60 = 4, $60-80 = 3, $80-110 = 2, over $110 = 1. Warranty: 5 years or more = 5, 3-4 = 4, 2 = 3, 1 = 2, none found = 1."
       }
     ],
-    "lastUpdated": null
+    "lastUpdated": "2026-12-15"
   },
   {
     "name": "Marine speakers",
@@ -351,35 +384,41 @@
       {
         "name": "Sound quality",
         "weight": 20,
-        "description": "Blind listening tests through the same speakers at set volumes, plus output power measured on the bench."
+        "description": "Blind listening tests through the same speakers at set volumes, plus output power measured on the bench.",
+        "rule": "Built-in amplifier power per channel as the maker publishes it in watts RMS (total RMS divided by channels where only a total is given): 50 W RMS or more = 8, 25-49 W = 6, 15-24 W = 5, under 15 W = 3, only peak/max watts = 2, nothing = 1; plus 2 if the maker publishes an audio (not tuner) signal-to-noise ratio of 70 dB or better. Cap 10."
       },
       {
         "name": "Screen readability",
         "weight": 15,
-        "description": "Displays compared side by side in midday South Florida sun, with polarized sunglasses and from several angles."
+        "description": "Displays compared side by side in midday South Florida sun, with polarized sunglasses and from several angles.",
+        "rule": "2 points, plus 3 if the maker states an optically bonded display (cuts internal glare and fogging), plus 2 for a colour display, plus 2 if the screen size is published and is 2.5 in or larger, plus 1 for an auto-dimming input or selectable light/dark theme. Display type unstated = 2."
       },
       {
         "name": "Controls and connectivity",
         "weight": 20,
-        "description": "Bluetooth pairing, range across the boat and dropouts, plus how easy the app, remotes and zone controls are to use."
+        "description": "Bluetooth pairing, range across the boat and dropouts, plus how easy the app, remotes and zone controls are to use.",
+        "rule": "1 point, plus published Bluetooth range (100 ft or more = 3, 30-99 ft = 2, not published = 0), plus independently controlled audio zones (3 or more = 3, 2 = 2, 1 = 0), plus 2 for NMEA 2000 certification, plus 1 if the maker sells a wired or wireless remote for it. Cap 10."
       },
       {
         "name": "Weather resistance",
         "weight": 20,
-        "description": "Spray test against the rated protection, and screen, buttons and rear connectors inspected after months on an open console in sun and salt."
+        "description": "Spray test against the rated protection, and screen, buttons and rear connectors inspected after months on an open console in sun and salt.",
+        "rule": "Maker's ingress rating: IP67/IPX7 or better = 8, IP66 = 7, IPX6 (no dust digit) = 6, IP65/IPX5 = 5, none published = 2; plus 1 if a conformal-coated circuit board is stated, plus 1 if the maker states UV and salt resistance. Cap 10."
       },
       {
         "name": "Battery draw",
         "weight": 10,
-        "description": "Current drawn at a set volume and when switched off, measured on the bench, since boats often sit for days between trips."
+        "description": "Current drawn at a set volume and when switched off, measured on the bench, since boats often sit for days between trips.",
+        "rule": "Maker's published current draw when switched off: stated zero or 1 mA or less = 10, over 1 to 5 mA = 8, over 5 to 20 mA = 6, over 20 mA = 4, not published = 2."
       },
       {
         "name": "Value and warranty",
         "weight": 15,
-        "description": "Price for features such as zones, inputs and amp outputs, plus warranty length."
+        "description": "Price for features such as zones, inputs and amp outputs, plus warranty length.",
+        "rule": "Half price, half warranty (5 + 5). Price per watt RMS of built-in amplifier power (maker's own store list price on 15 Dec 2026; a package is priced on its receiver alone so bundled speakers are neither a penalty nor a bonus): $1.75 or less = 5, $1.76-2.50 = 4, $2.51-3.25 = 3, $3.26-4.00 = 2, over $4.00 or no figure = 1. Standard written warranty available to any buyer: 3 years or more = 5, 2 years = 4, 1 year = 3, not published = 1."
       }
     ],
-    "lastUpdated": null
+    "lastUpdated": "2026-12-15"
   },
   {
     "name": "Marine amplifiers",
@@ -435,30 +474,35 @@
       {
         "name": "Stiffness and hold",
         "weight": 30,
-        "description": "Deflection measured under a set load, and vibration and movement filmed underway in chop, on the same boat and mount position."
+        "description": "Deflection measured under a set load, and vibration and movement filmed underway in chop, on the same boat and mount position.",
+        "rule": "No maker publishes measured deflection. 2 points, plus 3 if the load-bearing body is metal (aluminium or stainless) or 1 if impact-resistant plastic is stated, plus 3 if a shock or vibration test (e.g. g-level shock, shaker table, on-water test) is published for the product, plus 2 for a published load rating."
       },
       {
         "name": "Watertightness",
         "weight": 25,
-        "description": "Cable seals and mount bases hosed at set pressure and watched through summer storms for leaks into the space below."
+        "description": "Cable seals and mount bases hosed at set pressure and watched through summer storms for leaks into the space below.",
+        "rule": "Maker's rating for the cable entry or base: IP68 = 8, IP67 = 7, IP66 or lower = 5, 'watertight' with no IP code = 4, nothing = 2; plus 2 if a built-in gasket or no-sealant seal is stated."
       },
       {
         "name": "Corrosion and UV",
         "weight": 20,
-        "description": "Metal, plastics and gaskets checked for corrosion, chalking and cracking after months exposed on a South Florida boat."
+        "description": "Metal, plastics and gaskets checked for corrosion, chalking and cracking after months exposed on a South Florida boat.",
+        "rule": "2 points, plus 3 for named marine-grade material (316 stainless, marine aluminium or UV-stable plastic), plus 3 for a published salt-spray test with hours, plus 2 for a stated multi-step marine paint/anodising or an accelerated UV test. Cap 10."
       },
       {
         "name": "Install",
         "weight": 15,
-        "description": "Install time, holes needed and fit to common hardtops, rails and cable sizes, by the same tech."
+        "description": "Install time, holes needed and fit to common hardtops, rails and cable sizes, by the same tech.",
+        "rule": "2 points, plus 3 for pre-drilled holes, captive nuts or a drilling template, plus 3 if cables pass without cutting connectors, plus 2 for published installation instructions or technical drawing."
       },
       {
         "name": "Value",
         "weight": 10,
-        "description": "Price, counting adapters and plates sold separately."
+        "description": "Price, counting adapters and plates sold separately.",
+        "rule": "Half price band, half what is in the box. Price (maker store, or a major US marine retailer's listed price on 15 Dec 2026) against fixed bands for the product type set before scoring: mounts/wedges $150 or less = 5, $151-250 = 4, $251-350 = 3, $351-500 = 2, over $500 = 1; cable seals $25 or less = 5, $26-40 = 4, $41-60 = 3, $61-90 = 2, over $90 = 1; no price = 1. Contents: maker states all fitting parts/adapters included = 5, some included = 3, required parts sold separately or not stated = 1."
       }
     ],
-    "lastUpdated": null
+    "lastUpdated": "2026-12-15"
   },
   {
     "name": "Propellers and hub kits",
@@ -592,30 +636,35 @@
       {
         "name": "Control and holding",
         "weight": 30,
-        "description": "How well the system holds a set course or heading in wind and current, logged by GPS on the same boat."
+        "description": "How well the system holds a set course or heading in wind and current, logged by GPS on the same boat.",
+        "rule": "Judged on the control the product performs (heading for steering, trolling speed for throttle controls). 2 points, plus 3 for published sizing (boat length/displacement, engine centre distance, or motor-specific kits), plus 3 for a published force, torque or control-resolution figure, plus 2 if the maker states the product itself holds a set heading or speed without another device."
       },
       {
         "name": "Reliability",
         "weight": 25,
-        "description": "Dropouts, lost connections and failures logged over a season of use, plus remote range measured across open water."
+        "description": "Dropouts, lost connections and failures logged over a season of use, plus remote range measured across open water.",
+        "rule": "2 points, plus link: no wireless link (mechanical or wired) = 3, published wireless range 100 ft or more = 3, 30-99 ft = 2, not published = 0; plus 2 for stated overload, reverse-polarity or safety-override protection; plus 2 for a published duty life or independent reliability test; plus 1 for coded or FCC-compliant wireless."
       },
       {
         "name": "Corrosion and sealing",
         "weight": 20,
-        "description": "Housings, remotes and fittings checked for water inside and corrosion after months of spray on a South Florida boat."
+        "description": "Housings, remotes and fittings checked for water inside and corrosion after months of spray on a South Florida boat.",
+        "rule": "2 points, plus 4 for a published IP code on the electronics (stated 'water resistant' with no code = 2), plus 3 for named stainless or corrosion-resistant materials, plus 1 for a stated protective coating."
       },
       {
         "name": "Install and setup",
         "weight": 15,
-        "description": "Install time and setup steps on the same boat by the same tech."
+        "description": "Install time and setup steps on the same boat by the same tech.",
+        "rule": "2 points, plus 3 for a stated DIY/no-drilling install or install time, plus 3 for a published sizing or application chart, plus 2 for published installation guides."
       },
       {
         "name": "Value and warranty",
         "weight": 10,
-        "description": "Price, counting parts sold separately, plus warranty length and what it covers."
+        "description": "Price, counting parts sold separately, plus warranty length and what it covers.",
+        "rule": "No common performance figure exists across a tie-bar, remote steering, an autopilot drive and a throttle control, and most makers list no price, so price is not scored. Half for what is in the box (all parts needed to work included = 5; a required part sold separately = 2), half warranty for pleasure use (3 years or more = 5, 2 years = 4, 1 year = 3, not published = 1)."
       }
     ],
-    "lastUpdated": null
+    "lastUpdated": "2026-12-15"
   },
   {
     "name": "Engine parts",
@@ -626,30 +675,35 @@
       {
         "name": "Fit",
         "weight": 30,
-        "description": "Parts fitted to the engines they are listed for by the same tech, noting any gaps, trimming or rework needed."
+        "description": "Parts fitted to the engines they are listed for by the same tech, noting any gaps, trimming or rework needed.",
+        "rule": "1 point, plus 3 if the maker publishes catalogs or application lists by engine brand/model, plus 3 if it publishes OEM part-number cross-references, plus 3 for a stated fitment guarantee or free return for a part that does not fit."
       },
       {
         "name": "Match to original",
         "weight": 25,
-        "description": "Dimensions, materials and weight measured against the original part where one is available."
+        "description": "Dimensions, materials and weight measured against the original part where one is available.",
+        "rule": "2 points, plus 3 if the maker states parts are made to OEM specifications or tolerances, plus 3 if materials are named per part, plus 2 if per-part dimensions are published."
       },
       {
         "name": "Durability",
         "weight": 25,
-        "description": "Parts inspected for wear, leaks and corrosion after a season on South Florida boats."
+        "description": "Parts inspected for wear, leaks and corrosion after a season on South Florida boats.",
+        "rule": "2 points, plus 3 for a written warranty of 2 years or more on the parts (1 year = 2), plus 2 for a stated certified quality system (e.g. ISO 9001), plus 3 for a published corrosion or wear test."
       },
       {
         "name": "Catalog and lookup",
         "weight": 10,
-        "description": "How easily the right part is found by engine model and serial number."
+        "description": "How easily the right part is found by engine model and serial number.",
+        "rule": "1 point, plus 3 for an online catalog organised by engine brand, plus 3 for lookup by engine model or serial number, plus 3 for search by OEM part number."
       },
       {
         "name": "Value",
         "weight": 10,
-        "description": "Price compared with the original part."
+        "description": "Price compared with the original part.",
+        "rule": "Maker or major US retailer price against the engine maker's own price for the same part on 15 Dec 2026: 40% or more below = 10, 25-39% below = 8, 10-24% below = 6, within 10% = 4, more expensive = 3; no public price found = 2."
       }
     ],
-    "lastUpdated": null
+    "lastUpdated": "2026-12-15"
   },
   {
     "name": "Bilge pumps and float switches",
@@ -751,35 +805,41 @@
       {
         "name": "Pressure and flow",
         "weight": 30,
-        "description": "Pressure and gallons per minute measured at the nozzle on a bench rig with a set hose length and voltage."
+        "description": "Pressure and gallons per minute measured at the nozzle on a bench rig with a set hose length and voltage.",
+        "rule": "Two halves of 5. Pressure: maker's pressure-switch shut-off of 70 psi or more = 5, 60-69 psi = 4, 50-59 psi = 3, under 50 psi = 2, not published = 1. Flow: maker's delivered flow at 40 psi (a working washdown pressure) at 12 V, read from the maker's table or its own flow curve: 4.0 GPM or more = 5, 3.0-3.9 = 4, 2.0-2.9 = 3, 1.0-1.9 = 2, under 1.0 GPM = 1; only an open-flow figure published = 1."
       },
       {
         "name": "Durability",
         "weight": 25,
-        "description": "Long runs on raw salt water, repeated on-off cycles and a set period of dry running, with leaks, pressure loss and failures logged."
+        "description": "Long runs on raw salt water, repeated on-off cycles and a set period of dry running, with leaks, pressure loss and failures logged.",
+        "rule": "No maker publishes salt-water cycle or dry-run endurance results, so this scores what the maker states in writing: 2 points, plus 2 for thermal motor protection, plus 2 for a stated run-dry rating, plus up to 4 for a published continuous-run (heat-rise) test at maximum pressure: no thermal trip for 60 minutes or more = 4, trip at 30-59 minutes = 2, trip under 30 minutes = 1, not published = 0."
       },
       {
         "name": "Debris handling",
         "weight": 15,
-        "description": "Pressure and flow measured before and after pulling raw water with sand and seaweed through the intake strainer."
+        "description": "Pressure and flow measured before and after pulling raw water with sand and seaweed through the intake strainer.",
+        "rule": "No maker publishes sand or weed intake tests, so this scores the inlet protection supplied: 2 points, plus 4 if an inlet strainer is included in the box, plus 4 if the maker states that strainer's mesh as 40 or finer (finer mesh keeps sand off the check valves)."
       },
       {
         "name": "Pressure control",
         "weight": 10,
-        "description": "How steadily the pump holds pressure and whether it cycles rapidly at low flow, logged with a pressure gauge."
+        "description": "How steadily the pump holds pressure and whether it cycles rapidly at low flow, logged with a pressure gauge.",
+        "rule": "2 points, plus 4 for an integrated pressure switch with a published cut-off, plus 2 for a published restart (cut-in) pressure so the cycling band is known, plus 2 for a stated internal bypass that smooths low-flow cycling."
       },
       {
         "name": "Current draw",
         "weight": 10,
-        "description": "Amps measured with a clamp meter at working pressure, since draw sets wire size and battery drain."
+        "description": "Amps measured with a clamp meter at working pressure, since draw sets wire size and battery drain.",
+        "rule": "Delivered flow per amp at 40 psi and 12 V, both read from the same maker table or curve (GPM per A): 0.35 or more = 10, 0.30-0.34 = 8, 0.25-0.29 = 6, 0.20-0.24 = 4, under 0.20 = 3; no flow-and-current figure at a working pressure = 1."
       },
       {
         "name": "Value and warranty",
         "weight": 10,
-        "description": "Price per tested gallon per minute at working pressure, plus warranty length and terms."
+        "description": "Price per tested gallon per minute at working pressure, plus warranty length and terms.",
+        "rule": "Half price, half warranty (5 + 5). Price per GPM delivered at 40 psi (Fisheries Supply listed price on 15 Dec 2026, or another major US retailer where Fisheries does not list it): $80 or less = 5, $80-120 = 4, $120-160 = 3, $160-220 = 2, over $220 or no 40 psi figure = 1. Written warranty: 3 years or more = 5, 2 years = 4, 1 year = 3, under 1 year = 2, not published = 1."
       }
     ],
-    "lastUpdated": null
+    "lastUpdated": "2026-12-15"
   },
   {
     "name": "Marine toilets",
@@ -835,35 +895,41 @@
       {
         "name": "Flow",
         "weight": 30,
-        "description": "Gallons per minute measured on a bench at set head heights and voltage, compared with the rating."
+        "description": "Gallons per minute measured on a bench at set head heights and voltage, compared with the rating.",
+        "rule": "Publication part plus rating part. Publication: maker's delivered-flow table at three or more heads with the voltage or speed stated = 7, a readable flow-versus-head curve = 6, only a headline (maximum or open-flow) rating = 2, nothing = 1. Rating part (only when delivered figures are published): flow at the lowest published head at nominal 12 V or rated speed as a share of the headline rating: 95% or more = 3, 80-94% = 2, 60-79% = 1, under 60% = 0 (where the maker gives no separate headline, the table's own top figure is the rating = 3)."
       },
       {
         "name": "Durability",
         "weight": 25,
-        "description": "Long runs on raw salt water and a set period of dry running, with leaks, flow loss and failures logged."
+        "description": "Long runs on raw salt water and a set period of dry running, with leaks, flow loss and failures logged.",
+        "rule": "No maker publishes salt-water endurance or dry-run test results, so this scores written protections: 2 points, plus 2 for a thermal or overload cut-off, plus 2 for a stated run-dry rating (a warning not to run dry scores 0), plus 2 for a continuous-duty motor rating, plus 2 for wetted materials or a written statement suited to salt water (bronze, 316 stainless, plastic, or 'designed for salt water')."
       },
       {
         "name": "Self-priming",
         "weight": 15,
-        "description": "Lift measured from a dry start, and time to prime, on the same rig."
+        "description": "Lift measured from a dry start, and time to prime, on the same rig.",
+        "rule": "Maker's stated dry suction lift: 10 ft (3 m) or more = 10, 8 to under 10 ft = 8, 5 to under 8 ft = 6, 3 to under 5 ft = 4, under 3 ft = 3, not self-priming (must sit in the water) = 2, not stated = 1."
       },
       {
         "name": "Serviceability",
         "weight": 15,
-        "description": "Time for the same tech to change an impeller, diaphragm or seal, plus availability of service kits."
+        "description": "Time for the same tech to change an impeller, diaphragm or seal, plus availability of service kits.",
+        "rule": "2 points, plus 4 for a published service kit (impeller, diaphragm or seal) with a part number, plus 2 for a published parts list with part numbers, plus 2 for a stated tool-free or quick strip-down for cleaning or impeller change."
       },
       {
         "name": "Current draw",
         "weight": 5,
-        "description": "Amps measured with a clamp meter at working flow."
+        "description": "Amps measured with a clamp meter at working flow.",
+        "rule": "Delivered flow at about 10 ft (3 m) of head divided by the maker's published 12 V draw (GPH per amp): 150 or more = 10, 100-149 = 8, 50-99 = 6, 25-49 = 4, under 25 = 3; draw not published or no motor supplied = 1."
       },
       {
         "name": "Value and warranty",
         "weight": 10,
-        "description": "Price, counting parts sold separately, plus warranty length and what it covers."
+        "description": "Price, counting parts sold separately, plus warranty length and what it covers.",
+        "rule": "Half price, half warranty (5 + 5). Price (counting a motor or parts needed to run it) per GPH delivered at about 10 ft (3 m) of head at 12 V, from Fisheries Supply on 15 Dec 2026 or another US retailer where Fisheries does not list it: $0.10 or less = 5, up to $0.25 = 4, up to $0.50 = 3, up to $1.00 = 2, over $1.00 or no price or head-flow figure = 1. Written warranty: 3 years or more = 5, 2 years = 4, 1 year = 3, under 1 year = 2, not published = 1."
       }
     ],
-    "lastUpdated": null
+    "lastUpdated": "2026-12-15"
   },
   {
     "name": "Thru-hulls, seacocks and fuel fittings",
@@ -874,35 +940,41 @@
       {
         "name": "Sealing",
         "weight": 30,
-        "description": "Seacocks, strainers and valves pressure-tested before install and checked for weeping after a season in the water."
+        "description": "Seacocks, strainers and valves pressure-tested before install and checked for weeping after a season in the water.",
+        "rule": "2 points, plus 4 for a named third-party listing or certification of the part (for example UL marine listing, EPA/CARB certification), plus 2 for a stated seal design (polymer ball and seats, O-rings, welded end caps), plus 2 for a published pressure-test or leak-test rating."
       },
       {
         "name": "Corrosion resistance",
         "weight": 25,
-        "description": "Bronze, stainless and plastic parts checked for dezincification, pitting and cracking after months in South Florida salt water."
+        "description": "Bronze, stainless and plastic parts checked for dezincification, pitting and cracking after months in South Florida salt water.",
+        "rule": "2 points, plus 5 for a named body material that does not corrode in salt water (bronze, 316 stainless, or a named polymer), plus 3 for a named alloy or grade or a published corrosion test result. No maker publishes South Florida immersion results."
       },
       {
         "name": "Operation",
         "weight": 15,
-        "description": "Handle effort to open and close after months left in one position, since a seized seacock cannot be shut when it is needed."
+        "description": "Handle effort to open and close after months left in one position, since a seized seacock cannot be shut when it is needed.",
+        "rule": "For valves and seacocks: 2 points, plus 4 for a stated low-friction or self-lubricating ball and seat, plus 2 for published maintenance steps against seizing, plus 2 for published replacement handle or stem parts. Parts with no handle or valve to operate score 5 (nothing that can seize, nothing to judge)."
       },
       {
         "name": "Flow",
         "weight": 10,
-        "description": "Flow through each fitting size measured with the same pump on the same rig."
+        "description": "Flow through each fitting size measured with the same pump on the same rig.",
+        "rule": "2 points, plus 4 for a published flow or restriction figure (or 2 for a stated low-restriction design with no figure), plus 4 if inlet and outlet are the same size as the hose (no step-down) on the model scored."
       },
       {
         "name": "Fit and install",
         "weight": 10,
-        "description": "Thread standards, hose barb sizes and backing options checked during install by the same tech."
+        "description": "Thread standards, hose barb sizes and backing options checked during install by the same tech.",
+        "rule": "2 points, plus 3 for published dimensions with thread and hose sizes, plus 3 for install parts included (thru-hull, hose adapter, mounting holes or bracket), plus 2 for published installation instructions that cite an ABYC or federal standard."
       },
       {
         "name": "Value",
         "weight": 10,
-        "description": "Price for the size and material."
+        "description": "Price for the size and material.",
+        "rule": "Half price, half warranty (5 + 5). Price at Fisheries Supply (15 Dec 2026) against the lowest-priced comparable part of the same size and material type from another maker at the same retailer: same or cheaper = 5, up to 25% more = 4, 25-50% more = 3, 50-100% more = 2, over double = 1; no comparable rival listed = 3. Written warranty for a retail buyer: 5 years or more = 5, 3-4 years = 4, 2 years = 3, 1 year = 2, not published = 1."
       }
     ],
-    "lastUpdated": null
+    "lastUpdated": "2026-12-15"
   },
   {
     "name": "Bilge blowers",
@@ -913,35 +985,41 @@
       {
         "name": "Airflow",
         "weight": 30,
-        "description": "Cubic feet per minute measured through a set duct length on a bench, compared with the rating."
+        "description": "Cubic feet per minute measured through a set duct length on a bench, compared with the rating.",
+        "rule": "Delivered flow through a stated duct length or static pressure as a share of rated flow: 90% or more = 10, 80-89% = 8, 70-79% = 7, under 70% = 6; only free-air rated CFM published = 4; plus 2 if the maker lists the model in an ISO 11105 compartment-size selection guide; nothing published = 1. Cap 10."
       },
       {
         "name": "Durability",
         "weight": 25,
-        "description": "Long continuous runs in a hot, humid compartment, with bearing noise, airflow loss and failures logged."
+        "description": "Long continuous runs in a hot, humid compartment, with bearing noise, airflow loss and failures logged.",
+        "rule": "2 points, plus the stated duty rating (continuous = 4, intermittent = 2, not stated = 0), plus 2 for a published motor life in hours, plus 2 for stated ISO 9097 (marine electric fans) compliance."
       },
       {
         "name": "Current draw",
         "weight": 15,
-        "description": "Amps measured at 12.0 and 13.6 volts."
+        "description": "Amps measured at 12.0 and 13.6 volts.",
+        "rule": "Rated CFM divided by 12 V current draw (maker's figure; a major retailer's spec listing where the maker gives only a fuse size, noted): 30 CFM/A or more = 10, 25-29 = 8, 20-24 = 6, 15-19 = 4, under 15 = 3; only fuse size published = 2; nothing = 1."
       },
       {
         "name": "Corrosion",
         "weight": 15,
-        "description": "Housing, motor and leads checked after months in a South Florida engine compartment."
+        "description": "Housing, motor and leads checked after months in a South Florida engine compartment.",
+        "rule": "2 points, plus 4 if corrosion-resistant materials are stated, plus 2 for ignition protection (USCG 183.410 / ISO 8846, a sealed motor), plus 2 for named materials such as stainless shaft or tinned leads."
       },
       {
         "name": "Install",
         "weight": 5,
-        "description": "Mounting flange, duct fit and wiring, done by the same tech."
+        "description": "Mounting flange, duct fit and wiring, done by the same tech.",
+        "rule": "2 points, plus 3 for a rotatable mount or slip-on duct ports, plus 2 if the fuse size is published, plus 2 if dimensions are published, plus 1 for a mounting template. Cap 10."
       },
       {
         "name": "Value and warranty",
         "weight": 10,
-        "description": "Price, counting parts sold separately, plus warranty length and what it covers."
+        "description": "Price, counting parts sold separately, plus warranty length and what it covers.",
+        "rule": "Half price, half warranty (5 + 5). Price per rated CFM (Fisheries Supply listed price on 15 Dec 2026): $0.75 or less = 5, $0.76-1.00 = 4, $1.01-1.50 = 3, $1.51-2.00 = 2, over $2.00 = 1. Written warranty: 3 years or more = 5, 2 years = 4, 1 year = 3, not published = 1."
       }
     ],
-    "lastUpdated": null
+    "lastUpdated": "2026-12-15"
   },
   {
     "name": "Life jackets and throwables",
@@ -952,35 +1030,41 @@
       {
         "name": "Fit and flotation",
         "weight": 30,
-        "description": "Whether it stays in place and keeps the mouth clear when testers of several sizes jump into a pool, with kids tested under a lifeguard."
+        "description": "Whether it stays in place and keeps the mouth clear when testers of several sizes jump into a pool, with kids tested under a lifeguard.",
+        "rule": "Two parts added. Flotation (0-6) from the maker's published minimum buoyancy: 22 lb or more, or USCG Type I = 6; 15.5-21.9 lb, or a Level 70 label = 4; approval stated but no buoyancy figure or level = 2. Fit (0-4): +2 if the maker states a feature that stops the vest riding up (leg strap, chest strap, or an explicit ride-up claim); +2 if the maker publishes the wearer weight or chest range for the size(s). A throwable (not worn) = 1 in total."
       },
       {
         "name": "Comfort in heat",
         "weight": 20,
-        "description": "Wear trials on hot South Florida days, rated by testers for heat, chafe and freedom to fish or paddle."
+        "description": "Wear trials on hot South Florida days, rated by testers for heat, chafe and freedom to fish or paddle.",
+        "rule": "No maker publishes heat or chafe trials, so this scores comfort features the maker states: 2 points, +3 for stated ventilation (mesh panels, open sides, large armholes or a stated cooling design), +2 for a stated range-of-motion or low-profile design, +2 for stated padding or soft anti-chafe fabric, +1 for stated lightweight or quick-dry material; capped at 10. A throwable (not worn) = 1."
       },
       {
         "name": "Putting it on",
         "weight": 15,
-        "description": "Time for testers to put it on and fasten it correctly, on deck and while treading water."
+        "description": "Time for testers to put it on and fasten it correctly, on deck and while treading water.",
+        "rule": "2 points, plus closure as published: front zipper +4, buckles or belts only +2, closure not stated +0; +2 if the maker states a donning aid (e.g. an opening that makes it easier to put on); +2 if it is inherently buoyant foam (no arming or pull-cord step). A throwable (not worn) = 1."
       },
       {
         "name": "Durability",
         "weight": 15,
-        "description": "Fabric, foam, straps and buckles checked after months of sun, salt and use, plus a pull test on straps and buckles."
+        "description": "Fabric, foam, straps and buckles checked after months of sun, salt and use, plus a pull test on straps and buckles.",
+        "rule": "No maker publishes strap pull tests or long-term sun results, so this scores the written warranty plus the stated shell fabric. Warranty (0-5): 3 years or more = 5, 2 years = 4, 1 year = 3, not found = 1. Fabric (0-5): a reinforced grade named (ripstop, heavy-duty, a stated denier) = 5; shell material named (nylon, polyester) = 3; only a generic 'durable' claim = 1; nothing = 0."
       },
       {
         "name": "Visibility",
         "weight": 10,
-        "description": "How easily a wearer is spotted in the water from a boat at set distances, by day and under a spotlight at night."
+        "description": "How easily a wearer is spotted in the water from a boat at set distances, by day and under a spotlight at night.",
+        "rule": "2 points, +4 for SOLAS-grade reflective material (other or unspecified reflective +2), +3 if offered in orange, yellow, red or a hi-vis colour, +1 for a light attachment loop; capped at 10."
       },
       {
         "name": "Value",
         "weight": 10,
-        "description": "Price for the comfort and build, compared within the same approval type and size."
+        "description": "Price for the comfort and build, compared within the same approval type and size.",
+        "rule": "Maker's list price (regular, not sale, price on the maker's own store, 15 Dec 2026; multi-packs divided per vest) compared with the cheapest product in this category of the same approval type and size group (adult foam Level 70/Type III, adult Type I, adult inflatable, child 33-55 lb, infant, throwable): cheapest or equal = 10, up to 1.5x = 8, up to 2x = 7, up to 3x = 5, up to 4x = 4, over 4x = 3. A product with no same-type rival in the category = 6. Price not found = 1."
       }
     ],
-    "lastUpdated": null
+    "lastUpdated": "2026-12-15"
   },
   {
     "name": "Inflatable PFDs",
@@ -1036,35 +1120,41 @@
       {
         "name": "Deployment and inflation",
         "weight": 30,
-        "description": "Rafts thrown and inflated in a pool, timing full inflation and checking that they come up the right way, then repacked by a service station."
+        "description": "Rafts thrown and inflated in a pool, timing full inflation and checking that they come up the right way, then repacked by a service station.",
+        "rule": "No maker of these rafts publishes inflation times, so this scores published deployment safeguards: 2 points, +4 if the maker states certification to ISO 9650-1 (which sets inflation and righting requirements), +3 if the maker states the raft cannot inflate upside down or is self-righting, +1 if the maker states the canopy inflates automatically. An immersion suit or other non-raft = 1."
       },
       {
         "name": "Stability and boarding",
         "weight": 20,
-        "description": "Testers in survival gear board from the water and judge stability in a wave pool or chop."
+        "description": "Testers in survival gear board from the water and judge stability in a wave pool or chop.",
+        "rule": "2 points, +3 for stated weighted ballast pockets/bags that deploy automatically, +3 for an inflatable boarding ramp (a boarding ladder only = +2), +2 for a stated self-righting design. Not a raft = 1."
       },
       {
         "name": "Equipment and protection",
         "weight": 20,
-        "description": "Equipment pack checked against the standard it claims, plus canopy, insulated floor and suit thermal protection."
+        "description": "Equipment pack checked against the standard it claims, plus canopy, insulated floor and suit thermal protection.",
+        "rule": "Rafts: equipment pack (0-4): ISO 9650 pack = 4; offshore pack with drinking water and food = 3; coastal pack with flares but no water = 2; basic kit (no flares or water) = 1. Plus +2 insulated floor, +2 canopy (any), +2 an automatically activated light included. Immersion suits: USCG plus SOLAS/IMO approval = 5, USCG only = 3; +2 stated insulation (neoprene thickness); +1 stated signalling kit (whistle, SOLAS reflective, light point)."
       },
       {
         "name": "Packing and stowage",
         "weight": 10,
-        "description": "Packed weight and size, and how the container or valise mounts on common boats."
+        "description": "Packed weight and size, and how the container or valise mounts on common boats.",
+        "rule": "Packed weight of the 6-person soft pack (smallest pack the maker lists for that size; used for every raft so sizes compete fairly): 35 lb or less = 10, 35-50 lb = 8, 50-70 lb = 6, 70-85 lb = 5, 85-100 lb = 4, over 100 lb = 3; not published = 2."
       },
       {
         "name": "Service cost",
         "weight": 10,
-        "description": "Service interval and the price of a repack at a local service station."
+        "description": "Service interval and the price of a repack at a local service station.",
+        "rule": "Repack prices are set by service stations and no maker here publishes one, so this scores the maker's stated service interval: 3 years or longer = 6, 2 years = 4, annual = 3, not published = 2; +4 if the maker publishes a repack price of $400 or less for the 6-person (+2 if over $400)."
       },
       {
         "name": "Value",
         "weight": 10,
-        "description": "Price for the capacity and equipment pack."
+        "description": "Price for the capacity and equipment pack.",
+        "rule": "Maker's list price (superiorlifesaving.com or maker store, 15 Dec 2026) for the 6-person soft pack divided by 6 persons: $300 or less = 8, $300-350 = 7, $350-400 = 6, $400-450 = 5, $450-550 = 4, over $550 = 3; then +2 for an ISO 9650 equipment pack or +1 for an offshore pack with water and food; capped at 10. A one-person item (immersion suit) is priced per person the same way."
       }
     ],
-    "lastUpdated": null
+    "lastUpdated": "2026-12-15"
   },
   {
     "name": "Towables",
@@ -1075,30 +1165,35 @@
       {
         "name": "Ride and stability",
         "weight": 30,
-        "description": "Tracking, bounce and flip tendency through the same turns at set speeds under the maker's limit, scored by the same riders and driver."
+        "description": "Tracking, bounce and flip tendency through the same turns at set speeds under the maker's limit, scored by the same riders and driver.",
+        "rule": "No towable maker publishes tracking, bounce or flip-tendency data, so this cannot be judged from published information: every product gets 5."
       },
       {
         "name": "Handles and grip",
         "weight": 20,
-        "description": "Handle padding, knuckle guards and grip judged by the same riders on set runs, with each handle anchor pull tested before and after the season."
+        "description": "Handle padding, knuckle guards and grip judged by the same riders on set runs, with each handle anchor pull tested before and after the season.",
+        "rule": "2 points, +3 for stated padded handles or neoprene knuckle guards, +2 if the maker states the number of handles per rider (2 or more), +3 if the maker publishes a handle anchor strength or a reinforced anchor construction."
       },
       {
         "name": "Durability",
         "weight": 25,
-        "description": "Cover, stitching, bladder, valves and tow point checked for fading, fraying and air loss after a season of South Florida sun and salt."
+        "description": "Cover, stitching, bladder, valves and tow point checked for fading, fraying and air loss after a season of South Florida sun and salt.",
+        "rule": "1 point, plus written warranty (2 years or more +3, 1 year +2, not found +0), plus cover (denier or heavy-duty grade stated +3, material named +2, nothing +0), +2 if the bladder material and gauge are published, +1 if UV-resistant cover or a reinforced tow point is stated."
       },
       {
         "name": "Inflation and storage",
         "weight": 15,
-        "description": "Time to inflate and deflate with the same electric pump, plus packed size and how it fits in a typical boat locker."
+        "description": "Time to inflate and deflate with the same electric pump, plus packed size and how it fits in a typical boat locker.",
+        "rule": "2 points, +4 if the maker shows or states a high-flow valve (Boston or speed valve), +2 if the deflated or packed size is published, +2 if the maker publishes an inflation time or pump spec for the tube."
       },
       {
         "name": "Value",
         "weight": 10,
-        "description": "Price per rider of rated capacity, compared among towables of the same type."
+        "description": "Price per rider of rated capacity, compared among towables of the same type.",
+        "rule": "Maker's list price (15 Dec 2026) divided by rated riders: $75 or less per rider = 10, $75-100 = 8, $100-125 = 6, $125-150 = 5, $150-200 = 4, over $200 = 3; price not found = 1."
       }
     ],
-    "lastUpdated": null
+    "lastUpdated": "2026-12-15"
   },
   {
     "name": "Fenders and buoys",
@@ -1154,30 +1249,35 @@
       {
         "name": "Cushioning",
         "weight": 25,
-        "description": "Compression and resisting force measured on a press, compared between profiles of the same size."
+        "description": "Compression and resisting force measured on a press, compared between profiles of the same size.",
+        "rule": "No maker publishes compression or resisting-force figures, so cushioning cannot be measured from published information: every product meant to cushion or hold a boat off the dock gets 5. A product with no cushioning function or claim gets 1."
       },
       {
         "name": "Sun and salt durability",
         "weight": 25,
-        "description": "Cracking, fading and fastener corrosion checked after months on a South Florida dock."
+        "description": "Cracking, fading and fastener corrosion checked after months on a South Florida dock.",
+        "rule": "Written warranty for this product: 5 years or more = 4, 3 years = 3, 2 years = 2, 1 year = 1, none = 0. Plus 2 for a published UV-resistance claim (UV inhibitors/stabilizers), plus 2 for a published salt/water or corrosion-resistance claim (e.g. unaffected by salt water, stainless hardware, waterproof rating). Minimum 1, maximum 9; 10 is reserved for a published weathering test."
       },
       {
         "name": "Abrasion",
         "weight": 20,
-        "description": "Rubbing cycles against gelcoat and a rough piling, then checked for wear and hull marks."
+        "description": "Rubbing cycles against gelcoat and a rough piling, then checked for wear and hull marks.",
+        "rule": "No maker publishes rubbing-cycle or hull-marking results: every product meant to touch the hull or keep it off the dock gets 5. A product with no hull-protection function gets 1."
       },
       {
         "name": "Install",
         "weight": 15,
-        "description": "Install time and fastening on the same dock by the same tech."
+        "description": "Install time and fastening on the same dock by the same tech.",
+        "rule": "3 points, plus 2 if the maker describes how it mounts, plus 2 if mounting hardware is included, plus 2 if the maker states an install time or calls installation quick/easy. Maximum 9; 10 is reserved for a timed install."
       },
       {
         "name": "Value",
         "weight": 15,
-        "description": "Price per foot or per piece for the measured cushioning and durability."
+        "description": "Price per foot or per piece for the measured cushioning and durability.",
+        "rule": "Price per foot of protection: list price at a major US marine retailer (read 15 Dec 2026) divided by the length of dock edge covered (bumpers) or, for products that hold the boat off the dock, the maker's rated boat length. $4 or less per ft = 8, $4-8 = 7, $8-12 = 5, $12-20 = 4, over $20 = 3; price not found, or no length protected = 1."
       }
     ],
-    "lastUpdated": null
+    "lastUpdated": "2026-12-15"
   },
   {
     "name": "Anchors, chain and rode",
@@ -1188,40 +1288,47 @@
       {
         "name": "Setting",
         "weight": 20,
-        "description": "Distance dragged before it sets, over repeated drops in sand, grass and mud at the same scope, comparing anchors of the same weight."
+        "description": "Distance dragged before it sets, over repeated drops in sand, grass and mud at the same scope, comparing anchors of the same weight.",
+        "rule": "From the maker: a measured drag-to-set distance from a named test at stated scope = 8; a quantified set claim (e.g. 'within one anchor length') or a named independent test reporting sets = 6; qualitative claim only = 4; not published (including products that are not anchors) = 2. 10 is reserved for our own drops."
       },
       {
         "name": "Holding power",
         "weight": 25,
-        "description": "Peak pull on a load cell as the boat backs down at a set scope in each bottom type, comparing anchors of the same weight."
+        "description": "Peak pull on a load cell as the boat backs down at a set scope in each bottom type, comparing anchors of the same weight.",
+        "rule": "From the maker: holding certified by a classification society (e.g. SHHP approval) = 8; a load figure from a named independent test = 6; qualitative claim only = 4; not published (including products that are not anchors) = 2. Same-weight comparison is not possible from maker data."
       },
       {
         "name": "Resetting",
         "weight": 10,
-        "description": "Whether it resets after a 180-degree pull, like a wind or tide shift, and how far it drags first."
+        "description": "Whether it resets after a 180-degree pull, like a wind or tide shift, and how far it drags first.",
+        "rule": "From the maker: a published veer/180-degree reset test = 7; a qualitative resetting claim = 4; not published (including products that are not anchors) = 2. Self-righting on landing does not count as resetting."
       },
       {
         "name": "Chain, rope and shackle strength",
         "weight": 15,
-        "description": "Samples pulled to failure on a load frame and compared with the stated working load, plus chain fit on common windlass gypsies."
+        "description": "Samples pulled to failure on a load frame and compared with the stated working load, plus chain fit on common windlass gypsies.",
+        "rule": "2 points, plus 3 if a working load limit is published for each size, plus 2 if a recognised grade or standard is named (G30/G43, ISO/DIN, RR-C-271), plus 2 if items are proof tested or certified, plus 1 if breaking strength or windlass/gypsy fit data is published. Capped at 9; 10 is reserved for our pull-to-failure test. Anchors themselves score 2 (not chain, rope or shackle; no strength figure)."
       },
       {
         "name": "Stowing and retrieval",
         "weight": 10,
-        "description": "How it fits common bow rollers and lockers, and how easily it breaks out and comes up clean."
+        "description": "How it fits common bow rollers and lockers, and how easily it breaks out and comes up clean.",
+        "rule": "Published fit dimensions (anchor dimension drawings or patterns, link or shackle dimensions) = 7; sizes only (diameter, length, weight) = 5; nothing = 2. Plus 1 for a published retrieval aid (depth markers, roller guidance). Maximum 8."
       },
       {
         "name": "Build and corrosion",
         "weight": 10,
-        "description": "Galvanizing, welds and shank checked for rust and bending after repeated use in salt water."
+        "description": "Galvanizing, welds and shank checked for rust and bending after repeated use in salt water.",
+        "rule": "2 points, plus 3 if galvanized or stainless is stated, plus 2 if a steel grade or high-tensile steel is named, plus 2 if per-item proof testing is stated. Maximum 9; 10 is reserved for a salt-water use check."
       },
       {
         "name": "Value",
         "weight": 10,
-        "description": "Price for the measured holding and strength, plus warranty terms."
+        "description": "Price for the measured holding and strength, plus warranty terms.",
+        "rule": "Anchors, chain, rope and shackles share no performance figure that price could be divided by, and none publishes a measured holding figure, so Value uses the warranty part of the criterion: lifetime including bending and breakage = 8; lifetime against defects only = 7; 5 years = 5; 2 years = 4; 1 year = 3; none = 1."
       }
     ],
-    "lastUpdated": null
+    "lastUpdated": "2026-12-15"
   },
   {
     "name": "Boat soaps",
@@ -1271,30 +1378,35 @@
       {
         "name": "Cleaning power",
         "weight": 30,
-        "description": "Taped sections of the same boat soiled or stained the way each product is meant for, cleaned the same way and graded side by side."
+        "description": "Taped sections of the same boat soiled or stained the way each product is meant for, cleaned the same way and graded side by side.",
+        "rule": "No maker publishes a measured cleaning result (graded soil-removal test on a standard soil); product pages only say what the cleaner removes. Cannot be judged from published information for any product: every product gets 5."
       },
       {
         "name": "Stain removal",
         "weight": 20,
-        "description": "Waterline, rust, mildew and tannin stains treated per the label and photographed before and after in the same light."
+        "description": "Waterline, rust, mildew and tannin stains treated per the label and photographed before and after in the same light.",
+        "rule": "Counts which of the four stain types this test covers (waterline/scum line, rust, mildew/mold, tannin) the maker says the product removes: four = 9, three = 8, two = 7, one = 5; none of the four but a general 'removes stains' claim = 3; no stain claim at all = 2. 10 is reserved for published before/after results."
       },
       {
         "name": "Surface safety",
         "weight": 20,
-        "description": "Whether repeated use dulls or chalks gelcoat, strips wax, or harms nearby vinyl, canvas, metal and teak, checked after months of use."
+        "description": "Whether repeated use dulls or chalks gelcoat, strips wax, or harms nearby vinyl, canvas, metal and teak, checked after months of use.",
+        "rule": "From the surfaces the maker lists as safe: names fiberglass (gelcoat) plus both waxed and ceramic-coated surfaces = 8; fiberglass plus one of those = 7; fiberglass only = 6; names only areas of the boat (bilge, deck, hull) without materials = 4; limited to one non-gelcoat material = 3; nothing = 2. Minus 1 if the maker says to spot-test first or warns about overspray damage. 10 is reserved for a published long-term test."
       },
       {
         "name": "Residue and grip",
         "weight": 15,
-        "description": "Film or slickness left behind, with wet traction on cleaned deck sections measured with a drag sled."
+        "description": "Film or slickness left behind, with wet traction on cleaned deck sections measured with a drag sled.",
+        "rule": "Maker names a no-residue or deck-grip feature = 7; directs a fresh-water rinse to remove the product, with no grip claim = 5; says the product leaves a coating or film behind, with no statement on slipperiness = 4; nothing published about residue or rinsing = 3. 10 is reserved for a measured traction test."
       },
       {
         "name": "Value",
         "weight": 15,
-        "description": "Cost per square foot cleaned at the label's dilution or spray amount."
+        "description": "Cost per square foot cleaned at the label's dilution or spray amount.",
+        "rule": "Cost per US gallon as applied = maker's price for its gallon size divided by the gallons of applied solution that gallon makes at the label's strongest general-use dilution (ready-to-use products: 1 gallon). Bands: $2 or less = 10, $2-10 = 8, $10-25 = 6, $25-35 = 5, $35-45 = 4, $45-55 = 3, over $55 = 2, price not found = 1. Prices from booyahclean.com, read 15 Dec 2026. No maker publishes coverage per square foot, so cost per gallon applied stands in for it."
       }
     ],
-    "lastUpdated": null
+    "lastUpdated": "2026-12-15"
   },
   {
     "name": "Ceramic coatings and sealants",
@@ -1441,30 +1553,35 @@
       {
         "name": "Odor reduction",
         "weight": 35,
-        "description": "Closed lockers and cabins with a set odor source rated blind by the same panel before and after, plus mildew growth on test swatches."
+        "description": "Closed lockers and cabins with a set odor source rated blind by the same panel before and after, plus mildew growth on test swatches.",
+        "rule": "No maker publishes a measured odor-reduction or mildew-growth result (blind panel, odor-unit or swatch test); pages say only that the product 'helps freshen' or 'neutralize' odors. Cannot be judged from published information for any product: every product gets 5."
       },
       {
         "name": "Lasting effect",
         "weight": 25,
-        "description": "How long the effect lasts in a closed, humid South Florida cabin, rated weekly by the same panel."
+        "description": "How long the effect lasts in a closed, humid South Florida cabin, rated weekly by the same panel.",
+        "rule": "From the maker's stated active life, using the lower end of any range: 90 days or more = 9; 30-89 days = 7; 7-29 days = 5; under 7 days = 3; no duration published (including 'reapply as needed') = 2. 10 is reserved for a published humid-cabin test."
       },
       {
         "name": "Surface safety",
         "weight": 15,
-        "description": "Whether it stains or harms vinyl, canvas, wood and gelcoat after repeated use."
+        "description": "Whether it stains or harms vinyl, canvas, wood and gelcoat after repeated use.",
+        "rule": "Maker states the product is safe on named boat materials (vinyl, canvas, wood, gelcoat/fiberglass): three or four named = 9, one or two = 8. Names only general categories it can be used on (fabrics, hard surfaces, gear) = 5. Works by vapor from a closed container with no surface application, and no surface warning = 5. Nothing published = 2. 10 is reserved for a published materials test."
       },
       {
         "name": "Ease of use",
         "weight": 10,
-        "description": "How easily it is placed, sprayed or wiped in tight lockers and heads."
+        "description": "How easily it is placed, sprayed or wiped in tight lockers and heads.",
+        "rule": "3 points, plus 3 if the maker says how to apply or place it, plus 3 if it publishes a dose or coverage for a given space size. 10 is reserved for a hands-on test."
       },
       {
         "name": "Value",
         "weight": 15,
-        "description": "Cost per month of use at the label's directions."
+        "description": "Cost per month of use at the label's directions.",
+        "rule": "Cost per month at the label's directions = (price per oz of the best-value size on the maker's site) x (label dose for 100 sq ft) / (months of active life, lower end of stated range). Bands: $5 or less per month = 8; $5-10 = 6; $10-20 = 4; over $20 = 3; no dose or no duration published, so a monthly cost cannot be worked out = 2. Prices from kanberragel.com, read 15 Dec 2026."
       }
     ],
-    "lastUpdated": null
+    "lastUpdated": "2026-12-15"
   },
   {
     "name": "Hatches, doors and port lights",
@@ -1475,35 +1592,41 @@
       {
         "name": "Watertightness",
         "weight": 25,
-        "description": "Closed hatches hosed at set pressure and watched through summer storms for leaks into the space below."
+        "description": "Closed hatches hosed at set pressure and watched through summer storms for leaks into the space below.",
+        "rule": "No maker publishes hose or storm leak tests, so this scores stated sealing: 2 points, plus up to 4 for the seal (seal type with a published size or compression figure = 4, seal stated without figures = 2), plus 2 for a stated water-shedding or drain design, plus 2 for a stated third-party certification (CE/IMCI or ISO 12216)."
       },
       {
         "name": "UV resistance",
         "weight": 20,
-        "description": "Lens, frame and gasket checked for crazing, fading and cracking after months in direct South Florida sun."
+        "description": "Lens, frame and gasket checked for crazing, fading and cracking after months in direct South Florida sun.",
+        "rule": "2 points, plus 4 for a stated UV-stable lens or frame material, plus 2 for a named material or resin (for example tempered glass, a named resin), plus 2 for a published UV test or a warranty covering crazing or fading."
       },
       {
         "name": "Strength",
         "weight": 20,
-        "description": "Lens and frame loaded with a set static weight to check flex, since crew step on deck hatches, plus a dropped weight impact test."
+        "description": "Lens and frame loaded with a set static weight to check flex, since crew step on deck hatches, plus a dropped weight impact test.",
+        "rule": "2 points, plus up to 4 for the lid or lens material with thickness (material and thickness = 4, material only = 2), plus 4 for a published static or walk-on load rating."
       },
       {
         "name": "Hinges and latches",
         "weight": 15,
-        "description": "Latch, hinge and stay checked for stiffness and corrosion after months of salt spray, and whether it opens from both inside and out."
+        "description": "Latch, hinge and stay checked for stiffness and corrosion after months of salt spray, and whether it opens from both inside and out.",
+        "rule": "2 points, plus 3 for a named corrosion-resistant hinge or latch material (for example 316 stainless), plus 3 for a stated stay, positive stop or hold-open, plus 2 for opening from both inside and outside."
       },
       {
         "name": "Fit and install",
         "weight": 10,
-        "description": "Cutout size and corner shape compared with common replacement openings, plus install time by the same tech."
+        "description": "Cutout size and corner shape compared with common replacement openings, plus install time by the same tech.",
+        "rule": "2 points, plus 4 for published cutout dimensions, plus 2 for a trim ring or hidden-fastener flange included, plus 2 for published CAD files or install instructions."
       },
       {
         "name": "Value",
         "weight": 10,
-        "description": "Price for the opening size, counting a trim ring, screen or shade sold separately."
+        "description": "Price for the opening size, counting a trim ring, screen or shade sold separately.",
+        "rule": "Price for the opening size, counting a trim ring, screen or shade sold separately, at a major US retailer or the maker on 15 Dec 2026: $10 or less per 100 sq in of clear opening = 10, $10-20 = 8, $20-35 = 6, $35-50 = 4, over $50 = 2; no current price found = 1."
       }
     ],
-    "lastUpdated": null
+    "lastUpdated": "2026-12-15"
   },
   {
     "name": "T-tops and towers",
@@ -1514,30 +1637,35 @@
       {
         "name": "Stiffness",
         "weight": 30,
-        "description": "Deflection measured under a set load, and movement filmed underway in chop on the same boat."
+        "description": "Deflection measured under a set load, and movement filmed underway in chop on the same boat.",
+        "rule": "2 points, plus 4 for published tube diameter and wall thickness (diameter only = 2), plus 4 for a published load or deflection rating or a stated engineering certification. Nothing published = 1."
       },
       {
         "name": "Welds and finish",
         "weight": 25,
-        "description": "Welds and powder coat or anodizing checked for cracks, corrosion and chalking after months in salt air."
+        "description": "Welds and powder coat or anodizing checked for cracks, corrosion and chalking after months in salt air.",
+        "rule": "2 points, plus up to 3 for the frame metal (named alloy and temper such as 6061-T6 = 3, base metal only = 1), plus 3 for a named finish (powder coat or anodize, with spec = 3, named without spec = 2), plus 2 for a written warranty on welds or finish."
       },
       {
         "name": "Fit and install",
         "weight": 15,
-        "description": "Fit to the console and deck, and install time by the same crew."
+        "description": "Fit to the console and deck, and install time by the same crew.",
+        "rule": "2 points, plus 4 for designs made for named boat models, plus 2 for published install instructions or CAD files, plus 2 for a published mounting footprint or dimensions."
       },
       {
         "name": "Features",
         "weight": 15,
-        "description": "Rod holders, lights, electronics boxes and canvas, included or available."
+        "description": "Rod holders, lights, electronics boxes and canvas, included or available.",
+        "rule": "2 points, plus 2 each for rod holders, lights, an electronics box, and canvas or a hard top stated as included or available (up to 8)."
       },
       {
         "name": "Value and warranty",
         "weight": 15,
-        "description": "Price, counting parts sold separately, plus warranty length and what it covers."
+        "description": "Price, counting parts sold separately, plus warranty length and what it covers.",
+        "rule": "Half price, half warranty (5 + 5). Published price relative to the median published price of comparable center-console T-tops at a major US retailer on 15 Dec 2026: at or below = 5, up to 25% above = 4, 25-50% above = 3, over 50% above = 2, no price published = 0. Written warranty: 5 years or more = 5, 3-4 years = 4, 1-2 years = 3, not published = 1. Nothing published at all = 1."
       }
     ],
-    "lastUpdated": null
+    "lastUpdated": "2026-12-15"
   },
   {
     "name": "Flagpoles and deck accessories",
@@ -1548,30 +1676,35 @@
       {
         "name": "Sun and salt durability",
         "weight": 35,
-        "description": "Poles, mesh and hardware checked for fading, cracking and corrosion after months exposed on a South Florida boat."
+        "description": "Poles, mesh and hardware checked for fading, cracking and corrosion after months exposed on a South Florida boat.",
+        "rule": "No maker publishes exposure test results, so this scores stated materials: 2 points, plus 4 for a named marine or UV-resistant main material (fiberglass, Phifertex or PVC-coated polyester mesh, anodized aluminum, marine-grade polymer), plus 2 for named non-corroding hardware (stainless steel, brass), plus 2 for a published UV or fade rating or a warranty against sun or salt damage."
       },
       {
         "name": "Hold underway",
         "weight": 25,
-        "description": "Whether it stays put and quiet at cruise speed and in chop."
+        "description": "Whether it stays put and quiet at cruise speed and in chop.",
+        "rule": "2 points, plus up to 4 for the mount: screwed or bolted = 4, adhesive or friction fit in a rod holder = 2, none stated = 0; plus up to 4 for a maker statement on use underway: rated to a stated speed = 4, general 'stays put underway' claim = 2, none = 0. If the maker advises against use underway, the score is capped at 3."
       },
       {
         "name": "Fit and install",
         "weight": 15,
-        "description": "Fit to common rod holders and mounting surfaces, and install time."
+        "description": "Fit to common rod holders and mounting surfaces, and install time.",
+        "rule": "2 points, plus 4 for published fit dimensions (mounting footprint, or rod-end length and diameter; length only = 2), plus up to 4 for installing with what is in the box: no drilling or tools needed, or both a drilled and a no-drill option offered = 4; hardware included but drilling needed = 2."
       },
       {
         "name": "Ease of use",
         "weight": 10,
-        "description": "How quickly it goes on and comes off, judged by the same testers."
+        "description": "How quickly it goes on and comes off, judged by the same testers.",
+        "rule": "2 points, plus 4 if it goes on and comes off by hand without tools, plus 4 for a stated quick-change feature (rotating or quick-release flag mounts, quick-release clips, open-top or drop-in design stated by the maker)."
       },
       {
         "name": "Value",
         "weight": 15,
-        "description": "Price, counting flags and mounts sold separately."
+        "description": "Price, counting flags and mounts sold separately.",
+        "rule": "Price at the maker's store on 15 Dec 2026 for a complete, ready-to-use item, counting flags and mounts sold separately: $40 or less = 10, $40-55 = 8, $55-70 = 6, $70-90 = 4, over $90 = 2; no price = 1."
       }
     ],
-    "lastUpdated": null
+    "lastUpdated": "2026-12-15"
   },
   {
     "name": "Boatbuilding panels",
@@ -1582,30 +1715,35 @@
       {
         "name": "Strength and stiffness",
         "weight": 30,
-        "description": "Flexural strength and stiffness measured on test coupons under a set load, compared at the same thickness."
+        "description": "Flexural strength and stiffness measured on test coupons under a set load, compared at the same thickness.",
+        "rule": "Maker's published flexural modulus at a stated thickness: 1,000,000 psi or more = 10, 600,000-999,999 = 8, 300,000-599,999 = 6, 150,000-299,999 = 4, under 150,000 = 3; strength claim with no figure = 2; nothing published = 1."
       },
       {
         "name": "Water resistance",
         "weight": 25,
-        "description": "Weight gain and strength loss after a long soak in salt water."
+        "description": "Weight gain and strength loss after a long soak in salt water.",
+        "rule": "Maker's published water absorption: 1% or less = 8, over 1-3% = 6, over 3-5% = 5, over 5-10% = 4, over 10% = 3, not published = 1; plus 2 if the maker also publishes strength retained after a soak."
       },
       {
         "name": "Weight",
         "weight": 15,
-        "description": "Weight per square foot at each thickness."
+        "description": "Weight per square foot at each thickness.",
+        "rule": "Maker's published weight per square foot at 3/4 in (or scaled from the nearest published thickness): 1.0 lb or less = 10, over 1.0-1.5 = 8, over 1.5-2.0 = 6, over 2.0-2.5 = 4, over 2.5 = 3; not published = 1."
       },
       {
         "name": "Workability",
         "weight": 15,
-        "description": "Cutting, fastening, screw hold and bonding with common resins and adhesives, done by the same builder."
+        "description": "Cutting, fastening, screw hold and bonding with common resins and adhesives, done by the same builder.",
+        "rule": "2 points, plus 3 for a published screw-retention figure (150 lbf or more with a #10 screw = 3, lower = 2), plus 2 for a stated ability to cut and sand with ordinary tools, plus up to 2 for bonding (named compatible resins or adhesives = 2, a general 'glues easily' claim = 1), plus 1 if the maker states it needs no glassing or is finish-ready."
       },
       {
         "name": "Value",
         "weight": 15,
-        "description": "Price per square foot at the same thickness."
+        "description": "Price per square foot at the same thickness.",
+        "rule": "Price per square foot at 3/4 in from the maker or a US distributor on 15 Dec 2026: $5 or less = 10, $5-8 = 8, $8-12 = 6, $12-18 = 4, over $18 = 2; no published price = 1."
       }
     ],
-    "lastUpdated": null
+    "lastUpdated": "2026-12-15"
   },
   {
     "name": "Trailer winches, jacks and couplers",
@@ -1616,35 +1754,41 @@
       {
         "name": "Pulling and lifting",
         "weight": 25,
-        "description": "Line pull for winches and lift for jacks measured with a load cell at a set crank force or battery voltage, within each rated capacity."
+        "description": "Line pull for winches and lift for jacks measured with a load cell at a set crank force or battery voltage, within each rated capacity.",
+        "rule": "2 points, plus 3 for a published rated capacity (or SAE coupler class), plus 3 for a published load-performance figure (mechanical advantage or gear ratio for hand winches, line speed under full load for electric winches, lift per handle turn or gear ratio for jacks), plus 2 for a capacity basis stated as conservative or standard-backed (rated on the third layer of line, or compliance with SAE J684/J1853 stated)."
       },
       {
         "name": "Brake, lock and control",
         "weight": 20,
-        "description": "Whether winch brakes and pawls hold the boat when the handle or switch is released, and couplers and jacks lock securely under load."
+        "description": "Whether winch brakes and pawls hold the boat when the handle or switch is released, and couplers and jacks lock securely under load.",
+        "rule": "2 points, plus 4 for an automatic holding device (ratchet pawl, automatic brake, safety latch or spring-loaded lock), plus 2 for a second, independent hold or lock (second brake, safety pin or padlock hole), plus 2 for a fail-safe control that returns to locked or off on its own and is separate from the first device (self-returning switch or clutch lever, latch that cannot unlatch itself)."
       },
       {
         "name": "Corrosion resistance",
         "weight": 20,
-        "description": "Gears, housings, hooks and latches inspected for rust and seizing after months of saltwater launches with a freshwater rinse after each."
+        "description": "Gears, housings, hooks and latches inspected for rust and seizing after months of saltwater launches with a freshwater rinse after each.",
+        "rule": "No maker publishes saltwater-launch corrosion results, so this scores stated protection: 2 points, plus 3 for zinc plating, galvanizing or stainless parts, plus 2 for an added coating over plating or a stainless cover plate, plus 3 for gears or mechanism enclosed or covered."
       },
       {
         "name": "Strap or cable",
         "weight": 10,
-        "description": "Included strap or cable pull tested, and checked for fraying and fading after a season on the trailer in South Florida sun."
+        "description": "Included strap or cable pull tested, and checked for fraying and fading after a season on the trailer in South Florida sun.",
+        "rule": "For products supplied with a line: 2 points, plus 4 if strap or cable with hook is included, plus 2 for its published size and material, plus 2 for a published line strength rating or stated protection of the line from sun and weather. Products that have no strap or cable (couplers, jacks) score 5: nothing to judge."
       },
       {
         "name": "Ease of use",
         "weight": 15,
-        "description": "Crank effort, handle comfort and latch use, plus remote and wiring setup on electric models, judged by the same tester."
+        "description": "Crank effort, handle comfort and latch use, plus remote and wiring setup on electric models, judged by the same tester.",
+        "rule": "2 points, plus 3 for a published effort figure or powered control (mechanical advantage, gear ratio, electric switch), plus 3 for stated tool-free operating features (freewheel, clutch, tool-free ball-clamp adjustment, swivel up/down), plus 2 for included items that ease setup or use (handle, wiring harness, mounting hardware)."
       },
       {
         "name": "Value and warranty",
         "weight": 10,
-        "description": "Price, counting parts sold separately, plus warranty length and what it covers."
+        "description": "Price, counting parts sold separately, plus warranty length and what it covers.",
+        "rule": "Half price, half warranty (5 + 5). Maker's list price per 1,000 lb of rated capacity (gross trailer weight for couplers): $25 or less = 5, $25-75 = 4, $75-150 = 3, $150-300 = 2, over $300 = 1. Written warranty: 5 years or more = 5, 3-4 years = 4, 2 years = 3, 1 year = 2, not published = 1."
       }
     ],
-    "lastUpdated": null
+    "lastUpdated": "2026-12-15"
   },
   {
     "name": "Hand tools",
@@ -1655,29 +1799,34 @@
       {
         "name": "Fit and grip",
         "weight": 25,
-        "description": "Tip and socket fit on worn fasteners, and slip under torque, measured on a test board by the same tester."
+        "description": "Tip and socket fit on worn fasteners, and slip under torque, measured on a test board by the same tester.",
+        "rule": "Counts named fit or anti-slip features the maker publishes for the representative model (e.g. holding plate, limit stop, double-hex or Hex-Plus profile, ball lock, quick-release bit chuck): none = 2, one = 5, two = 6, three or more = 7. Higher points are reserved for measured slip or fit results, which no maker publishes."
       },
       {
         "name": "Corrosion resistance",
         "weight": 25,
-        "description": "Tools left in a boat toolbox through months of salt air, then checked for rust and pitting."
+        "description": "Tools left in a boat toolbox through months of salt air, then checked for rust and pitting.",
+        "rule": "From the maker's stated material and finish: stainless steel construction = 9; plated steel with a named coating and a stated corrosion-protection claim = 6; chrome plating named without a corrosion claim = 5; finish not published = 2. 10 is reserved for a published salt-spray result."
       },
       {
         "name": "Ergonomics",
         "weight": 20,
-        "description": "Wet-hand grip and use in tight spaces such as an engine compartment, judged by the same testers."
+        "description": "Wet-hand grip and use in tight spaces such as an engine compartment, judged by the same testers.",
+        "rule": "Handle: multi-component or hard/soft-zone handle with its function stated = 5; handle described only as ergonomic or hand-shaped = 4; no handle claim = 2. Plus 1 for each published tight-space or handling feature (return angle of 30 degrees or less, locking/swivel head, anti-roll, reduced blade diameter, knurled grip), up to 9."
       },
       {
         "name": "Durability",
         "weight": 15,
-        "description": "Ratchet mechanisms, tips and torque accuracy checked after repeated use."
+        "description": "Ratchet mechanisms, tips and torque accuracy checked after repeated use.",
+        "rule": "3 points plus 2 for each published durability fact: hardening or forging process, named steel grade, ratchet tooth count, torque tolerance or tested standard, load-cushioning feature. Capped at 9; 10 is reserved for a cycle or torque-drift test."
       },
       {
         "name": "Value and warranty",
         "weight": 15,
-        "description": "Price, counting parts sold separately, plus warranty length and what it covers."
+        "description": "Price, counting parts sold separately, plus warranty length and what it covers.",
+        "rule": "Warranty: limited lifetime on material and workmanship = 5 (full lifetime including wear = 6; 1-5 years = 2; none = 1). Plus 2 if the listing works out of the box with no parts sold separately (a ratchet or torque wrench needs sockets/bits = 0). Plus price per piece at a US retailer (Haus of Tools, US Wera dealer, read 15 Dec 2026): $5 or less = 2, $5-25 = 1, over $25 = 0. Maximum 10."
       }
     ],
-    "lastUpdated": null
+    "lastUpdated": "2026-12-15"
   }
 ]

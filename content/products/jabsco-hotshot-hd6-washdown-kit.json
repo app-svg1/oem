@@ -49,9 +49,48 @@
       "url": "https://www.xylem.com/siteassets/brand/jabsco/resources/brochure/hotshot-series_brochure_en.pdf"
     }
   ],
-  "score": null,
+  "score": 8.7,
   "verdict": null,
   "testedOn": null,
   "testLink": null,
-  "photoAlt": "Jabsco HotShot HD6 Washdown Kit (P601J-219N-4A)"
+  "photoAlt": "Jabsco HotShot HD6 Washdown Kit (P601J-219N-4A)",
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Pressure and flow",
+      "points": 10,
+      "fact": "70 psi shut-off (5); about 4.6 GPM at 40 psi on Jabsco's curve (5).",
+      "source": "https://www.xylem.com/siteassets/brand/jabsco/resources/technical-brochure/p601j-219n-4a---hotshot-hd6-12-volt-kit-datasheet.pdf"
+    },
+    {
+      "criterion": "Durability",
+      "points": 8,
+      "fact": "Thermal cut-off, run-dry rated; heat-rise chart shows thermal trip at about 36 min at max pressure.",
+      "source": "https://www.xylem.com/siteassets/brand/jabsco/resources/technical-brochure/p601j-219n-4a---hotshot-hd6-12-volt-kit-datasheet.pdf"
+    },
+    {
+      "criterion": "Debris handling",
+      "points": 10,
+      "fact": "90-degree quick-connect strainer included, 40 mesh.",
+      "source": "https://www.xylem.com/siteassets/brand/jabsco/resources/technical-brochure/p601j-219n-4a---hotshot-hd6-12-volt-kit-datasheet.pdf"
+    },
+    {
+      "criterion": "Pressure control",
+      "points": 6,
+      "fact": "Integrated switch, 70 psi cut-off; internal bypass none; restart pressure not published.",
+      "source": "https://www.xylem.com/siteassets/brand/jabsco/resources/technical-brochure/p601j-219n-4a---hotshot-hd6-12-volt-kit-datasheet.pdf"
+    },
+    {
+      "criterion": "Current draw",
+      "points": 6,
+      "fact": "About 4.6 GPM on about 16 A at 40 psi (curve): about 0.29 GPM/A.",
+      "source": "https://www.xylem.com/siteassets/brand/jabsco/resources/technical-brochure/p601j-219n-4a---hotshot-hd6-12-volt-kit-datasheet.pdf"
+    },
+    {
+      "criterion": "Value and warranty",
+      "points": 10,
+      "fact": "$343.26 kit at Fisheries Supply (15 Dec 2026): about $75/GPM at 40 psi; 3-year warranty (HD models).",
+      "source": "https://www.xylem.com/siteassets/brand/jabsco/resources/manual/jabsco-par-max--hotshot-iom-hd-models.pdf"
+    }
+  ]
 }

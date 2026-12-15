@@ -17,9 +17,42 @@
       "url": "https://dockedge.com/"
     }
   ],
-  "score": null,
+  "score": 4.6,
   "verdict": null,
   "testedOn": null,
   "testLink": null,
-  "photoAlt": "Dock Edge+ DocKushion dock protection"
+  "photoAlt": "Dock Edge+ DocKushion dock protection",
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Cushioning",
+      "points": 5,
+      "fact": "Not published: 'soft expanded foam core', no compression figures",
+      "source": null
+    },
+    {
+      "criterion": "Sun and salt durability",
+      "points": 4,
+      "fact": "2-year warranty; 'U.V. Stabilized integral polyurethane skin foam'",
+      "source": "https://dockedge.com/product/dockushion-large/"
+    },
+    {
+      "criterion": "Abrasion",
+      "points": 5,
+      "fact": "Not published: no rub-test figures",
+      "source": null
+    },
+    {
+      "criterion": "Install",
+      "points": 5,
+      "fact": "'Molded in backer allows strong secure mounting'; snap-join sockets; screws not included",
+      "source": "https://dockedge.com/product/dockushion-large/"
+    },
+    {
+      "criterion": "Value",
+      "points": 4,
+      "fact": "48-inch Large DocKushion $69.99 at Wholesale Marine: $17.50 per ft",
+      "source": "https://www.wholesalemarine.com/dock-edge-dockushion-premium-foam-profile-large-48-putty"
+    }
+  ]
 }

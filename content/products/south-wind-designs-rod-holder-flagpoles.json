@@ -20,8 +20,41 @@
       "url": "https://sowinddesigns.com/Build-your-6-Flagpole-_p_160.html"
     }
   ],
-  "score": null,
+  "score": 6.7,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Sun and salt durability",
+      "points": 8,
+      "fact": "1/2 in fiberglass rod, EVA rod end; flag has brass grommets; no UV rating or warranty.",
+      "source": "https://sowinddesigns.com/Build-your-6-Flagpole-_p_160.html"
+    },
+    {
+      "criterion": "Hold underway",
+      "points": 3,
+      "fact": "Friction fit in rod holder; maker: not recommended to keep flags up when running (capped at 3).",
+      "source": "https://sowinddesigns.com/Build-your-6-Flagpole-_p_160.html"
+    },
+    {
+      "criterion": "Fit and install",
+      "points": 8,
+      "fact": "10 in EVA rod end (diameter not given); drops into a rod holder with no drilling or tools.",
+      "source": "https://sowinddesigns.com/Build-your-6-Flagpole-_p_160.html"
+    },
+    {
+      "criterion": "Ease of use",
+      "points": 10,
+      "fact": "Lifts in and out of a rod holder by hand; optional rotating flag mounts.",
+      "source": "https://sowinddesigns.com/Build-your-6-Flagpole-_p_160.html"
+    },
+    {
+      "criterion": "Value",
+      "points": 6,
+      "fact": "6 ft pole $49.99 plus $15 flag = $64.99 (South Wind Designs, 15 Dec 2026).",
+      "source": "https://sowinddesigns.com/Build-your-6-Flagpole-_p_160.html"
+    }
+  ]
 }

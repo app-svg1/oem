@@ -19,9 +19,48 @@
       "url": "https://www.dutton-lainson.com/products.php?cat=16"
     }
   ],
-  "score": null,
+  "score": 9.3,
   "verdict": null,
   "testedOn": null,
   "testLink": null,
-  "photoAlt": "Dutton-Lainson StrongArm electric winches"
+  "photoAlt": "Dutton-Lainson StrongArm electric winches",
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Pulling and lifting",
+      "points": 10,
+      "fact": "1,500 lb on third layer; 189:1; 8 ft/min full load, full reel; 12 V, 70 A.",
+      "source": "https://www.dutton-lainson.com/specifications-and-model-comparisons/sa-series-electric-winches/"
+    },
+    {
+      "criterion": "Brake, lock and control",
+      "points": 10,
+      "fact": "Automatic mechanical friction brake plus dynamic motor brake; switch and clutch lever self-return.",
+      "source": "https://www.dutton-lainson.com/proddetail.php?prod=25500"
+    },
+    {
+      "criterion": "Corrosion resistance",
+      "points": 10,
+      "fact": "Galvanized cable, stainless front plate, enclosed weather-resistant case.",
+      "source": "https://www.dutton-lainson.com/proddetail.php?prod=25500"
+    },
+    {
+      "criterion": "Strap or cable",
+      "points": 10,
+      "fact": "20 ft of 3/16 in galvanized aircraft cable with snap hook, enclosed from the elements.",
+      "source": "https://www.dutton-lainson.com/proddetail.php?prod=25500"
+    },
+    {
+      "criterion": "Ease of use",
+      "points": 10,
+      "fact": "Electric switch; controlled clutch freewheel; wiring harness and emergency crank included.",
+      "source": "https://www.dutton-lainson.com/proddetail.php?prod=25500"
+    },
+    {
+      "criterion": "Value and warranty",
+      "points": 3,
+      "fact": "SA5000DC $556.19 list (D-L site, 15 Dec 2026): $371 per 1,000 lb; 1-year limited warranty.",
+      "source": "https://www.dutton-lainson.com/proddetail.php?prod=25500"
+    }
+  ]
 }

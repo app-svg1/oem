@@ -22,9 +22,54 @@
       "url": "https://titanmarineproducts.com/steel-chains/"
     }
   ],
-  "score": null,
+  "score": 4.0,
   "verdict": null,
   "testedOn": null,
   "testLink": null,
-  "photoAlt": "Titan Marine Products Steel and stainless steel windlass chain"
+  "photoAlt": "Titan Marine Products Steel and stainless steel windlass chain",
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Setting",
+      "points": 2,
+      "fact": "Not an anchor: no setting claim",
+      "source": null
+    },
+    {
+      "criterion": "Holding power",
+      "points": 2,
+      "fact": "Not an anchor: no holding figure",
+      "source": null
+    },
+    {
+      "criterion": "Resetting",
+      "points": 2,
+      "fact": "Not an anchor: no reset claim",
+      "source": null
+    },
+    {
+      "criterion": "Chain, rope and shackle strength",
+      "points": 8,
+      "fact": "BBB G30: WLL 1,300-2,650 lbf by size; link dimensions for gypsy fit",
+      "source": "https://titanmarineproducts.com/product/bbb-windlass-chain-g30/"
+    },
+    {
+      "criterion": "Stowing and retrieval",
+      "points": 7,
+      "fact": "Wire diameter, inside length and width published per size",
+      "source": "https://titanmarineproducts.com/product/bbb-windlass-chain-g30/"
+    },
+    {
+      "criterion": "Build and corrosion",
+      "points": 7,
+      "fact": "Hot-dipped galvanized; grade G30",
+      "source": "https://titanmarineproducts.com/product/bbb-windlass-chain-g30/"
+    },
+    {
+      "criterion": "Value",
+      "points": 3,
+      "fact": "1-year limited warranty",
+      "source": "https://titanmarineproducts.com/warranty-policy/"
+    }
+  ]
 }

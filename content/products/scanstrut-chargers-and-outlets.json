@@ -19,8 +19,47 @@
       "url": "https://www.scanstrut.com/marine/power"
     }
   ],
-  "score": null,
+  "score": 6.6,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Current handling",
+      "points": 6,
+      "fact": "SC-V-P1: 20 A 125 V dual AC outlet.",
+      "source": "https://www.scanstrut.com/marine/power/125v-20a-ac-outlet"
+    },
+    {
+      "criterion": "Sealing and corrosion",
+      "points": 9,
+      "fact": "IP68/IP69K with lid closed; 316 stainless hardware; no salt-spray hours on page.",
+      "source": "https://www.scanstrut.com/marine/power/125v-20a-ac-outlet"
+    },
+    {
+      "criterion": "Switching durability",
+      "points": 2,
+      "fact": "Not published: no plug-in or lid cycle figure.",
+      "source": null
+    },
+    {
+      "criterion": "Ease of use",
+      "points": 5,
+      "fact": "Lid holds at 90 and stays open at 180 degrees; no state indicator.",
+      "source": "https://www.scanstrut.com/marine/power/125v-20a-ac-outlet"
+    },
+    {
+      "criterion": "Install and wiring",
+      "points": 10,
+      "fact": "110.2 x 69.3 x 66.8 mm (W x H x D); drilling template and instructions.",
+      "source": "https://www.scanstrut.com/marine/power/125v-20a-ac-outlet"
+    },
+    {
+      "criterion": "Value and warranty",
+      "points": 7,
+      "fact": "$63.49 (Scanstrut store) / 20 A = $3.17 per A; 3-year warranty.",
+      "source": "https://www.scanstrut.com/marine/power"
+    }
+  ]
 }

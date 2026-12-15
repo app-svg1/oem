@@ -14,8 +14,47 @@
       "url": "https://www.gotohmg.com/products/index"
     }
   ],
-  "score": null,
+  "score": 6.5,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Watertightness",
+      "points": 8,
+      "fact": "2 in hollow-core seal with 0.500 in crush; CE certified (IMCI); no drain design stated.",
+      "source": "https://www.gotohmg.com/Jim-Black-19--x-19--Escape-Hatch-10-272916.html"
+    },
+    {
+      "criterion": "UV resistance",
+      "points": 8,
+      "fact": "UV-stable plastic resin frame; 1/4 in tempered glass lens; no UV test or warranty.",
+      "source": "https://www.gotohmg.com/Jim-Black-19--x-19--Escape-Hatch-10-272916.html"
+    },
+    {
+      "criterion": "Strength",
+      "points": 6,
+      "fact": "1/4 in tempered glass lens; no load rating published.",
+      "source": "https://www.gotohmg.com/Jim-Black-19--x-19--Escape-Hatch-10-272916.html"
+    },
+    {
+      "criterion": "Hinges and latches",
+      "points": 4,
+      "fact": "External handles for emergency escape; hinge material and stay not stated.",
+      "source": "https://www.gotohmg.com/Jim-Black-19--x-19--Escape-Hatch-10-272916.html"
+    },
+    {
+      "criterion": "Fit and install",
+      "points": 10,
+      "fact": "Cutout 20 x 20 in; matching trim ring; CAD files offered.",
+      "source": "https://www.gotohmg.com/Jim-Black-19--x-19--Escape-Hatch-10-272916.html"
+    },
+    {
+      "criterion": "Value",
+      "points": 1,
+      "fact": "Not published: no current US retail price found for 592-1919.",
+      "source": null
+    }
+  ]
 }

@@ -17,9 +17,42 @@
       "url": "https://www.wera.de/en/tools/wera-specials"
     }
   ],
-  "score": null,
+  "score": 6.7,
   "verdict": null,
   "testedOn": null,
   "testLink": null,
-  "photoAlt": "Wera Tool-Check PLUS 1 tool set (39 pieces)"
+  "photoAlt": "Wera Tool-Check PLUS 1 tool set (39 pieces)",
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Fit and grip",
+      "points": 6,
+      "fact": "Hex-Plus sockets; Rapidaptor quick-release bitholder",
+      "source": "https://www.wera.de/en/tools/tool-check-plus-1"
+    },
+    {
+      "criterion": "Corrosion resistance",
+      "points": 5,
+      "fact": "Sockets 'matte chrome-plated chrome-vanadium'; no corrosion claim",
+      "source": "https://www.wera.de/en/tools/tool-check-plus-1"
+    },
+    {
+      "criterion": "Ergonomics",
+      "points": 6,
+      "fact": "'Ergonomically shaped ratchet head and lever'; 6-degree return angle; knurled sockets",
+      "source": "https://www.wera.de/en/tools/tool-check-plus-1"
+    },
+    {
+      "criterion": "Durability",
+      "points": 9,
+      "fact": "Drop-forged ratchet, chrome-vanadium sockets, 60 teeth, BiTorsion bits",
+      "source": "https://www.wera.de/en/tools/tool-check-plus-1"
+    },
+    {
+      "criterion": "Value and warranty",
+      "points": 9,
+      "fact": "Limited lifetime warranty; $101.99 for 39 pieces ($2.62/piece), complete",
+      "source": "https://hausoftools.com/products/wera-05056490001-tool-check-plus-metric-set-39-pc"
+    }
+  ]
 }

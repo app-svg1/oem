@@ -17,8 +17,41 @@
       "url": "https://www.awcwire.com/about-us/legacy-brands/cobra"
     }
   ],
-  "score": null,
+  "score": 5.2,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "True gauge",
+      "points": 8,
+      "fact": "2 AWG (3311-2-665B): 665/30 stranding.",
+      "source": "https://www.awcwire.com/hook-up-and-lead-wire/epdm-cable/ul-3311"
+    },
+    {
+      "criterion": "Corrosion resistance",
+      "points": 2,
+      "fact": "Bare copper conductor on every listed size.",
+      "source": "https://www.awcwire.com/hook-up-and-lead-wire/epdm-cable/ul-3311"
+    },
+    {
+      "criterion": "Insulation toughness",
+      "points": 5,
+      "fact": "EPDM, 90 C max, -50 C min; 0.060-0.095 in insulation; no oil or abrasion claim.",
+      "source": "https://www.awcwire.com/hook-up-and-lead-wire/epdm-cable/ul-3311"
+    },
+    {
+      "criterion": "Flexibility and handling",
+      "points": 9,
+      "fact": "30 AWG strands (665/30 at 2 AWG).",
+      "source": "https://www.awcwire.com/hook-up-and-lead-wire/epdm-cable/ul-3311"
+    },
+    {
+      "criterion": "Value",
+      "points": 2,
+      "fact": "Not published: quote-only at AWC; no public retail per-foot price found.",
+      "source": null
+    }
+  ]
 }

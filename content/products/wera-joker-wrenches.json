@@ -18,9 +18,42 @@
       "url": "https://www.wera.de/en/tools/wera-specials"
     }
   ],
-  "score": null,
+  "score": 6.0,
   "verdict": null,
   "testedOn": null,
   "testLink": null,
-  "photoAlt": "Wera Joker wrenches"
+  "photoAlt": "Wera Joker wrenches",
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Fit and grip",
+      "points": 7,
+      "fact": "Metal holding plate in jaw, limit stop 'prevents any slipping', double-hex ring",
+      "source": "https://www.wera.de/en/tools/6000-joker-ratcheting-combination-wrenches"
+    },
+    {
+      "criterion": "Corrosion resistance",
+      "points": 6,
+      "fact": "Chrome-molybdenum steel with 'nickel-chromium coating for high corrosion protection'",
+      "source": "https://www.wera.de/en/tools/6000-joker-ratcheting-combination-wrenches"
+    },
+    {
+      "criterion": "Ergonomics",
+      "points": 3,
+      "fact": "No handle claim; 30-degree return angle at the jaw end",
+      "source": "https://www.wera.de/en/tools/6000-joker-ratcheting-combination-wrenches"
+    },
+    {
+      "criterion": "Durability",
+      "points": 7,
+      "fact": "Chrome-molybdenum steel; 80-tooth ratchet ring",
+      "source": "https://www.wera.de/en/tools/6000-joker-ratcheting-combination-wrenches"
+    },
+    {
+      "criterion": "Value and warranty",
+      "points": 7,
+      "fact": "Limited lifetime warranty; 6000 Joker 11 Set 1 $365.99 ($33.27/piece), complete",
+      "source": "https://hausoftools.com/products/wera-05020013001-joker-set-of-ratcheting-combination-wrenches-11-pc"
+    }
+  ]
 }

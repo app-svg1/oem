@@ -30,8 +30,41 @@
       "url": "https://www.booyahclean.com/products/aluminum-pontoon-cleaner-brightener"
     }
   ],
-  "score": null,
+  "score": 3.9,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Cleaning power",
+      "points": 5,
+      "fact": "Not published: no measured cleaning result",
+      "source": null
+    },
+    {
+      "criterion": "Stain removal",
+      "points": 3,
+      "fact": "Removes dirt, soot, oxidation, calcium/limescale deposits (none of the four test stains)",
+      "source": "https://www.booyahclean.com/products/aluminum-pontoon-cleaner-brightener"
+    },
+    {
+      "criterion": "Surface safety",
+      "points": 3,
+      "fact": "'SAFE FOR USE ON: un-painted aluminum' only",
+      "source": "https://www.booyahclean.com/products/aluminum-pontoon-cleaner-brightener"
+    },
+    {
+      "criterion": "Residue and grip",
+      "points": 5,
+      "fact": "'Must be rinsed while still wet'; no residue or grip claim",
+      "source": "https://www.booyahclean.com/products/aluminum-pontoon-cleaner-brightener"
+    },
+    {
+      "criterion": "Value",
+      "points": 3,
+      "fact": "$45.60 per gallon, applied as supplied: $45.60 per gallon applied",
+      "source": "https://www.booyahclean.com/products/aluminum-pontoon-cleaner-brightener"
+    }
+  ]
 }

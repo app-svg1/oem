@@ -18,9 +18,54 @@
       "url": "https://titanmarineproducts.com/anchor-rodes/"
     }
   ],
-  "score": null,
+  "score": 3.9,
   "verdict": null,
   "testedOn": null,
   "testLink": null,
-  "photoAlt": "Titan Marine Products Anchor rodes"
+  "photoAlt": "Titan Marine Products Anchor rodes",
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Setting",
+      "points": 2,
+      "fact": "Not an anchor: no setting claim",
+      "source": null
+    },
+    {
+      "criterion": "Holding power",
+      "points": 2,
+      "fact": "Not an anchor: no holding figure",
+      "source": null
+    },
+    {
+      "criterion": "Resetting",
+      "points": 2,
+      "fact": "Not an anchor: no reset claim",
+      "source": null
+    },
+    {
+      "criterion": "Chain, rope and shackle strength",
+      "points": 8,
+      "fact": "Premium 8-plait: WLL 1,766-1,960 lbf; G43 ISO calibrated chain; windlass-ready",
+      "source": "https://titanmarineproducts.com/product/premium-anchor-rode-8-plait/"
+    },
+    {
+      "criterion": "Stowing and retrieval",
+      "points": 6,
+      "fact": "Chain size, rope diameter and lengths; preinstalled PVC depth markers",
+      "source": "https://titanmarineproducts.com/product/premium-anchor-rode-8-plait/"
+    },
+    {
+      "criterion": "Build and corrosion",
+      "points": 7,
+      "fact": "Hot-dip galvanized G43 chain and Type IV Grade A shackle",
+      "source": "https://titanmarineproducts.com/product/premium-anchor-rode-8-plait/"
+    },
+    {
+      "criterion": "Value",
+      "points": 3,
+      "fact": "1-year limited warranty",
+      "source": "https://titanmarineproducts.com/warranty-policy/"
+    }
+  ]
 }

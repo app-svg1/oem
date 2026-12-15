@@ -15,8 +15,41 @@
       "url": "https://www.scanstrut.com/marine/seal"
     }
   ],
-  "score": null,
+  "score": 7.7,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Stiffness and hold",
+      "points": 3,
+      "fact": "DS-HSL-01: high-impact plastic; no shock test or load rating listed.",
+      "source": "https://www.scanstrut.com/marine/seal/starlink-compatible/ds-hsl-01"
+    },
+    {
+      "criterion": "Watertightness",
+      "points": 10,
+      "fact": "IP68; no messy sealant on bungs.",
+      "source": "https://www.scanstrut.com/marine/seal/starlink-compatible/ds-hsl-01"
+    },
+    {
+      "criterion": "Corrosion and UV",
+      "points": 10,
+      "fact": "UV-stable plastic; 100 h salt spray and accelerated UV tests (SCA).",
+      "source": "https://www.scanstrut.com/marine/seal/starlink-compatible/ds-hsl-01"
+    },
+    {
+      "criterion": "Install",
+      "points": 10,
+      "fact": "Captive nuts; split pre-drilled bungs pass connectors up to 16 mm; instructions.",
+      "source": "https://www.scanstrut.com/marine/seal/starlink-compatible/ds-hsl-01"
+    },
+    {
+      "criterion": "Value",
+      "points": 8,
+      "fact": "$45.99 (Scanstrut store); four bung sizes plus self-drill bung included; 3-year warranty.",
+      "source": "https://www.scanstrut.com/marine/seal/starlink-compatible"
+    }
+  ]
 }

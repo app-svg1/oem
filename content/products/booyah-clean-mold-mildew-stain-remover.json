@@ -26,8 +26,41 @@
       "url": "https://www.booyahclean.com/products/instant-mold-mildew-stain-remover"
     }
   ],
-  "score": null,
+  "score": 5.0,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Cleaning power",
+      "points": 5,
+      "fact": "Not published: no measured cleaning result",
+      "source": null
+    },
+    {
+      "criterion": "Stain removal",
+      "points": 5,
+      "fact": "'Quickly and safely erases mold/mildew stains' (one of the four test stains)",
+      "source": "https://www.booyahclean.com/products/instant-mold-mildew-stain-remover"
+    },
+    {
+      "criterion": "Surface safety",
+      "points": 5,
+      "fact": "Fiberglass, vinyl, wood listed, no wax/ceramic; says test first, avoid overspray",
+      "source": "https://www.booyahclean.com/products/instant-mold-mildew-stain-remover"
+    },
+    {
+      "criterion": "Residue and grip",
+      "points": 5,
+      "fact": "'Do not rinse until stain is gone' (rinse afterwards); no residue or grip claim",
+      "source": "https://www.booyahclean.com/products/instant-mold-mildew-stain-remover"
+    },
+    {
+      "criterion": "Value",
+      "points": 5,
+      "fact": "$34.15 per gallon, ready to use: $34.15 per gallon applied",
+      "source": "https://www.booyahclean.com/products/instant-mold-mildew-stain-remover"
+    }
+  ]
 }

@@ -19,8 +19,47 @@
       "url": "https://www.scanstrut.com/marine/power"
     }
   ],
-  "score": null,
+  "score": 6.8,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Current handling",
+      "points": 6,
+      "fact": "SC-V-USB-01: two USB-C, up to 3 A each (to 20 V on 24 V systems).",
+      "source": "https://www.scanstrut.com/marine/connect/sc-v-usb-01"
+    },
+    {
+      "criterion": "Sealing and corrosion",
+      "points": 10,
+      "fact": "IP68/IP69K front, lid closed; 316 stainless; 100 h salt spray test.",
+      "source": "https://www.scanstrut.com/marine/connect/sc-v-usb-01"
+    },
+    {
+      "criterion": "Switching durability",
+      "points": 3,
+      "fact": "Lid cycle testing stated, no cycle count.",
+      "source": "https://www.scanstrut.com/marine/connect/sc-v-usb-01"
+    },
+    {
+      "criterion": "Ease of use",
+      "points": 5,
+      "fact": "Spring lid holds at 90 and 180 degrees; no charge indicator stated.",
+      "source": "https://www.scanstrut.com/marine/connect/sc-v-usb-01"
+    },
+    {
+      "criterion": "Install and wiring",
+      "points": 10,
+      "fact": "32 mm (1.25 in) hole saw; 81.4 mm depth; drilling template.",
+      "source": "https://www.scanstrut.com/marine/connect/sc-v-usb-01"
+    },
+    {
+      "criterion": "Value and warranty",
+      "points": 5,
+      "fact": "$82.99 regular (Hodges Marine) / 6 A = $13.83 per A; 3-year warranty.",
+      "source": "https://www.hodgesmarine.com/scnsc-v-usb-01-scanstrut-ventura-series-dual-usbc-socket.html"
+    }
+  ]
 }

@@ -15,8 +15,41 @@
       "url": "https://www.scanstrut.com/marine/mount"
     }
   ],
-  "score": null,
+  "score": 9.0,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Stiffness and hold",
+      "points": 8,
+      "fact": "SC-SL-01: marine-grade aluminium; SCA 30G shock, shaker table and on-water tests; no load rating.",
+      "source": "https://www.scanstrut.com/marine/mount/starlink/sc-sl-01"
+    },
+    {
+      "criterion": "Watertightness",
+      "points": 10,
+      "fact": "Built-in cable seal, IP68 watertight; mounting gasket included, no sealant needed.",
+      "source": "https://www.scanstrut.com/marine/mount/starlink/sc-sl-01"
+    },
+    {
+      "criterion": "Corrosion and UV",
+      "points": 10,
+      "fact": "Marine-grade aluminium; 4-step marine paint; 100 h salt spray (SCA).",
+      "source": "https://www.scanstrut.com/marine/mount/starlink/sc-sl-01"
+    },
+    {
+      "criterion": "Install",
+      "points": 10,
+      "fact": "Pre-drilled holes; no need to cut Starlink connectors; instructions and drawing.",
+      "source": "https://www.scanstrut.com/marine/mount/starlink/sc-sl-01"
+    },
+    {
+      "criterion": "Value",
+      "points": 6,
+      "fact": "$299.99 (Sportfish Outfitters); gasket included, fasteners not stated; 3-year warranty.",
+      "source": "https://sportfishoutfitters.com/products/scanstrut-8-aluminum-wedge-mount-f-starlink-sc-sl-01"
+    }
+  ]
 }

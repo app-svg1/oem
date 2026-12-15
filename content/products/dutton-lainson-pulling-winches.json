@@ -22,9 +22,48 @@
       "url": "https://www.dutton-lainson.com/products.php?cat=17"
     }
   ],
-  "score": null,
+  "score": 8.8,
   "verdict": null,
   "testedOn": null,
   "testLink": null,
-  "photoAlt": "Dutton-Lainson DLC and DLx pulling winches"
+  "photoAlt": "Dutton-Lainson DLC and DLx pulling winches",
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Pulling and lifting",
+      "points": 10,
+      "fact": "1,500 lb on third layer; 4.4:1 gear, max mechanical advantage 74; SAE J1853 mounting guidance.",
+      "source": "https://www.dutton-lainson.com/specifications-and-model-comparisons/pulling-winches/"
+    },
+    {
+      "criterion": "Brake, lock and control",
+      "points": 6,
+      "fact": "Patented reversible ratchet pawl; no brake or second lock (not for lifting).",
+      "source": "https://www.dutton-lainson.com/proddetail.php?prod=17021"
+    },
+    {
+      "criterion": "Corrosion resistance",
+      "points": 10,
+      "fact": "Zinc TUFFPLATE reel and hardware; powder coat over zinc base; gear covers both sides.",
+      "source": "https://www.dutton-lainson.com/proddetail.php?prod=17021"
+    },
+    {
+      "criterion": "Strap or cable",
+      "points": 8,
+      "fact": "20 ft x 2 in heavy-duty polyester strap with snap hook; strap strength not published.",
+      "source": "https://www.dutton-lainson.com/proddetail.php?prod=17021"
+    },
+    {
+      "criterion": "Ease of use",
+      "points": 10,
+      "fact": "MA 74; freewheel and reversible ratchet; 9-1/2 in handle with cushioned grip included.",
+      "source": "https://www.dutton-lainson.com/proddetail.php?prod=17021"
+    },
+    {
+      "criterion": "Value and warranty",
+      "points": 8,
+      "fact": "$125.27 list (D-L site, 15 Dec 2026): $84 per 1,000 lb; 5-year limited warranty.",
+      "source": "https://www.dutton-lainson.com/proddetail.php?prod=17021"
+    }
+  ]
 }

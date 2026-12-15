@@ -15,8 +15,41 @@
       "url": "https://kanberragel.com/products/tea-tree-odor-remover-kanberra-spray"
     }
   ],
-  "score": null,
+  "score": 3.9,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Odor reduction",
+      "points": 5,
+      "fact": "Not published: 'helps freshen musty, stale, and sweaty odors', no measurement",
+      "source": null
+    },
+    {
+      "criterion": "Lasting effect",
+      "points": 2,
+      "fact": "Not published: 'Reapply as needed', no duration",
+      "source": null
+    },
+    {
+      "criterion": "Surface safety",
+      "points": 5,
+      "fact": "For 'shoes, bags, gear, fabrics, and hard surfaces'; no boat materials named",
+      "source": "https://kanberragel.com/products/tea-tree-odor-remover-kanberra-spray"
+    },
+    {
+      "criterion": "Ease of use",
+      "points": 6,
+      "fact": "'Spray lightly onto the item or area'; no dose per space",
+      "source": "https://kanberragel.com/products/tea-tree-odor-remover-kanberra-spray"
+    },
+    {
+      "criterion": "Value",
+      "points": 2,
+      "fact": "Not published: no dose or duration, so no monthly cost ($19.99 for 8 oz)",
+      "source": null
+    }
+  ]
 }

@@ -14,9 +14,48 @@
       "url": "https://smartplug.com/categories/boat/"
     }
   ],
-  "score": null,
+  "score": 4.9,
   "verdict": null,
   "testedOn": null,
   "testLink": null,
-  "photoAlt": "SmartPlug 28V DC power system"
+  "photoAlt": "SmartPlug 28V DC power system",
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Current handling",
+      "points": 6,
+      "fact": "28 V 30 A DC receptacle and connector.",
+      "source": "https://smartplug.com/28v-dc-power/"
+    },
+    {
+      "criterion": "Sealing and corrosion",
+      "points": 6,
+      "fact": "IP56 when mated; nickel-plated contacts, stainless locking clip.",
+      "source": "https://smartplug.com/categories/boat/"
+    },
+    {
+      "criterion": "Switching durability",
+      "points": 2,
+      "fact": "Not published: no mating-cycle figure.",
+      "source": null
+    },
+    {
+      "criterion": "Ease of use",
+      "points": 5,
+      "fact": "Keyed straight-in push-lock, no twisting; spring-loaded weather door.",
+      "source": "https://smartplug.com/28v-dc-power/"
+    },
+    {
+      "criterion": "Install and wiring",
+      "points": 2,
+      "fact": "Not published: no cutout or depth on the 28V page.",
+      "source": null
+    },
+    {
+      "criterion": "Value and warranty",
+      "points": 6,
+      "fact": "No public price found; 7-year limited warranty on connectors and inlets.",
+      "source": "https://smartplug.com/warranty/"
+    }
+  ]
 }

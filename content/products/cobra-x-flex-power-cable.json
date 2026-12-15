@@ -17,9 +17,42 @@
       "url": "https://www.awcwire.com/cobra-wire-and-cable/x-flex"
     }
   ],
-  "score": null,
+  "score": 8.0,
   "verdict": null,
   "testedOn": null,
   "testLink": null,
-  "photoAlt": "Cobra Wire & Cable X-Flex flexible power cable"
+  "photoAlt": "Cobra Wire & Cable X-Flex flexible power cable",
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "True gauge",
+      "points": 8,
+      "fact": "2 AWG (A2002T): 665 x 30 AWG strands.",
+      "source": "https://www.awcwire.com/cobra-wire-and-cable/x-flex"
+    },
+    {
+      "criterion": "Corrosion resistance",
+      "points": 7,
+      "fact": "Tinned copper option (A2002T); no UL 1426 or ABYC listing on maker page.",
+      "source": "https://www.awcwire.com/cobra-wire-and-cable/x-flex"
+    },
+    {
+      "criterion": "Insulation toughness",
+      "points": 10,
+      "fact": "PVC 105 C; resistant to oils and abrasion; 0.060 in insulation.",
+      "source": "https://www.awcwire.com/cobra-wire-and-cable/x-flex"
+    },
+    {
+      "criterion": "Flexibility and handling",
+      "points": 9,
+      "fact": "30 AWG strands (665 x 30 at 2 AWG).",
+      "source": "https://www.awcwire.com/cobra-wire-and-cable/x-flex"
+    },
+    {
+      "criterion": "Value",
+      "points": 6,
+      "fact": "6 AWG $1.50/ft regular at Great Lakes Skipper; 26.2 kcmil = $0.057 per kcmil-ft.",
+      "source": "https://www.greatlakesskipper.com/cobra-x-flex-6-awg-black-e163980-ul-bc-5w2-mtw-thw-awm-600v-boat-marine-wire-foot"
+    }
+  ]
 }

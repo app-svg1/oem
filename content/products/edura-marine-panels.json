@@ -14,8 +14,41 @@
       "url": "https://www.edurabuildingsystem.com/marine"
     }
   ],
-  "score": null,
+  "score": 7.1,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Strength and stiffness",
+      "points": 8,
+      "fact": "EDURA 407, 3/4 in: flexural modulus 640,948 psi; flexural rigidity 67,600 lb-in2.",
+      "source": "https://static.wixstatic.com/media/d86ad2_33b622ee449545209c8cd8e0d169df78~mv2.jpg"
+    },
+    {
+      "criterion": "Water resistance",
+      "points": 8,
+      "fact": "Water absorption under 1% (3/4 in); strength after soak not published.",
+      "source": "https://static.wixstatic.com/media/d86ad2_33b622ee449545209c8cd8e0d169df78~mv2.jpg"
+    },
+    {
+      "criterion": "Weight",
+      "points": 8,
+      "fact": "EDURA 407, 3/4 in: 1.3 lb/sq ft.",
+      "source": "https://static.wixstatic.com/media/d86ad2_33b622ee449545209c8cd8e0d169df78~mv2.jpg"
+    },
+    {
+      "criterion": "Workability",
+      "points": 9,
+      "fact": "#10 screw retention 198.5 lbf; cuts, sands, 'glues easily' (no resins named); finish ready, no glassing.",
+      "source": "https://static.wixstatic.com/media/d86ad2_33b622ee449545209c8cd8e0d169df78~mv2.jpg"
+    },
+    {
+      "criterion": "Value",
+      "points": 1,
+      "fact": "Not published: no price on the maker site (contact or dealer only).",
+      "source": null
+    }
+  ]
 }

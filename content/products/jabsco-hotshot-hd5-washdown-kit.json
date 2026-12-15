@@ -39,9 +39,48 @@
       "url": "https://www.xylem.com/siteassets/brand/jabsco/resources/brochure/hotshot-series_brochure_en.pdf"
     }
   ],
-  "score": null,
+  "score": 9.5,
   "verdict": null,
   "testedOn": null,
   "testLink": null,
-  "photoAlt": "Jabsco HotShot HD5 Washdown Kit (P501J-119N-4A)"
+  "photoAlt": "Jabsco HotShot HD5 Washdown Kit (P501J-119N-4A)",
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Pressure and flow",
+      "points": 10,
+      "fact": "70 psi shut-off (5); about 4.0 GPM at 40 psi on Jabsco's curve (5).",
+      "source": "https://defender.ca/assets/pdf/jabsco/jabsco-hotshot-p501j-119n-4a-datasheet.pdf"
+    },
+    {
+      "criterion": "Durability",
+      "points": 10,
+      "fact": "Thermal cut-off, run-dry rated; heat-rise chart shows thermal trip at about 66 min at max pressure.",
+      "source": "https://defender.ca/assets/pdf/jabsco/jabsco-hotshot-p501j-119n-4a-datasheet.pdf"
+    },
+    {
+      "criterion": "Debris handling",
+      "points": 10,
+      "fact": "90-degree quick-connect strainer included, 40 mesh.",
+      "source": "https://defender.ca/assets/pdf/jabsco/jabsco-hotshot-p501j-119n-4a-datasheet.pdf"
+    },
+    {
+      "criterion": "Pressure control",
+      "points": 6,
+      "fact": "Integrated switch, 70 psi cut-off; internal bypass none; restart pressure not published.",
+      "source": "https://defender.ca/assets/pdf/jabsco/jabsco-hotshot-p501j-119n-4a-datasheet.pdf"
+    },
+    {
+      "criterion": "Current draw",
+      "points": 10,
+      "fact": "About 4.0 GPM on about 10.5-11 A at 40 psi (curve): about 0.37 GPM/A.",
+      "source": "https://defender.ca/assets/pdf/jabsco/jabsco-hotshot-p501j-119n-4a-datasheet.pdf"
+    },
+    {
+      "criterion": "Value and warranty",
+      "points": 9,
+      "fact": "$374.86 kit at Fisheries Supply (15 Dec 2026): about $94/GPM at 40 psi; 3-year warranty (HD models).",
+      "source": "https://www.xylem.com/siteassets/brand/jabsco/resources/manual/jabsco-par-max--hotshot-iom-hd-models.pdf"
+    }
+  ]
 }

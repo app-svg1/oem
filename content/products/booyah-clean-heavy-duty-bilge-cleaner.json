@@ -30,8 +30,41 @@
       "url": "https://www.booyahclean.com/products/booyah-clean-2x-heavy-duty-cleaner-degreaser"
     }
   ],
-  "score": null,
+  "score": 4.0,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Cleaning power",
+      "points": 5,
+      "fact": "Not published: no measured cleaning result",
+      "source": null
+    },
+    {
+      "criterion": "Stain removal",
+      "points": 3,
+      "fact": "Cleans 'hydrocarbons, grime, dirt, stains, and foul odors' (general stain claim)",
+      "source": "https://www.booyahclean.com/products/booyah-clean-2x-heavy-duty-cleaner-degreaser"
+    },
+    {
+      "criterion": "Surface safety",
+      "points": 4,
+      "fact": "Lists bilges, engine rooms, boat decks, hulls; no materials named",
+      "source": "https://www.booyahclean.com/pages/tech-sheet"
+    },
+    {
+      "criterion": "Residue and grip",
+      "points": 3,
+      "fact": "Not published: emulsion pumped out ashore; no residue or rinse statement",
+      "source": null
+    },
+    {
+      "criterion": "Value",
+      "points": 4,
+      "fact": "$37.25 per US gallon, dosed neat at 1 quart per 25 ft of boat",
+      "source": "https://www.booyahclean.com/products/booyah-clean-2x-heavy-duty-cleaner-degreaser"
+    }
+  ]
 }

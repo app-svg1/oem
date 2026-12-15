@@ -40,9 +40,48 @@
       "url": "https://images.salsify.com/image/upload/s--yI_4tyS4--/i6w0botjorpzdxfngcke.pdf"
     }
   ],
-  "score": null,
+  "score": 8.6,
   "verdict": null,
   "testedOn": null,
   "testLink": null,
-  "photoAlt": "Modus MX23 Marine Receiver"
+  "photoAlt": "Modus MX23 Marine Receiver",
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Sound quality",
+      "points": 8,
+      "fact": "25 W RMS x 6; signal-to-noise ratio >70 dB.",
+      "source": "https://images.salsify.com/image/upload/s--yI_4tyS4--/i6w0botjorpzdxfngcke.pdf"
+    },
+    {
+      "criterion": "Screen readability",
+      "points": 10,
+      "fact": "Optically bonded 2.8 in colour LCD; light/dark theme and dimmer input.",
+      "source": "https://images.salsify.com/image/upload/s--yI_4tyS4--/i6w0botjorpzdxfngcke.pdf"
+    },
+    {
+      "criterion": "Controls and connectivity",
+      "points": 10,
+      "fact": "Bluetooth up to 328 ft free field; 3 zones; NMEA 2000 certified; ATR-BTM and ACN-2K remotes.",
+      "source": "https://images.salsify.com/image/upload/s--yI_4tyS4--/i6w0botjorpzdxfngcke.pdf"
+    },
+    {
+      "criterion": "Weather resistance",
+      "points": 8,
+      "fact": "IP66; built against dust, saltwater, heat and UV. No conformal coating stated in manual.",
+      "source": "https://images.salsify.com/image/upload/s--yI_4tyS4--/i6w0botjorpzdxfngcke.pdf"
+    },
+    {
+      "criterion": "Battery draw",
+      "points": 8,
+      "fact": "Under 2 mA when powered off.",
+      "source": "https://images.salsify.com/image/upload/s--yI_4tyS4--/i6w0botjorpzdxfngcke.pdf"
+    },
+    {
+      "criterion": "Value and warranty",
+      "points": 7,
+      "fact": "$429.99 (Modus store) / 150 W RMS = $2.87 per W; 2-year limited warranty.",
+      "source": "https://modusglobal.com/products/mx23"
+    }
+  ]
 }

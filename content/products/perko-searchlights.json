@@ -18,9 +18,48 @@
       "url": "https://www.perko.com/catalog/category/searchlights/"
     }
   ],
-  "score": null,
+  "score": 3.6,
   "verdict": null,
   "testedOn": null,
   "testLink": null,
-  "photoAlt": "Perko Searchlights (Solar Ray and XR Series)"
+  "photoAlt": "Perko Searchlights (Solar Ray and XR Series)",
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Light output",
+      "points": 1,
+      "fact": "Not published: Solar Ray 1900 bulbs sold separately; no lumen or candela figure.",
+      "source": null
+    },
+    {
+      "criterion": "Beam reach and glare",
+      "points": 4,
+      "fact": "19 in parabolic reflector with slide-lock focusing; no beam angle or candela.",
+      "source": "https://www.perko.com/catalog/searchlights/792/solar_ray_searchlight_-_1900_series/"
+    },
+    {
+      "criterion": "Sealing and corrosion",
+      "points": 4,
+      "fact": "Weatherproof construction, non-leaking seals, marine aluminium; no IP rating.",
+      "source": "https://www.perko.com/catalog/searchlights/792/solar_ray_searchlight_-_1900_series/"
+    },
+    {
+      "criterion": "Mount and aim",
+      "points": 10,
+      "fact": "Deck, wheel, lever/gear or distant electric control; cast base for four 1/2 in bolts; drawings.",
+      "source": "https://www.perko.com/catalog/searchlights/792/solar_ray_searchlight_-_1900_series/"
+    },
+    {
+      "criterion": "Power and radio noise",
+      "points": 2,
+      "fact": "Offered at 32, 124 or 230 V; no 12 V model or current draw.",
+      "source": "https://www.perko.com/catalog/searchlights/792/solar_ray_searchlight_-_1900_series/"
+    },
+    {
+      "criterion": "Value and warranty",
+      "points": 3,
+      "fact": "Price upon application, no lumen figure; searchlights carry a 1-year warranty.",
+      "source": "https://www.perko.com/warranty/"
+    }
+  ]
 }

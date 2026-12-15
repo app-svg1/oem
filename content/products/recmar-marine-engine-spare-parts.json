@@ -25,8 +25,41 @@
       "url": "https://www.recmarineparts.com"
     }
   ],
-  "score": null,
+  "score": 4.8,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Fit",
+      "points": 4,
+      "fact": "Catalogs by engine brand (15 brands); OEM cross-references and fit guarantee not found on pages read.",
+      "source": "https://recmarineparts.com/en/catalog/"
+    },
+    {
+      "criterion": "Match to original",
+      "points": 5,
+      "fact": "States 'OEM quality standards' and parts 'exceed original manufacturer tolerances'; no per-part data.",
+      "source": "https://recmarineparts.com/en/catalog/"
+    },
+    {
+      "criterion": "Durability",
+      "points": 7,
+      "fact": "Minimum 2-year warranty; ISO 9001:2015, Nadcap and IAF certified; no test data.",
+      "source": "https://recmarineparts.com/en/product-line/"
+    },
+    {
+      "criterion": "Catalog and lookup",
+      "points": 4,
+      "fact": "Flipbook catalogs per engine brand; no model or serial lookup found.",
+      "source": "https://recmarineparts.com/en/catalog/"
+    },
+    {
+      "criterion": "Value",
+      "points": 2,
+      "fact": "Not published: no prices on recmarineparts.com pages read.",
+      "source": null
+    }
+  ]
 }

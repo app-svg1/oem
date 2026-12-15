@@ -14,9 +14,42 @@
       "url": "https://www.fullthrottlewatersports.com/"
     }
   ],
-  "score": null,
+  "score": 5.5,
   "verdict": null,
   "testedOn": null,
   "testLink": null,
-  "photoAlt": "Full Throttle Enforcer 2-Rider Towable Tube"
+  "photoAlt": "Full Throttle Enforcer 2-Rider Towable Tube",
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Ride and stability",
+      "points": 5,
+      "fact": "No ride or flip data published; max weight 340 lb.",
+      "source": "https://www.fullthrottlewatersports.com/products/enforcer-2-rider-towable-tube"
+    },
+    {
+      "criterion": "Handles and grip",
+      "points": 5,
+      "fact": "Comfort handles with neoprene knuckle guards; handle count and anchor strength not stated.",
+      "source": "https://www.fullthrottlewatersports.com/products/enforcer-2-rider-towable-tube"
+    },
+    {
+      "criterion": "Durability",
+      "points": 5,
+      "fact": "One-year warranty; 'rugged and durable nylon cover'; bladder not specified.",
+      "source": "https://www.fullthrottlewatersports.com/pages/warranty-registration"
+    },
+    {
+      "criterion": "Inflation and storage",
+      "points": 8,
+      "fact": "Product page shows Boston valve; 60 in deflated size. No inflation time published.",
+      "source": "https://www.fullthrottlewatersports.com/products/enforcer-2-rider-towable-tube"
+    },
+    {
+      "criterion": "Value",
+      "points": 5,
+      "fact": "$279.99 for 2 riders = $140 per rider.",
+      "source": "https://www.fullthrottlewatersports.com/products/enforcer-2-rider-towable-tube"
+    }
+  ]
 }

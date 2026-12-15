@@ -13,9 +13,48 @@
       "url": "https://www.onyxoutdoor.com/collections/adult-vests"
     }
   ],
-  "score": null,
+  "score": 4.0,
   "verdict": null,
   "testedOn": null,
   "testLink": null,
-  "photoAlt": "Onyx Air Span Breeze Life Jacket"
+  "photoAlt": "Onyx Air Span Breeze Life Jacket",
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Fit and flotation",
+      "points": 2,
+      "fact": "USCG/TC approved, buoyancy not published; no chest ranges on Onyx size chart; no ride-up strap.",
+      "source": "https://www.onyxoutdoor.com/products/air-span-breeze-life-jacket"
+    },
+    {
+      "criterion": "Comfort in heat",
+      "points": 6,
+      "fact": "Low-profile front foam for full range of motion; airprene shoulder comfort pads.",
+      "source": "https://www.onyxoutdoor.com/products/air-span-breeze-life-jacket"
+    },
+    {
+      "criterion": "Putting it on",
+      "points": 6,
+      "fact": "Adjustable side belts; foam vest.",
+      "source": "https://www.onyxoutdoor.com/products/air-span-breeze-life-jacket"
+    },
+    {
+      "criterion": "Durability",
+      "points": 3,
+      "fact": "One-year warranty; shell fabric not named.",
+      "source": "https://www.onyxoutdoor.com/pages/warranty-registration"
+    },
+    {
+      "criterion": "Visibility",
+      "points": 5,
+      "fact": "Reflective front and back (grade not stated), light loop; purple or blue.",
+      "source": "https://www.onyxoutdoor.com/products/air-span-breeze-life-jacket"
+    },
+    {
+      "criterion": "Value",
+      "points": 3,
+      "fact": "$129.99 vs $30 cheapest adult foam vest: 4.3x.",
+      "source": "https://www.onyxoutdoor.com/products/air-span-breeze-life-jacket"
+    }
+  ]
 }

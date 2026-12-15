@@ -20,9 +20,48 @@
       "url": "https://superiorlifesaving.com/pages/halo-1"
     }
   ],
-  "score": null,
+  "score": 5.8,
   "verdict": null,
   "testedOn": null,
   "testLink": null,
-  "photoAlt": "Superior Life-Saving HALO+ Liferaft"
+  "photoAlt": "Superior Life-Saving HALO+ Liferaft",
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Deployment and inflation",
+      "points": 3,
+      "fact": "Canopy inflates automatically; no ISO certification or inflation time published.",
+      "source": "https://superiorlifesaving.com/products/halo-1"
+    },
+    {
+      "criterion": "Stability and boarding",
+      "points": 7,
+      "fact": "4 oversized weighted ballast bags; auto-deployed 4-rung boarding ladder.",
+      "source": "https://superiorlifesaving.com/products/halo-1"
+    },
+    {
+      "criterion": "Equipment and protection",
+      "points": 7,
+      "fact": "Basic kit with auto strobe; insulated floor; auto-inflating canopy with light.",
+      "source": "https://cdn.shopify.com/s/files/1/0186/5089/0304/files/SLE-HALO_PLUS-DATA-SHEET-2025.pdf?v=1752765734"
+    },
+    {
+      "criterion": "Packing and stowage",
+      "points": 8,
+      "fact": "6-person pack 36 lb, 24 x 17 x 10 in.",
+      "source": "https://cdn.shopify.com/s/files/1/0186/5089/0304/files/SLE-HALO_PLUS-DATA-SHEET-2025.pdf?v=1752765734"
+    },
+    {
+      "criterion": "Service cost",
+      "points": 6,
+      "fact": "3 year service interval; repack price not published.",
+      "source": "https://superiorlifesaving.com/products/halo-1"
+    },
+    {
+      "criterion": "Value",
+      "points": 7,
+      "fact": "6-person $2,000 = $333 per person; basic kit.",
+      "source": "https://superiorlifesaving.com/products/halo-1"
+    }
+  ]
 }

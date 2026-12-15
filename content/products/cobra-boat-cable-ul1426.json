@@ -18,9 +18,42 @@
       "url": "https://www.awcwire.com/cobra-wire-and-cable/boat-cable-ul-1426-round"
     }
   ],
-  "score": null,
+  "score": 8.4,
   "verdict": null,
   "testedOn": null,
   "testLink": null,
-  "photoAlt": "Cobra Wire & Cable Boat Cable UL1426 (round and flat)"
+  "photoAlt": "Cobra Wire & Cable Boat Cable UL1426 (round and flat)",
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "True gauge",
+      "points": 8,
+      "fact": "10 AWG: 105 x 30 AWG strands (representative 10/3 round).",
+      "source": "https://www.awcwire.com/cobra-wire-and-cable/boat-cable-ul-1426-round"
+    },
+    {
+      "criterion": "Corrosion resistance",
+      "points": 10,
+      "fact": "Class K 30 gauge tinned copper; UL 1426, UL BC-5W2.",
+      "source": "https://www.awcwire.com/cobra-wire-and-cable/boat-cable-ul-1426-round"
+    },
+    {
+      "criterion": "Insulation toughness",
+      "points": 8,
+      "fact": "PVC, -75 to 105 C; abrasion resistance yes; 0.03 in insulation; oil resistance not stated.",
+      "source": "https://www.awcwire.com/cobra-wire-and-cable/boat-cable-ul-1426-round"
+    },
+    {
+      "criterion": "Flexibility and handling",
+      "points": 9,
+      "fact": "Class K, 30 AWG strands.",
+      "source": "https://www.awcwire.com/cobra-wire-and-cable/boat-cable-ul-1426-round"
+    },
+    {
+      "criterion": "Value",
+      "points": 6,
+      "fact": "10/3 round $2.15/ft at go2marine; 31.1 kcmil = $0.069 per kcmil-ft.",
+      "source": "https://www.go2marine.com/products/cobra-wire-round-multi-conductor-marine-cable"
+    }
+  ]
 }

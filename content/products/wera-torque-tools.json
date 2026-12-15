@@ -18,9 +18,42 @@
       "url": "https://www.wera.de/en/tools/wera-specials"
     }
   ],
-  "score": null,
+  "score": 3.6,
   "verdict": null,
   "testedOn": null,
   "testLink": null,
-  "photoAlt": "Wera Click Torque and Safe-Torque tools"
+  "photoAlt": "Wera Click Torque and Safe-Torque tools",
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Fit and grip",
+      "points": 2,
+      "fact": "Not published: no fit or retention feature on the Click-Torque C 1 page",
+      "source": null
+    },
+    {
+      "criterion": "Corrosion resistance",
+      "points": 2,
+      "fact": "Not published: no material or finish stated",
+      "source": null
+    },
+    {
+      "criterion": "Ergonomics",
+      "points": 4,
+      "fact": "'Ergonomic 2-component handle'; no tight-space feature",
+      "source": "https://www.wera.de/en/tools/click-torque-c-1-torque-wrench-with-reversible-ratchet-10-50-nm"
+    },
+    {
+      "criterion": "Durability",
+      "points": 7,
+      "fact": "'Precise to ±3% as per DIN EN ISO 6789-1'; 45-tooth ratchet",
+      "source": "https://www.wera.de/en/tools/click-torque-c-1-torque-wrench-with-reversible-ratchet-10-50-nm"
+    },
+    {
+      "criterion": "Value and warranty",
+      "points": 5,
+      "fact": "Limited lifetime warranty; Click-Torque C 1 $249.99, sockets sold separately",
+      "source": "https://hausoftools.com/products/wera-05075620001-click-torque-c-1-torque-wrench-with-reversible-ratchet-1-2-x-10-50-n-m"
+    }
+  ]
 }

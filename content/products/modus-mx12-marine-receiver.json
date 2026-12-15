@@ -40,8 +40,47 @@
       "url": "https://modusglobal.com/products/mx12"
     }
   ],
-  "score": null,
+  "score": 8.0,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Sound quality",
+      "points": 8,
+      "fact": "25 W RMS x 6; signal-to-noise ratio >70 dB.",
+      "source": "https://images.salsify.com/image/upload/s--w7TS9jgZ--/dpsv4vos3aq0gnorfbk5.pdf"
+    },
+    {
+      "criterion": "Screen readability",
+      "points": 8,
+      "fact": "Optically bonded backlit 2.5 in LCD (not colour); dimmer wire for auto-dim.",
+      "source": "https://images.salsify.com/image/upload/s--w7TS9jgZ--/dpsv4vos3aq0gnorfbk5.pdf"
+    },
+    {
+      "criterion": "Controls and connectivity",
+      "points": 7,
+      "fact": "Bluetooth 5.3, up to 328 ft free field; 2 zones; no NMEA 2000; ATR-BTM remote sold.",
+      "source": "https://images.salsify.com/image/upload/s--w7TS9jgZ--/dpsv4vos3aq0gnorfbk5.pdf"
+    },
+    {
+      "criterion": "Weather resistance",
+      "points": 8,
+      "fact": "IP66; built against dust, saltwater, heat and UV. No conformal coating stated in manual.",
+      "source": "https://images.salsify.com/image/upload/s--w7TS9jgZ--/dpsv4vos3aq0gnorfbk5.pdf"
+    },
+    {
+      "criterion": "Battery draw",
+      "points": 8,
+      "fact": "Under 2 mA when powered off.",
+      "source": "https://images.salsify.com/image/upload/s--w7TS9jgZ--/dpsv4vos3aq0gnorfbk5.pdf"
+    },
+    {
+      "criterion": "Value and warranty",
+      "points": 9,
+      "fact": "$229.99 (Modus store) / 150 W RMS = $1.53 per W; 2-year limited warranty.",
+      "source": "https://modusglobal.com/products/mx12"
+    }
+  ]
 }

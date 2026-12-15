@@ -14,8 +14,41 @@
       "url": "https://www.awcwire.com/about-us/legacy-brands/cobra"
     }
   ],
-  "score": null,
+  "score": 1.8,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "True gauge",
+      "points": 1,
+      "fact": "Not published: no construction data for a Cobra hook-up wire model.",
+      "source": null
+    },
+    {
+      "criterion": "Corrosion resistance",
+      "points": 2,
+      "fact": "Not published: conductor plating not stated.",
+      "source": null
+    },
+    {
+      "criterion": "Insulation toughness",
+      "points": 2,
+      "fact": "Not published: no temperature, oil or abrasion rating.",
+      "source": null
+    },
+    {
+      "criterion": "Flexibility and handling",
+      "points": 2,
+      "fact": "Not published: no strand data.",
+      "source": null
+    },
+    {
+      "criterion": "Value",
+      "points": 2,
+      "fact": "Not published: no public price found.",
+      "source": null
+    }
+  ]
 }

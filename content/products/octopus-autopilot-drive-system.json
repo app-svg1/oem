@@ -12,9 +12,42 @@
       "url": "https://cmpgroup.net/steering-and-controls/"
     }
   ],
-  "score": null,
+  "score": 5.9,
   "verdict": null,
   "testedOn": null,
   "testLink": null,
-  "photoAlt": "Octopus Autopilot drive system"
+  "photoAlt": "Octopus Autopilot drive system",
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Control and holding",
+      "points": 8,
+      "fact": "OCTAF1012LAR7: 6,630 lb-in, 882 lb thrust; boats to 45 ft / 24,200 lb; course held by separate autopilot.",
+      "source": "https://octopusdrives.com/wp-content/uploads/sites/8/2025/10/CMOCTBRO25.pdf"
+    },
+    {
+      "criterion": "Reliability",
+      "points": 5,
+      "fact": "Wired drive; 'only three moving parts'; no life or protection figures.",
+      "source": "https://octopusdrives.com/products/hydraulic-linear-drives/"
+    },
+    {
+      "criterion": "Corrosion and sealing",
+      "points": 2,
+      "fact": "Not published: no IP rating or materials on linear drive page or brochure.",
+      "source": null
+    },
+    {
+      "criterion": "Install and setup",
+      "points": 8,
+      "fact": "Selection guide by boat length and weight; 'easy to fit' kits; pump on ram or separate.",
+      "source": "https://octopusdrives.com/wp-content/uploads/sites/8/2025/10/CMOCTBRO25.pdf"
+    },
+    {
+      "criterion": "Value and warranty",
+      "points": 6,
+      "fact": "Needs an autopilot course computer, sold separately; 2 years pleasure, 1 year commercial.",
+      "source": "https://octopusdrives.com/warranty-policy/"
+    }
+  ]
 }

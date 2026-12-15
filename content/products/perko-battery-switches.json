@@ -14,9 +14,48 @@
       "url": "https://www.perko.com/catalog/category/battery_switches/"
     }
   ],
-  "score": null,
+  "score": 6.4,
   "verdict": null,
   "testedOn": null,
   "testLink": null,
-  "photoAlt": "Perko Battery switches"
+  "photoAlt": "Perko Battery switches",
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Current handling",
+      "points": 8,
+      "fact": "8501: 250 A continuous, 360 A for 5 minutes intermittent.",
+      "source": "https://www.perko.com/catalog/battery_switches/148/medium_duty_battery_selector_switch/"
+    },
+    {
+      "criterion": "Sealing and corrosion",
+      "points": 3,
+      "fact": "Ignition protected, polycarbonate body, brass terminals; no IP rating.",
+      "source": "https://www.perko.com/catalog/battery_switches/148/medium_duty_battery_selector_switch/"
+    },
+    {
+      "criterion": "Switching durability",
+      "points": 3,
+      "fact": "Make-before-break selector; no cycle life published.",
+      "source": "https://www.perko.com/catalog/battery_switches/148/medium_duty_battery_selector_switch/"
+    },
+    {
+      "criterion": "Ease of use",
+      "points": 8,
+      "fact": "Large easy-to-turn knob; 90 degree positions you can feel in the dark.",
+      "source": "https://www.perko.com/catalog/battery_switches/148/medium_duty_battery_selector_switch/"
+    },
+    {
+      "criterion": "Install and wiring",
+      "points": 10,
+      "fact": "Surface mount, traditional Perko bolt circle; 2-5/8 in depth; 5/16 in studs; instructions online.",
+      "source": "https://www.perko.com/catalog/battery_switches/148/medium_duty_battery_selector_switch/"
+    },
+    {
+      "criterion": "Value and warranty",
+      "points": 10,
+      "fact": "8501DP $71.99 (Wholesale Marine) / 250 A = $0.29 per A; 5-year retail warranty.",
+      "source": "https://www.perko.com/warranty/"
+    }
+  ]
 }

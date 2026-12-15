@@ -14,9 +14,48 @@
       "url": "https://www.dutton-lainson.com/categories.php?cat=8"
     }
   ],
-  "score": null,
+  "score": 6.7,
   "verdict": null,
   "testedOn": null,
   "testLink": null,
-  "photoAlt": "Dutton-Lainson Tongue jacks"
+  "photoAlt": "Dutton-Lainson Tongue jacks",
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Pulling and lifting",
+      "points": 5,
+      "fact": "1,500 lb, 12 in travel; no gear ratio or lift per turn, no standard cited.",
+      "source": "https://www.dutton-lainson.com/proddetail.php?prod=22210"
+    },
+    {
+      "criterion": "Brake, lock and control",
+      "points": 6,
+      "fact": "Spring-loaded swivel lock in tow and stow positions; no second lock stated.",
+      "source": "https://www.dutton-lainson.com/proddetail.php?prod=22210"
+    },
+    {
+      "criterion": "Corrosion resistance",
+      "points": 10,
+      "fact": "Zinc-plated inner tube and brackets; powder coat over zinc outer tube; enclosed miter gears and screw.",
+      "source": "https://www.dutton-lainson.com/proddetail.php?prod=22210"
+    },
+    {
+      "criterion": "Strap or cable",
+      "points": 5,
+      "fact": "Jack: no strap or cable.",
+      "source": "https://www.dutton-lainson.com/proddetail.php?prod=22210"
+    },
+    {
+      "criterion": "Ease of use",
+      "points": 7,
+      "fact": "Side-wind handle, swivels up and down; all bolt-on mounting hardware included; no effort figure.",
+      "source": "https://www.dutton-lainson.com/proddetail.php?prod=22210"
+    },
+    {
+      "criterion": "Value and warranty",
+      "points": 7,
+      "fact": "DLx marine jack $193.31 list (D-L site, 15 Dec 2026): $129 per 1,000 lb; 3-year limited warranty.",
+      "source": "https://www.dutton-lainson.com/proddetail.php?prod=22210"
+    }
+  ]
 }

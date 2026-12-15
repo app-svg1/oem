@@ -17,9 +17,48 @@
       "url": "https://www.xylem.com/en-us/brand/jabsco/jabsco-products/"
     }
   ],
-  "score": null,
+  "score": 6.5,
   "verdict": null,
   "testedOn": null,
   "testLink": null,
-  "photoAlt": "Jabsco 35440 Series 3 in Flange Mount Blowers"
+  "photoAlt": "Jabsco 35440 Series 3 in Flange Mount Blowers",
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Airflow",
+      "points": 6,
+      "fact": "35440-0000: 250 CFM rated, 4 in ducts; listed in ISO 11105 guide for 90-220 cu ft compartments.",
+      "source": "https://defender.ca/assets/pdf/jabsco/jabsco_ventilation_blowers.pdf"
+    },
+    {
+      "criterion": "Durability",
+      "points": 6,
+      "fact": "Intermittent duty (only Jabsco heavy-duty blowers are continuous); ISO 9097 compliant; no motor life.",
+      "source": "https://defender.ca/assets/pdf/jabsco/jabsco_ventilation_blowers.pdf"
+    },
+    {
+      "criterion": "Current draw",
+      "points": 6,
+      "fact": "12 A at 12 V (Fisheries Supply spec; Jabsco lists 15 A fuse): 20.8 CFM/A.",
+      "source": "https://www.fisheriessupply.com/jabsco-flexmount-centrifugal-blowers/35440-0000"
+    },
+    {
+      "criterion": "Corrosion",
+      "points": 8,
+      "fact": "'Corrosion resistant materials throughout'; ignition protected to USCG 183.410 and ISO 8846.",
+      "source": "https://defender.ca/assets/pdf/jabsco/jabsco_ventilation_blowers.pdf"
+    },
+    {
+      "criterion": "Install",
+      "points": 9,
+      "fact": "Flexmount rotates in collar; slip-on inlet/outlet; 15 A fuse; 9-1/8 x 9-3/16 x 9-5/8 in.",
+      "source": "https://defender.ca/assets/pdf/jabsco/jabsco_ventilation_blowers.pdf"
+    },
+    {
+      "criterion": "Value and warranty",
+      "points": 6,
+      "fact": "$258.20 (Fisheries Supply) / 250 CFM = $1.03 per CFM; ventilation blowers 1-year limited.",
+      "source": "https://images.homedepot-static.com/catalog/pdfImages/9f/9f26c8e7-3c49-418b-b3d5-d073956d69cf.pdf"
+    }
+  ]
 }

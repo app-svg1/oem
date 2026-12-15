@@ -45,8 +45,47 @@
       "url": "https://www.kentsafetyproducts.com/products/type-i-child-vest-style-life-jacket"
     }
   ],
-  "score": null,
+  "score": 6.2,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Fit and flotation",
+      "points": 8,
+      "fact": "USCG Type I, minimum 22 lb buoyancy; fits adults 90 lb and over; no ride-up strap stated.",
+      "source": "https://www.kentsafetyproducts.com/products/type-i-adult-universal-vest-style-life-jacket"
+    },
+    {
+      "criterion": "Comfort in heat",
+      "points": 4,
+      "fact": "'Enhanced comfort with increased mobility'; no ventilation stated.",
+      "source": "https://www.kentsafetyproducts.com/products/type-i-adult-universal-vest-style-life-jacket"
+    },
+    {
+      "criterion": "Putting it on",
+      "points": 6,
+      "fact": "Adjustable belts; foam vest.",
+      "source": "https://www.kentsafetyproducts.com/products/type-i-adult-universal-vest-style-life-jacket"
+    },
+    {
+      "criterion": "Durability",
+      "points": 3,
+      "fact": "One-year warranty; shell fabric not named.",
+      "source": "https://www.kentsafetyproducts.com/pages/warranty-policy"
+    },
+    {
+      "criterion": "Visibility",
+      "points": 10,
+      "fact": "SOLAS grade reflective, orange, attachment loop for safety light.",
+      "source": "https://www.kentsafetyproducts.com/products/type-i-adult-universal-vest-style-life-jacket"
+    },
+    {
+      "criterion": "Value",
+      "points": 6,
+      "fact": "$129.99; only Type I vest in the category.",
+      "source": "https://www.kentsafetyproducts.com/products/type-i-adult-universal-vest-style-life-jacket"
+    }
+  ]
 }

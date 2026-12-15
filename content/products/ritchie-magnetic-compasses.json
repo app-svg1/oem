@@ -24,9 +24,42 @@
       "url": "https://www.ritchienavigation.com/shop-online/"
     }
   ],
-  "score": null,
+  "score": 6.2,
   "verdict": null,
   "testedOn": null,
   "testLink": null,
-  "photoAlt": "Ritchie Magnetic compasses"
+  "photoAlt": "Ritchie Magnetic compasses",
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Accuracy",
+      "points": 4,
+      "fact": "Helmsman HF-742: no accuracy figure; built-in compensators to adjust for deviation.",
+      "source": "https://www.ritchienavigation.com/product/helmsman-flush-mount-2/"
+    },
+    {
+      "criterion": "Damping",
+      "points": 5,
+      "fact": "Sapphire jewel and hardened steel pivot; DirectiveForce magnets 'for fast heading lock-on'. No settling figure.",
+      "source": "https://www.ritchienavigation.com/product/helmsman-flush-mount-2/"
+    },
+    {
+      "criterion": "Readability",
+      "points": 7,
+      "fact": "3 3/4 in (95 mm) dial; built-in green NiteVu lighting; movable sun shield.",
+      "source": "https://www.ritchienavigation.com/product/helmsman-flush-mount-2/"
+    },
+    {
+      "criterion": "Sun and salt durability",
+      "points": 9,
+      "fact": "5-year Ritchie warranty; high-temperature composite construction; 100% repairable.",
+      "source": "https://www.ritchienavigation.com/product/helmsman-flush-mount-2/"
+    },
+    {
+      "criterion": "Value and warranty",
+      "points": 8,
+      "fact": "$266.93 (Ritchie store) / 3.75 in = $71 per inch, compensators built in; 5-year warranty.",
+      "source": "https://www.ritchienavigation.com/product/helmsman-flush-mount-2/"
+    }
+  ]
 }

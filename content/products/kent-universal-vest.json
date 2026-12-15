@@ -26,8 +26,47 @@
       "url": "https://www.kentsafetyproducts.com/products/universal-vest"
     }
   ],
-  "score": null,
+  "score": 5.9,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Fit and flotation",
+      "points": 6,
+      "fact": "Minimum 15.5 lb buoyancy, Level 70; 1 in chest strap; wearer range not stated.",
+      "source": "https://www.kentsafetyproducts.com/products/universal-vest"
+    },
+    {
+      "criterion": "Comfort in heat",
+      "points": 3,
+      "fact": "Lightweight foam; no ventilation or padding stated.",
+      "source": "https://www.kentsafetyproducts.com/products/universal-vest"
+    },
+    {
+      "criterion": "Putting it on",
+      "points": 6,
+      "fact": "Two 1 in encircling belts and chest strap; foam vest.",
+      "source": "https://www.kentsafetyproducts.com/products/universal-vest"
+    },
+    {
+      "criterion": "Durability",
+      "points": 6,
+      "fact": "One-year warranty; 'durable nylon construction'.",
+      "source": "https://www.kentsafetyproducts.com/pages/warranty-policy"
+    },
+    {
+      "criterion": "Visibility",
+      "points": 9,
+      "fact": "SOLAS grade reflective front and back; orange.",
+      "source": "https://www.kentsafetyproducts.com/products/universal-vest"
+    },
+    {
+      "criterion": "Value",
+      "points": 8,
+      "fact": "$44.99 vs $30 cheapest adult foam vest: 1.5x.",
+      "source": "https://www.kentsafetyproducts.com/products/universal-vest"
+    }
+  ]
 }

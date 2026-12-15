@@ -35,8 +35,47 @@
       "url": "https://www.onyxoutdoor.com/products/youth-general-purpose-life-jacket"
     }
   ],
-  "score": null,
+  "score": 5.8,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Fit and flotation",
+      "points": 6,
+      "fact": "USCG/TC approved, buoyancy not published; leg and chest strap; child 33-55 lb (youth 55-88 lb).",
+      "source": "https://www.onyxoutdoor.com/products/child-general-purpose-life-jacket"
+    },
+    {
+      "criterion": "Comfort in heat",
+      "points": 6,
+      "fact": "Open-sided styling, large armholes, lightweight foam.",
+      "source": "https://www.onyxoutdoor.com/products/child-general-purpose-life-jacket"
+    },
+    {
+      "criterion": "Putting it on",
+      "points": 6,
+      "fact": "Adjustable belts and chest strap; foam vest.",
+      "source": "https://www.onyxoutdoor.com/products/child-general-purpose-life-jacket"
+    },
+    {
+      "criterion": "Durability",
+      "points": 4,
+      "fact": "One-year warranty; only 'durable flotation foam' stated.",
+      "source": "https://www.onyxoutdoor.com/pages/warranty-registration"
+    },
+    {
+      "criterion": "Visibility",
+      "points": 5,
+      "fact": "Offered in red (or blue); no reflective stated.",
+      "source": "https://www.onyxoutdoor.com/products/child-general-purpose-life-jacket"
+    },
+    {
+      "criterion": "Value",
+      "points": 8,
+      "fact": "Child size $29.99 vs $24.99 cheapest child vest: 1.2x.",
+      "source": "https://www.onyxoutdoor.com/products/child-general-purpose-life-jacket"
+    }
+  ]
 }

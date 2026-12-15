@@ -13,9 +13,48 @@
       "url": "https://www.fullthrottlewatersports.com/"
     }
   ],
-  "score": null,
+  "score": 5.4,
   "verdict": null,
   "testedOn": null,
   "testLink": null,
-  "photoAlt": "Full Throttle Little Dippers Life Jacket"
+  "photoAlt": "Full Throttle Little Dippers Life Jacket",
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Fit and flotation",
+      "points": 4,
+      "fact": "USCG and Transport Canada approved, buoyancy not published; fits children 33-55 lb; no ride-up strap stated.",
+      "source": "https://www.fullthrottlewatersports.com/products/little-dippers-life-jacket"
+    },
+    {
+      "criterion": "Comfort in heat",
+      "points": 6,
+      "fact": "Soft polyester fabric 'less chafing'; 'free range of motion' in the water.",
+      "source": "https://www.fullthrottlewatersports.com/products/little-dippers-life-jacket"
+    },
+    {
+      "criterion": "Putting it on",
+      "points": 6,
+      "fact": "Adjustable buckle snaps in back; foam vest.",
+      "source": "https://www.fullthrottlewatersports.com/products/little-dippers-life-jacket"
+    },
+    {
+      "criterion": "Durability",
+      "points": 6,
+      "fact": "One-year warranty; polyester fabric named.",
+      "source": "https://www.fullthrottlewatersports.com/products/little-dippers-life-jacket"
+    },
+    {
+      "criterion": "Visibility",
+      "points": 2,
+      "fact": "Print designs (fish, comic, flamingo, boats); no reflective or bright colour stated.",
+      "source": "https://www.fullthrottlewatersports.com/products/little-dippers-life-jacket"
+    },
+    {
+      "criterion": "Value",
+      "points": 10,
+      "fact": "$24.99, cheapest child 33-55 lb vest in the category.",
+      "source": "https://www.fullthrottlewatersports.com/products/little-dippers-life-jacket"
+    }
+  ]
 }

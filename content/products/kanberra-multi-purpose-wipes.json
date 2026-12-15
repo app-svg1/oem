@@ -15,8 +15,41 @@
       "url": "https://kanberragel.com/products/kanberra-all-natural-multi-purpose-wipes-70-count"
     }
   ],
-  "score": null,
+  "score": 3.9,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Odor reduction",
+      "points": 5,
+      "fact": "Not published: freshening wipes, no odor measurement",
+      "source": null
+    },
+    {
+      "criterion": "Lasting effect",
+      "points": 2,
+      "fact": "Not published: no duration stated",
+      "source": null
+    },
+    {
+      "criterion": "Surface safety",
+      "points": 5,
+      "fact": "For 'many everyday hard surfaces'; no boat materials named",
+      "source": "https://kanberragel.com/products/kanberra-all-natural-multi-purpose-wipes-70-count"
+    },
+    {
+      "criterion": "Ease of use",
+      "points": 6,
+      "fact": "Ready-to-use wipes, 70 per canister; no use rate",
+      "source": "https://kanberragel.com/products/kanberra-all-natural-multi-purpose-wipes-70-count"
+    },
+    {
+      "criterion": "Value",
+      "points": 2,
+      "fact": "Not published: no use rate, so no monthly cost ($14.99 for 70 wipes)",
+      "source": null
+    }
+  ]
 }

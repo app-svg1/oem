@@ -12,9 +12,54 @@
       "url": "https://cmpgroup.net/ground-tackle/"
     }
   ],
-  "score": null,
+  "score": 5.5,
   "verdict": null,
   "testedOn": null,
   "testLink": null,
-  "photoAlt": "Rocna Mk II anchor"
+  "photoAlt": "Rocna Mk II anchor",
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Setting",
+      "points": 6,
+      "fact": "'Designed to set quickly, typically within one anchor length' (user guide)",
+      "source": "https://rocna.com/user-guide/"
+    },
+    {
+      "criterion": "Holding power",
+      "points": 6,
+      "fact": "Quotes Yachting Monthly: 'instant sets at multiple 5,000 lb maximum pulls at 5:1 scope'",
+      "source": "https://rocna.com/"
+    },
+    {
+      "criterion": "Resetting",
+      "points": 2,
+      "fact": "Not published: no veer or reset claim",
+      "source": null
+    },
+    {
+      "criterion": "Chain, rope and shackle strength",
+      "points": 2,
+      "fact": "Not a chain, rope or shackle; no strength figure",
+      "source": null
+    },
+    {
+      "criterion": "Stowing and retrieval",
+      "points": 8,
+      "fact": "Dimension drawings and full-scale patterns; roller guidance in user guide",
+      "source": "https://rocna.com/products/rocna-mk-ii/"
+    },
+    {
+      "criterion": "Build and corrosion",
+      "points": 7,
+      "fact": "Galvanized (or stainless) steel; shank of 'high tensile steel', I+V profile",
+      "source": "https://rocna.com/products/rocna-mk-ii/"
+    },
+    {
+      "criterion": "Value",
+      "points": 8,
+      "fact": "Lifetime warranty against manufacturing defects 'plus both breakage and bending'",
+      "source": "https://rocna.com/products/rocna-mk-ii/"
+    }
+  ]
 }

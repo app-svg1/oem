@@ -14,9 +14,48 @@
       "url": "https://pi-switch.com/"
     }
   ],
-  "score": null,
+  "score": 8.4,
   "verdict": null,
   "testedOn": null,
   "testLink": null,
-  "photoAlt": "Interactive Technologies Pi Switch programmable switch"
+  "photoAlt": "Interactive Technologies Pi Switch programmable switch",
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Current handling",
+      "points": 8,
+      "fact": "10 A per output, 20 A bridged; self-fused with current sensor.",
+      "source": "https://pi-switch.com/media/PiSwitch-Specification-Rev-A.pdf"
+    },
+    {
+      "criterion": "Sealing and corrosion",
+      "points": 9,
+      "fact": "IP67; SUS316 nut; keypad 300 h 5% salt spray.",
+      "source": "https://pi-switch.com/media/PiSwitch-Specification-Rev-A.pdf"
+    },
+    {
+      "criterion": "Switching durability",
+      "points": 10,
+      "fact": "Mechanical endurance 100K+ cycles.",
+      "source": "https://pi-switch.com/media/PiSwitch-Specification-Rev-A.pdf"
+    },
+    {
+      "criterion": "Ease of use",
+      "points": 10,
+      "fact": "Dual RGB dimmable illumination; 250 gf push button; Bluetooth app and FOB.",
+      "source": "https://pi-switch.com/media/PiSwitch-Specification-Rev-A.pdf"
+    },
+    {
+      "criterion": "Install and wiring",
+      "points": 10,
+      "fact": "M19 nut mount; 22 mm depth; dimensioned drawing in spec sheet.",
+      "source": "https://pi-switch.com/media/PiSwitch-Specification-Rev-A.pdf"
+    },
+    {
+      "criterion": "Value and warranty",
+      "points": 2,
+      "fact": "Not published: no price or warranty on maker site or spec sheet.",
+      "source": null
+    }
+  ]
 }

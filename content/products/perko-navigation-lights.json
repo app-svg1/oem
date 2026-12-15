@@ -14,9 +14,48 @@
       "url": "https://www.perko.com/catalog/category/navigation_lights_under_20_meters/"
     }
   ],
-  "score": null,
+  "score": 6.2,
   "verdict": null,
   "testedOn": null,
   "testLink": null,
-  "photoAlt": "Perko Navigation lights"
+  "photoAlt": "Perko Navigation lights",
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Visibility",
+      "points": 8,
+      "fact": "LED Bi-Color 0655: USCG 2nm certified, NMMA type accepted 2619440; for vessels under 20 m (2nm is the requirement).",
+      "source": "https://www.perko.com/catalog/navigation_lights_under_20_meters/1142/led_bi-color_light/"
+    },
+    {
+      "criterion": "Color and cutoff angles",
+      "points": 7,
+      "fact": "Meets 1972 COLREGS, ABYC C-5, EN/ISO 19009:2015 per Perko declaration of conformity.",
+      "source": "https://www.perko.com/images/catalog/pdf/ce_2022/Navigation%20Lights/0655-0618%20Series%20(CE).pdf"
+    },
+    {
+      "criterion": "Sealing and corrosion",
+      "points": 4,
+      "fact": "'Sealed L.E.D.'s', self-contained LED modules; no IP rating or housing material stated.",
+      "source": "https://www.perko.com/images/catalog/pdf/Fig%200655%20Inst%20(0655INS1).pdf"
+    },
+    {
+      "criterion": "UV resistance",
+      "points": 2,
+      "fact": "Not published.",
+      "source": null
+    },
+    {
+      "criterion": "Radio interference",
+      "points": 8,
+      "fact": "Declaration of conformity cites Directive 2013/53/EU standards 'like i.e. EN 60945'.",
+      "source": "https://www.perko.com/images/catalog/pdf/ce_2022/Navigation%20Lights/0655-0618%20Series%20(CE).pdf"
+    },
+    {
+      "criterion": "Value and warranty",
+      "points": 7,
+      "fact": "$169.26 at Fisheries Supply / 2 nm = $85 per nm; 5-year limited warranty for retail purchase.",
+      "source": "https://www.perko.com/warranty/"
+    }
+  ]
 }

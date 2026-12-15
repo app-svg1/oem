@@ -15,8 +15,47 @@
       "url": "https://www.onyxoutdoor.com/collections/cushions"
     }
   ],
-  "score": null,
+  "score": 2.4,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Fit and flotation",
+      "points": 1,
+      "fact": "Throwable cushion, not worn (USCG approved).",
+      "source": "https://www.onyxoutdoor.com/products/throwable-foam-cushion"
+    },
+    {
+      "criterion": "Comfort in heat",
+      "points": 1,
+      "fact": "Throwable cushion, not worn.",
+      "source": "https://www.onyxoutdoor.com/products/throwable-foam-cushion"
+    },
+    {
+      "criterion": "Putting it on",
+      "points": 1,
+      "fact": "Throwable cushion, not worn.",
+      "source": "https://www.onyxoutdoor.com/products/throwable-foam-cushion"
+    },
+    {
+      "criterion": "Durability",
+      "points": 4,
+      "fact": "One-year warranty; 'lightweight, durable flotation foam'.",
+      "source": "https://www.onyxoutdoor.com/pages/warranty-registration"
+    },
+    {
+      "criterion": "Visibility",
+      "points": 5,
+      "fact": "Offered in yellow and red; no reflective stated.",
+      "source": "https://www.onyxoutdoor.com/products/throwable-foam-cushion"
+    },
+    {
+      "criterion": "Value",
+      "points": 6,
+      "fact": "$24.99 (15 x 16 x 2.5 in); only throwable in the category.",
+      "source": "https://www.onyxoutdoor.com/products/throwable-foam-cushion"
+    }
+  ]
 }

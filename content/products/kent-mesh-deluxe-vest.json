@@ -19,8 +19,47 @@
       "url": "https://www.kentsafetyproducts.com/products/mesh-deluxe-vest"
     }
   ],
-  "score": null,
+  "score": 5.9,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Fit and flotation",
+      "points": 4,
+      "fact": "Minimum 15.5 lb buoyancy, Level 70; sizes S-4XL but no chest/weight ranges found; no ride-up strap.",
+      "source": "https://www.kentsafetyproducts.com/products/mesh-deluxe-vest"
+    },
+    {
+      "criterion": "Comfort in heat",
+      "points": 6,
+      "fact": "Mesh shoulder, back and sides 'to keep you cool'; lightweight foam.",
+      "source": "https://www.kentsafetyproducts.com/products/mesh-deluxe-vest"
+    },
+    {
+      "criterion": "Putting it on",
+      "points": 8,
+      "fact": "Heavy-duty zipper closure with two encircling belts; foam vest.",
+      "source": "https://www.kentsafetyproducts.com/products/mesh-deluxe-vest"
+    },
+    {
+      "criterion": "Durability",
+      "points": 6,
+      "fact": "One-year warranty; 'durable nylon construction'.",
+      "source": "https://www.kentsafetyproducts.com/pages/warranty-policy"
+    },
+    {
+      "criterion": "Visibility",
+      "points": 9,
+      "fact": "SOLAS grade reflective front and back; orange.",
+      "source": "https://www.kentsafetyproducts.com/products/mesh-deluxe-vest"
+    },
+    {
+      "criterion": "Value",
+      "points": 5,
+      "fact": "$89.99 vs $30 cheapest adult foam vest: 3.0x.",
+      "source": "https://www.kentsafetyproducts.com/products/mesh-deluxe-vest"
+    }
+  ]
 }

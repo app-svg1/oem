@@ -31,8 +31,41 @@
       "url": "https://www.booyahclean.com/products/booyah-instant-salt-remover-protectant-concentrate"
     }
   ],
-  "score": null,
+  "score": 5.6,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Cleaning power",
+      "points": 5,
+      "fact": "Not published: no measured cleaning result",
+      "source": null
+    },
+    {
+      "criterion": "Stain removal",
+      "points": 2,
+      "fact": "Not published: removes salt residue; no stain-removal claim",
+      "source": null
+    },
+    {
+      "criterion": "Surface safety",
+      "points": 8,
+      "fact": "Lists fiberglass, waxed finishes, ceramic coatings, steel, aluminum, wood, chrome and more",
+      "source": "https://www.booyahclean.com/products/booyah-instant-salt-remover-protectant-concentrate"
+    },
+    {
+      "criterion": "Residue and grip",
+      "points": 4,
+      "fact": "'Adds a protective barrier'; no statement on slipperiness",
+      "source": "https://www.booyahclean.com/products/booyah-instant-salt-remover-protectant-concentrate"
+    },
+    {
+      "criterion": "Value",
+      "points": 10,
+      "fact": "$53.10 per gallon concentrate at 2.1 oz/gal (1:60) makes 61 gal: about $0.87 per gallon applied",
+      "source": "https://www.booyahclean.com/products/booyah-instant-salt-remover-protectant-concentrate"
+    }
+  ]
 }

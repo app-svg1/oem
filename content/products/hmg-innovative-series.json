@@ -14,8 +14,47 @@
       "url": "https://www.gotohmg.com/products/index"
     }
   ],
-  "score": null,
+  "score": 5.9,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Watertightness",
+      "points": 8,
+      "fact": "In-laid gasket (no size); design sheds water; CE certified (IMCI).",
+      "source": "https://www.gotohmg.com/Innovative-13--x-17--Door-10-272788.html"
+    },
+    {
+      "criterion": "UV resistance",
+      "points": 4,
+      "fact": "Saralon resin named; no UV-stability claim, test or warranty.",
+      "source": "https://www.gotohmg.com/Innovative-13--x-17--Door-10-272788.html"
+    },
+    {
+      "criterion": "Strength",
+      "points": 4,
+      "fact": "Saralon resin door, thickness not given; no load rating.",
+      "source": "https://www.gotohmg.com/Innovative-13--x-17--Door-10-272788.html"
+    },
+    {
+      "criterion": "Hinges and latches",
+      "points": 8,
+      "fact": "316 stainless hinge and pin; handle with positive stop and click; opens past 180 degrees.",
+      "source": "https://www.gotohmg.com/Innovative-13--x-17--Door-10-272788.html"
+    },
+    {
+      "criterion": "Fit and install",
+      "points": 10,
+      "fact": "Cutout 11.25 x 15.25 in; hidden fastener; CAD files offered.",
+      "source": "https://www.gotohmg.com/Innovative-13--x-17--Door-10-272788.html"
+    },
+    {
+      "criterion": "Value",
+      "points": 1,
+      "fact": "Not published: no current US retail price found for 520-205.",
+      "source": null
+    }
+  ]
 }

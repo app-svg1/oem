@@ -14,9 +14,42 @@
       "url": "https://www.astel-usa.com"
     }
   ],
-  "score": null,
+  "score": 9.2,
   "verdict": null,
   "testedOn": null,
   "testLink": null,
-  "photoAlt": "Astel EQUATOR series underwater lights"
+  "photoAlt": "Astel EQUATOR series underwater lights",
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Output in water",
+      "points": 10,
+      "fact": "MSR1280: 2,250 lm, max 1.4 A at 12 V (16.8 W) = 134 lm/W; 60 deg lens.",
+      "source": "https://www.astel-marine.com/wp-content/uploads/2017/pdf/downloads/EQUATOR_MSR1280manualENG_v21_US.pdf"
+    },
+    {
+      "criterion": "Heat management",
+      "points": 8,
+      "fact": "Temperature sensor cuts out above 185 F; -50 to +122 F operating; no out-of-water time.",
+      "source": "https://www.astel-marine.com/wp-content/uploads/2017/pdf/downloads/EQUATOR_MSR1280manualENG_v21_US.pdf"
+    },
+    {
+      "criterion": "Sealing",
+      "points": 9,
+      "fact": "IP68; cable gland bedded in sealant through 0.4 in hole; no depth rating.",
+      "source": "https://www.astel-marine.com/wp-content/uploads/2017/pdf/downloads/EQUATOR_MSR1280manualENG_v21_US.pdf"
+    },
+    {
+      "criterion": "Fouling and corrosion",
+      "points": 10,
+      "fact": "AB2 bronze or SAE316L casing; bond to cathodic system; antifoul casing; clean lens with mild soap.",
+      "source": "https://www.astel-marine.com/wp-content/uploads/2017/pdf/downloads/EQUATOR_MSR1280manualENG_v21_US.pdf"
+    },
+    {
+      "criterion": "Value and warranty",
+      "points": 8,
+      "fact": "$517 (Astel USA) / 2,250 lm = $0.23/lm; 2-year transferable warranty.",
+      "source": "https://www.astel-usa.com/products/equator-msr1280"
+    }
+  ]
 }

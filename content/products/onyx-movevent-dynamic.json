@@ -39,8 +39,47 @@
       "url": "https://www.onyxoutdoor.com/collections/adult-vests"
     }
   ],
-  "score": null,
+  "score": 6.0,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Fit and flotation",
+      "points": 4,
+      "fact": "USCG/TC approved, buoyancy not published; chest ranges 28-56 in in three sizes; no ride-up strap.",
+      "source": "https://www.onyxoutdoor.com/pages/sizing"
+    },
+    {
+      "criterion": "Comfort in heat",
+      "points": 7,
+      "fact": "Mesh ventilation front and back; neoprene shoulder comfort pads.",
+      "source": "https://www.onyxoutdoor.com/products/movevent-dynamic-life-jacket"
+    },
+    {
+      "criterion": "Putting it on",
+      "points": 6,
+      "fact": "Adjustable side belts and shoulder adjustments; foam vest.",
+      "source": "https://www.onyxoutdoor.com/products/movevent-dynamic-life-jacket"
+    },
+    {
+      "criterion": "Durability",
+      "points": 8,
+      "fact": "One-year warranty; nylon ripstop outershell.",
+      "source": "https://www.onyxoutdoor.com/products/movevent-dynamic-life-jacket"
+    },
+    {
+      "criterion": "Visibility",
+      "points": 9,
+      "fact": "SOLAS grade reflective; offered in orange and yellow.",
+      "source": "https://www.onyxoutdoor.com/products/movevent-dynamic-life-jacket"
+    },
+    {
+      "criterion": "Value",
+      "points": 4,
+      "fact": "$109.99 vs $30 cheapest adult foam vest: 3.7x.",
+      "source": "https://www.onyxoutdoor.com/products/movevent-dynamic-life-jacket"
+    }
+  ]
 }

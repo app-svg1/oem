@@ -19,9 +19,48 @@
       "url": "https://superiorlifesaving.com/pages/offshore-stream"
     }
   ],
-  "score": null,
+  "score": 5.8,
   "verdict": null,
   "testedOn": null,
   "testLink": null,
-  "photoAlt": "Superior Life-Saving Offshore Stream Liferaft"
+  "photoAlt": "Superior Life-Saving Offshore Stream Liferaft",
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Deployment and inflation",
+      "points": 2,
+      "fact": "No ISO certification, upright-inflation claim or inflation time published.",
+      "source": "https://superiorlifesaving.com/products/offshore-stream"
+    },
+    {
+      "criterion": "Stability and boarding",
+      "points": 8,
+      "fact": "Auto-deployed weighted ballast pockets; inflatable boarding ramp and ladder.",
+      "source": "https://superiorlifesaving.com/products/offshore-stream"
+    },
+    {
+      "criterion": "Equipment and protection",
+      "points": 9,
+      "fact": "Offshore pack with water and food rations; insulated floor; canopy; auto canopy light.",
+      "source": "https://cdn.shopify.com/s/files/1/0186/5089/0304/files/Equipment_Packs_Types_and_Contents.pdf?203"
+    },
+    {
+      "criterion": "Packing and stowage",
+      "points": 5,
+      "fact": "6-person soft pack 78 lb, 28 x 18 x 11.5 in.",
+      "source": "https://cdn.shopify.com/s/files/1/0186/5089/0304/files/SLE-OFFSHORE-DATA-SHEET-NEW.pdf?239"
+    },
+    {
+      "criterion": "Service cost",
+      "points": 6,
+      "fact": "3 year service interval; repack price not published.",
+      "source": "https://superiorlifesaving.com/products/offshore-stream"
+    },
+    {
+      "criterion": "Value",
+      "points": 7,
+      "fact": "6-person soft pack $2,200 = $367 per person; offshore pack with water and food.",
+      "source": "https://superiorlifesaving.com/products/offshore-stream"
+    }
+  ]
 }

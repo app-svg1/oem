@@ -43,8 +43,47 @@
       "url": "https://www.fullthrottlewatersports.com/"
     }
   ],
-  "score": null,
+  "score": 5.8,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Fit and flotation",
+      "points": 4,
+      "fact": "USCG and Transport Canada approved, buoyancy not published; size chart X-Small 28-32 in to 3X-Large 52-56 in.",
+      "source": "https://www.fullthrottlewatersports.com/pages/sizing"
+    },
+    {
+      "criterion": "Comfort in heat",
+      "points": 10,
+      "fact": "Seven hinge points 'keeping you cooler'; Flex-Back stretch insert; soft, quick-drying fabric.",
+      "source": "https://www.fullthrottlewatersports.com/products/mens-rapid-dry-flex-back-life-jacket"
+    },
+    {
+      "criterion": "Putting it on",
+      "points": 8,
+      "fact": "Front zipper with adjustable belts; foam vest.",
+      "source": "https://www.fullthrottlewatersports.com/products/mens-rapid-dry-flex-back-life-jacket"
+    },
+    {
+      "criterion": "Durability",
+      "points": 4,
+      "fact": "One-year warranty; 'Rapid-Dry fabric' named only by trade name.",
+      "source": "https://www.fullthrottlewatersports.com/pages/warranty-registration"
+    },
+    {
+      "criterion": "Visibility",
+      "points": 5,
+      "fact": "Offered in red; no reflective material stated.",
+      "source": "https://www.fullthrottlewatersports.com/products/mens-rapid-dry-flex-back-life-jacket"
+    },
+    {
+      "criterion": "Value",
+      "points": 3,
+      "fact": "Men's list price $129.99 (on sale from $69.99 in some colours) vs $30 cheapest adult foam vest: 4.3x.",
+      "source": "https://www.fullthrottlewatersports.com/products/mens-rapid-dry-flex-back-life-jacket"
+    }
+  ]
 }

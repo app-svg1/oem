@@ -21,9 +21,48 @@
       "url": "https://superiorlifesaving.com/pages/wave-breaker-iso"
     }
   ],
-  "score": null,
+  "score": 8.3,
   "verdict": null,
   "testedOn": null,
   "testLink": null,
-  "photoAlt": "Superior Life-Saving Wave Breaker ISO Liferaft"
+  "photoAlt": "Superior Life-Saving Wave Breaker ISO Liferaft",
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Deployment and inflation",
+      "points": 9,
+      "fact": "'ISO approved'; Vacuum Flow Technology prevents inflating upside down; self-righting canopy.",
+      "source": "https://superiorlifesaving.com/products/wave-breaker-iso"
+    },
+    {
+      "criterion": "Stability and boarding",
+      "points": 10,
+      "fact": "Auto-deployed weighted ballast pockets, inflatable boarding ramp plus ladder, self-righting.",
+      "source": "https://superiorlifesaving.com/products/wave-breaker-iso"
+    },
+    {
+      "criterion": "Equipment and protection",
+      "points": 10,
+      "fact": "ISO 9650 pack; insulated floor; dual canopy; ISO auto-activated canopy light.",
+      "source": "https://superiorlifesaving.com/products/wave-breaker-iso"
+    },
+    {
+      "criterion": "Packing and stowage",
+      "points": 4,
+      "fact": "6-person soft pack 91 lb, 29.5 x 19 x 12 in.",
+      "source": "https://cdn.shopify.com/s/files/1/0186/5089/0304/files/SLE-BREAKER-DATA-SHEET-NEW.pdf?239"
+    },
+    {
+      "criterion": "Service cost",
+      "points": 6,
+      "fact": "3 year service interval; repack price not published.",
+      "source": "https://superiorlifesaving.com/products/wave-breaker-iso"
+    },
+    {
+      "criterion": "Value",
+      "points": 6,
+      "fact": "6-person soft pack $3,230 = $538 per person; ISO 9650 pack.",
+      "source": "https://superiorlifesaving.com/products/wave-breaker-iso"
+    }
+  ]
 }

@@ -18,9 +18,48 @@
       "url": "https://superiorlifesaving.com/pages/coastal-surge"
     }
   ],
-  "score": null,
+  "score": 4.7,
   "verdict": null,
   "testedOn": null,
   "testLink": null,
-  "photoAlt": "Superior Life-Saving Coastal Surge Liferaft"
+  "photoAlt": "Superior Life-Saving Coastal Surge Liferaft",
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Deployment and inflation",
+      "points": 2,
+      "fact": "No ISO certification, upright-inflation claim or inflation time published.",
+      "source": "https://superiorlifesaving.com/products/coastal-surge"
+    },
+    {
+      "criterion": "Stability and boarding",
+      "points": 7,
+      "fact": "Auto-deployed weighted ballast pockets; automatically deployed boarding ladder (no ramp).",
+      "source": "https://superiorlifesaving.com/products/coastal-surge"
+    },
+    {
+      "criterion": "Equipment and protection",
+      "points": 4,
+      "fact": "Coastal pack (flares, no water); canopy; no insulated floor or auto light listed.",
+      "source": "https://cdn.shopify.com/s/files/1/0186/5089/0304/files/Equipment_Packs_Types_and_Contents.pdf?203"
+    },
+    {
+      "criterion": "Packing and stowage",
+      "points": 6,
+      "fact": "6-person soft pack 68 lb, 27.5 x 17 x 11.5 in.",
+      "source": "https://cdn.shopify.com/s/files/1/0186/5089/0304/files/SLE-COASTAL-DATA-SHEET-NEW.pdf?239"
+    },
+    {
+      "criterion": "Service cost",
+      "points": 6,
+      "fact": "3 year service interval; repack price not published.",
+      "source": "https://superiorlifesaving.com/products/coastal-surge"
+    },
+    {
+      "criterion": "Value",
+      "points": 7,
+      "fact": "6-person soft pack $1,900 = $317 per person; coastal pack.",
+      "source": "https://superiorlifesaving.com/products/coastal-surge"
+    }
+  ]
 }

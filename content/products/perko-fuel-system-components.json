@@ -14,9 +14,48 @@
       "url": "https://www.perko.com/catalog/fuel_system_components/"
     }
   ],
-  "score": null,
+  "score": 7.4,
   "verdict": null,
   "testedOn": null,
   "testLink": null,
-  "photoAlt": "Perko Fuel system components"
+  "photoAlt": "Perko Fuel system components",
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Sealing",
+      "points": 10,
+      "fact": "EPA and CARB certified; end caps welded to body; can be pressure tested to 5 psi.",
+      "source": "https://www.perko.com/catalog/fuel_system_components/1079/carbon_canister/"
+    },
+    {
+      "criterion": "Corrosion resistance",
+      "points": 7,
+      "fact": "Polymer body; polymer grade not named.",
+      "source": "https://www.perko.com/catalog/fuel_system_components/1079/carbon_canister/"
+    },
+    {
+      "criterion": "Operation",
+      "points": 5,
+      "fact": "Carbon canister has no valve or handle to operate.",
+      "source": "https://www.perko.com/catalog/fuel_system_components/1079/carbon_canister/"
+    },
+    {
+      "criterion": "Flow",
+      "points": 4,
+      "fact": "'Lowest airflow restrictions available' claimed, no figure; scored model steps 5/16 in to 5/8 in.",
+      "source": "https://www.perko.com/catalog/fuel_system_components/1079/carbon_canister/"
+    },
+    {
+      "criterion": "Fit and install",
+      "points": 7,
+      "fact": "Dimensions and hose sizes published; bracket optional; instructions cite 40 CFR 1068, ABYC H-24 and 33 CFR.",
+      "source": "https://www.perko.com/images/catalog/pdf/Fig%200486%20Canister%20Instructions.pdf"
+    },
+    {
+      "criterion": "Value",
+      "points": 8,
+      "fact": "1 L (0486010035) $165.86 at Fisheries Supply (15 Dec 2026), no rival listed there; 5-year retail warranty.",
+      "source": "https://www.perko.com/warranty/"
+    }
+  ]
 }

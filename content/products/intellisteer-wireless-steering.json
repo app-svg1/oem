@@ -12,9 +12,42 @@
       "url": "https://cmpgroup.net/steering-and-controls/"
     }
   ],
-  "score": null,
+  "score": 5.3,
   "verdict": null,
   "testedOn": null,
   "testLink": null,
-  "photoAlt": "Intellisteer Wireless Steering"
+  "photoAlt": "Intellisteer Wireless Steering",
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Control and holding",
+      "points": 2,
+      "fact": "Maker FAQ: it will not hold a course; remote jog steering only. No sizing or force figure.",
+      "source": "https://octopusdrives.com/intellisteer-faqs/"
+    },
+    {
+      "criterion": "Reliability",
+      "points": 7,
+      "fact": "50 ft range; overload and reverse-polarity protection; over 1 million codes, meets FCC.",
+      "source": "https://octopusdrives.com/wp-content/uploads/sites/8/2023/10/CMINTELBRO23v2_web.pdf"
+    },
+    {
+      "criterion": "Corrosion and sealing",
+      "points": 4,
+      "fact": "Pendant and receiver 'water resistant'; no IP code or materials.",
+      "source": "https://octopusdrives.com/wp-content/uploads/sites/8/2023/10/CMINTELBRO23v2_web.pdf"
+    },
+    {
+      "criterion": "Install and setup",
+      "points": 8,
+      "fact": "Easy DIY install, no professional needed; linkage kits listed by engine.",
+      "source": "https://octopusdrives.com/wp-content/uploads/sites/8/2023/10/CMINTELBRO23v2_web.pdf"
+    },
+    {
+      "criterion": "Value and warranty",
+      "points": 9,
+      "fact": "Type H includes all hoses and fittings; 2-year limited warranty.",
+      "source": "https://octopusdrives.com/wp-content/uploads/sites/8/2023/10/CMINTELBRO23v2_web.pdf"
+    }
+  ]
 }

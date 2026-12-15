@@ -14,9 +14,48 @@
       "url": "https://www.perko.com/catalog/category/underwater_hardware/"
     }
   ],
-  "score": null,
+  "score": 8.3,
   "verdict": null,
   "testedOn": null,
   "testLink": null,
-  "photoAlt": "Perko Seacocks, thru-hulls, strainers and valves"
+  "photoAlt": "Perko Seacocks, thru-hulls, strainers and valves",
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Sealing",
+      "points": 8,
+      "fact": "Marine UL listed (595E sea valve); polymer ball and seat 'assuring a tight seal'; no pressure rating published.",
+      "source": "https://www.perko.com/catalog/underwater_hardware/196/seacock_-_ball_valve_design/"
+    },
+    {
+      "criterion": "Corrosion resistance",
+      "points": 7,
+      "fact": "Cast bronze body with bonding screw; bronze alloy not named.",
+      "source": "https://www.perko.com/catalog/underwater_hardware/196/seacock_-_ball_valve_design/"
+    },
+    {
+      "criterion": "Operation",
+      "points": 10,
+      "fact": "Self-lubricating polymer ball and seats; stem-grease maintenance step; repair kit, stem and handle part numbers.",
+      "source": "https://www.perko.com/images/catalog/pdf/Fig%200805%20to%200835%20Inst.pdf"
+    },
+    {
+      "criterion": "Flow",
+      "points": 6,
+      "fact": "3/4 in pipe to 3/4 in hose, no step-down; no flow figure published.",
+      "source": "https://www.perko.com/images/catalog/pdf/Fig%200805%20to%200835%20Inst.pdf"
+    },
+    {
+      "criterion": "Fit and install",
+      "points": 10,
+      "fact": "Dimensions and sizes published; includes thru-hull, hose adapter, pre-drilled holes; instructions cite ABYC H-27.",
+      "source": "https://www.perko.com/catalog/underwater_hardware/196/seacock_-_ball_valve_design/"
+    },
+    {
+      "criterion": "Value",
+      "points": 10,
+      "fact": "3/4 in complete $293.36 vs Groco BV-750 seacock $352.08 at Fisheries Supply (15 Dec 2026); 5-year retail warranty.",
+      "source": "https://www.perko.com/warranty/"
+    }
+  ]
 }

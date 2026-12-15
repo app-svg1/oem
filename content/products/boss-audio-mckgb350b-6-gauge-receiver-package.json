@@ -45,8 +45,47 @@
       "url": "https://images.salsify.com/image/upload/s--deB32dhh--/flggvgzlyw057dknqe2t.pdf"
     }
   ],
-  "score": null,
+  "score": 5.4,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Sound quality",
+      "points": 5,
+      "fact": "MGR350B: RMS total power output 80 W over 4 channels (20 W each); no audio S/N published.",
+      "source": "https://images.salsify.com/image/upload/s--deB32dhh--/flggvgzlyw057dknqe2t.pdf"
+    },
+    {
+      "criterion": "Screen readability",
+      "points": 2,
+      "fact": "TN active-matrix LCD; screen size, bonding and colour not published.",
+      "source": "https://images.salsify.com/image/upload/s--deB32dhh--/flggvgzlyw057dknqe2t.pdf"
+    },
+    {
+      "criterion": "Controls and connectivity",
+      "points": 3,
+      "fact": "Bluetooth range 33 ft (Class 2); single zone; no NMEA 2000 or dedicated remote listed.",
+      "source": "https://images.salsify.com/image/upload/s--deB32dhh--/flggvgzlyw057dknqe2t.pdf"
+    },
+    {
+      "criterion": "Weather resistance",
+      "points": 7,
+      "fact": "IPX6 receiver with conformal coated PCB; must not be submerged.",
+      "source": "https://bossaudio.com/products/791489123013"
+    },
+    {
+      "criterion": "Battery draw",
+      "points": 10,
+      "fact": "Manual: 'featuring zero standby current drain'; zero current draw memory.",
+      "source": "https://images.salsify.com/image/upload/s--deB32dhh--/flggvgzlyw057dknqe2t.pdf"
+    },
+    {
+      "criterion": "Value and warranty",
+      "points": 7,
+      "fact": "MGR350B receiver $160.99 (BOSS store) / 80 W RMS = $2.01 per W; standard 1-year warranty.",
+      "source": "https://bossaudio.com/products/791489122979"
+    }
+  ]
 }

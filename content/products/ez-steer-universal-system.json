@@ -12,9 +12,42 @@
       "url": "https://cmpgroup.net/steering-and-controls/"
     }
   ],
-  "score": null,
+  "score": 6.0,
   "verdict": null,
   "testedOn": null,
   "testLink": null,
-  "photoAlt": "EZ-Steer Universal System"
+  "photoAlt": "EZ-Steer Universal System",
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Control and holding",
+      "points": 5,
+      "fact": "Six kits for 19-46 in engine centre distance; mirrors main engine, no force figure.",
+      "source": "https://ezsteer.com/ez-steer-universal-system/"
+    },
+    {
+      "criterion": "Reliability",
+      "points": 5,
+      "fact": "Mechanical stainless self-adjusting tie rod; no wireless link; no life data.",
+      "source": "https://ezsteer.com/ez-steer-universal-system/"
+    },
+    {
+      "criterion": "Corrosion and sealing",
+      "points": 6,
+      "fact": "Stainless rod and powder-coated stainless brackets.",
+      "source": "https://ezsteer.com/wp-content/uploads/sites/24/2026/12/EZ-Steer-Universal.pdf"
+    },
+    {
+      "criterion": "Install and setup",
+      "points": 8,
+      "fact": "Quick installation, hardware included; sizing guide by centre-to-centre distance.",
+      "source": "https://ezsteer.com/wp-content/uploads/sites/24/2026/12/EZ-Steer-Universal.pdf"
+    },
+    {
+      "criterion": "Value and warranty",
+      "points": 8,
+      "fact": "Kit includes brackets, rod and installation hardware; one-year limited warranty.",
+      "source": "https://ezsteer.com/wp-content/uploads/sites/24/2026/12/EZ-Steer-Universal.pdf"
+    }
+  ]
 }

@@ -14,8 +14,41 @@
       "url": "https://www.gotohmg.com/products/index"
     }
   ],
-  "score": null,
+  "score": 3.0,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Stiffness",
+      "points": 1,
+      "fact": "Not published: no tube sizes, load or deflection figures.",
+      "source": null
+    },
+    {
+      "criterion": "Welds and finish",
+      "points": 3,
+      "fact": "'Aluminum fabricated'; alloy, finish and weld warranty not published.",
+      "source": "https://www.gotohmg.com/hurricane-towers-tops-aluminum-fabricated-products-on-the-water"
+    },
+    {
+      "criterion": "Fit and install",
+      "points": 8,
+      "fact": "Model-specific towers and frames (Robalo R360, Regal LX9, Tige, Chaparral); CAD access link; no dimensions.",
+      "source": "https://www.gotohmg.com/robalo-r360-frame"
+    },
+    {
+      "criterion": "Features",
+      "points": 4,
+      "fact": "Hard-top versions listed (Regal LX9, Chaparral HTX); rod holders, lights, box not stated.",
+      "source": "https://www.gotohmg.com/hurricane-towers-tops-aluminum-fabricated-products-on-the-water"
+    },
+    {
+      "criterion": "Value and warranty",
+      "points": 1,
+      "fact": "Not published: no price or warranty; sold to builders and dealers.",
+      "source": null
+    }
+  ]
 }

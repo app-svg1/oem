@@ -18,8 +18,41 @@
       "url": "https://www.xanigomarine.com/products/zipstiks-50pk"
     }
   ],
-  "score": null,
+  "score": 1.0,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "True gauge",
+      "points": 1,
+      "fact": "Not a wire: break-apart nylon strips with zip-tie slots for routing wire.",
+      "source": "https://www.xanigomarine.com/products/zipstiks-50pk"
+    },
+    {
+      "criterion": "Corrosion resistance",
+      "points": 1,
+      "fact": "Not a wire: break-apart nylon strips with zip-tie slots for routing wire.",
+      "source": "https://www.xanigomarine.com/products/zipstiks-50pk"
+    },
+    {
+      "criterion": "Insulation toughness",
+      "points": 1,
+      "fact": "Not a wire: break-apart nylon strips with zip-tie slots for routing wire.",
+      "source": "https://www.xanigomarine.com/products/zipstiks-50pk"
+    },
+    {
+      "criterion": "Flexibility and handling",
+      "points": 1,
+      "fact": "Not a wire: break-apart nylon strips with zip-tie slots for routing wire.",
+      "source": "https://www.xanigomarine.com/products/zipstiks-50pk"
+    },
+    {
+      "criterion": "Value",
+      "points": 1,
+      "fact": "Not a wire: break-apart nylon strips with zip-tie slots for routing wire.",
+      "source": "https://www.xanigomarine.com/products/zipstiks-50pk"
+    }
+  ]
 }

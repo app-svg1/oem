@@ -17,9 +17,48 @@
       "url": "https://superiorlifesaving.com/pages/wave-racer-iso"
     }
   ],
-  "score": null,
+  "score": 7.2,
   "verdict": null,
   "testedOn": null,
   "testLink": null,
-  "photoAlt": "Superior Life-Saving Wave Racer ISO Liferaft"
+  "photoAlt": "Superior Life-Saving Wave Racer ISO Liferaft",
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Deployment and inflation",
+      "points": 6,
+      "fact": "Meets ISO 9650-1; no upright-inflation or self-righting claim.",
+      "source": "https://superiorlifesaving.com/products/wave-racer-iso"
+    },
+    {
+      "criterion": "Stability and boarding",
+      "points": 8,
+      "fact": "Auto-deployed weighted ballast pockets; inflatable boarding ramp and ladder.",
+      "source": "https://superiorlifesaving.com/products/wave-racer-iso"
+    },
+    {
+      "criterion": "Equipment and protection",
+      "points": 10,
+      "fact": "ISO 9650 pack; insulated floor; canopy; ISO auto-activated canopy light.",
+      "source": "https://superiorlifesaving.com/products/wave-racer-iso"
+    },
+    {
+      "criterion": "Packing and stowage",
+      "points": 5,
+      "fact": "6-person soft pack 76 lb, 28.5 x 18 x 11.5 in.",
+      "source": "https://cdn.shopify.com/s/files/1/0186/5089/0304/files/SLE-RACER-DATA-SHEET-NEW.pdf?239"
+    },
+    {
+      "criterion": "Service cost",
+      "points": 6,
+      "fact": "3 year service interval; repack price not published.",
+      "source": "https://superiorlifesaving.com/products/wave-racer-iso"
+    },
+    {
+      "criterion": "Value",
+      "points": 7,
+      "fact": "6-person soft pack $2,565 = $428 per person; ISO 9650 pack.",
+      "source": "https://superiorlifesaving.com/products/wave-racer-iso"
+    }
+  ]
 }

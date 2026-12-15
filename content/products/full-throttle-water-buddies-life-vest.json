@@ -14,9 +14,48 @@
       "url": "https://www.fullthrottlewatersports.com/"
     }
   ],
-  "score": null,
+  "score": 4.8,
   "verdict": null,
   "testedOn": null,
   "testLink": null,
-  "photoAlt": "Full Throttle Water Buddies Life Vest"
+  "photoAlt": "Full Throttle Water Buddies Life Vest",
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Fit and flotation",
+      "points": 6,
+      "fact": "USCG and Transport Canada approved, buoyancy not published; leg strap; fits children 33-55 lb.",
+      "source": "https://www.fullthrottlewatersports.com/products/water-buddies-life-jacket"
+    },
+    {
+      "criterion": "Comfort in heat",
+      "points": 2,
+      "fact": "No ventilation, padding or fabric comfort features stated.",
+      "source": "https://www.fullthrottlewatersports.com/products/water-buddies-life-jacket"
+    },
+    {
+      "criterion": "Putting it on",
+      "points": 8,
+      "fact": "Zippered front with waist belts; foam vest.",
+      "source": "https://www.fullthrottlewatersports.com/products/water-buddies-life-jacket"
+    },
+    {
+      "criterion": "Durability",
+      "points": 3,
+      "fact": "One-year warranty; shell fabric not named.",
+      "source": "https://www.fullthrottlewatersports.com/pages/warranty-registration"
+    },
+    {
+      "criterion": "Visibility",
+      "points": 2,
+      "fact": "Character designs; no reflective or bright colour stated.",
+      "source": "https://www.fullthrottlewatersports.com/products/water-buddies-life-jacket"
+    },
+    {
+      "criterion": "Value",
+      "points": 7,
+      "fact": "List $49.99 (sale $31.99 on some designs) vs $24.99 cheapest child vest: 2.0x.",
+      "source": "https://www.fullthrottlewatersports.com/products/water-buddies-life-jacket"
+    }
+  ]
 }

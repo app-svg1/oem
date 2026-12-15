@@ -20,9 +20,48 @@
       "url": "https://www.perko.com/new_product/lightship_series/"
     }
   ],
-  "score": null,
+  "score": 8.7,
   "verdict": null,
   "testedOn": null,
   "testLink": null,
-  "photoAlt": "Perko Lightship Series LED lights"
+  "photoAlt": "Perko Lightship Series LED lights",
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Light output",
+      "points": 10,
+      "fact": "Lightship 100: 13,300 lm at 12 V, 110 W = 121 lm/W.",
+      "source": "https://www.perko.com/new_product/lightship_series/"
+    },
+    {
+      "criterion": "Beam reach and glare",
+      "points": 7,
+      "fact": "76 deg flood / 25 deg spot versions; no candela or beam distance.",
+      "source": "https://www.perko.com/new_product/lightship_series/"
+    },
+    {
+      "criterion": "Sealing and corrosion",
+      "points": 10,
+      "fact": "IP68 certified; marine-grade aluminium bracket; ANSI C136.31 vibration, 100,000 cycles.",
+      "source": "https://www.perko.com/new_product/lightship_series/"
+    },
+    {
+      "criterion": "Mount and aim",
+      "points": 7,
+      "fact": "Aluminium bracket included; dimensions published; remote mount only on Lightship 300-DEC.",
+      "source": "https://www.perko.com/new_product/lightship_series/"
+    },
+    {
+      "criterion": "Power and radio noise",
+      "points": 8,
+      "fact": "8.8 A at 12 VDC; 12/24/32 V auto-detect; no EMI statement.",
+      "source": "https://www.perko.com/new_product/lightship_series/"
+    },
+    {
+      "criterion": "Value and warranty",
+      "points": 8,
+      "fact": "$999.99 (Hamilton Marine) / 13,300 lm = $0.075/lm; 5-year limited, 10-year light engine.",
+      "source": "https://www.perko.com/images/flyers/pdf/2024/Lightship%20100%20-%20Lightship%20Series%20LED%20Floodlights%20(PB-120-24).pdf"
+    }
+  ]
 }

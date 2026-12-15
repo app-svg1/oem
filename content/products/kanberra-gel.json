@@ -15,8 +15,41 @@
       "url": "https://kanberragel.com/products/tea-tree-air-purifier-kanberra-gel"
     }
   ],
-  "score": null,
+  "score": 6.4,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Odor reduction",
+      "points": 5,
+      "fact": "Not published: 'helps neutralize musty, stale, smoky, and pet odors', no measurement",
+      "source": null
+    },
+    {
+      "criterion": "Lasting effect",
+      "points": 7,
+      "fact": "'Once opened, typically active for 30 to 90 days'",
+      "source": "https://kanberragel.com/products/tea-tree-air-purifier-kanberra-gel"
+    },
+    {
+      "criterion": "Surface safety",
+      "points": 5,
+      "fact": "Open jar releases tea tree vapor; no surface contact or warning stated",
+      "source": "https://kanberragel.com/products/tea-tree-air-purifier-kanberra-gel"
+    },
+    {
+      "criterion": "Ease of use",
+      "points": 9,
+      "fact": "'Open the jar, place it in your space'; '1 ounce per 100 square feet'",
+      "source": "https://kanberragel.com/products/tea-tree-air-purifier-kanberra-gel"
+    },
+    {
+      "criterion": "Value",
+      "points": 8,
+      "fact": "32 oz $139.99 ($4.37/oz) x 1 oz per 100 sq ft, 30+ days: about $4.37 per month",
+      "source": "https://kanberragel.com/products/tea-tree-air-purifier-kanberra-gel"
+    }
+  ]
 }

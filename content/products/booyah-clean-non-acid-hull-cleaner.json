@@ -35,8 +35,41 @@
       "url": "https://www.booyahclean.com/pages/safer-choice"
     }
   ],
-  "score": null,
+  "score": 5.6,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Cleaning power",
+      "points": 5,
+      "fact": "Not published: no measured cleaning result",
+      "source": null
+    },
+    {
+      "criterion": "Stain removal",
+      "points": 7,
+      "fact": "Removes 'water and scum lines', fish blood, 'tannin stains' (two of the four)",
+      "source": "https://www.booyahclean.com/products/booyah-instant-hull-cleaner"
+    },
+    {
+      "criterion": "Surface safety",
+      "points": 8,
+      "fact": "Tech sheet lists ceramic coatings, pre-waxed surfaces, fiberglass, vinyl, metal and more",
+      "source": "https://www.booyahclean.com/pages/tech-sheet"
+    },
+    {
+      "criterion": "Residue and grip",
+      "points": 5,
+      "fact": "Leave 2 minutes, 'then rinse with fresh water'; no residue or grip claim",
+      "source": "https://www.booyahclean.com/products/booyah-instant-hull-cleaner"
+    },
+    {
+      "criterion": "Value",
+      "points": 2,
+      "fact": "$59.85 per gallon with sprayer, ready to use: $59.85 per gallon applied",
+      "source": "https://www.booyahclean.com/products/booyah-instant-hull-cleaner"
+    }
+  ]
 }

@@ -19,9 +19,48 @@
       "url": "https://www.xylem.com/en-us/brand/jabsco/jabsco-products/"
     }
   ],
-  "score": null,
+  "score": 5.1,
   "verdict": null,
   "testedOn": null,
   "testLink": null,
-  "photoAlt": "Jabsco Flexible impeller pumps (28, 305 and 53010 series)"
+  "photoAlt": "Jabsco Flexible impeller pumps (28, 305 and 53010 series)",
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Flow",
+      "points": 2,
+      "fact": "Only headline 'flows up to 80 litres per minute'; curves in a separate document not found.",
+      "source": "https://prod.xylem.com/siteassets/support/28320-technical-datasheet.pdf"
+    },
+    {
+      "criterion": "Durability",
+      "points": 4,
+      "fact": "316 stainless head; no motor supplied; FIP manual: do not run dry over 30 s.",
+      "source": "https://prod.xylem.com/siteassets/support/28320-technical-datasheet.pdf"
+    },
+    {
+      "criterion": "Self-priming",
+      "points": 10,
+      "fact": "Self primes from dry up to 5.0 m (16.4 ft).",
+      "source": "https://prod.xylem.com/siteassets/support/28320-technical-datasheet.pdf"
+    },
+    {
+      "criterion": "Serviceability",
+      "points": 10,
+      "fact": "Service kit SK377 and parts list published; 'easy strip clean'.",
+      "source": "https://prod.xylem.com/siteassets/support/28320-technical-datasheet.pdf"
+    },
+    {
+      "criterion": "Current draw",
+      "points": 1,
+      "fact": "Head kit only; motor not supplied, so no draw published.",
+      "source": "https://prod.xylem.com/siteassets/support/28320-technical-datasheet.pdf"
+    },
+    {
+      "criterion": "Value and warranty",
+      "points": 4,
+      "fact": "No US retail price found (motor sold separately); Jabsco FIP warranty 1 year from manufacture.",
+      "source": "https://prod.xylem.com/siteassets/brand/jabsco/resources/manual/generic-fip-iom.pdf"
+    }
+  ]
 }

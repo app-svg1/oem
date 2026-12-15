@@ -49,9 +49,48 @@
       "url": "https://www.xylem.com/siteassets/brand/jabsco/resources/brochure/hotshot-series_brochure_en.pdf"
     }
   ],
-  "score": null,
+  "score": 6.5,
   "verdict": null,
   "testedOn": null,
   "testLink": null,
-  "photoAlt": "Jabsco HotShot 3 Washdown Pump (32305-5012-3A)"
+  "photoAlt": "Jabsco HotShot 3 Washdown Pump (32305-5012-3A)",
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Pressure and flow",
+      "points": 4,
+      "fact": "50 psi shut-off (3); about 0.9 GPM at 40 psi read from Jabsco's flow curve (1).",
+      "source": "https://www.xylem.com/siteassets/brand/jabsco/resources/technical-brochure/hotshot-3-datasheet-32305-5012-3a.pdf"
+    },
+    {
+      "criterion": "Durability",
+      "points": 8,
+      "fact": "Thermal cut-off and run-dry rated; heat-rise chart shows thermal trip at about 38 min at max pressure.",
+      "source": "https://www.xylem.com/siteassets/brand/jabsco/resources/technical-brochure/hotshot-3-datasheet-32305-5012-3a.pdf"
+    },
+    {
+      "criterion": "Debris handling",
+      "points": 10,
+      "fact": "Inline quick-connect strainer included, 40 mesh.",
+      "source": "https://www.xylem.com/siteassets/brand/jabsco/resources/technical-brochure/hotshot-3-datasheet-32305-5012-3a.pdf"
+    },
+    {
+      "criterion": "Pressure control",
+      "points": 8,
+      "fact": "Integrated switch, 50 psi cut-off; internal bypass yes; restart pressure not published.",
+      "source": "https://www.xylem.com/siteassets/brand/jabsco/resources/technical-brochure/hotshot-3-datasheet-32305-5012-3a.pdf"
+    },
+    {
+      "criterion": "Current draw",
+      "points": 3,
+      "fact": "About 0.9 GPM on about 7 A at 40 psi (curve): about 0.13 GPM/A.",
+      "source": "https://www.xylem.com/siteassets/brand/jabsco/resources/technical-brochure/hotshot-3-datasheet-32305-5012-3a.pdf"
+    },
+    {
+      "criterion": "Value and warranty",
+      "points": 7,
+      "fact": "$190.52 at Fisheries Supply (15 Dec 2026): about $212 per GPM at 40 psi; 3-year warranty.",
+      "source": "https://www.boataccessoriesaustralia.com.au/assets/resources/Hotshot%20Series_nonHD%20model_brochure.pdf"
+    }
+  ]
 }

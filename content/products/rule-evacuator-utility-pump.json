@@ -14,9 +14,48 @@
       "url": "https://www.xylem.com/en-us/brand/rule/"
     }
   ],
-  "score": null,
+  "score": 5.6,
   "verdict": null,
   "testedOn": null,
   "testLink": null,
-  "photoAlt": "Rule Evacuator utility pump"
+  "photoAlt": "Rule Evacuator utility pump",
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Flow",
+      "points": 8,
+      "fact": "Flow-vs-head curve at 12 V and 13.6 V (6); about 6,400 GPH open at 12 V vs 7,700 GPH rating, 83% (2).",
+      "source": "https://defender.ca/assets/pdf/rule/rule-evacuator-7700d-iom.pdf"
+    },
+    {
+      "criterion": "Durability",
+      "points": 6,
+      "fact": "Thermal cut-off on each motor; 'designed for fresh water and salt water'; manual says do not run dry.",
+      "source": "https://defender.ca/assets/pdf/rule/rule-evacuator-7700d-iom.pdf"
+    },
+    {
+      "criterion": "Self-priming",
+      "points": 2,
+      "fact": "Submersible: manual says place pump in water; no suction lift.",
+      "source": "https://defender.ca/assets/pdf/rule/rule-evacuator-7700d-iom.pdf"
+    },
+    {
+      "criterion": "Serviceability",
+      "points": 4,
+      "fact": "Part numbers for strainer (R-3004) and cable (R-3005) only; no impeller or seal kit published.",
+      "source": "https://defender.ca/assets/pdf/rule/rule-evacuator-7700d-iom.pdf"
+    },
+    {
+      "criterion": "Current draw",
+      "points": 1,
+      "fact": "Not published (25 A fuse per motor stated, no amp draw).",
+      "source": "https://defender.ca/assets/pdf/rule/rule-evacuator-7700d-iom.pdf"
+    },
+    {
+      "criterion": "Value and warranty",
+      "points": 7,
+      "fact": "$549.45 at Fisheries Supply (15 Dec 2026); about 2,200 GPH at 10 ft, 12 V (curve): about $0.25/GPH; 1-year warranty.",
+      "source": "https://www.fisheriessupply.com/rule-rule-evacuator-high-volume-utility-pump/7700d"
+    }
+  ]
 }

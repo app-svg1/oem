@@ -14,9 +14,48 @@
       "url": "https://www.dutton-lainson.com/categories.php?cat=33"
     }
   ],
-  "score": null,
+  "score": 6.6,
   "verdict": null,
   "testedOn": null,
   "testLink": null,
-  "photoAlt": "Dutton-Lainson Couplers"
+  "photoAlt": "Dutton-Lainson Couplers",
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Pulling and lifting",
+      "points": 7,
+      "fact": "SAE Class 1, 2,000 lb GTW, 200 lb tongue; meets SAE J684 and VESC V-5.",
+      "source": "https://www.dutton-lainson.com/specifications-and-model-comparisons/couplers/"
+    },
+    {
+      "criterion": "Brake, lock and control",
+      "points": 10,
+      "fact": "Cam-locked ball clamp with safety latch that cannot unlatch itself; pin or padlock hole.",
+      "source": "https://www.dutton-lainson.com/proddetail.php?prod=23870"
+    },
+    {
+      "criterion": "Corrosion resistance",
+      "points": 5,
+      "fact": "Zinc TUFFPLATE finish; no added coating; mechanism not enclosed.",
+      "source": "https://www.dutton-lainson.com/proddetail.php?prod=23870"
+    },
+    {
+      "criterion": "Strap or cable",
+      "points": 5,
+      "fact": "Coupler: no strap or cable.",
+      "source": "https://www.dutton-lainson.com/proddetail.php?prod=23870"
+    },
+    {
+      "criterion": "Ease of use",
+      "points": 5,
+      "fact": "Quick-Lock clamp adjusts without tools; no effort figure; mounting hardware not stated.",
+      "source": "https://www.dutton-lainson.com/proddetail.php?prod=23870"
+    },
+    {
+      "criterion": "Value and warranty",
+      "points": 6,
+      "fact": "940 P-1 $28.07 list (D-L site, 15 Dec 2026): $14 per 1,000 lb; no warranty shown for couplers.",
+      "source": "https://www.dutton-lainson.com/proddetail.php?prod=23870"
+    }
+  ]
 }

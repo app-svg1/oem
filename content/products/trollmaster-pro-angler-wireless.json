@@ -12,9 +12,42 @@
       "url": "https://cmpgroup.net/steering-and-controls/"
     }
   ],
-  "score": null,
+  "score": 5.8,
   "verdict": null,
   "testedOn": null,
   "testLink": null,
-  "photoAlt": "Trollmaster PRO Angler Wireless"
+  "photoAlt": "Trollmaster PRO Angler Wireless",
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Control and holding",
+      "points": 8,
+      "fact": "Speed 0-100% in 250 steps; Strike Mode profiles; hardware kits by motor make, HP and year.",
+      "source": "https://trollmasters.com/wireless/trollmaster-pro-angler/"
+    },
+    {
+      "criterion": "Reliability",
+      "points": 4,
+      "fact": "Remote and receiver work within about 30 ft; no protections or life data.",
+      "source": "https://trollmasters.com/download/trollmaster-pro-angler-user-manual/"
+    },
+    {
+      "criterion": "Corrosion and sealing",
+      "points": 4,
+      "fact": "'Water resistant but not submersible'; no IP code.",
+      "source": "https://trollmasters.com/faqs/"
+    },
+    {
+      "criterion": "Install and setup",
+      "points": 7,
+      "fact": "Motor-specific kit chart; hardware kit install guides; no DIY or time claim.",
+      "source": "https://trollmasters.com/wireless/trollmaster-pro-angler/"
+    },
+    {
+      "criterion": "Value and warranty",
+      "points": 5,
+      "fact": "Motor-specific hardware kit sold separately and required; 1-year warranty.",
+      "source": "https://trollmasters.com/warranty-policy/"
+    }
+  ]
 }

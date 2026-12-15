@@ -34,8 +34,47 @@
       "url": "https://www.pentair.com/en-us/flow/shurflo/shurflo-products/shurflo-marine-applications/freshwater-washdown-systems/shurflo-pro-blaster-ii-washdown-pumps.html"
     }
   ],
-  "score": null,
+  "score": 7.7,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Pressure and flow",
+      "points": 8,
+      "fact": "60 psi shut-off (4); 3.4 GPM at 40 psi in Shurflo's table (4).",
+      "source": "https://www.pentair.com/content/dam/extranet/web/nam/shurflo/data-sheets/pds%204258-153-X09.pdf"
+    },
+    {
+      "criterion": "Durability",
+      "points": 6,
+      "fact": "Thermal overload with auto restart; run dry: yes; no heat-rise or run-time data published.",
+      "source": "https://www.pentair.com/content/dam/extranet/web/nam/shurflo/data-sheets/pds%204258-153-X09.pdf"
+    },
+    {
+      "criterion": "Debris handling",
+      "points": 10,
+      "fact": "50 mesh strainer included with aftermarket model.",
+      "source": "https://www.pentair.com/content/dam/extranet/web/nam/shurflo/data-sheets/pds%204258-153-X09.pdf"
+    },
+    {
+      "criterion": "Pressure control",
+      "points": 8,
+      "fact": "Shut-off 60 psi, restart 45 psi (both +/-2 psi) published; no bypass stated.",
+      "source": "https://www.pentair.com/content/dam/extranet/web/nam/shurflo/data-sheets/pds%204258-153-X09.pdf"
+    },
+    {
+      "criterion": "Current draw",
+      "points": 8,
+      "fact": "3.4 GPM on 11 A at 40 psi (table): 0.31 GPM/A.",
+      "source": "https://www.pentair.com/content/dam/extranet/web/nam/shurflo/data-sheets/pds%204258-153-X09.pdf"
+    },
+    {
+      "criterion": "Value and warranty",
+      "points": 7,
+      "fact": "$433.89 at Wholesale Marine (15 Dec 2026; not listed at Fisheries): $128/GPM at 40 psi; 2-year warranty.",
+      "source": "https://wholesalemarine.com/shurflo-5-0-pro-blaster-ii-ultimate-washdown-pump"
+    }
+  ]
 }

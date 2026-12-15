@@ -18,8 +18,41 @@
       "url": "https://sowinddesigns.com/Hose-Hammock_p_12.html"
     }
   ],
-  "score": null,
+  "score": 7.0,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Sun and salt durability",
+      "points": 8,
+      "fact": "Phifertex mesh and stainless steel hardware; no UV rating or warranty published.",
+      "source": "https://sowinddesigns.com/Hose-Hammock_p_12.html"
+    },
+    {
+      "criterion": "Hold underway",
+      "points": 6,
+      "fact": "Mounts with two stainless screws (or 3M Snads); no statement on use underway.",
+      "source": "https://sowinddesigns.com/Hose-Hammock_p_12.html"
+    },
+    {
+      "criterion": "Fit and install",
+      "points": 6,
+      "fact": "No dimensions published; screws included, or no-drill Snads option (+$6).",
+      "source": "https://sowinddesigns.com/Hose-Hammock_p_12.html"
+    },
+    {
+      "criterion": "Ease of use",
+      "points": 6,
+      "fact": "Coiled hose drops in by hand; no quick-change feature stated.",
+      "source": "https://sowinddesigns.com/Hose-Hammock_p_12.html"
+    },
+    {
+      "criterion": "Value",
+      "points": 8,
+      "fact": "$43.99 with stainless screws (South Wind Designs, 15 Dec 2026).",
+      "source": "https://sowinddesigns.com/Hose-Hammock_p_12.html"
+    }
+  ]
 }

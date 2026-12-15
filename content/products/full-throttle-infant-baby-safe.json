@@ -30,8 +30,47 @@
       "url": "https://www.fullthrottlewatersports.com/"
     }
   ],
-  "score": null,
+  "score": 5.4,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Fit and flotation",
+      "points": 6,
+      "fact": "USCG approved, buoyancy not published; leg strap; fits infants under 30 lb.",
+      "source": "https://www.fullthrottlewatersports.com/products/infant-baby-safe-life-jacket"
+    },
+    {
+      "criterion": "Comfort in heat",
+      "points": 4,
+      "fact": "Elasticized fabric leg strap 'for added comfort'; no ventilation stated.",
+      "source": "https://www.fullthrottlewatersports.com/products/infant-baby-safe-life-jacket"
+    },
+    {
+      "criterion": "Putting it on",
+      "points": 8,
+      "fact": "Buckle opening at collar 'makes it easy to put on'; foam vest.",
+      "source": "https://www.fullthrottlewatersports.com/products/infant-baby-safe-life-jacket"
+    },
+    {
+      "criterion": "Durability",
+      "points": 3,
+      "fact": "One-year warranty; shell fabric not named on product page.",
+      "source": "https://www.fullthrottlewatersports.com/pages/warranty-registration"
+    },
+    {
+      "criterion": "Visibility",
+      "points": 5,
+      "fact": "Offered in orange (or pink); no reflective material stated.",
+      "source": "https://www.fullthrottlewatersports.com/products/infant-baby-safe-life-jacket"
+    },
+    {
+      "criterion": "Value",
+      "points": 6,
+      "fact": "$39.99; only infant vest in the category.",
+      "source": "https://www.fullthrottlewatersports.com/products/infant-baby-safe-life-jacket"
+    }
+  ]
 }

@@ -23,9 +23,42 @@
       "url": "https://dockedge.com/pvc-edge-bumpers/"
     }
   ],
-  "score": null,
+  "score": 5.3,
   "verdict": null,
   "testedOn": null,
   "testLink": null,
-  "photoAlt": "Dock Edge+ PVC edge bumpers"
+  "photoAlt": "Dock Edge+ PVC edge bumpers",
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Cushioning",
+      "points": 5,
+      "fact": "Not published: no compression figures (Heavy D PRODOCK profile)",
+      "source": null
+    },
+    {
+      "criterion": "Sun and salt durability",
+      "points": 6,
+      "fact": "2-year warranty; 'Unaffected by oil, gas or salt water. UV and fungus inhibitors'",
+      "source": "https://dockedge.com/product/heavy-d/"
+    },
+    {
+      "criterion": "Abrasion",
+      "points": 5,
+      "fact": "Not published: no rub-test figures",
+      "source": null
+    },
+    {
+      "criterion": "Install",
+      "points": 3,
+      "fact": "Not published: no mounting method or hardware on the Heavy D page",
+      "source": null
+    },
+    {
+      "criterion": "Value",
+      "points": 7,
+      "fact": "24 ft (3 x 8 ft) Heavy D $139.99 list at Overton's: $5.83 per ft",
+      "source": "https://www.overtons.com/dock-edge-24-prodock-heavy-d-profile-300580.html"
+    }
+  ]
 }
