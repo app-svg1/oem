@@ -8,6 +8,7 @@ import matter from "gray-matter";
 import type {
   Author,
   BoatDiagram,
+  Brand,
   Category,
   Department,
   FeaturedList,
@@ -134,6 +135,17 @@ export function getLineup(categorySlug: string, max = 3): Product[] {
   take(withPhoto, false);
   take(products, true);
   return picked;
+}
+
+/* Brands */
+
+export function getBrands(): Brand[] {
+  return readJson<Brand[]>("brands.json");
+}
+
+/** The brand a product names in `brand`, or undefined if brands.json has no entry yet. */
+export function getBrand(name: string): Brand | undefined {
+  return getBrands().find((b) => b.name === name);
 }
 
 /* Pros */
