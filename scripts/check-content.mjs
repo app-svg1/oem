@@ -189,6 +189,8 @@ const photoRefs = [
   ["home.json heroPhoto", home.heroPhoto],
   ["home.json heroVideo", home.heroVideo],
   ["home.json heroVideoSmall", home.heroVideoSmall],
+  ["home.json heroVideoWebm", home.heroVideoWebm],
+  ["home.json heroVideoSmallWebm", home.heroVideoSmallWebm],
   ["home.json heroPoster", home.heroPoster],
   ["boat-diagram.json photo", diagram.photo],
   ...categories.map((c) => [`categories.json ${c.slug} photo`, c.photo]),

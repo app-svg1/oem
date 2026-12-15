@@ -22,6 +22,6 @@ Some show a sibling model or the whole series where the maker has one photo for 
 
 The other 146 products have no photo yet and show a studio tile with the brand name. Their pages cite only PDFs or dealer listings, or the maker page had no usable product image. Six had an image that was dropped by hand (a sale banner, a stock photo, a logo banner or the wrong product); they are under `_overrides` in `photos.json`.
 
-To replace the hero video: export a muted loop of 10–20 seconds at 1920 wide (H.264 MP4, about 2–4 MB) and a 1280-wide copy for phones, save its first frame as the poster JPEG, and set all three paths in `content/home.json`. Set `heroVideo` to null to fall back to `heroPhoto`.
+To replace the hero video: export a muted loop of 10–20 seconds at 1920 wide (H.264 MP4, about 2–4 MB) and a 1280-wide copy for phones, save its first frame as the poster JPEG, and set all three paths in `content/home.json`. Optionally add AV1 WebM copies (`heroVideoWebm`, `heroVideoSmallWebm`; e.g. `ffmpeg -i in.mp4 -an -c:v libsvtav1 -crf 38 -preset 6 -g 50 -pix_fmt yuv420p10le out.webm`), which supporting browsers download instead, about 30% smaller. Set `heroVideo` to null to fall back to `heroPhoto`.
 
 The boat diagram's label pills sit at each hotspot's `x`/`y` and point at `tx`/`ty` (percent of the stage) in `content/boat-diagram.json`; `zones` sets the tabs above the boat. With a different boat photo, move the targets onto the new parts and keep the pills off the boat.

@@ -167,10 +167,16 @@ export default function Home() {
         className="relative flex min-h-[640px] flex-col justify-end bg-navy text-paper h-svh max-h-[1080px] max-sm:min-h-[600px]"
       >
         {hero.heroVideo && hero.heroPoster ? (
-          <HeroVideo src={hero.heroVideo} srcSmall={hero.heroVideoSmall} poster={hero.heroPoster} />
+          <HeroVideo
+            src={hero.heroVideo}
+            srcSmall={hero.heroVideoSmall}
+            webm={hero.heroVideoWebm}
+            webmSmall={hero.heroVideoSmallWebm}
+            poster={hero.heroPoster}
+          />
         ) : hero.heroPhoto ? (
           <div aria-hidden="true" className="absolute inset-0 overflow-hidden">
-            <Image src={hero.heroPhoto} alt="" fill priority sizes="100vw" className="object-cover object-[62%_center] sm:object-[center_60%]" />
+            <Image src={hero.heroPhoto} alt="" fill preload fetchPriority="high" sizes="100vw" className="object-cover object-[62%_center] sm:object-[center_60%]" />
           </div>
         ) : null}
         {/* Scrim: dark at the top for the nav, clear through the middle, deep at the bottom behind the copy. */}
@@ -191,8 +197,8 @@ export default function Home() {
             </p>
             <h1
               id="home-title"
-              className="bfb-rise mt-md font-body text-[40px] leading-[1.04] font-medium tracking-[-0.03em] sm:text-[56px] lg:text-[72px] lg:leading-[1.02]"
-              style={{ "--rise-delay": "250ms" } as CSSProperties}
+              className="bfb-rise-move mt-md font-body text-[40px] leading-[1.04] font-medium tracking-[-0.03em] sm:text-[56px] lg:text-[72px] lg:leading-[1.02]"
+              style={{ "--rise-delay": "0ms" } as CSSProperties}
             >
               <span className="sm:block">The right gear for your boat.</span>{" "}
               <span className="sm:block">The right pro to install it.</span>

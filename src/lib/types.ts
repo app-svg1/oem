@@ -182,6 +182,9 @@ export type HomeHero = {
   heroVideo: string | null;
   /** Smaller copy of the video for phones (about 1280 wide). Optional. */
   heroVideoSmall?: string | null;
+  /** AV1 WebM copies of heroVideo and heroVideoSmall (about 30% smaller), used by browsers that can play them. Optional. */
+  heroVideoWebm?: string | null;
+  heroVideoSmallWebm?: string | null;
   /** First frame of the video as a JPEG, shown until the video plays. Required with heroVideo. */
   heroPoster?: string | null;
   /** Photo path under /public, used when there is no video; null shows the plain navy hero. */

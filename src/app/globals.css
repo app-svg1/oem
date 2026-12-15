@@ -322,6 +322,21 @@
   animation-delay: var(--rise-delay, 0ms);
 }
 
+/* The same rise without the fade, for the page's largest text (the home headline). Browsers time
+   "main content shown" (LCP) from when that text is first visible, so it must not start transparent. */
+@keyframes bfb-rise-move {
+  from {
+    transform: translateY(18px);
+  }
+  to {
+    transform: none;
+  }
+}
+.bfb-rise-move {
+  animation: bfb-rise-move 900ms cubic-bezier(0.2, 0.7, 0.2, 1) backwards;
+  animation-delay: var(--rise-delay, 0ms);
+}
+
 /* Diagram label pills. Their centring uses the separate translate property, so scale here adds to it. */
 @keyframes bfb-pop {
   from {
@@ -379,6 +394,7 @@
 
 @media (prefers-reduced-motion: reduce) {
   .bfb-rise,
+  .bfb-rise-move,
   .bfb-pop,
   .bfb-draw,
   .bfb-ping {
