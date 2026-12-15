@@ -198,6 +198,12 @@ export function checkAnswer(raw: unknown, index: CatalogIndex, query = ""): Chec
     const step = buildStep(s, index);
     if (step) built.push(step);
   }
+  // A category already shown in an earlier step keeps its link but not its product cards again.
+  const shown = new Set<string>();
+  for (const step of built) {
+    step.categories = step.categories.map((c) => (shown.has(c.slug) ? { ...c, products: [] } : c));
+    for (const c of step.categories) shown.add(c.slug);
+  }
   const source = numberSource(query, guide?.text ?? "", built, index);
   const ok = (text: string) => answerTextIsSafe(text, index) && numbersAreGrounded(text, source);
 

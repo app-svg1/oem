@@ -2,7 +2,7 @@
   "slug": "titan-marine-shackles",
   "name": "Marine shackles",
   "brand": "Titan Marine Products",
-  "category": "anchors",
+  "category": "anchor-chain-and-rode",
   "photo": "/photos/products/titan-marine-shackles-bf4f9090.webp",
   "description": "Forged, hot dip galvanized bow (anchor) and D (chain) shackles in standard and high-strength versions.",
   "models": [
@@ -18,9 +18,36 @@
       "url": "https://titanmarineproducts.com/marine-shackles/"
     }
   ],
-  "score": null,
+  "score": 8.8,
   "verdict": null,
   "testedOn": null,
   "testLink": null,
-  "photoAlt": "Titan Marine Products Marine shackles"
+  "photoAlt": "Titan Marine Products Marine shackles",
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Rated strength",
+      "points": 10,
+      "fact": "Working load limit 1,100 to 29,700 lbf by size; proof tested, certificate on request.",
+      "source": "https://titanmarineproducts.com/product/hot-dip-galvanized-shackles/"
+    },
+    {
+      "criterion": "Windlass and hardware fit",
+      "points": 10,
+      "fact": "Pin, body and width dimensions published for every size.",
+      "source": "https://titanmarineproducts.com/product/hot-dip-galvanized-shackles/"
+    },
+    {
+      "criterion": "Corrosion protection",
+      "points": 10,
+      "fact": "Forged, hot-dip galvanized; RR-C-271 Type IV Grade A.",
+      "source": "https://titanmarineproducts.com/product/hot-dip-galvanized-shackles/"
+    },
+    {
+      "criterion": "Warranty",
+      "points": 4,
+      "fact": "1-year limited warranty.",
+      "source": "https://titanmarineproducts.com/warranty-policy/"
+    }
+  ]
 }

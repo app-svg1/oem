@@ -2,7 +2,7 @@
   "slug": "titan-anchor-rodes",
   "name": "Anchor rodes",
   "brand": "Titan Marine Products",
-  "category": "anchors",
+  "category": "anchor-chain-and-rode",
   "photo": "/photos/products/titan-anchor-rodes-9e33d4c2.webp",
   "description": "Ready-to-use rope and chain rodes with high-tenacity nylon rope, calibrated high-test galvanized windlass chain and a galvanized anchor shackle.",
   "models": [
@@ -18,9 +18,36 @@
       "url": "https://titanmarineproducts.com/anchor-rodes/"
     }
   ],
-  "score": null,
+  "score": 7.5,
   "verdict": null,
   "testedOn": null,
   "testLink": null,
-  "photoAlt": "Titan Marine Products Anchor rodes"
+  "photoAlt": "Titan Marine Products Anchor rodes",
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Rated strength",
+      "points": 8,
+      "fact": "Premium 8-plait rode: working load limit 1,766 to 1,960 lbf.",
+      "source": "https://titanmarineproducts.com/product/premium-anchor-rode-8-plait/"
+    },
+    {
+      "criterion": "Windlass and hardware fit",
+      "points": 7,
+      "fact": "G43 ISO calibrated, windlass-ready chain; link dimensions not listed on the rode page.",
+      "source": "https://titanmarineproducts.com/product/premium-anchor-rode-8-plait/"
+    },
+    {
+      "criterion": "Corrosion protection",
+      "points": 10,
+      "fact": "Hot-dip galvanized G43 chain and Type IV Grade A shackle.",
+      "source": "https://titanmarineproducts.com/product/premium-anchor-rode-8-plait/"
+    },
+    {
+      "criterion": "Warranty",
+      "points": 4,
+      "fact": "1-year limited warranty.",
+      "source": "https://titanmarineproducts.com/warranty-policy/"
+    }
+  ]
 }
