@@ -3,7 +3,7 @@
   "name": "Click Torque and Safe-Torque tools",
   "brand": "Wera",
   "category": "hand-tools",
-  "photo": null,
+  "photo": "/photos/products/wera-torque-tools-3a9ed39c.webp",
   "description": "Click Torque torque wrenches and the Safe-Torque range, which includes a torque wrench and a Speed torque screwdriver.",
   "models": [
     "Click Torque",
@@ -21,5 +21,6 @@
   "score": null,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "photoAlt": "Wera Click Torque and Safe-Torque tools"
 }

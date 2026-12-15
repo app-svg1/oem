@@ -3,7 +3,7 @@
   "name": "30 Amp Combo Kit (B30ASSY)",
   "brand": "SmartPlug",
   "category": "shore-power-cords",
-  "photo": null,
+  "photo": "/photos/products/smartplug-30-amp-combo-kit-9cd4fd5a.webp",
   "description": "A boat-side inlet and a matching cord-end connector sold together, so a boat with a 30 amp twist-type inlet can be converted while keeping its existing cable. The plug pushes straight in, locks with side clips and seals with gaskets in both the inlet cover and the plug body.",
   "specs": [
     {
@@ -116,5 +116,6 @@
       "fact": "Push-in, no twisting, fits only one way 'even in the dark'",
       "source": "https://smartplug.com/smartplug-combokit/"
     }
-  ]
+  ],
+  "photoAlt": "SmartPlug 30 Amp Combo Kit (B30ASSY)"
 }

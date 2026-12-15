@@ -3,7 +3,7 @@
   "name": "Primers, fillers and thinners",
   "brand": "Epifanes",
   "category": "marine-varnish",
-  "photo": null,
+  "photo": "/photos/products/epifanes-primers-fillers-and-thinners-0f42516c.webp",
   "specs": [],
   "specsCheckedOn": "2026-11-10",
   "makerUrl": "https://www.epifanes.com/",
@@ -55,5 +55,6 @@
       "fact": "No single product, price or coverage to compare",
       "source": null
     }
-  ]
+  ],
+  "photoAlt": "Epifanes Primers, fillers and thinners"
 }

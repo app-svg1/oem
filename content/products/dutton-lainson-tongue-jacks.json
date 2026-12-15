@@ -3,7 +3,7 @@
   "name": "Tongue jacks",
   "brand": "Dutton-Lainson",
   "category": "trailer-winches",
-  "photo": null,
+  "photo": "/photos/products/dutton-lainson-tongue-jacks-9b7f5a8e.webp",
   "description": "Marine, agricultural and industrial tongue jacks with accessories and parts.",
   "specs": [],
   "specsCheckedOn": "2026-11-10",
@@ -17,5 +17,6 @@
   "score": null,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "photoAlt": "Dutton-Lainson Tongue jacks"
 }

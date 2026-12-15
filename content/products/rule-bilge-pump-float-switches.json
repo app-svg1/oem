@@ -3,7 +3,7 @@
   "name": "Bilge Pump Float Switches",
   "brand": "Rule",
   "category": "bilge-pumps",
-  "photo": null,
+  "photo": "/photos/products/rule-bilge-pump-float-switches-bbe7666c.webp",
   "description": "Float switches for pumps from 360 to 4000 GPH.",
   "specs": [],
   "specsCheckedOn": "2026-11-10",
@@ -56,5 +56,6 @@
       "fact": "Scored on Rule-A-Matic 35A: $50.77 at Fisheries Supply (15 Dec 2026); 2-year limited warranty.",
       "source": "https://images.homedepot-static.com/catalog/pdfImages/9f/9f26c8e7-3c49-418b-b3d5-d073956d69cf.pdf"
     }
-  ]
+  ],
+  "photoAlt": "Rule Bilge Pump Float Switches"
 }

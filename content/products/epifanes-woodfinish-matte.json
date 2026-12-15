@@ -3,7 +3,7 @@
   "name": "Woodfinish Matte",
   "brand": "Epifanes",
   "category": "marine-varnish",
-  "photo": null,
+  "photo": "/photos/products/epifanes-woodfinish-matte-195e2a6c.webp",
   "suitedTo": "A satin or matte look outside",
   "specs": [
     {
@@ -72,5 +72,6 @@
       "fact": "$69.59/1000 ml (Hamilton Marine), 12 m2/L; finish coat over another varnish",
       "source": "https://shop.hamiltonmarine.com/departments/varnish--amp--coatings-|PN|PTV.html"
     }
-  ]
+  ],
+  "photoAlt": "Epifanes Woodfinish Matte"
 }

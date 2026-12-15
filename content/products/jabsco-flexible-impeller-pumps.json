@@ -3,7 +3,7 @@
   "name": "Flexible impeller pumps (28, 305 and 53010 series)",
   "brand": "Jabsco",
   "category": "utility-pumps",
-  "photo": null,
+  "photo": "/photos/products/jabsco-flexible-impeller-pumps-666bda25.webp",
   "description": "Includes the 28 Series, 305 Series and 53010 stainless steel flexible impeller pumps.",
   "models": [
     "28 Series",
@@ -22,5 +22,6 @@
   "score": null,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "photoAlt": "Jabsco Flexible impeller pumps (28, 305 and 53010 series)"
 }

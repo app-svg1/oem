@@ -3,7 +3,7 @@
   "name": "BigFoot LHR15 Mark V Dual-Action Polisher with MARINE XC-300 Fast-Cut Compound",
   "brand": "RUPES",
   "category": "polishers-and-compounds",
-  "photo": null,
+  "photo": "/photos/products/rupes-bigfoot-lhr15-mark-v-with-xc-300-9670b624.webp",
   "suitedTo": "Lighter oxidation, a painted hull, or a first machine polisher (for example a 16 ft skiff polished by its owner)",
   "specs": [
     {
@@ -92,5 +92,6 @@
       "fact": "Coverage per bottle or per hour not published by any maker",
       "source": null
     }
-  ]
+  ],
+  "photoAlt": "RUPES BigFoot LHR15 Mark V Dual-Action Polisher with MARINE XC-300 Fast-Cut Compound"
 }

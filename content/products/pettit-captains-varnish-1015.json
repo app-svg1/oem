@@ -3,7 +3,7 @@
   "name": "Captain's Varnish 1015",
   "brand": "Pettit",
   "category": "marine-varnish",
-  "photo": null,
+  "photo": "/photos/products/pettit-captains-varnish-1015-644f4ce4.webp",
   "specs": [
     {
       "label": "Type and base",
@@ -85,5 +85,6 @@
       "fact": "$68.95/quart (Hamilton Marine); 585 ft2/gal (14.4 m2/L) x 4 coats = $20.30 per m2",
       "source": "https://shop.hamiltonmarine.com/products/pettit-paint-captain-s-varnish-with-ultra-violet-shield-quart-34694.html"
     }
-  ]
+  ],
+  "photoAlt": "Pettit Captain's Varnish 1015"
 }

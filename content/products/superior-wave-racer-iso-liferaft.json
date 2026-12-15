@@ -3,7 +3,7 @@
   "name": "Wave Racer ISO Liferaft",
   "brand": "Superior Life-Saving",
   "category": "life-rafts",
-  "photo": null,
+  "photo": "/photos/products/superior-wave-racer-iso-liferaft-fffe98fd.webp",
   "description": "Offshore liferaft that Superior says meets ISO 9650-1, in a fiberglass container or vinyl soft pack, with a 3 year service interval.",
   "models": [
     "Wave Racer ISO"
@@ -20,5 +20,6 @@
   "score": null,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "photoAlt": "Superior Life-Saving Wave Racer ISO Liferaft"
 }

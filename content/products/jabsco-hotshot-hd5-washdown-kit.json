@@ -3,7 +3,7 @@
   "name": "HotShot HD5 Washdown Kit (P501J-119N-4A)",
   "brand": "Jabsco",
   "category": "washdown-pumps",
-  "photo": null,
+  "photo": "/photos/products/jabsco-hotshot-hd5-washdown-kit-da140960.webp",
   "specs": [
     {
       "label": "Type",
@@ -42,5 +42,6 @@
   "score": null,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "photoAlt": "Jabsco HotShot HD5 Washdown Kit (P501J-119N-4A)"
 }

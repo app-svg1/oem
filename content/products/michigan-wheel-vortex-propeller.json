@@ -3,7 +3,7 @@
   "name": "Vortex Propeller (Series A to E)",
   "brand": "Michigan Wheel",
   "category": "propellers",
-  "photo": null,
+  "photo": "/photos/products/michigan-wheel-vortex-propeller-e4bdc5e0.webp",
   "specs": [
     {
       "label": "Material",
@@ -85,5 +85,6 @@
       "fact": "14.5x19 $269.09 list + XHS 203 $74.89 = $344, 1.54x cheapest",
       "source": "https://www.deepblueyachtsupply.com/products/michigan-wheel-vortex-14-1-2-x-19-rh-992004-boat-prop"
     }
-  ]
+  ],
+  "photoAlt": "Michigan Wheel Vortex Propeller (Series A to E)"
 }

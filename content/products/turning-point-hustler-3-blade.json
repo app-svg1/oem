@@ -3,7 +3,7 @@
   "name": "Hustler 3 Blade (6-74 hp)",
   "brand": "Turning Point",
   "category": "propellers",
-  "photo": null,
+  "photo": "/photos/products/turning-point-hustler-3-blade-7fee7023.webp",
   "suitedTo": "16 ft skiff, jon boat, RIB or tiller boat with a 6-74 hp outboard",
   "specs": [
     {
@@ -72,5 +72,6 @@
       "fact": "H1-1013 $80.99 (Defender) + hub kit ($56.99 assumed) under Yamaha 11 1/8x13 at $195.29",
       "source": "https://defender.com/en_us/turning-point-hustler-mid-range-3-blade-aluminum-propeller-h1-1013"
     }
-  ]
+  ],
+  "photoAlt": "Turning Point Hustler 3 Blade (6-74 hp)"
 }

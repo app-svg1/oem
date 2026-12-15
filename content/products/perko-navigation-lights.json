@@ -3,7 +3,7 @@
   "name": "Navigation lights",
   "brand": "Perko",
   "category": "navigation-lights",
-  "photo": null,
+  "photo": "/photos/products/perko-navigation-lights-a852a5a0.webp",
   "description": "LED and incandescent lights for vessels under and over 20 meters.",
   "specs": [],
   "specsCheckedOn": "2026-11-10",
@@ -17,5 +17,6 @@
   "score": null,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "photoAlt": "Perko Navigation lights"
 }

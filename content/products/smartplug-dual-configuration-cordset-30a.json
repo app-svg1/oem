@@ -3,7 +3,7 @@
   "name": "Dual Configuration Cordset, 30 Amp 125V",
   "brand": "SmartPlug",
   "category": "shore-power-cords",
-  "photo": null,
+  "photo": "/photos/products/smartplug-dual-configuration-cordset-30a-a7f68227.webp",
   "suitedTo": "30 amp boat whose old cord is worn or heat-damaged",
   "specs": [
     {
@@ -70,5 +70,6 @@
       "fact": "One-handed push-in, no ring (8); stays flexible to coil in freezing weather (+1)",
       "source": "https://smartplug.com/articles/smartplug-cordsets-are-easier-more-efficient-to-use/"
     }
-  ]
+  ],
+  "photoAlt": "SmartPlug Dual Configuration Cordset, 30 Amp 125V"
 }

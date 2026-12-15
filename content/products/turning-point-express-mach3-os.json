@@ -3,7 +3,7 @@
   "name": "Express Mach3 OS",
   "brand": "Turning Point",
   "category": "propellers",
-  "photo": null,
+  "photo": "/photos/products/turning-point-express-mach3-os-53080d95.webp",
   "suitedTo": "40 ft cruiser or offshore center console with multiple 150-300+ hp outboards or sterndrives",
   "specs": [
     {
@@ -72,5 +72,6 @@
       "fact": "OS-1619 $761 (Modern Bike) + $56.99 hub = $818, 3.7x cheapest aluminum",
       "source": "https://www.modernbike.com/turning-point-expressreg-mach3trade-ostrade---right-hand---stainless-steel-propeller---os-1619---3-blade---15.6-x-19-pitch"
     }
-  ]
+  ],
+  "photoAlt": "Turning Point Express Mach3 OS"
 }

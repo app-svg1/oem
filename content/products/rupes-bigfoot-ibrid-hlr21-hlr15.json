@@ -3,7 +3,7 @@
   "name": "BigFoot iBrid HLR21 (150 mm) or HLR15 (125 mm) Dual-Action Polisher",
   "brand": "RUPES",
   "category": "polishers-and-compounds",
-  "photo": null,
+  "photo": "/photos/products/rupes-bigfoot-ibrid-hlr21-hlr15-c5040701.webp",
   "suitedTo": "No shore power: a boat on a trailer, in dry storage or on a mooring",
   "specs": [
     {
@@ -97,5 +97,6 @@
       "fact": "Coverage per bottle or per hour not published by any maker",
       "source": null
     }
-  ]
+  ],
+  "photoAlt": "RUPES BigFoot iBrid HLR21 (150 mm) or HLR15 (125 mm) Dual-Action Polisher"
 }

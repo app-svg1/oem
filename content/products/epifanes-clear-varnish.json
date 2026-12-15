@@ -3,7 +3,7 @@
   "name": "Clear Varnish (Clear Gloss) with Extra UV Filter",
   "brand": "Epifanes",
   "category": "marine-varnish",
-  "photo": null,
+  "photo": "/photos/products/epifanes-clear-varnish-62a38a7a.webp",
   "description": "A traditional one-component high gloss yacht varnish based on tung oil, phenolic-modified alkyd resins and UV absorbers, for interior and exterior wood above the waterline. Epifanes describes it as famous for high gloss retention and long-lasting properties, even in tropical climates.",
   "specs": [
     {
@@ -115,5 +115,6 @@
       "fact": "$54.99/1000 ml (Hamilton Marine); 15 m2/L x 7 coats = $25.66 per m2",
       "source": "https://shop.hamiltonmarine.com/products/epifanes-clear-gloss-varnish-uv-filters-1000-ml-or-1-057-qt-8879.html"
     }
-  ]
+  ],
+  "photoAlt": "Epifanes Clear Varnish (Clear Gloss) with Extra UV Filter"
 }

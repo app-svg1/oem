@@ -3,7 +3,7 @@
   "name": "605C / 605STC / 605FC Livewell Pump (1100 GPH)",
   "brand": "Rule",
   "category": "livewell-pumps",
-  "photo": null,
+  "photo": "/photos/products/rule-605-livewell-pump-1100-gph-4d90301d.webp",
   "suitedTo": "Offshore center console with a 60 to 80 gallon bait tank",
   "specs": [
     {
@@ -81,5 +81,6 @@
       "fact": "605FC $79.71 + 67DR $58.98 (Fisheries, 15 Dec 2026): $0.168/GPH at 1 m; 1-year warranty.",
       "source": "https://www.fisheriessupply.com/rule-livewell-pump-straight-seacock-fc-series/605fc"
     }
-  ]
+  ],
+  "photoAlt": "Rule 605C / 605STC / 605FC Livewell Pump (1100 GPH)"
 }

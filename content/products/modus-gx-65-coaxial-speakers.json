@@ -3,7 +3,7 @@
   "name": "GX-65B / GX-65W 6.5 in Coaxial Speakers (Gateway series)",
   "brand": "Modus",
   "category": "marine-speakers",
-  "photo": null,
+  "photo": "/photos/products/modus-gx-65-coaxial-speakers-50e57515.webp",
   "suitedTo": "Small boat, speakers run straight off the receiver",
   "specs": [
     {
@@ -71,5 +71,6 @@
       "fact": "$149.99/pair / 100 W RMS = $1.50/W (7); 2-yr warranty (6); 6.5 rounds to 7",
       "source": "https://modusglobal.com/pages/warranty"
     }
-  ]
+  ],
+  "photoAlt": "Modus GX-65B / GX-65W 6.5 in Coaxial Speakers (Gateway series)"
 }

@@ -3,7 +3,7 @@
   "name": "Seacocks, thru-hulls, strainers and valves",
   "brand": "Perko",
   "category": "plumbing-parts",
-  "photo": null,
+  "photo": "/photos/products/perko-seacocks-thru-hulls-and-strainers-d3b0b06a.webp",
   "description": "Seacocks, thru-hulls, strainers and valves.",
   "specs": [],
   "specsCheckedOn": "2026-11-10",
@@ -17,5 +17,6 @@
   "score": null,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "photoAlt": "Perko Seacocks, thru-hulls, strainers and valves"
 }

@@ -3,7 +3,7 @@
   "name": "Twist 'n' Lock Manual Toilet",
   "brand": "Jabsco",
   "category": "marine-toilets",
-  "photo": null,
+  "photo": "/photos/products/jabsco-twist-n-lock-manual-toilet-02ac8d72.webp",
   "suitedTo": "No spare battery capacity: small cabin boats and sailboats that want the simplest head",
   "specs": [
     {
@@ -77,5 +77,6 @@
       "fact": "29090-5000 compact $277.57 (Fisheries, 15 Dec 2026); Jabsco toilets 1-year limited warranty.",
       "source": "https://www.fisheriessupply.com/jabsco-manual-toilets-with-twist-n-lock-piston/29090-5000"
     }
-  ]
+  ],
+  "photoAlt": "Jabsco Twist 'n' Lock Manual Toilet"
 }

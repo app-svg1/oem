@@ -3,7 +3,7 @@
   "name": "Air Span Breeze Life Jacket",
   "brand": "Onyx",
   "category": "life-jackets",
-  "photo": null,
+  "photo": "/photos/products/onyx-air-span-breeze-f7ae2565.webp",
   "specs": [],
   "specsCheckedOn": "2026-11-10",
   "makerUrl": "https://www.onyxoutdoor.com",
@@ -16,5 +16,6 @@
   "score": null,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "photoAlt": "Onyx Air Span Breeze Life Jacket"
 }

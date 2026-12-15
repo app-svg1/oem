@@ -3,7 +3,7 @@
   "name": "Water Buddies Life Vest",
   "brand": "Full Throttle",
   "category": "life-jackets",
-  "photo": null,
+  "photo": "/photos/products/full-throttle-water-buddies-life-vest-68aa6ed6.webp",
   "description": "Child life vest. Full Throttle lists the child size for kids from 33 to 55 lbs.",
   "specs": [],
   "specsCheckedOn": "2026-11-10",
@@ -17,5 +17,6 @@
   "score": null,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "photoAlt": "Full Throttle Water Buddies Life Vest"
 }

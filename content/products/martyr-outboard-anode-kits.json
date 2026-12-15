@@ -3,7 +3,7 @@
   "name": "Outboard Anode Kits (for example CMY4060KITA)",
   "brand": "Martyr",
   "category": "anodes",
-  "photo": null,
+  "photo": "/photos/products/martyr-outboard-anode-kits-5123f422.webp",
   "suitedTo": "A 16 ft skiff or other small boat with one outboard",
   "specs": [
     {
@@ -70,5 +70,6 @@
       "fact": "CMY4060KITA $27.15 at Powerboat Supply (15 Dec 2026; not at Fisheries) / 0.92 lb = $29.5/lb; 1,225 Ah/lb.",
       "source": "https://powerboatsupply.com/boat-supplies-accessories/paint-maintenance/anodes/anode-kits/martyr-anodes-anode-yamaha-4t-40-60-hp-ob-aluminum-cmy4060kita/"
     }
-  ]
+  ],
+  "photoAlt": "Martyr Outboard Anode Kits (for example CMY4060KITA)"
 }

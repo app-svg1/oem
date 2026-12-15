@@ -3,7 +3,7 @@
   "name": "DocKushion dock protection",
   "brand": "Dock Edge+",
   "category": "dock-bumpers",
-  "photo": null,
+  "photo": "/photos/products/dock-edge-dockushion-c7971158.webp",
   "description": "DocKushion bumper system, corner bumpers and corner wheels.",
   "models": [
     "DocKushion"
@@ -20,5 +20,6 @@
   "score": null,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "photoAlt": "Dock Edge+ DocKushion dock protection"
 }

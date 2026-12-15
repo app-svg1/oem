@@ -3,7 +3,7 @@
   "name": "Aluminum Propeller",
   "brand": "Yamaha",
   "category": "propellers",
-  "photo": null,
+  "photo": "/photos/products/yamaha-aluminum-propeller-a0cfd9da.webp",
   "specs": [
     {
       "label": "Material",
@@ -85,5 +85,6 @@
       "fact": "14x19 $284.29 regular (Wholesale Marine), hub included, 1.27x cheapest",
       "source": "https://www.wholesalemarine.com/yamaha-aluminum-propeller-14-x-19p-rh-6g5-45945-01-00"
     }
-  ]
+  ],
+  "photoAlt": "Yamaha Aluminum Propeller"
 }

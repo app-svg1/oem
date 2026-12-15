@@ -3,7 +3,7 @@
   "name": "PP Varnish Extra",
   "brand": "Epifanes",
   "category": "marine-varnish",
-  "photo": null,
+  "photo": "/photos/products/epifanes-pp-varnish-extra-5c2e9036.webp",
   "suitedTo": "Fast, hard build-up and sealing teak (2-component)",
   "specs": [
     {
@@ -77,5 +77,6 @@
       "fact": "$255.99 per 2000 ml kit (Hamilton Marine), 14 m2/L; full-system coat count not found",
       "source": "https://shop.hamiltonmarine.com/departments/varnish--amp--coatings-|PN|PTV.html"
     }
-  ]
+  ],
+  "photoAlt": "Epifanes PP Varnish Extra"
 }

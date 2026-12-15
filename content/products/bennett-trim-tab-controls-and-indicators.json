@@ -3,7 +3,7 @@
   "name": "Trim tab controls and indicators",
   "brand": "Bennett",
   "category": "trim-tabs",
-  "photo": null,
+  "photo": "/photos/products/bennett-trim-tab-controls-and-indicators-2412657b.webp",
   "description": "Helm controls, indicators, AutoTrim Pro and rocker switches.",
   "models": [
     "OBI9000E",
@@ -57,5 +57,6 @@
       "fact": "Not a complete kit, no per-foot price (2); 3-year warranty (6)",
       "source": "https://bennetttrimtabs.com/tech-help/the-bennett-warranty/"
     }
-  ]
+  ],
+  "photoAlt": "Bennett Trim tab controls and indicators"
 }

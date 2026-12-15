@@ -3,7 +3,7 @@
   "name": "16 Amp and 32 Amp Inlets, Connectors and Combo Kits",
   "brand": "SmartPlug",
   "category": "shore-power-cords",
-  "photo": null,
+  "photo": "/photos/products/smartplug-16a-32a-inlets-and-connectors-67391b85.webp",
   "suitedTo": "Boats wired for European shore power",
   "specs": [
     {
@@ -56,5 +56,6 @@
       "fact": "Push-in, no twisting (8); flexible cable claimed (+1)",
       "source": "https://smartplug.com/harmonized-cord-w-smartplug-boat-side-connector-w-blunt-end/"
     }
-  ]
+  ],
+  "photoAlt": "SmartPlug 16 Amp and 32 Amp Inlets, Connectors and Combo Kits"
 }

@@ -3,7 +3,7 @@
   "name": "Magnetic compasses",
   "brand": "Ritchie",
   "category": "compasses",
-  "photo": null,
+  "photo": "/photos/products/ritchie-magnetic-compasses-213afb1b.webp",
   "description": "Magnetic compasses in binnacle, bracket, bulkhead, dash, deck and surface, flush mount and yoke mount styles.",
   "models": [
     "Trek Flush Mount TR-35",
@@ -27,5 +27,6 @@
   "score": null,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "photoAlt": "Ritchie Magnetic compasses"
 }

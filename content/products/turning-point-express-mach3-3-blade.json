@@ -3,7 +3,7 @@
   "name": "Express Mach3 (3 blade)",
   "brand": "Turning Point",
   "category": "propellers",
-  "photo": null,
+  "photo": "/photos/products/turning-point-express-mach3-3-blade-a222cfc5.webp",
   "suitedTo": "Fast boats with 40-300+ hp where top speed and handling justify stainless",
   "specs": [
     {
@@ -72,5 +72,6 @@
       "fact": "EX-1419 $595 (Modern Bike) + $56.99 hub = $652, 2.9x cheapest aluminum",
       "source": "https://www.modernbike.com/turning-point-expressreg-mach3trade---right-hand---stainless-steel-propeller---ex-1419---3-blade---14.25-x-19-pitch"
     }
-  ]
+  ],
+  "photoAlt": "Turning Point Express Mach3 (3 blade)"
 }

@@ -3,7 +3,7 @@
   "name": "Battery switches",
   "brand": "Perko",
   "category": "switches-and-outlets",
-  "photo": null,
+  "photo": "/photos/products/perko-battery-switches-48e7de2a.webp",
   "description": "Single battery disconnect and dual battery selector switches.",
   "specs": [],
   "specsCheckedOn": "2026-11-10",
@@ -17,5 +17,6 @@
   "score": null,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "photoAlt": "Perko Battery switches"
 }

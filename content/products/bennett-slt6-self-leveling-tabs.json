@@ -3,7 +3,7 @@
   "name": "Self-Leveling Tabs SLT6",
   "brand": "Bennett",
   "category": "trim-tabs",
-  "photo": null,
+  "photo": "/photos/products/bennett-slt6-self-leveling-tabs-b18eeffe.webp",
   "suitedTo": "Skiffs, RIBs and runabouts up to 16 ft",
   "specs": [
     {
@@ -80,5 +80,6 @@
       "fact": "$134.99 at Defender for boats up to 16 ft = $8/ft (10); lifetime actuator (10)",
       "source": "https://defender.com/en_us/bennett-self-leveling-trim-tab-kit-slt6"
     }
-  ]
+  ],
+  "photoAlt": "Bennett Self-Leveling Tabs SLT6"
 }

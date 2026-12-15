@@ -3,7 +3,7 @@
   "name": "PRO Angler Wireless",
   "brand": "Trollmaster",
   "category": "steering-and-controls",
-  "photo": null,
+  "photo": "/photos/products/trollmaster-pro-angler-wireless-17cf678c.webp",
   "specs": [],
   "specsCheckedOn": "2026-11-10",
   "sources": [
@@ -15,5 +15,6 @@
   "score": null,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "photoAlt": "Trollmaster PRO Angler Wireless"
 }

@@ -3,7 +3,7 @@
   "name": "Zyklop ratchets",
   "brand": "Wera",
   "category": "hand-tools",
-  "photo": null,
+  "photo": "/photos/products/wera-zyklop-ratchets-ec70f9a9.webp",
   "description": "Ratchet family including Zyklop Speed, Zyklop Metal and Zyklop Hybrid ratchets.",
   "models": [
     "Zyklop Speed",
@@ -23,5 +23,6 @@
   "score": null,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "photoAlt": "Wera Zyklop ratchets"
 }

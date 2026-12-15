@@ -3,7 +3,7 @@
   "name": "202K Portable Aerator Kit",
   "brand": "Rule",
   "category": "livewell-pumps",
-  "photo": null,
+  "photo": "/photos/products/rule-202k-portable-aerator-kit-966b357b.webp",
   "suitedTo": "No built-in livewell: a bucket or cooler on a jon boat, kayak or dock",
   "specs": [
     {
@@ -72,5 +72,6 @@
       "fact": "No head flow to price against; warranty not stated in the kit manual.",
       "source": "https://www.xylem.com/siteassets/brand/rule/resources/manual/livewell-pump-portable-aerator-kit-202k.pdf"
     }
-  ]
+  ],
+  "photoAlt": "Rule 202K Portable Aerator Kit"
 }

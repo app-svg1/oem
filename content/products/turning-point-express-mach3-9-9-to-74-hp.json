@@ -3,7 +3,7 @@
   "name": "Express Mach3 (9.9 hp Bigfoot to 74 hp)",
   "brand": "Turning Point",
   "category": "propellers",
-  "photo": null,
+  "photo": "/photos/products/turning-point-express-mach3-9-9-to-74-hp-abab4a11.webp",
   "suitedTo": "Small boat that wants stainless: 9.9 (bigfoot) to 74 hp",
   "specs": [
     {
@@ -72,5 +72,6 @@
       "fact": "10.5x13 $326.99 (Defender) + hub, about 2.8x the Hustler 10.5x13",
       "source": "https://defender.com/en_us/turning-point-express-mach3-stainless-steel-propeller-31301312"
     }
-  ]
+  ],
+  "photoAlt": "Turning Point Express Mach3 (9.9 hp Bigfoot to 74 hp)"
 }

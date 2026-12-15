@@ -3,7 +3,7 @@
   "name": "MIT 100 Convertible A/M (MD2030)",
   "brand": "Mustang Survival",
   "category": "inflatable-pfds",
-  "photo": null,
+  "photo": "/photos/products/mustang-survival-mit-100-convertible-af4725bd.webp",
   "specs": [
     {
       "label": "Inflation",
@@ -80,5 +80,6 @@
       "fact": "$184.99 list + 3 x $29.99 = $275 / 25.1 lb = $11/lb (4); 2-yr warranty +1",
       "source": "https://mustangsurvival.com/products/mit-100-convertible-a-m-inflatable-pfd-md2030"
     }
-  ]
+  ],
+  "photoAlt": "Mustang Survival MIT 100 Convertible A/M (MD2030)"
 }

@@ -3,7 +3,7 @@
   "name": "Evacuator utility pump",
   "brand": "Rule",
   "category": "utility-pumps",
-  "photo": null,
+  "photo": "/photos/products/rule-evacuator-utility-pump-4cec6d88.webp",
   "description": "A high-volume utility pump listed on the Rule brand page.",
   "specs": [],
   "specsCheckedOn": "2026-11-10",
@@ -17,5 +17,6 @@
   "score": null,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "photoAlt": "Rule Evacuator utility pump"
 }

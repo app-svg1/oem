@@ -3,7 +3,7 @@
   "name": "BOLT High Performance Trim Tab Systems",
   "brand": "Bennett",
   "category": "trim-tabs",
-  "photo": null,
+  "photo": "/photos/products/bennett-bolt-high-performance-f37e33a4.webp",
   "suitedTo": "Offshore boats that run hard and want electric tabs",
   "specs": [
     {
@@ -66,5 +66,6 @@
       "fact": "$1,948.99 (Sportfish Outfitters) but Bennett publishes no boat length (2); OBI control 3 yr (6)",
       "source": "https://sportfishoutfitters.com/products/bennett-marine-bolt-14x20-dual-electric-trim-tab-system-w-one-box-indication-unit-bolt1420hd-obi"
     }
-  ]
+  ],
+  "photoAlt": "Bennett BOLT High Performance Trim Tab Systems"
 }

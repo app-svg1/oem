@@ -3,7 +3,7 @@
   "name": "PHII marine toilet",
   "brand": "Raritan",
   "category": "marine-toilets",
-  "photo": null,
+  "photo": "/photos/products/raritan-phii-toilet-7610de79.webp",
   "specs": [
     {
       "label": "Type",
@@ -85,5 +85,6 @@
       "fact": "PHII $639.19 (Fisheries, 15 Dec 2026); Raritan: each toilet has a 2-year warranty (2005 manual said 1 year).",
       "source": "https://www.raritaneng.com/en_US/page/about-us"
     }
-  ]
+  ],
+  "photoAlt": "Raritan PHII marine toilet"
 }

@@ -3,7 +3,7 @@
   "name": "Kraftform screwdrivers",
   "brand": "Wera",
   "category": "hand-tools",
-  "photo": null,
+  "photo": "/photos/products/wera-kraftform-screwdrivers-6bbc4b48.webp",
   "description": "Screwdriver family including the Kraftform Kompakt interchangeable-blade range and VDE-insulated sets.",
   "models": [
     "Kraftform Kompakt VDE Big Pack 1 (26 pieces)"
@@ -20,5 +20,6 @@
   "score": null,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "photoAlt": "Wera Kraftform screwdrivers"
 }

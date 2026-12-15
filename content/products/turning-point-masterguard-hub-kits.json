@@ -3,7 +3,7 @@
   "name": "MasterGuard Hub Kit Systems",
   "brand": "Turning Point",
   "category": "propellers",
-  "photo": null,
+  "photo": "/photos/products/turning-point-masterguard-hub-kits-4ceb5fb6.webp",
   "description": "Patented one-piece interchangeable hub kits; the 500 series fits 4.25 and 4.75 inch gearcases and interchanges with other manufacturers' propellers.",
   "models": [
     "MasterGuard",
@@ -60,5 +60,6 @@
       "fact": "503 kit $56.99 list (Overton's) vs Michigan XHS 203 $74.89",
       "source": "https://www.overtons.com/turning-point-masterguard-503-propeller-exchangeable-hub-kit-320260.html"
     }
-  ]
+  ],
+  "photoAlt": "Turning Point MasterGuard Hub Kit Systems"
 }

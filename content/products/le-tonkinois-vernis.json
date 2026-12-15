@@ -3,7 +3,7 @@
   "name": "Vernis",
   "brand": "Le Tonkinois",
   "category": "marine-varnish",
-  "photo": null,
+  "photo": "/photos/products/le-tonkinois-vernis-4dcc18c4.webp",
   "specs": [
     {
       "label": "Type and base",
@@ -80,5 +80,6 @@
       "fact": "$59.99/L Original (Hamilton Marine), 20 m2/L per coat; coat count not stated",
       "source": "https://shop.hamiltonmarine.com/departments/varnish--amp--coatings-|PN|PTV.html"
     }
-  ]
+  ],
+  "photoAlt": "Le Tonkinois Vernis"
 }

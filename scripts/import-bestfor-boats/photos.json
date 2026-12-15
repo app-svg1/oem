@@ -1,12 +1,120 @@
 {
  "_crop": {
+  "jabsco-35440-series-blowers": [
+   0,
+   0,
+   465,
+   410
+  ],
+  "jabsco-37010-electric-toilet": [
+   0,
+   0,
+   465,
+   410
+  ],
+  "jabsco-diaphragm-and-motor-pump-units": [
+   0,
+   0,
+   465,
+   410
+  ],
+  "jabsco-flexible-impeller-pumps": [
+   0,
+   0,
+   465,
+   385
+  ],
+  "jabsco-hotshot-3-washdown-pump": [
+   0,
+   0,
+   465,
+   410
+  ],
+  "jabsco-hotshot-hd4-washdown-kit": [
+   0,
+   0,
+   465,
+   410
+  ],
+  "jabsco-hotshot-hd5-washdown-kit": [
+   0,
+   0,
+   465,
+   410
+  ],
+  "jabsco-hotshot-hd6-washdown-kit": [
+   0,
+   0,
+   465,
+   410
+  ],
   "jabsco-quiet-flush-e2-electric-toilet": [
    0,
    0,
    465,
    410
   ],
+  "jabsco-twist-n-lock-manual-toilet": [
+   0,
+   0,
+   465,
+   410
+  ],
+  "rule-209b-livewell-baitwell-pump-1600-gph": [
+   0,
+   0,
+   465,
+   410
+  ],
+  "rule-20sa-automatic-bilge-pump-800-gph": [
+   0,
+   0,
+   465,
+   410
+  ],
+  "rule-25sa-automatic-bilge-pump": [
+   0,
+   0,
+   465,
+   410
+  ],
   "rule-27sa-automatic-bilge-pump-1100-gph": [
+   0,
+   0,
+   465,
+   410
+  ],
+  "rule-3700-gph-standard-bilge-pump": [
+   0,
+   0,
+   465,
+   410
+  ],
+  "rule-53s-automatic-bilge-pump-2000-gph": [
+   0,
+   0,
+   465,
+   410
+  ],
+  "rule-601-livewell-pump-500-gph": [
+   0,
+   0,
+   465,
+   410
+  ],
+  "rule-605-livewell-pump-1100-gph": [
+   0,
+   0,
+   465,
+   410
+  ],
+  "rule-bilge-pump-float-switches": [
+   0,
+   0,
+   465,
+   410
+  ],
+  "rule-evacuator-utility-pump": [
    0,
    0,
    465,
@@ -24,6 +132,12 @@
    465,
    410
   ],
+  "rule-mate-rm1500a-rm2000a": [
+   0,
+   0,
+   465,
+   410
+  ],
   "rule-standard-bilge-pump-500-to-1100-gph": [
    0,
    0,
@@ -32,12 +146,7 @@
   ]
  },
  "_overrides": {
-  "edura-marine-panels": "",
-  "litime-12v-100ah-group-24-dual-purpose": "",
-  "onyx-air-span-breeze": "",
-  "rule-3700-gph-standard-bilge-pump": "",
-  "smartplug-30-amp-combo-kit": "",
-  "smartplug-dual-configuration-cordset-30a": ""
+  "edura-marine-panels": ""
  },
  "abyss-12v-120ah-dual-purpose-lithium": {
   "file": "/photos/products/abyss-12v-120ah-dual-purpose-lithium-e52abd81.webp",
@@ -129,6 +238,16 @@
   ],
   "studio": true
  },
+ "astel-equator-underwater-lights": {
+  "file": "/photos/products/astel-equator-underwater-lights-7d443a82.webp",
+  "image": "https://cdn.shopify.com/s/files/1/0763/7998/0104/files/EQUATOR_MSR1280_AB2.jpg?v=1692794441",
+  "page": "https://www.astel-usa.com/products/equator-msr1280",
+  "size": [
+   1179,
+   1112
+  ],
+  "studio": true
+ },
  "battle-born-100ah-12v-lifepo4": {
   "file": "/photos/products/battle-born-100ah-12v-lifepo4-5774b67e.webp",
   "image": "https://battlebornbatteries.com/cdn/shop/files/BB10012-2.png?v=1773072174&width=480",
@@ -146,6 +265,86 @@
   "size": [
    600,
    593
+  ],
+  "studio": true
+ },
+ "bennett-bolt-high-performance": {
+  "file": "/photos/products/bennett-bolt-high-performance-f37e33a4.webp",
+  "image": "https://bennetttrimtabs.com/wp-content/uploads/BOLT1423HD-OBI@0.25x.jpg",
+  "page": "https://bennetttrimtabs.com/product/bolt-high-performance-trim-tab-system/",
+  "size": [
+   600,
+   600
+  ],
+  "studio": true
+ },
+ "bennett-performance-sport-tabs": {
+  "file": "/photos/products/bennett-performance-sport-tabs-dd051ae3.webp",
+  "image": "https://bennetttrimtabs.com/imageDB-optimized/ST-Series-Montage@0.25x.jpg",
+  "page": "https://bennetttrimtabs.com/product/performance-sport-tab-systems/",
+  "size": [
+   600,
+   600
+  ],
+  "studio": true
+ },
+ "bennett-premier-line-xpt-bxt-sst": {
+  "file": "/photos/products/bennett-premier-line-xpt-bxt-sst-6a4c39c7.webp",
+  "image": "https://bennetttrimtabs.com/imageDB-optimized/Premier-montage-a@0.25x.jpg",
+  "page": "https://bennetttrimtabs.com/product/premier-line-xpt-bxt-sst-trim-tab-systems/",
+  "size": [
+   600,
+   600
+  ],
+  "studio": true
+ },
+ "bennett-slt10-self-leveling-tabs": {
+  "file": "/photos/products/bennett-slt10-self-leveling-tabs-b18eeffe.webp",
+  "image": "https://bennetttrimtabs.com/imageDB-optimized/SLT-montage-package+labels+seal@0,25x.jpg",
+  "page": "https://bennetttrimtabs.com/product/self-leveling-tabs/",
+  "size": [
+   600,
+   600
+  ],
+  "studio": true
+ },
+ "bennett-slt6-self-leveling-tabs": {
+  "file": "/photos/products/bennett-slt6-self-leveling-tabs-b18eeffe.webp",
+  "image": "https://bennetttrimtabs.com/imageDB-optimized/SLT-montage-package+labels+seal@0,25x.jpg",
+  "page": "https://bennetttrimtabs.com/product/self-leveling-tabs/",
+  "size": [
+   600,
+   600
+  ],
+  "studio": true
+ },
+ "bennett-sport-m80-m120-hydraulic": {
+  "file": "/photos/products/bennett-sport-m80-m120-hydraulic-e9566af7.webp",
+  "image": "https://bennetttrimtabs.com/imageDB-optimized/HydraulicSport-montage+warranty+controls@0.25x.jpg",
+  "page": "https://bennetttrimtabs.com/product/sport-m80-m120-limited-space-hydraulic-trim-systems/",
+  "size": [
+   600,
+   600
+  ],
+  "studio": true
+ },
+ "bennett-standard-hydraulic-trim-tabs": {
+  "file": "/photos/products/bennett-standard-hydraulic-trim-tabs-2103d32f.webp",
+  "image": "https://bennetttrimtabs.com/imageDB-optimized/HydraulicStandard-montage+warranty+controls@0.25x.jpg",
+  "page": "https://bennetttrimtabs.com/product/standard-classic-hydraulic-trim-tab-systems/",
+  "size": [
+   600,
+   600
+  ],
+  "studio": true
+ },
+ "bennett-trim-tab-controls-and-indicators": {
+  "file": "/photos/products/bennett-trim-tab-controls-and-indicators-2412657b.webp",
+  "image": "https://bennetttrimtabs.com/wp-content/uploads/OBI9000E-DS-front@0.25x.jpg",
+  "page": "https://bennetttrimtabs.com/product/obi9000e-ds-electric-dual-station-helm-control/",
+  "size": [
+   600,
+   600
   ],
   "studio": true
  },
@@ -168,6 +367,16 @@
    1193
   ],
   "studio": true
+ },
+ "bombora-gear-life-vests": {
+  "file": "/photos/products/bombora-gear-life-vests-b5241570.webp",
+  "image": "https://bomboragear.com/wp-content/uploads/2025/08/0M2A5108-main.webp",
+  "page": "https://bomboragear.com/product/adult-life-vest/",
+  "size": [
+   720,
+   720
+  ],
+  "studio": false
  },
  "booyah-clean-boat-wash": {
   "file": "/photos/products/booyah-clean-boat-wash-a0421077.webp",
@@ -289,6 +498,56 @@
   ],
   "studio": true
  },
+ "boss-audio-mr60b-marine-speakers": {
+  "file": "/photos/products/boss-audio-mr60b-marine-speakers-c446c444.webp",
+  "image": "https://cdn.shopify.com/s/files/1/0558/1858/4224/files/wvh6ijeuchumv3sbzauo.png?v=1728956567",
+  "page": "https://bossaudio.com/products/791489250115",
+  "size": [
+   1600,
+   1596
+  ],
+  "studio": true
+ },
+ "cameron-connect-marine-wire-and-cable": {
+  "file": "/photos/products/cameron-connect-marine-wire-and-cable-52f31e52.webp",
+  "image": "https://www.cameronconnect.com/wp-content/uploads/2025/03/CCM-primarycoloredwire.png",
+  "page": "https://www.cameronconnect.com/marine/",
+  "size": [
+   1000,
+   342
+  ],
+  "studio": true
+ },
+ "ceramic-pro-marine": {
+  "file": "/photos/products/ceramic-pro-marine-d1aaa66e.webp",
+  "image": "https://ceramic-pro.com/images/catalog/bottles/v2/ceramic-pro-marine.webp",
+  "page": "https://ceramic-pro.com/catalog/ceramic-pro-marine/",
+  "size": [
+   530,
+   1200
+  ],
+  "studio": true
+ },
+ "cobra-boat-cable-ul1426": {
+  "file": "/photos/products/cobra-boat-cable-ul1426-8004e3e1.webp",
+  "image": "https://res.cloudinary.com/gcginc/allied/product/marine_boat/Round_Multi-Conductor_Marine_Cable",
+  "page": "https://www.awcwire.com/cobra-wire-and-cable/boat-cable-ul-1426-round",
+  "size": [
+   300,
+   300
+  ],
+  "studio": true
+ },
+ "cobra-x-flex-power-cable": {
+  "file": "/photos/products/cobra-x-flex-power-cable-5f14b70d.webp",
+  "image": "https://res.cloudinary.com/gcginc/f_auto/allied/product/marine_boat/XFlexMarineBatteryCable",
+  "page": "https://www.awcwire.com/cobra-wire-and-cable/x-flex",
+  "size": [
+   351,
+   400
+  ],
+  "studio": true
+ },
  "dakota-lithium-12v-100ah-group-24": {
   "file": "/photos/products/dakota-lithium-12v-100ah-group-24-b2d88ca9.webp",
   "image": "https://dakotalithium.com/cdn/shop/files/DL-10012-G24-1.png?v=1793202813&width=1920",
@@ -296,6 +555,66 @@
   "size": [
    1141,
    967
+  ],
+  "studio": true
+ },
+ "dock-edge-dockushion": {
+  "file": "/photos/products/dock-edge-dockushion-c7971158.webp",
+  "image": "https://dockedge.com/wp-content/uploads/sites/3/2018/03/DocKushionLg.jpg",
+  "page": "https://dockedge.com/product/dockushion-large/",
+  "size": [
+   685,
+   694
+  ],
+  "studio": true
+ },
+ "dock-edge-fenders-buoys-and-covers": {
+  "file": "/photos/products/dock-edge-fenders-buoys-and-covers-3c1e8373.webp",
+  "image": "https://dockedge.com/wp-content/uploads/sites/3/2018/04/TwinEyeRibbed.jpg",
+  "page": "https://dockedge.com/product/twin-eye-ribbed-fenders/",
+  "size": [
+   692,
+   520
+  ],
+  "studio": true
+ },
+ "dock-edge-mooring-whips": {
+  "file": "/photos/products/dock-edge-mooring-whips-e940daed.webp",
+  "image": "https://dockedge.com/wp-content/uploads/sites/3/2018/04/3200-F.jpg",
+  "page": "https://dockedge.com/product/premium-mooring-whips/",
+  "size": [
+   700,
+   700
+  ],
+  "studio": false
+ },
+ "dock-edge-pvc-edge-bumpers": {
+  "file": "/photos/products/dock-edge-pvc-edge-bumpers-dc16351a.webp",
+  "image": "https://dockedge.com/wp-content/uploads/sites/3/2018/03/DE1002F.jpg",
+  "page": "https://dockedge.com/product/double-d/",
+  "size": [
+   482,
+   476
+  ],
+  "studio": true
+ },
+ "dock-edge-solar-dock-and-deck-lights": {
+  "file": "/photos/products/dock-edge-solar-dock-and-deck-lights-c412748d.webp",
+  "image": "https://dockedge.com/wp-content/uploads/sites/3/2019/10/DE96310F.jpg",
+  "page": "https://dockedge.com/product/dock-deck-light-thin/",
+  "size": [
+   694,
+   557
+  ],
+  "studio": true
+ },
+ "dometic-8100-series-masterflush": {
+  "file": "/photos/products/dometic-8100-series-masterflush-fcbf1aa1.webp",
+  "image": "https://www.dometic.com/media/catalog/product/3/5/35053-primary_1.png",
+  "page": "https://www.dometic.com/en-us/product/dometic-masterflush-8120-12v-macerator-toilet-with-dfst-flush-panel-9600015974",
+  "size": [
+   1136,
+   1319
   ],
   "studio": true
  },
@@ -309,6 +628,136 @@
   ],
   "studio": true
  },
+ "dutton-lainson-couplers": {
+  "file": "/photos/products/dutton-lainson-couplers-9beb0aed.webp",
+  "image": "https://www.dutton-lainson.com/prodimages/lg23900.jpg",
+  "page": "https://www.dutton-lainson.com/categories.php?cat=33",
+  "size": [
+   800,
+   579
+  ],
+  "studio": true
+ },
+ "dutton-lainson-pulling-winches": {
+  "file": "/photos/products/dutton-lainson-pulling-winches-948d9773.webp",
+  "image": "https://www.dutton-lainson.com/prodimages/lg17021.jpg",
+  "page": "https://www.dutton-lainson.com/products.php?cat=17",
+  "size": [
+   800,
+   549
+  ],
+  "studio": true
+ },
+ "dutton-lainson-strongarm-electric-winches": {
+  "file": "/photos/products/dutton-lainson-strongarm-electric-winches-f3c55b55.webp",
+  "image": "https://www.dutton-lainson.com/prodimages/lg25500.jpg",
+  "page": "https://www.dutton-lainson.com/products.php?cat=16",
+  "size": [
+   800,
+   718
+  ],
+  "studio": true
+ },
+ "dutton-lainson-tongue-jacks": {
+  "file": "/photos/products/dutton-lainson-tongue-jacks-9b7f5a8e.webp",
+  "image": "https://www.dutton-lainson.com/prodimages/lg22457.jpg",
+  "page": "https://www.dutton-lainson.com/products.php?cat=35",
+  "size": [
+   430,
+   800
+  ],
+  "studio": true
+ },
+ "epifanes-clear-varnish": {
+  "file": "/photos/products/epifanes-clear-varnish-62a38a7a.webp",
+  "image": "https://www.epifanes.nl/UserFiles/products/45/607e7696714a8.jpg",
+  "page": "https://www.epifanes.nl/uk/the-epifanes-range-of-paints-amp-varnishes/yachting/clear-finishes/epifanes-bootlak-blank-vernis-met-extra-uv-filter-45",
+  "size": [
+   555,
+   735
+  ],
+  "studio": true
+ },
+ "epifanes-poly-urethane-clear": {
+  "file": "/photos/products/epifanes-poly-urethane-clear-2877b989.webp",
+  "image": "https://www.epifanes.nl/UserFiles/products/55/581c6d23661b9.jpg",
+  "page": "https://www.epifanes.nl/uk/the-epifanes-range-of-paints-amp-varnishes/yachting/clear-finishes/epifanes-poly-urethane-jachtlak-hoogglans-blank-met-uv-filter-55",
+  "size": [
+   393,
+   718
+  ],
+  "studio": true
+ },
+ "epifanes-pp-varnish-extra": {
+  "file": "/photos/products/epifanes-pp-varnish-extra-5c2e9036.webp",
+  "image": "https://www.epifanes.nl/UserFiles/products/57/584e847271fc4.jpg",
+  "page": "https://www.epifanes.nl/uk/the-epifanes-range-of-paints-amp-varnishes/yachting/clear-finishes/epifanes-pp-vernis-extra-met-uv-filter-57",
+  "size": [
+   649,
+   692
+  ],
+  "studio": true
+ },
+ "epifanes-primers-fillers-and-thinners": {
+  "file": "/photos/products/epifanes-primers-fillers-and-thinners-0f42516c.webp",
+  "image": "https://www.epifanes.nl/UserFiles/products/38/581b33d67ad42.jpg",
+  "page": "https://www.epifanes.nl/uk/the-epifanes-range-of-paints-amp-varnishes/yachting/primers/epifanes-multi-marine-primer-38",
+  "size": [
+   546,
+   732
+  ],
+  "studio": true
+ },
+ "epifanes-rubbed-effect-varnish": {
+  "file": "/photos/products/epifanes-rubbed-effect-varnish-2addf00b.webp",
+  "image": "https://www.epifanes.nl/UserFiles/products/52/595f4e6ecc422.jpg",
+  "page": "https://www.epifanes.nl/uk/the-epifanes-range-of-paints-amp-varnishes/yachting/clear-finishes/epifanes-eiglans-blank-52",
+  "size": [
+   562,
+   762
+  ],
+  "studio": true
+ },
+ "epifanes-teak-maintenance-and-cleaning": {
+  "file": "/photos/products/epifanes-teak-maintenance-and-cleaning-c4bae460.webp",
+  "image": "https://www.epifanes.nl/UserFiles/products/148/595e016b0b8cd.jpg",
+  "page": "https://www.epifanes.nl/uk/the-epifanes-range-of-paints-amp-varnishes/yachting/various-other-products/epifanes-teak-o-bello-148",
+  "size": [
+   256,
+   650
+  ],
+  "studio": true
+ },
+ "epifanes-woodfinish-gloss": {
+  "file": "/photos/products/epifanes-woodfinish-gloss-a12274b1.webp",
+  "image": "https://www.epifanes.nl/UserFiles/products/47/581b1554254e2.jpg",
+  "page": "https://www.epifanes.nl/uk/the-epifanes-range-of-paints-amp-varnishes/yachting/clear-finishes/epifanes-hardhoutolievernis-met-uv-filter-47",
+  "size": [
+   562,
+   762
+  ],
+  "studio": true
+ },
+ "epifanes-woodfinish-matte": {
+  "file": "/photos/products/epifanes-woodfinish-matte-195e2a6c.webp",
+  "image": "https://www.epifanes.nl/UserFiles/products/180/5abb917856794.png",
+  "page": "https://www.epifanes.nl/uk/the-epifanes-range-of-paints-amp-varnishes/yachting/clear-finishes/epifanes-woodfinish-matte-180",
+  "size": [
+   561,
+   761
+  ],
+  "studio": true
+ },
+ "epifanes-yacht-paints": {
+  "file": "/photos/products/epifanes-yacht-paints-084500bb.webp",
+  "image": "https://www.epifanes.nl/UserFiles/products/81/68b9733d4ff4e.png",
+  "page": "https://www.epifanes.nl/uk/the-epifanes-range-of-paints-amp-varnishes/yachting/paints/epifanes-bootlak-kleuren-81",
+  "size": [
+   537,
+   735
+  ],
+  "studio": true
+ },
  "extreme-max-boattector-fender": {
   "file": "/photos/products/extreme-max-boattector-fender-19dbd8bb.webp",
   "image": "https://www.extrememax.com/v/vspfiles/photos/3006.7291-2T.jpg",
@@ -316,6 +765,16 @@
   "size": [
    427,
    579
+  ],
+  "studio": true
+ },
+ "ez-steer-universal-system": {
+  "file": "/photos/products/ez-steer-universal-system-93cc363d.webp",
+  "image": "https://ezsteer.com/wp-content/uploads/sites/24/2024/08/EZ500X0-render-transparent.png",
+  "page": "https://ezsteer.com/ez-steer-universal-system/",
+  "size": [
+   939,
+   966
   ],
   "studio": true
  },
@@ -339,6 +798,16 @@
   ],
   "studio": true
  },
+ "full-throttle-enforcer-2-rider-towable": {
+  "file": "/photos/products/full-throttle-enforcer-2-rider-towable-f5aba5b8.webp",
+  "image": "https://cdn.shopify.com/s/files/1/0739/0520/9631/files/302200-100-002-21.jpg",
+  "page": "https://www.fullthrottlewatersports.com/products/enforcer-2-rider-towable-tube",
+  "size": [
+   1159,
+   1200
+  ],
+  "studio": true
+ },
  "full-throttle-infant-baby-safe": {
   "file": "/photos/products/full-throttle-infant-baby-safe-a7f6e02d.webp",
   "image": "http://www.fullthrottlewatersports.com/cdn/shop/files/104000-200-000-14.jpg?v=1700683093",
@@ -349,6 +818,16 @@
   ],
   "studio": true
  },
+ "full-throttle-little-dippers-life-jacket": {
+  "file": "/photos/products/full-throttle-little-dippers-life-jacket-fe933085.webp",
+  "image": "https://cdn.shopify.com/s/files/1/0739/0520/9631/files/104400-105-001-22.jpg",
+  "page": "https://www.fullthrottlewatersports.com/products/little-dippers-life-jacket",
+  "size": [
+   1188,
+   1022
+  ],
+  "studio": true
+ },
  "full-throttle-rapid-dry-flex-back": {
   "file": "/photos/products/full-throttle-rapid-dry-flex-back-d01b0a52.webp",
   "image": "http://www.fullthrottlewatersports.com/cdn/shop/files/142500-500-XXX-26_2000x2000_8f57bb5d-d841-4d75-ac4a-935ca64fbdbe.jpg?v=1775153770",
@@ -356,6 +835,16 @@
   "size": [
    1177,
    1596
+  ],
+  "studio": true
+ },
+ "full-throttle-water-buddies-life-vest": {
+  "file": "/photos/products/full-throttle-water-buddies-life-vest-68aa6ed6.webp",
+  "image": "https://cdn.shopify.com/s/files/1/0739/0520/9631/files/104300-200-001-15.jpg",
+  "page": "https://www.fullthrottlewatersports.com/products/water-buddies-life-jacket",
+  "size": [
+   679,
+   1200
   ],
   "studio": true
  },
@@ -439,6 +928,16 @@
   ],
   "studio": true
  },
+ "gyeon-q2r-gelcoat": {
+  "file": "/photos/products/gyeon-q2r-gelcoat-d24fab19.webp",
+  "image": "https://gyeon.co/wp-content/uploads/2020/10/productmain_1700x1645px_q2rgelcoat_2x200ml_2020.png",
+  "page": "https://gyeon.co/product/gelcoat/",
+  "size": [
+   1582,
+   1271
+  ],
+  "studio": true
+ },
  "hubbell-hbl303ss-hull-inlet": {
   "file": "/photos/products/hubbell-hbl303ss-hull-inlet-745e1230.webp",
   "image": "https://hubbellcdn.com/prodimage300/WBP_HBL303SS_PRODIMAGE_300.webp",
@@ -469,6 +968,116 @@
   ],
   "studio": true
  },
+ "intellisteer-wireless-steering": {
+  "file": "/photos/products/intellisteer-wireless-steering-749ed2ec.webp",
+  "image": "https://octopusdrives.com/wp-content/uploads/sites/8/2023/04/type-st-preview.jpg",
+  "page": "https://octopusdrives.com/products/intellisteer-by-octopus/",
+  "size": [
+   770,
+   587
+  ],
+  "studio": true
+ },
+ "jabsco-35440-series-blowers": {
+  "file": "/photos/products/jabsco-35440-series-blowers-539c04d0.webp",
+  "image": "https://www.xylem.com/siteassets/brand/jabsco/product-images/jabsco-ventilation-blowers-01-465x465.jpg",
+  "page": "https://www.xylem.com/en-us/products--services/pumps-packaged-pump-systems/pumping-accessories/jabsco-accessories/blowers/ventilation-blowers/",
+  "size": [
+   304,
+   363
+  ],
+  "studio": true
+ },
+ "jabsco-37010-electric-toilet": {
+  "file": "/photos/products/jabsco-37010-electric-toilet-b3bd311f.webp",
+  "image": "https://www.xylem.com/siteassets/brand/jabsco/product-images/electric-toilet-main-465x465.jpg",
+  "page": "https://www.xylem.com/en-us/products--services/pumps-packaged-pump-systems/packaged-solutions/marine-toilets/electric-marine-toilet/",
+  "size": [
+   388,
+   384
+  ],
+  "studio": true
+ },
+ "jabsco-deluxe-flush-electric-toilet": {
+  "file": "/photos/products/jabsco-deluxe-flush-electric-toilet-69b40243.webp",
+  "image": "https://www.xylem.com/siteassets/brand/jabsco/product-images/deluxe-flush-main-465x465.jpg",
+  "page": "https://www.xylem.com/en-us/products--services/pumps-packaged-pump-systems/packaged-solutions/marine-toilets/deluxe-flush-electric-marine-toilet/",
+  "size": [
+   335,
+   362
+  ],
+  "studio": true
+ },
+ "jabsco-diaphragm-and-motor-pump-units": {
+  "file": "/photos/products/jabsco-diaphragm-and-motor-pump-units-e05a6be1.webp",
+  "image": "https://www.xylem.com/siteassets/brand/jabsco/product-images/ac-motor-fip-unit-6050-465x465.jpg",
+  "page": "https://www.xylem.com/en-us/products--services/pumps-packaged-pump-systems/pumps/positive-displacement-pumps2/flexible-impeller-pumps/ac-motor-flexible-impeller-pump-unit/",
+  "size": [
+   423,
+   325
+  ],
+  "studio": true
+ },
+ "jabsco-flexible-impeller-pumps": {
+  "file": "/photos/products/jabsco-flexible-impeller-pumps-666bda25.webp",
+  "image": "https://www.xylem.com/siteassets/brand/jabsco/product-images/28-series-main-465x465-r2.jpeg",
+  "page": "https://www.xylem.com/en-us/products--services/pumps-packaged-pump-systems/pumps/positive-displacement-pumps2/flexible-impeller-pumps/28-series-stainless-steel-flexible-impeller-pump/",
+  "size": [
+   274,
+   223
+  ],
+  "studio": true
+ },
+ "jabsco-hotshot-3-washdown-pump": {
+  "file": "/photos/products/jabsco-hotshot-3-washdown-pump-7eafcb12.webp",
+  "image": "https://www.xylem.com/siteassets/brand/jabsco/product-images/hotshot-3-main-465x465.jpg",
+  "page": "https://www.xylem.com/en-us/products--services/pumps-packaged-pump-systems/pumps/positive-displacement-pumps2/diaphragm/hotshot-series/",
+  "size": [
+   458,
+   255
+  ],
+  "studio": true
+ },
+ "jabsco-hotshot-hd4-washdown-kit": {
+  "file": "/photos/products/jabsco-hotshot-hd4-washdown-kit-71b92897.webp",
+  "image": "https://www.xylem.com/siteassets/brand/jabsco/product-images/hotshot-hd4-components-main-465x465.jpg",
+  "page": "https://www.xylem.com/en-us/products--services/pumps-packaged-pump-systems/pumps/positive-displacement-pumps2/diaphragm/hotshot-series/",
+  "size": [
+   465,
+   310
+  ],
+  "studio": true
+ },
+ "jabsco-hotshot-hd5-washdown-kit": {
+  "file": "/photos/products/jabsco-hotshot-hd5-washdown-kit-da140960.webp",
+  "image": "https://www.xylem.com/siteassets/brand/jabsco/product-images/hotshot-hd5-main-465x465.jpg",
+  "page": "https://www.xylem.com/en-us/products--services/pumps-packaged-pump-systems/pumps/positive-displacement-pumps2/diaphragm/hotshot-series/",
+  "size": [
+   457,
+   297
+  ],
+  "studio": true
+ },
+ "jabsco-hotshot-hd6-washdown-kit": {
+  "file": "/photos/products/jabsco-hotshot-hd6-washdown-kit-1ea931e3.webp",
+  "image": "https://www.xylem.com/siteassets/brand/jabsco/product-images/hotshot-hd6-main-465x465.jpg",
+  "page": "https://www.xylem.com/en-us/products--services/pumps-packaged-pump-systems/pumps/positive-displacement-pumps2/diaphragm/hotshot-series/",
+  "size": [
+   465,
+   302
+  ],
+  "studio": true
+ },
+ "jabsco-lite-flush-electric-toilet": {
+  "file": "/photos/products/jabsco-lite-flush-electric-toilet-46401303.webp",
+  "image": "https://www.xylem.com/siteassets/brand/jabsco/product-images/lite-flush-main-465x465.jpg",
+  "page": "https://www.xylem.com/en-us/products--services/pumps-packaged-pump-systems/packaged-solutions/marine-toilets/lite-flush-marine-toilet/",
+  "size": [
+   256,
+   441
+  ],
+  "studio": true
+ },
  "jabsco-quiet-flush-e2-electric-toilet": {
   "file": "/photos/products/jabsco-quiet-flush-e2-electric-toilet-07e9089b.webp",
   "image": "https://www.xylem.com/siteassets/brand/jabsco/product-images/qfe2-regular-left-465x465.jpg",
@@ -476,6 +1085,16 @@
   "size": [
    428,
    371
+  ],
+  "studio": true
+ },
+ "jabsco-twist-n-lock-manual-toilet": {
+  "file": "/photos/products/jabsco-twist-n-lock-manual-toilet-02ac8d72.webp",
+  "image": "https://www.xylem.com/siteassets/brand/jabsco/product-images/twist-n-lock-main-465x465-r2.jpg",
+  "page": "https://www.xylem.com/en-us/products--services/pumps-packaged-pump-systems/packaged-solutions/marine-toilets/twist-n-lock-manual-marine-toilet/",
+  "size": [
+   379,
+   330
   ],
   "studio": true
  },
@@ -569,6 +1188,16 @@
   ],
   "studio": true
  },
+ "kent-a-m-33-all-clear-inflatable": {
+  "file": "/photos/products/kent-a-m-33-all-clear-inflatable-b34118d3.webp",
+  "image": "https://cdn.shopify.com/s/files/1/0813/9423/7733/products/132802-200-004-19.jpg",
+  "page": "https://www.kentsafetyproducts.com/products/a-m-33-all-clear-automatic-manual-inflatable-life-jacket",
+  "size": [
+   941,
+   1200
+  ],
+  "studio": true
+ },
  "kent-immersion-suits": {
   "file": "/photos/products/kent-immersion-suits-25e68d43.webp",
   "image": "http://www.kentsafetyproducts.com/cdn/shop/collections/KT_Collection_ImmersionSuits.jpg?v=1729272941",
@@ -609,6 +1238,56 @@
   ],
   "studio": true
  },
+ "kicker-km654-coaxial-speakers": {
+  "file": "/photos/products/kicker-km654-coaxial-speakers-26648bb5.webp",
+  "image": "https://www.kicker.com/app/products/marine/km_coaxials/p45_km654/images/product.jpg",
+  "page": "https://www.kicker.com/km-6-5-inch-4-ohm-coaxial",
+  "size": [
+   490,
+   489
+  ],
+  "studio": false
+ },
+ "le-tonkinois-vernis": {
+  "file": "/photos/products/le-tonkinois-vernis-4dcc18c4.webp",
+  "image": "https://www.le-tonkinois.com/files/cto_layout/img/Dose/neu_le-tonkinois-vernis-1-liter-gebinde_1000_1000_80_s.jpg",
+  "page": "https://www.le-tonkinois.com/home-en.html",
+  "size": [
+   907,
+   986
+  ],
+  "studio": true
+ },
+ "lenco-100-series-extreme-duty": {
+  "file": "/photos/products/lenco-100-series-extreme-duty-f864f513.webp",
+  "image": "https://images4.cmp.optimizely.com/assets/extreme+duty+XD+performance+dual+actuator+trim+tab+kit.png/Zz02MDc3YTU3YzA2MDAxMWVmODM0MDRlOWQwOWI2NjRhYg==",
+  "page": "https://lencomarine.navico.com/trim/100-series-trim-tab-kits/",
+  "size": [
+   552,
+   346
+  ],
+  "studio": true
+ },
+ "lenco-100-series-standard-mount": {
+  "file": "/photos/products/lenco-100-series-standard-mount-047d99b9.webp",
+  "image": "https://images3.cmp.optimizely.com/assets/standard+mount+trim+tab+kit.png/Zz02MWZlMWU4YTA2MDAxMWVmODkyNWNlOWQ3MjVmMWQ1YQ==",
+  "page": "https://lencomarine.navico.com/trim/100-series-trim-tab-kits/",
+  "size": [
+   411,
+   357
+  ],
+  "studio": true
+ },
+ "litime-12v-100ah-group-24-dual-purpose": {
+  "file": "/photos/products/litime-12v-100ah-group-24-dual-purpose-5041bd2c.webp",
+  "image": "https://cdn.shopify.com/s/files/1/0667/7220/5788/files/04.webp?v=1782380147",
+  "page": "https://www.litime.com/products/12v-100ah-group-24-dual-purpose-marine-battery",
+  "size": [
+   938,
+   997
+  ],
+  "studio": true
+ },
  "makita-9237c-polisher": {
   "file": "/photos/products/makita-9237c-polisher-b777a678.webp",
   "image": "https://cdn.makitatools.com/apps/cms/img/923/0f308fc8-cc70-4097-bc12-e78cad344553_9237c_p_500px.png?h=300",
@@ -619,6 +1298,96 @@
   ],
   "studio": true
  },
+ "martyr-hull-rudder-and-trim-tab-anodes": {
+  "file": "/photos/products/martyr-hull-rudder-and-trim-tab-anodes-d3014a4d.webp",
+  "image": "https://martyranodes.com/wp-content/uploads/sites/13/2020/04/CMDIVERMINIZ_1.jpg",
+  "page": "https://martyranodes.com/products/commercial/hull-anodes-commercial/hull-anodes-cmdivermini/",
+  "size": [
+   736,
+   506
+  ],
+  "studio": true
+ },
+ "martyr-magnesium-fresh-anodes": {
+  "file": "/photos/products/martyr-magnesium-fresh-anodes-e67a73e2.webp",
+  "image": "https://martyranodes.com/wp-content/uploads/sites/13/2021/03/CMY4060KITM.png",
+  "page": "https://martyranodes.com/products/pleasurecraft/inboard-outboard-sterndrive-anodes/yamaha/yamaha-mariner-anodes-kit-cmy4060kitm/",
+  "size": [
+   727,
+   761
+  ],
+  "studio": true
+ },
+ "martyr-outboard-anode-kits": {
+  "file": "/photos/products/martyr-outboard-anode-kits-5123f422.webp",
+  "image": "https://martyranodes.com/wp-content/uploads/sites/13/2020/04/CMY4060KITA-1.jpg",
+  "page": "https://martyranodes.com/products/pleasurecraft/inboard-outboard-sterndrive-anodes/yamaha/yamaha-mariner-anodes-kit-cmy4060kita/",
+  "size": [
+   900,
+   900
+  ],
+  "studio": false
+ },
+ "martyr-premium-aluminum-anodes": {
+  "file": "/photos/products/martyr-premium-aluminum-anodes-19834093.webp",
+  "image": "https://martyranodes.com/wp-content/uploads/sites/13/2019/08/CMX00-CMX09.jpg",
+  "page": "https://martyranodes.com/products/pleasurecraft/shaft-rudder-anodes/streamlined/streamlined-shaft-anodes-imperial/",
+  "size": [
+   627,
+   651
+  ],
+  "studio": true
+ },
+ "martyr-sterndrive-anode-kits": {
+  "file": "/photos/products/martyr-sterndrive-anode-kits-e7e2c134.webp",
+  "image": "https://martyranodes.com/wp-content/uploads/sites/13/2020/04/CMALPHAKITA-1.jpg",
+  "page": "https://martyranodes.com/products/anode-kits/featured-products-anode-kits/mercury-anode-kit-cmalphakita/",
+  "size": [
+   900,
+   900
+  ],
+  "studio": false
+ },
+ "martyr-streamlined-shaft-anodes": {
+  "file": "/photos/products/martyr-streamlined-shaft-anodes-19834093.webp",
+  "image": "https://martyranodes.com/wp-content/uploads/sites/13/2019/08/CMX00-CMX09.jpg",
+  "page": "https://martyranodes.com/products/pleasurecraft/shaft-rudder-anodes/streamlined/streamlined-shaft-anodes-imperial/",
+  "size": [
+   627,
+   651
+  ],
+  "studio": true
+ },
+ "martyr-zinc-traditional-anodes": {
+  "file": "/photos/products/martyr-zinc-traditional-anodes-a0106ec6.webp",
+  "image": "https://martyranodes.com/wp-content/uploads/sites/13/2021/03/CMY4050KITZ.png",
+  "page": "https://martyranodes.com/products/pleasurecraft/inboard-outboard-sterndrive-anodes/yamaha/yamaha-mariner-anodes-kit-cmy4050kitz/",
+  "size": [
+   741,
+   850
+  ],
+  "studio": true
+ },
+ "michigan-wheel-vortex-propeller": {
+  "file": "/photos/products/michigan-wheel-vortex-propeller-e4bdc5e0.webp",
+  "image": "https://www.miwheel.com/wp-content/uploads/2023/01/Vortex-Series-A-1.png",
+  "page": "https://www.miwheel.com/propellers/outboard/vortex/",
+  "size": [
+   1095,
+   1530
+  ],
+  "studio": true
+ },
+ "modus-gx-65-coaxial-speakers": {
+  "file": "/photos/products/modus-gx-65-coaxial-speakers-50e57515.webp",
+  "image": "https://cdn.shopify.com/s/files/1/0587/4647/0531/files/dw4royrfipfgz09hb5fn.png",
+  "page": "https://modusglobal.com/products/gx65b",
+  "size": [
+   1443,
+   1443
+  ],
+  "studio": true
+ },
  "modus-mx12-marine-receiver": {
   "file": "/photos/products/modus-mx12-marine-receiver-109a3ac3.webp",
   "image": "https://modusglobal.com/cdn/shop/files/xaxc1hk9hgjy2kleegqa.png?v=1774273343&width=1200",
@@ -626,6 +1395,16 @@
   "size": [
    1149,
    678
+  ],
+  "studio": true
+ },
+ "modus-mx23-marine-receiver": {
+  "file": "/photos/products/modus-mx23-marine-receiver-1bcb47c9.webp",
+  "image": "https://cdn.shopify.com/s/files/1/0587/4647/0531/files/rr1872sw6km8gtfiid2o.png",
+  "page": "https://modusglobal.com/products/mx23",
+  "size": [
+   1531,
+   902
   ],
   "studio": true
  },
@@ -659,12 +1438,52 @@
   ],
   "studio": true
  },
+ "modus-mzs-8-8msp-marine-coaxial-speakers": {
+  "file": "/photos/products/modus-mzs-8-8msp-marine-coaxial-speakers-4ae5707a.webp",
+  "image": "https://cdn.shopify.com/s/files/1/0587/4647/0531/files/lnjtofzw4xjjcwbsyonm.png",
+  "page": "https://modusglobal.com/products/mzs88msp",
+  "size": [
+   1507,
+   1508
+  ],
+  "studio": true
+ },
+ "mustang-survival-mit-100-convertible": {
+  "file": "/photos/products/mustang-survival-mit-100-convertible-af4725bd.webp",
+  "image": "https://cdn.shopify.com/s/files/1/0253/5273/2717/files/zaeqxc0lrha8ncgiuzl2_16ad5330-5f63-4bca-a780-e0d3ffb7ad0f.jpg",
+  "page": "https://mustangsurvival.com/products/mit-100-convertible-a-m-inflatable-pfd-md2030",
+  "size": [
+   1254,
+   1573
+  ],
+  "studio": true
+ },
+ "octopus-autopilot-drive-system": {
+  "file": "/photos/products/octopus-autopilot-drive-system-aba5c5f6.webp",
+  "image": "https://octopusdrives.com/wp-content/uploads/sites/8/2026/09/OC14SUBP1012-with-hoses-and-cylinder-Camera.jpg",
+  "page": "https://octopusdrives.com/products/new-hydraulic-linear-drives/",
+  "size": [
+   774,
+   494
+  ],
+  "studio": true
+ },
  "onyx-a-m-24-all-clear-inflatable": {
   "file": "/photos/products/onyx-a-m-24-all-clear-inflatable-199ed55d.webp",
   "image": "http://www.onyxoutdoor.com/cdn/shop/files/132200-100-004-20.jpg?v=1706192281",
   "page": "https://www.onyxoutdoor.com/products/a-m-24-all-clear-automatic-manual-inflatable-life-jacket",
   "size": [
    874,
+   1200
+  ],
+  "studio": true
+ },
+ "onyx-a-m-24-inflatable": {
+  "file": "/photos/products/onyx-a-m-24-inflatable-fdc7bebd.webp",
+  "image": "https://cdn.shopify.com/s/files/1/0669/0213/0946/files/132000-500-004-15.jpg",
+  "page": "https://www.onyxoutdoor.com/products/a-m-24-automatic-manual-inflatable-life-jacket",
+  "size": [
+   882,
    1200
   ],
   "studio": true
@@ -676,6 +1495,16 @@
   "size": [
    1185,
    865
+  ],
+  "studio": true
+ },
+ "onyx-air-span-breeze": {
+  "file": "/photos/products/onyx-air-span-breeze-f7ae2565.webp",
+  "image": "https://cdn.shopify.com/s/files/1/0669/0213/0946/files/123000-600-XXX-23.jpg",
+  "page": "https://www.onyxoutdoor.com/products/air-span-breeze-life-jacket",
+  "size": [
+   1537,
+   1590
   ],
   "studio": true
  },
@@ -759,6 +1588,96 @@
   ],
   "studio": true
  },
+ "perko-battery-switches": {
+  "file": "/photos/products/perko-battery-switches-48e7de2a.webp",
+  "image": "https://www.perko.com/images/catalog/product/xl/Fig%208521%203%20Qtr%20Front.jpg",
+  "page": "https://www.perko.com/catalog/battery_switches/1085/dual_battery_selector_switch/",
+  "size": [
+   1525,
+   1242
+  ],
+  "studio": true
+ },
+ "perko-fuel-system-components": {
+  "file": "/photos/products/perko-fuel-system-components-d1dd5a34.webp",
+  "image": "https://www.perko.com/images/catalog/product/xl/Fig%201408%20Black%20(3%20Qtr%20Right).jpg",
+  "page": "https://www.perko.com/catalog/fuel_system_components/1140/epa_compliant_pressure_relief_fuel_fill_with_new_flip_top_cap_design_-_angled_neck/",
+  "size": [
+   578,
+   742
+  ],
+  "studio": true
+ },
+ "perko-lightship-series": {
+  "file": "/photos/products/perko-lightship-series-94d2e55c.webp",
+  "image": "https://www.perko.com/images/catalog/product/xl/Lightship%20100%20White%20Flood%20(Front).jpg",
+  "page": "https://www.perko.com/catalog/navigation_lights_under_20_meters/1216/high_performance_led_floodlight_-_lightship_100/",
+  "size": [
+   1494,
+   1034
+  ],
+  "studio": true
+ },
+ "perko-navigation-lights": {
+  "file": "/photos/products/perko-navigation-lights-a852a5a0.webp",
+  "image": "https://www.perko.com/images/catalog/product/xl/Fig%200618%20Black%20(Green-On).jpg",
+  "page": "https://www.perko.com/catalog/navigation_lights_under_20_meters/1151/led_side_lights/",
+  "size": [
+   1458,
+   677
+  ],
+  "studio": true
+ },
+ "perko-seacocks-thru-hulls-and-strainers": {
+  "file": "/photos/products/perko-seacocks-thru-hulls-and-strainers-d3b0b06a.webp",
+  "image": "https://www.perko.com/images/catalog/product/xl/Fig%200835.jpg",
+  "page": "https://www.perko.com/catalog/underwater_hardware/196/seacock_-_ball_valve_design/",
+  "size": [
+   990,
+   1371
+  ],
+  "studio": true
+ },
+ "perko-searchlights": {
+  "file": "/photos/products/perko-searchlights-4b8ec480.webp",
+  "image": "https://www.perko.com/images/catalog/product/xl/Fig%201901%20(L).jpg",
+  "page": "https://www.perko.com/catalog/searchlights/792/solar_ray_searchlight_-_1900_series/",
+  "size": [
+   1105,
+   1425
+  ],
+  "studio": true
+ },
+ "pettit-captains-varnish-1015": {
+  "file": "/photos/products/pettit-captains-varnish-1015-644f4ce4.webp",
+  "image": "https://cdn.shopify.com/s/files/1/0814/3349/3728/files/7231_cd145eae-dac7-46ec-9f47-c61ab44627ee.png",
+  "page": "https://www.pettitpaint.com/products/captains-varnish",
+  "size": [
+   625,
+   729
+  ],
+  "studio": true
+ },
+ "pettit-flagship-high-build-varnish-2015": {
+  "file": "/photos/products/pettit-flagship-high-build-varnish-2015-2bd7beeb.webp",
+  "image": "https://cdn.shopify.com/s/files/1/0814/3349/3728/files/7231_5e6220a6-6b52-4056-9fc3-b77dbb108a01.png",
+  "page": "https://www.pettitpaint.com/products/flagship-high-build-varnish",
+  "size": [
+   731,
+   852
+  ],
+  "studio": true
+ },
+ "pi-switch-programmable-switch": {
+  "file": "/photos/products/pi-switch-programmable-switch-1066d26c.webp",
+  "image": "https://ideasthatfloat.com/wp-content/uploads/2026/06/pi-switch-sq.png",
+  "page": "https://ideasthatfloat.com/",
+  "size": [
+   432,
+   852
+  ],
+  "studio": true
+ },
  "polyform-a-series-buoys": {
   "file": "/photos/products/polyform-a-series-buoys-0d9ddac5.webp",
   "image": "http://polyformus.com/cdn/shop/products/Polyform-A2-SF-navytop-white.jpg?crop=center&height=1200&v=1696078312&width=1200",
@@ -829,6 +1748,26 @@
   ],
   "studio": true
  },
+ "raritan-phii-toilet": {
+  "file": "/photos/products/raritan-phii-toilet-7610de79.webp",
+  "image": "https://www.raritaneng.com/media/cache/sylius_shop_product_original/34/73/8cae02183bd63d9054a620142e25.jpg",
+  "page": "https://www.raritaneng.com/en_US/products/404phii",
+  "size": [
+   498,
+   482
+  ],
+  "studio": true
+ },
+ "raritan-seaera-toilet": {
+  "file": "/photos/products/raritan-seaera-toilet-843d4b88.webp",
+  "image": "https://www.raritaneng.com/media/cache/sylius_shop_product_original/./fileslibrary/desktop/products/222/SeaEra_integral.jpg",
+  "page": "https://www.raritaneng.com/en_US/products/seaera",
+  "size": [
+   500,
+   500
+  ],
+  "studio": true
+ },
  "recmar-marine-engine-spare-parts": {
   "file": "/photos/products/recmar-marine-engine-spare-parts-b16375ac.webp",
   "image": "https://recmarineparts.com/wp-content/uploads/2026/02/recmar-product-line-high-quality-marine-spare-parts.jpg",
@@ -839,6 +1778,66 @@
   ],
   "studio": false
  },
+ "ritchie-magnetic-compasses": {
+  "file": "/photos/products/ritchie-magnetic-compasses-213afb1b.webp",
+  "image": "https://www.ritchienavigation.com/wp-content/uploads/2019/01/TR-35.jpg",
+  "page": "https://www.ritchienavigation.com/product/trek-flush-mount-tr-35/",
+  "size": [
+   1200,
+   1073
+  ],
+  "studio": true
+ },
+ "rocna-mk-ii-anchor": {
+  "file": "/photos/products/rocna-mk-ii-anchor-ea4a2d26.webp",
+  "image": "https://cmpgroup.net/wp-content/uploads/2023/05/rocna-mk-2-launch_website.jpg",
+  "page": "https://cmpgroup.net/?p=4344",
+  "size": [
+   1080,
+   600
+  ],
+  "studio": false
+ },
+ "rule-202k-portable-aerator-kit": {
+  "file": "/photos/products/rule-202k-portable-aerator-kit-966b357b.webp",
+  "image": "https://www.xylem.com/siteassets/brand/rule/product-images/202k.jpg.jpg",
+  "page": "https://www.xylem.com/en-us/products--services/pumps-packaged-pump-systems/packaged-solutions/live-bait-circulation-systems/202k-portable-aerator-kit/",
+  "size": [
+   300,
+   683
+  ],
+  "studio": true
+ },
+ "rule-209b-livewell-baitwell-pump-1600-gph": {
+  "file": "/photos/products/rule-209b-livewell-baitwell-pump-1600-gph-923cb957.webp",
+  "image": "https://www.xylem.com/siteassets/brand/rule/product-images/tournament-series-bronze-base-465x465.jpg",
+  "page": "https://www.xylem.com/en-us/products--services/pumps-packaged-pump-systems/packaged-solutions/live-bait-circulation-systems/tournament-series-livewell-pumps/",
+  "size": [
+   307,
+   408
+  ],
+  "studio": true
+ },
+ "rule-20sa-automatic-bilge-pump-800-gph": {
+  "file": "/photos/products/rule-20sa-automatic-bilge-pump-800-gph-67a24bf3.webp",
+  "image": "https://www.xylem.com/siteassets/brand/rule/product-images/500-auto-bilge-pump-main-465x465-1.jpg",
+  "page": "https://www.xylem.com/en-us/products--services/pumps-packaged-pump-systems/pumps/submersible-pumps/bilge-pumps/automatic-bilge-pumps/",
+  "size": [
+   326,
+   339
+  ],
+  "studio": true
+ },
+ "rule-25sa-automatic-bilge-pump": {
+  "file": "/photos/products/rule-25sa-automatic-bilge-pump-67a24bf3.webp",
+  "image": "https://www.xylem.com/siteassets/brand/rule/product-images/500-auto-bilge-pump-main-465x465-1.jpg",
+  "page": "https://www.xylem.com/en-us/products--services/pumps-packaged-pump-systems/pumps/submersible-pumps/bilge-pumps/automatic-bilge-pumps/",
+  "size": [
+   326,
+   339
+  ],
+  "studio": true
+ },
  "rule-27sa-automatic-bilge-pump-1100-gph": {
   "file": "/photos/products/rule-27sa-automatic-bilge-pump-1100-gph-67a24bf3.webp",
   "image": "https://www.xylem.com/siteassets/brand/rule/product-images/500-auto-bilge-pump-main-465x465-1.jpg",
@@ -846,6 +1845,56 @@
   "size": [
    326,
    339
+  ],
+  "studio": true
+ },
+ "rule-3700-gph-standard-bilge-pump": {
+  "file": "/photos/products/rule-3700-gph-standard-bilge-pump-0a685517.webp",
+  "image": "https://www.xylem.com/siteassets/brand/rule/product-images/360-std-bilge-main-465x465-1.jpg",
+  "page": "https://www.xylem.com/en-us/products--services/pumps-packaged-pump-systems/pumps/submersible-pumps/bilge-pumps/standard-bilge-pumps/",
+  "size": [
+   367,
+   368
+  ],
+  "studio": true
+ },
+ "rule-53s-automatic-bilge-pump-2000-gph": {
+  "file": "/photos/products/rule-53s-automatic-bilge-pump-2000-gph-67a24bf3.webp",
+  "image": "https://www.xylem.com/siteassets/brand/rule/product-images/500-auto-bilge-pump-main-465x465-1.jpg",
+  "page": "https://www.xylem.com/en-us/products--services/pumps-packaged-pump-systems/pumps/submersible-pumps/bilge-pumps/automatic-bilge-pumps/",
+  "size": [
+   326,
+   339
+  ],
+  "studio": true
+ },
+ "rule-601-livewell-pump-500-gph": {
+  "file": "/photos/products/rule-601-livewell-pump-500-gph-4d90301d.webp",
+  "image": "https://www.xylem.com/siteassets/brand/rule/product-images/livewell-straight-seacock-main-465x465-r2.jpg",
+  "page": "https://www.xylem.com/en-us/products--services/pumps-packaged-pump-systems/packaged-solutions/live-bait-circulation-systems/livewell-pump-series-product-page/",
+  "size": [
+   337,
+   393
+  ],
+  "studio": true
+ },
+ "rule-605-livewell-pump-1100-gph": {
+  "file": "/photos/products/rule-605-livewell-pump-1100-gph-4d90301d.webp",
+  "image": "https://www.xylem.com/siteassets/brand/rule/product-images/livewell-straight-seacock-main-465x465-r2.jpg",
+  "page": "https://www.xylem.com/en-us/products--services/pumps-packaged-pump-systems/packaged-solutions/live-bait-circulation-systems/livewell-pump-series-product-page/",
+  "size": [
+   337,
+   393
+  ],
+  "studio": true
+ },
+ "rule-bilge-pump-float-switches": {
+  "file": "/photos/products/rule-bilge-pump-float-switches-bbe7666c.webp",
+  "image": "https://www.xylem.com/siteassets/brand/rule/product-images/rule-a-matic-465x465-1.jpg",
+  "page": "https://www.xylem.com/en-us/products--services/pumps-packaged-pump-systems/pumping-accessories/rule-accessories/general-accessories/bilge-pump-float-switches/",
+  "size": [
+   437,
+   342
   ],
   "studio": true
  },
@@ -858,6 +1907,16 @@
    836
   ],
   "studio": true
+ },
+ "rule-evacuator-utility-pump": {
+  "file": "/photos/products/rule-evacuator-utility-pump-4cec6d88.webp",
+  "image": "https://www.xylem.com/siteassets/brand/rule/product-images/rule-evacuator-main-465x465.jpg",
+  "page": "https://www.xylem.com/en-us/products--services/pumps-packaged-pump-systems/pumps/submersible-pumps/submersible-dewatering-pumps/evacuator/",
+  "size": [
+   465,
+   410
+  ],
+  "studio": false
  },
  "rule-livewell-pump-series-601-603-605": {
   "file": "/photos/products/rule-livewell-pump-series-601-603-605-7e7a497b.webp",
@@ -879,6 +1938,16 @@
   ],
   "studio": true
  },
+ "rule-mate-rm1500a-rm2000a": {
+  "file": "/photos/products/rule-mate-rm1500a-rm2000a-3d42e56a.webp",
+  "image": "https://www.xylem.com/siteassets/brand/rule/product-images/rule-mate-main-465x465-1.jpg",
+  "page": "https://www.xylem.com/en-us/products--services/pumps-packaged-pump-systems/pumps/submersible-pumps/bilge-pumps/bilge-pump-rulemate-automatic/",
+  "size": [
+   460,
+   377
+  ],
+  "studio": true
+ },
  "rule-standard-bilge-pump-500-to-1100-gph": {
   "file": "/photos/products/rule-standard-bilge-pump-500-to-1100-gph-0a685517.webp",
   "image": "https://www.xylem.com/siteassets/brand/rule/product-images/360-std-bilge-main-465x465-1.jpg",
@@ -886,6 +1955,66 @@
   "size": [
    367,
    368
+  ],
+  "studio": true
+ },
+ "rupes-bigfoot-ibrid-hlr21-hlr15": {
+  "file": "/photos/products/rupes-bigfoot-ibrid-hlr21-hlr15-c5040701.webp",
+  "image": "https://www.rupes.com/wp-content/uploads/2023/11/9.HLR21-Battery-scaled.jpg",
+  "page": "https://www.rupes.com/product/random-orbital-polisher-bigfoot-hlr21-ibrid/",
+  "size": [
+   1492,
+   645
+  ],
+  "studio": true
+ },
+ "rupes-bigfoot-lh19e-with-xc-100": {
+  "file": "/photos/products/rupes-bigfoot-lh19e-with-xc-100-b806f134.webp",
+  "image": "https://www.rupes.com/wp-content/uploads/2020/01/rotary-polisher-LH19E.jpg",
+  "page": "https://www.rupes.com/product/angle-polisher-lh19e-bigfoot/",
+  "size": [
+   1167,
+   487
+  ],
+  "studio": true
+ },
+ "rupes-bigfoot-lhr15-mark-v-with-xc-300": {
+  "file": "/photos/products/rupes-bigfoot-lhr15-mark-v-with-xc-300-9670b624.webp",
+  "image": "https://www.rupes.com/wp-content/uploads/2024/09/LHR15-MarkV-STD-scaled.jpg",
+  "page": "https://www.rupes.com/product/random-orbital-polisher-bigfoot-lhr15-mark-v/",
+  "size": [
+   1460,
+   610
+  ],
+  "studio": true
+ },
+ "rupes-bigfoot-lhr21-mark-v-with-xf-500": {
+  "file": "/photos/products/rupes-bigfoot-lhr21-mark-v-with-xf-500-44d7f0f4.webp",
+  "image": "https://www.rupes.com/wp-content/uploads/2024/09/LHR21-MarkV-STD-scaled.jpg",
+  "page": "https://www.rupes.com/product/random-orbital-polisher-bigfoot-lhr21-mark-v/",
+  "size": [
+   1460,
+   610
+  ],
+  "studio": true
+ },
+ "rupes-marine-sanding": {
+  "file": "/photos/products/rupes-marine-sanding-706c689d.webp",
+  "image": "https://rupes-marine.com/wp-content/uploads/2026/06/WETDRYFINISH_MULTIHOLES_150mm-500x500-1.png",
+  "page": "https://rupes-marine.com/sanding-solutions/",
+  "size": [
+   428,
+   429
+  ],
+  "studio": true
+ },
+ "rupes-marine-xp-700-and-xp-900": {
+  "file": "/photos/products/rupes-marine-xp-700-and-xp-900-a9acd59d.webp",
+  "image": "https://www.rupes.com/wp-content/uploads/2025/02/Marine-XP-700-1.jpg",
+  "page": "https://www.rupes.com/product/marine-xp-700-nano-protection/",
+  "size": [
+   626,
+   1563
   ],
   "studio": true
  },
@@ -949,6 +2078,26 @@
   ],
   "studio": true
  },
+ "seaflo-11-series-1100-gph": {
+  "file": "/photos/products/seaflo-11-series-1100-gph-54dbdd57.webp",
+  "image": "https://www.seaflo.com/uploads/allimg/20221222/1-221222164355O1.png",
+  "page": "https://www.seaflo.com/index.php?m=home&c=View&a=index&aid=534",
+  "size": [
+   393,
+   421
+  ],
+  "studio": true
+ },
+ "seaflo-11-series-750-gph": {
+  "file": "/photos/products/seaflo-11-series-750-gph-54dbdd57.webp",
+  "image": "https://www.seaflo.com/uploads/allimg/20221222/1-221222164355O1.png",
+  "page": "https://seaflo.com/index.php?a=index&aid=533&c=View&m=home",
+  "size": [
+   393,
+   421
+  ],
+  "studio": true
+ },
  "shurflo-pro-blaster-ii-deluxe-4-0": {
   "file": "/photos/products/shurflo-pro-blaster-ii-deluxe-4-0-d3da3af9.webp",
   "image": "https://www.pentair.com/content/dam/extranet/spray-specialty/product-related/hypro_shurflo/shurflo/4248-153-E09.png",
@@ -969,6 +2118,56 @@
   ],
   "studio": true
  },
+ "smartplug-16a-32a-inlets-and-connectors": {
+  "file": "/photos/products/smartplug-16a-32a-inlets-and-connectors-67391b85.webp",
+  "image": "https://smartplug.com/wp-content/uploads/2026/08/32A-Connector-w-Inlet-.png",
+  "page": "https://smartplug.com/smartplug-combokit/",
+  "size": [
+   1006,
+   747
+  ],
+  "studio": true
+ },
+ "smartplug-28v-dc-power-system": {
+  "file": "/photos/products/smartplug-28v-dc-power-system-c24c835e.webp",
+  "image": "https://smartplug.com/wp-content/uploads/2026/09/MR28-RF28.png",
+  "page": "https://smartplug.com/28v-dc-power/",
+  "size": [
+   913,
+   494
+  ],
+  "studio": true
+ },
+ "smartplug-30-amp-combo-kit": {
+  "file": "/photos/products/smartplug-30-amp-combo-kit-9cd4fd5a.webp",
+  "image": "https://smartplug.com/wp-content/uploads/2026/09/Connector-30A-w-Stainless-Inlet.png",
+  "page": "https://smartplug.com/smartplug-combokit/",
+  "size": [
+   875,
+   679
+  ],
+  "studio": true
+ },
+ "smartplug-30a-inlet-15a-wall-plug-cordset": {
+  "file": "/photos/products/smartplug-30a-inlet-15a-wall-plug-cordset-ec924972.webp",
+  "image": "https://smartplug.com/wp-content/uploads/2026/09/15-AMP-30-AMP-4-DUAL-CONFIGURATION-SMARTPLUG-CORDSET-W-STANDARD-115VAC-WALL-SOCKET-END.png",
+  "page": "https://smartplug.com/15-amp-115v-30-amp-125v-4-cordset/",
+  "size": [
+   1024,
+   581
+  ],
+  "studio": true
+ },
+ "smartplug-50-amp-combo-kit-and-cordset": {
+  "file": "/photos/products/smartplug-50-amp-combo-kit-and-cordset-392adaaa.webp",
+  "image": "https://smartplug.com/wp-content/uploads/2026/09/Connector-50A-w-Stainless-Inlet.png",
+  "page": "https://smartplug.com/smartplug-combokit/",
+  "size": [
+   938,
+   673
+  ],
+  "studio": true
+ },
  "smartplug-50a-to-30a-adapter-c50044l530p": {
   "file": "/photos/products/smartplug-50a-to-30a-adapter-c50044l530p-9963c1d1.webp",
   "image": "https://smartplug.com/wp-content/uploads/2026/04/50A-SmartPlug-Female-Connector-to-30A-Male-Twist-type-Connector.png",
@@ -976,6 +2175,16 @@
   "size": [
    393,
    216
+  ],
+  "studio": true
+ },
+ "smartplug-dual-configuration-cordset-30a": {
+  "file": "/photos/products/smartplug-dual-configuration-cordset-30a-a7f68227.webp",
+  "image": "https://smartplug.com/wp-content/uploads/2026/09/30-AMP-25-DUAL-CONFIGURATION-SMARTPLUG-CORDSET-W-MARINA-PARK-POWER-END.png",
+  "page": "https://smartplug.com/dual-configuration-smartplug-cordset-w-shore-power-twist-type-connector/",
+  "size": [
+   1006,
+   656
   ],
   "studio": true
  },
@@ -1039,6 +2248,66 @@
   ],
   "studio": true
  },
+ "superior-coastal-surge-liferaft": {
+  "file": "/photos/products/superior-coastal-surge-liferaft-4c25df94.webp",
+  "image": "https://cdn.shopify.com/s/files/1/0186/5089/0304/products/SLE-COASTAL-wLOGO-WHITE.png",
+  "page": "https://superiorlifesaving.com/products/coastal-surge",
+  "size": [
+   1566,
+   1380
+  ],
+  "studio": true
+ },
+ "superior-halo-liferaft": {
+  "file": "/photos/products/superior-halo-liferaft-9dcf0e24.webp",
+  "image": "https://cdn.shopify.com/s/files/1/0186/5089/0304/products/HALO-SIDE-WEB-WHITEbg.png",
+  "page": "https://superiorlifesaving.com/products/halo",
+  "size": [
+   1303,
+   806
+  ],
+  "studio": true
+ },
+ "superior-halo-plus-liferaft": {
+  "file": "/photos/products/superior-halo-plus-liferaft-1ca3035b.webp",
+  "image": "https://cdn.shopify.com/s/files/1/0186/5089/0304/files/HALO_1.jpg",
+  "page": "https://superiorlifesaving.com/products/halo-1",
+  "size": [
+   1256,
+   1046
+  ],
+  "studio": true
+ },
+ "superior-offshore-stream-liferaft": {
+  "file": "/photos/products/superior-offshore-stream-liferaft-60c3da58.webp",
+  "image": "https://cdn.shopify.com/s/files/1/0186/5089/0304/products/SLE-OFFSHORE-wLOGO-WHITE.png",
+  "page": "https://superiorlifesaving.com/products/offshore-stream",
+  "size": [
+   1585,
+   1256
+  ],
+  "studio": true
+ },
+ "superior-wave-breaker-iso-liferaft": {
+  "file": "/photos/products/superior-wave-breaker-iso-liferaft-2c965c94.webp",
+  "image": "https://cdn.shopify.com/s/files/1/0186/5089/0304/products/SLE-BREAKER-EDIT-WHITE.png",
+  "page": "https://superiorlifesaving.com/products/wave-breaker-iso",
+  "size": [
+   1563,
+   1292
+  ],
+  "studio": true
+ },
+ "superior-wave-racer-iso-liferaft": {
+  "file": "/photos/products/superior-wave-racer-iso-liferaft-fffe98fd.webp",
+  "image": "https://cdn.shopify.com/s/files/1/0186/5089/0304/products/SLE-RACER-wLOGO-WHITE.png",
+  "page": "https://superiorlifesaving.com/products/wave-racer-iso",
+  "size": [
+   1576,
+   1264
+  ],
+  "studio": true
+ },
  "taylor-made-big-b-fender": {
   "file": "/photos/products/taylor-made-big-b-fender-99361d32.webp",
   "image": "https://www.taylormadeproducts.com/images/products/big-b.jpg",
@@ -1058,6 +2327,226 @@
    583
   ],
   "studio": false
+ },
+ "thetford-tecma-silence-plus-2g": {
+  "file": "/photos/products/thetford-tecma-silence-plus-2g-1f28ee6c.webp",
+  "image": "https://www.thetfordmarine.com/wp-content/uploads/2016/05/Silence-Plus-2G_Polyester-1.jpg",
+  "page": "https://www.thetfordmarine.com/us/product/silence-plus-2g/",
+  "size": [
+   800,
+   800
+  ],
+  "studio": false
+ },
+ "titan-anchor-rodes": {
+  "file": "/photos/products/titan-anchor-rodes-9e33d4c2.webp",
+  "image": "https://titanmarineproducts.com/wp-content/uploads/sites/2/2024/02/Titan-8-Plait-Strand-Anchor-Rode-Open-Pail.jpg",
+  "page": "https://titanmarineproducts.com/product/premium-anchor-rode-8-plait/",
+  "size": [
+   1289,
+   1280
+  ],
+  "studio": true
+ },
+ "titan-marine-shackles": {
+  "file": "/photos/products/titan-marine-shackles-bf4f9090.webp",
+  "image": "https://titanmarineproducts.com/wp-content/uploads/sites/2/2018/05/Hot-Dip-Galvanized-Shackles_Bow_Anchor_types.jpg",
+  "page": "https://titanmarineproducts.com/product/hot-dip-galvanized-shackles/",
+  "size": [
+   1405,
+   1482
+  ],
+  "studio": true
+ },
+ "titan-windlass-chain": {
+  "file": "/photos/products/titan-windlass-chain-86436a80.webp",
+  "image": "https://titanmarineproducts.com/wp-content/uploads/sites/2/2026/07/bbb-chain-view01.jpg",
+  "page": "https://titanmarineproducts.com/product/bbb-windlass-chain-g30/",
+  "size": [
+   1000,
+   305
+  ],
+  "studio": true
+ },
+ "trollmaster-pro-angler-wireless": {
+  "file": "/photos/products/trollmaster-pro-angler-wireless-17cf678c.webp",
+  "image": "https://trollmasters.com/wp-content/uploads/sites/23/2025/04/TrollMaster-ProAngler-kit.jpg",
+  "page": "https://trollmasters.com/wireless/trollmaster-pro-angler/",
+  "size": [
+   1414,
+   1369
+  ],
+  "studio": true
+ },
+ "turning-point-express-mach3-3-blade": {
+  "file": "/photos/products/turning-point-express-mach3-3-blade-a222cfc5.webp",
+  "image": "https://turningpointpropellers.com/PROPWIZARD/php/images/product/TP-Prop-Express%20Mach3-31-50-1.png",
+  "page": "https://turningpointpropellers.com/_CONTENT/express-stainless-steel-boat-propellers.php",
+  "size": [
+   450,
+   544
+  ],
+  "studio": true
+ },
+ "turning-point-express-mach3-9-9-to-74-hp": {
+  "file": "/photos/products/turning-point-express-mach3-9-9-to-74-hp-abab4a11.webp",
+  "image": "https://turningpointpropellers.com/PROPWIZARD/php/images/product/TP-Prop-Express%20Mach3-31-30-1.png",
+  "page": "https://turningpointpropellers.com/_CONTENT/express-stainless-steel-boat-propellers.php",
+  "size": [
+   450,
+   500
+  ],
+  "studio": true
+ },
+ "turning-point-express-mach3-os": {
+  "file": "/photos/products/turning-point-express-mach3-os-53080d95.webp",
+  "image": "https://turningpointpropellers.com/PROPWIZARD/php/images/product/TP-Prop-Express%20Mach3%20OS-31-51-1.png",
+  "page": "https://turningpointpropellers.com/_CONTENT/express-stainless-steel-boat-propellers.php",
+  "size": [
+   440,
+   502
+  ],
+  "studio": true
+ },
+ "turning-point-express-stainless-propellers": {
+  "file": "/photos/products/turning-point-express-stainless-propellers-a222cfc5.webp",
+  "image": "https://turningpointpropellers.com/PROPWIZARD/php/images/product/TP-Prop-Express%20Mach3-31-50-1.png",
+  "page": "https://turningpointpropellers.com/_CONTENT/express-stainless-steel-boat-propellers.php",
+  "size": [
+   450,
+   544
+  ],
+  "studio": true
+ },
+ "turning-point-hustler-3-blade": {
+  "file": "/photos/products/turning-point-hustler-3-blade-7fee7023.webp",
+  "image": "https://turningpointpropellers.com/PROPWIZARD/php/images/product/TP-Prop-Hustler-21-30-1.png",
+  "page": "https://turningpointpropellers.com/_CONTENT/hustler-aluminum-boat-propellers.php",
+  "size": [
+   246,
+   290
+  ],
+  "studio": true
+ },
+ "turning-point-hustler-aluminum-propeller": {
+  "file": "/photos/products/turning-point-hustler-aluminum-propeller-48328da3.webp",
+  "image": "https://turningpointpropellers.com/PROPWIZARD/php/images/product/TP-Prop-Hustler-21-50-1.png",
+  "page": "https://turningpointpropellers.com/_CONTENT/hustler-aluminum-boat-propellers.php",
+  "size": [
+   322,
+   369
+  ],
+  "studio": true
+ },
+ "turning-point-hustler-dual-geometry-4-blade": {
+  "file": "/photos/products/turning-point-hustler-dual-geometry-4-blade-a4c86d7f.webp",
+  "image": "https://turningpointpropellers.com/PROPWIZARD/php/images/product/TP-Prop-Hustler-21-50-3.png",
+  "page": "https://turningpointpropellers.com/_CONTENT/hustler-aluminum-boat-propellers.php",
+  "size": [
+   276,
+   360
+  ],
+  "studio": true
+ },
+ "turning-point-hustler-swept-cleaver-4-blade": {
+  "file": "/photos/products/turning-point-hustler-swept-cleaver-4-blade-88e160c5.webp",
+  "image": "https://turningpointpropellers.com/PROPWIZARD/php/images/product/TP-Prop-Hustler-21-43-3.png",
+  "page": "https://turningpointpropellers.com/_CONTENT/hustler-aluminum-boat-propellers.php",
+  "size": [
+   315,
+   350
+  ],
+  "studio": true
+ },
+ "turning-point-masterguard-hub-kits": {
+  "file": "/photos/products/turning-point-masterguard-hub-kits-4ceb5fb6.webp",
+  "image": "https://turningpointpropellers.com/img/tp-hub-kit-group.png",
+  "page": "https://turningpointpropellers.com/_CONTENT/masterguard-boat-propeller-hub-kit-systems.php",
+  "size": [
+   482,
+   540
+  ],
+  "studio": true
+ },
+ "wera-joker-wrenches": {
+  "file": "/photos/products/wera-joker-wrenches-7e76af07.webp",
+  "image": "https://www.wera.de/prodimg/1664x1664/6000_joker.webp",
+  "page": "https://www.wera.de/en/tools/6000-joker-ratcheting-combination-wrenches",
+  "size": [
+   1600,
+   371
+  ],
+  "studio": true
+ },
+ "wera-kraftform-screwdrivers": {
+  "file": "/photos/products/wera-kraftform-screwdrivers-6bbc4b48.webp",
+  "image": "https://www.wera.de/prodimg/1664x1664/kraftform_kompakt_vde_big_pack_1.webp",
+  "page": "https://www.wera.de/en/tools/kraftform-kompakt-vde-big-pack-1",
+  "size": [
+   1600,
+   1409
+  ],
+  "studio": true
+ },
+ "wera-stainless-steel-screwdrivers": {
+  "file": "/photos/products/wera-stainless-steel-screwdrivers-db1cab46.webp",
+  "image": "https://www.wera.de/prodimg/1664x1664/3335.webp",
+  "page": "https://www.wera.de/en/tools/3335-screwdriver-for-slotted-screws-stainless",
+  "size": [
+   1600,
+   383
+  ],
+  "studio": true
+ },
+ "wera-tool-check-plus-1": {
+  "file": "/photos/products/wera-tool-check-plus-1-d77470f2.webp",
+  "image": "https://www.wera.de/prodimg/1664x1664/tool-check_plus_1.webp",
+  "page": "https://www.wera.de/en/tools/tool-check-plus-1",
+  "size": [
+   1600,
+   1046
+  ],
+  "studio": true
+ },
+ "wera-torque-tools": {
+  "file": "/photos/products/wera-torque-tools-3a9ed39c.webp",
+  "image": "https://www.wera.de/prodimg/1664x1664/click-torque_b_1.webp",
+  "page": "https://www.wera.de/en/tools/click-torque-b-1-torque-wrench-with-reversible-ratchet-10-50-nm",
+  "size": [
+   1600,
+   332
+  ],
+  "studio": true
+ },
+ "wera-zyklop-ratchets": {
+  "file": "/photos/products/wera-zyklop-ratchets-ec70f9a9.webp",
+  "image": "https://www.wera.de/prodimg/1664x1664/8000_b.webp",
+  "page": "https://www.wera.de/en/tools/8000-b-zyklop-speed-ratchet-with-3-8-drive",
+  "size": [
+   1600,
+   431
+  ],
+  "studio": true
+ },
+ "yamaha-aluminum-propeller": {
+  "file": "/photos/products/yamaha-aluminum-propeller-a0cfd9da.webp",
+  "image": "https://yamahaoutboards.com/getmedia/1D086B97-93AE-4627-9E89-55E3DE4E108E/aluminum.png",
+  "page": "https://yamahaoutboards.com/propellers/medium-small-boats",
+  "size": [
+   504,
+   336
+  ],
+  "studio": true
+ },
+ "yamaha-painted-stainless-steel-propeller": {
+  "file": "/photos/products/yamaha-painted-stainless-steel-propeller-83276300.webp",
+  "image": "https://yamahaoutboards.com/getmedia/E264ECF8-E38F-4CDA-BD87-59C9865F8B1D/painted-stainless-steel.png",
+  "page": "https://yamahaoutboards.com/propellers/medium-small-boats",
+  "size": [
+   504,
+   336
+  ],
+  "studio": true
  },
  "zipstiks-wire-management-strips": {
   "file": "/photos/products/zipstiks-wire-management-strips-596cd3df.webp",

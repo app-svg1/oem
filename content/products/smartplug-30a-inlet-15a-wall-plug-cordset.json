@@ -3,7 +3,7 @@
   "name": "30A Inlet with 30 Amp Female Connector to 15 Amp Wall Plug Cordset",
   "brand": "SmartPlug",
   "category": "shore-power-cords",
-  "photo": null,
+  "photo": "/photos/products/smartplug-30a-inlet-15a-wall-plug-cordset-ec924972.webp",
   "suitedTo": "Small boat that only charges batteries from a household outlet (16-22 ft skiffs, bay boats, trailer boats)",
   "specs": [
     {
@@ -69,5 +69,6 @@
       "fact": "SmartPlug push-in boat end (8); flexible cord claimed (+1)",
       "source": "https://smartplug.com/15-amp-115v-30-amp-125v-4-cordset/"
     }
-  ]
+  ],
+  "photoAlt": "SmartPlug 30A Inlet with 30 Amp Female Connector to 15 Amp Wall Plug Cordset"
 }

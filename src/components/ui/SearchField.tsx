@@ -6,8 +6,9 @@ import { askHref, looksLikeQuestion } from "@/components/search/ask-rule";
 import { SparkleIcon } from "@/components/search/icons";
 import { cx } from "./cx";
 import { LocationIcon, SearchIcon } from "./icons";
+import { useSearchItems } from "./useSearchItems";
 
-/** One thing the search can jump to. Build the list on the server with buildSearchItems() from "@/lib/search". */
+/** One thing the search can jump to. The list is served as /search-index.json (buildSearchIndex() in "@/lib/search"). */
 export type SearchItem = {
   label: string;
   /** Second line, e.g. the department a category belongs to. */
@@ -17,7 +18,11 @@ export type SearchItem = {
 };
 
 export type SearchFieldProps = {
-  items: SearchItem[];
+  /**
+   * The list to search. Leave it out (the usual case) and the field fetches /search-index.json the
+   * first time someone focuses or types in it, so the list isn't baked into the page.
+   */
+  items?: SearchItem[];
   /**
    * "home": the home hero field. Search icon + "What do you need?" input, divider, location icon +
    * ZIP input, navy "Find the best" button. A ZIP on its own goes to /find-a-pro?zip=….
@@ -119,14 +124,20 @@ export function SearchField({
   const inputRef = useRef<HTMLInputElement>(null);
   const listRef = useRef<HTMLUListElement>(null);
 
+  // The list: given, or fetched on first use (at once when the field starts with a query).
+  const fetched = useSearchItems(!items && defaultQuery.trim() !== "");
+  const allItems = items ?? fetched.items;
+  const loading = allItems === null;
+  const loadItems = items ? undefined : fetched.load;
+
   const index = useMemo<Indexed[]>(
     () =>
-      items.map((item) => {
+      (allItems ?? []).map((item) => {
         const itemLabel = normalize(item.label);
         const labelWords = itemLabel.split(" ");
         return { item, label: itemLabel, labelWords, allWords: [...labelWords, ...normalize(item.sublabel ?? "").split(" ")] };
       }),
-    [items],
+    [allItems],
   );
 
   const q = normalize(query);
@@ -147,7 +158,7 @@ export function SearchField({
   }, [index, q, maxResults]);
 
   // Problems and questions ("my boat is hazy") get a first row that opens the AI answer on /rankings?q=.
-  const ask = q.length > 0 && looksLikeQuestion(query, results.length);
+  const ask = q.length > 0 && !loading && looksLikeQuestion(query, results.length);
   const offset = ask ? 1 : 0;
   const total = results.length + offset;
   const askTarget = askHref(query);
@@ -168,6 +179,7 @@ export function SearchField({
 
   /** Opens the list, measuring first so it fits: below the field if there is room, else above it (clear of the site header). */
   function openList() {
+    loadItems?.();
     const rect = formRef.current?.getBoundingClientRect();
     if (rect) {
       const below = window.innerHeight - rect.bottom - 16;
@@ -419,7 +431,8 @@ export function SearchField({
             );
           })}
         </ul>
-        {total === 0 && (
+        {total === 0 && loading && <p className="px-lg py-md font-body text-body-md text-ink-muted">Loading…</p>}
+        {total === 0 && !loading && (
           <p className="px-lg py-md font-body text-body-md text-ink-muted">
             No match for <span className="font-semibold text-ink">&ldquo;{query.trim()}&rdquo;</span>. Press Enter to search all
             rankings, or try a product type, like &ldquo;batteries&rdquo; or &ldquo;wax&rdquo;.
@@ -430,7 +443,11 @@ export function SearchField({
       <p className="sr-only" aria-live="polite" aria-atomic="true">
         {showList
           ? [
-              results.length ? `${results.length} ${results.length === 1 ? "match" : "matches"}` : ask ? "" : "No matches",
+              results.length
+                ? `${results.length} ${results.length === 1 ? "match" : "matches"}`
+                : ask || loading
+                  ? ""
+                  : "No matches",
               ask ? "Answer available" : "",
             ]
               .filter(Boolean)

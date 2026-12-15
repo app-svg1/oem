@@ -3,7 +3,7 @@
   "name": "Diver's Dream Hull, CMR Rudder and Trim Tab Anodes",
   "brand": "Martyr",
   "category": "anodes",
-  "photo": null,
+  "photo": "/photos/products/martyr-hull-rudder-and-trim-tab-anodes-d3014a4d.webp",
   "suitedTo": "A 40 ft inboard cruiser: hull, rudders and trim tabs",
   "specs": [
     {
@@ -66,5 +66,6 @@
       "fact": "CMDIVERA $47.79 (Fisheries, 15 Dec 2026) / 3.48 lb = $13.7/lb; 1,225 Ah/lb.",
       "source": "https://www.fisheriessupply.com/martyr-driver-s-dream-slotted-bolt-on-plate-anode-aluminum/cmdivera"
     }
-  ]
+  ],
+  "photoAlt": "Martyr Diver's Dream Hull, CMR Rudder and Trim Tab Anodes"
 }

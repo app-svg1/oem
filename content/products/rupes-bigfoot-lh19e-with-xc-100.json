@@ -3,7 +3,7 @@
   "name": "BigFoot LH19E Rotary Polisher with MARINE XC-100 Extra-Cut Compound",
   "brand": "RUPES",
   "category": "polishers-and-compounds",
-  "photo": null,
+  "photo": "/photos/products/rupes-bigfoot-lh19e-with-xc-100-b806f134.webp",
   "description": "A 1200 W, 2.2 kg rotary polisher paired with the MARINE XC-100 Extra-Cut compound, used on a Rotary Twisted Wool Pad. It is the combination RUPES specifies for compounding aged, oxidized gelcoat, and it is followed by MARINE XF-500 Fine Polish to finish.",
   "models": [
     "LH19E/STD: RUPES BigFoot LH19E, Standard kit",
@@ -138,5 +138,6 @@
       "fact": "Coverage per bottle or per hour not published by any maker",
       "source": null
     }
-  ]
+  ],
+  "photoAlt": "RUPES BigFoot LH19E Rotary Polisher with MARINE XC-100 Extra-Cut Compound"
 }

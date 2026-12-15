@@ -3,7 +3,7 @@
   "name": "209B and 209FDP 1600 GPH Livewell/Baitwell Pump",
   "brand": "Rule",
   "category": "livewell-pumps",
-  "photo": null,
+  "photo": "/photos/products/rule-209b-livewell-baitwell-pump-1600-gph-923cb957.webp",
   "suitedTo": "40 ft sportfishing boat: large or multiple bait tanks on a seacock",
   "specs": [
     {
@@ -91,5 +91,6 @@
       "fact": "No head flow to price against; manual gives a 3-year warranty.",
       "source": "https://www.xylem.com/siteassets/brand/rule/resources/manual/rule-tournament-series-iom-950-0062_rev_b.pdf"
     }
-  ]
+  ],
+  "photoAlt": "Rule 209B and 209FDP 1600 GPH Livewell/Baitwell Pump"
 }

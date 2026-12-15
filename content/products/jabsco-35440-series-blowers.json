@@ -3,7 +3,7 @@
   "name": "35440 Series 3 in Flange Mount Blowers",
   "brand": "Jabsco",
   "category": "blowers",
-  "photo": null,
+  "photo": "/photos/products/jabsco-35440-series-blowers-539c04d0.webp",
   "description": "35440 Series DC 105 CFM flange mount 3 in blowers.",
   "models": [
     "35440 Series"
@@ -20,5 +20,6 @@
   "score": null,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "photoAlt": "Jabsco 35440 Series 3 in Flange Mount Blowers"
 }

@@ -3,7 +3,7 @@
   "name": "MZS-8.8MSP 8.8 in Marine Coaxial Speakers",
   "brand": "Modus",
   "category": "marine-speakers",
-  "photo": null,
+  "photo": "/photos/products/modus-mzs-8-8msp-marine-coaxial-speakers-4ae5707a.webp",
   "suitedTo": "Open cockpit or flybridge that needs more output",
   "specs": [
     {
@@ -66,5 +66,6 @@
       "fact": "$699.99/pair / 300 W RMS = $2.33/W (4); 2-yr warranty (6)",
       "source": "https://modusglobal.com/pages/warranty"
     }
-  ]
+  ],
+  "photoAlt": "Modus MZS-8.8MSP 8.8 in Marine Coaxial Speakers"
 }

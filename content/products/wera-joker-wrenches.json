@@ -3,7 +3,7 @@
   "name": "Joker wrenches",
   "brand": "Wera",
   "category": "hand-tools",
-  "photo": null,
+  "photo": "/photos/products/wera-joker-wrenches-7e76af07.webp",
   "description": "Joker wrench family, including the Joker double open-end wrench and the Joker combination ratcheting wrench.",
   "models": [
     "Joker Double Open-End Wrench",
@@ -21,5 +21,6 @@
   "score": null,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "photoAlt": "Wera Joker wrenches"
 }

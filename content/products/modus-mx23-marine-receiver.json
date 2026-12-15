@@ -3,7 +3,7 @@
   "name": "MX23 Marine Receiver",
   "brand": "Modus",
   "category": "marine-stereos",
-  "photo": null,
+  "photo": "/photos/products/modus-mx23-marine-receiver-1bcb47c9.webp",
   "suitedTo": "Three-zone stereo for a 27-40 ft cruiser, with NMEA 2000",
   "specs": [
     {
@@ -43,5 +43,6 @@
   "score": null,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "photoAlt": "Modus MX23 Marine Receiver"
 }

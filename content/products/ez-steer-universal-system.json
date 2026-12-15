@@ -3,7 +3,7 @@
   "name": "Universal System",
   "brand": "EZ-Steer",
   "category": "steering-and-controls",
-  "photo": null,
+  "photo": "/photos/products/ez-steer-universal-system-93cc363d.webp",
   "specs": [],
   "specsCheckedOn": "2026-11-10",
   "sources": [
@@ -15,5 +15,6 @@
   "score": null,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "photoAlt": "EZ-Steer Universal System"
 }

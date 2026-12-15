@@ -3,7 +3,7 @@
   "name": "3700 GPH Standard Bilge Pump (13A, 14A) with Super Switch 37A",
   "brand": "Rule",
   "category": "bilge-pumps",
-  "photo": null,
+  "photo": "/photos/products/rule-3700-gph-standard-bilge-pump-0a685517.webp",
   "suitedTo": "High-capacity backup pump, mounted above the primary on its own float switch",
   "specs": [
     {
@@ -94,5 +94,6 @@
       "fact": "13A pump $381.20 at Fisheries Supply (15 Dec 2026; 37A switch $75.53 extra): $0.131 per GPH; 3-year warranty.",
       "source": "https://www.fisheriessupply.com/rule-3700-gph-gold-series-bilge-pump/13a"
     }
-  ]
+  ],
+  "photoAlt": "Rule 3700 GPH Standard Bilge Pump (13A, 14A) with Super Switch 37A"
 }

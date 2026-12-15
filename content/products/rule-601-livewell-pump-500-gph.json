@@ -3,7 +3,7 @@
   "name": "601C / 601STC / 601FC Livewell Pump (500 GPH)",
   "brand": "Rule",
   "category": "livewell-pumps",
-  "photo": null,
+  "photo": "/photos/products/rule-601-livewell-pump-500-gph-4d90301d.webp",
   "suitedTo": "16 ft skiff or small bay boat: livewell under about 40 gallons",
   "specs": [
     {
@@ -81,5 +81,6 @@
       "fact": "601FC $70.14 + 65DR $51.80 (Fisheries, 15 Dec 2026): $0.287/GPH at 1 m; 1-year warranty.",
       "source": "https://www.fisheriessupply.com/rule-livewell-pump-straight-seacock-fc-series/601fc"
     }
-  ]
+  ],
+  "photoAlt": "Rule 601C / 601STC / 601FC Livewell Pump (500 GPH)"
 }

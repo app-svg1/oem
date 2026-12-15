@@ -3,7 +3,7 @@
   "name": "11 Series 1100 GPH (SFBP1-G1100-11)",
   "brand": "SEAFLO",
   "category": "bilge-pumps",
-  "photo": null,
+  "photo": "/photos/products/seaflo-11-series-1100-gph-54dbdd57.webp",
   "specs": [
     {
       "label": "Automatic control",
@@ -85,5 +85,6 @@
       "fact": "$49.99 at Overton's (15 Dec 2026; not listed at Fisheries): $0.062 per GPH at 1 m; 2-year warranty.",
       "source": "https://www.overtons.com/seaflos-1100-gph-11-series-automatic-bilge-pump-12v-122839.html"
     }
-  ]
+  ],
+  "photoAlt": "SEAFLO 11 Series 1100 GPH (SFBP1-G1100-11)"
 }

@@ -3,7 +3,7 @@
   "name": "Sterndrive Anode Kits (for example CMALPHAKITA)",
   "brand": "Martyr",
   "category": "anodes",
-  "photo": null,
+  "photo": "/photos/products/martyr-sterndrive-anode-kits-e7e2c134.webp",
   "suitedTo": "A sterndrive runabout or cruiser",
   "specs": [
     {
@@ -61,5 +61,6 @@
       "fact": "CMALPHAKITA $91.67 (Fisheries, 15 Dec 2026) / 2.60 lb = $35.3/lb; 1,225 Ah/lb.",
       "source": "https://www.fisheriessupply.com/martyr-alpha-1-gen-ii-anode-kit-aluminum/cmalphakita"
     }
-  ]
+  ],
+  "photoAlt": "Martyr Sterndrive Anode Kits (for example CMALPHAKITA)"
 }
