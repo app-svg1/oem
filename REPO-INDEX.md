@@ -34,6 +34,7 @@ Who is changing what right now. Check this before you edit a shared file, add yo
 
 | Since (UTC) | Session | Doing | Files it will change |
 | --- | --- | --- | --- |
+| 2026-12-15 17:00 | Review site speed | Speed edits: hero headline animation, hero video loading, image config + cache headers, Speed Insights, priority→preload | src/app/page.tsx (hero only), src/components/home/HeroVideo.tsx, src/components/ui/Photo.tsx, next.config.ts, src/app/layout.tsx, package.json, public/video/home/* |
 | 2026-12-15 16:55 | Make site search smarter | AI answers in the search bar (/api/ask, answer box on /rankings?q=, problem guides) | new: src/lib/ask/*, src/app/api/ask/*, src/components/search/*, content/problem-guides.json, content/category-guides.json; edits: SearchField.tsx, RankingsSearch.tsx, rankings/page.tsx, check-content.mjs, types/content loaders, content/README.md |
 
 ## Docs: which one to read for what
