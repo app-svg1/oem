@@ -3,7 +3,7 @@
   "name": "Magnesium Fresh Anodes",
   "brand": "Martyr",
   "category": "anodes",
-  "photo": null,
+  "photo": "/photos/products/martyr-magnesium-fresh-anodes-e67a73e2.webp",
   "suitedTo": "Any boat kept in fresh water (lakes and rivers)",
   "specs": [
     {
@@ -87,5 +87,6 @@
       "fact": "CMX03M $30.78 (Fisheries, 15 Dec 2026) / 0.25 lb = $123/lb; capacity not published.",
       "source": "https://www.fisheriessupply.com/martyr-streamlined-shaft-anodes-magnesium/cmx03m"
     }
-  ]
+  ],
+  "photoAlt": "Martyr Magnesium Fresh Anodes"
 }

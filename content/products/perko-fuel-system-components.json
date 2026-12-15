@@ -3,7 +3,7 @@
   "name": "Fuel system components",
   "brand": "Perko",
   "category": "plumbing-parts",
-  "photo": null,
+  "photo": "/photos/products/perko-fuel-system-components-d1dd5a34.webp",
   "description": "Carbon canisters, inlet check valves, fill limit valves and tank vents.",
   "specs": [],
   "specsCheckedOn": "2026-11-10",
@@ -17,5 +17,6 @@
   "score": null,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "photoAlt": "Perko Fuel system components"
 }

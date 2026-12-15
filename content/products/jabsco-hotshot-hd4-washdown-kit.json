@@ -3,7 +3,7 @@
   "name": "HotShot HD4 Washdown Kit (Q401J-118N-4A)",
   "brand": "Jabsco",
   "category": "washdown-pumps",
-  "photo": null,
+  "photo": "/photos/products/jabsco-hotshot-hd4-washdown-kit-71b92897.webp",
   "suitedTo": "Best washdown pump for most boats (center consoles and cruisers, 12 V)",
   "specs": [
     {
@@ -66,5 +66,6 @@
   "score": null,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "photoAlt": "Jabsco HotShot HD4 Washdown Kit (Q401J-118N-4A)"
 }

@@ -3,7 +3,7 @@
   "name": "X-Flex flexible power cable",
   "brand": "Cobra Wire & Cable",
   "category": "marine-wire",
-  "photo": null,
+  "photo": "/photos/products/cobra-x-flex-power-cable-5f14b70d.webp",
   "description": "Flexible power cable in bare or tinned copper, with PVC insulation and temperature ratings of 105C dry and 75C wet on most listings, used for battery, motor-lead and power hook-up wiring.",
   "models": [
     "Cobra X-Flex"
@@ -20,5 +20,6 @@
   "score": null,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "photoAlt": "Cobra Wire & Cable X-Flex flexible power cable"
 }

@@ -3,7 +3,7 @@
   "name": "BigFoot LHR21 Mark V Dual-Action Polisher with MARINE XF-500 Fine Polish",
   "brand": "RUPES",
   "category": "polishers-and-compounds",
-  "photo": null,
+  "photo": "/photos/products/rupes-bigfoot-lhr21-mark-v-with-xf-500-44d7f0f4.webp",
   "suitedTo": "The finishing pass on a larger boat (for example a 40 ft cruiser after rotary compounding)",
   "specs": [
     {
@@ -97,5 +97,6 @@
       "fact": "Coverage per bottle or per hour not published by any maker",
       "source": null
     }
-  ]
+  ],
+  "photoAlt": "RUPES BigFoot LHR21 Mark V Dual-Action Polisher with MARINE XF-500 Fine Polish"
 }

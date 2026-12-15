@@ -3,7 +3,7 @@
   "name": "Painted Stainless Steel Propeller",
   "brand": "Yamaha",
   "category": "propellers",
-  "photo": null,
+  "photo": "/photos/products/yamaha-painted-stainless-steel-propeller-83276300.webp",
   "specs": [
     {
       "label": "Material",
@@ -85,5 +85,6 @@
       "fact": "13x19 $873.09 regular (Wholesale Marine), 4.2x cheapest 13 in aluminum",
       "source": "https://www.wholesalemarine.com/yamaha-688-45970-03-00-painted-ss-prop-13-x-19p-rh"
     }
-  ]
+  ],
+  "photoAlt": "Yamaha Painted Stainless Steel Propeller"
 }

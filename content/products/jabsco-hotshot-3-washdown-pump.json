@@ -3,7 +3,7 @@
   "name": "HotShot 3 Washdown Pump (32305-5012-3A)",
   "brand": "Jabsco",
   "category": "washdown-pumps",
-  "photo": null,
+  "photo": "/photos/products/jabsco-hotshot-3-washdown-pump-7eafcb12.webp",
   "suitedTo": "16 ft skiff or small bay boat: washdown on a small electrical system",
   "specs": [
     {
@@ -52,5 +52,6 @@
   "score": null,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "photoAlt": "Jabsco HotShot 3 Washdown Pump (32305-5012-3A)"
 }

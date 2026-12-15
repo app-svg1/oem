@@ -3,7 +3,7 @@
   "name": "Coastal Surge Liferaft",
   "brand": "Superior Life-Saving",
   "category": "life-rafts",
-  "photo": null,
+  "photo": "/photos/products/superior-coastal-surge-liferaft-4c25df94.webp",
   "description": "Six-person coastal liferaft in a soft pack or hard fiberglass container, with 4 square feet of floor space per person.",
   "models": [
     "Coastal Surge 6 Person Soft Pack",
@@ -21,5 +21,6 @@
   "score": null,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "photoAlt": "Superior Life-Saving Coastal Surge Liferaft"
 }

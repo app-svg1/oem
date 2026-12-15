@@ -3,7 +3,7 @@
   "name": "Anchor rodes",
   "brand": "Titan Marine Products",
   "category": "anchors",
-  "photo": null,
+  "photo": "/photos/products/titan-anchor-rodes-9e33d4c2.webp",
   "description": "Ready-to-use rope and chain rodes with high-tenacity nylon rope, calibrated high-test galvanized windlass chain and a galvanized anchor shackle.",
   "models": [
     "Premium Anchor Rode (8 Plait)",
@@ -21,5 +21,6 @@
   "score": null,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "photoAlt": "Titan Marine Products Anchor rodes"
 }

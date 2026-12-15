@@ -3,7 +3,7 @@
   "name": "Little Dippers Life Jacket",
   "brand": "Full Throttle",
   "category": "life-jackets",
-  "photo": null,
+  "photo": "/photos/products/full-throttle-little-dippers-life-jacket-fe933085.webp",
   "specs": [],
   "specsCheckedOn": "2026-11-10",
   "makerUrl": "https://www.fullthrottlewatersports.com",
@@ -16,5 +16,6 @@
   "score": null,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "photoAlt": "Full Throttle Little Dippers Life Jacket"
 }

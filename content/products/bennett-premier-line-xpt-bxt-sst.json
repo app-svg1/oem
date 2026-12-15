@@ -3,7 +3,7 @@
   "name": "Premier Line XPT, BXT and SST Trim Tab Systems",
   "brand": "Bennett",
   "category": "trim-tabs",
-  "photo": null,
+  "photo": "/photos/products/bennett-premier-line-xpt-bxt-sst-6a4c39c7.webp",
   "suitedTo": "Cruisers, sportfish and yachts from 30 ft to 120 ft",
   "specs": [
     {
@@ -80,5 +80,6 @@
       "fact": "No public price (2); 1-year warranty (3)",
       "source": "https://bennetttrimtabs.com/product/premier-line-xpt-bxt-sst-trim-tab-systems/"
     }
-  ]
+  ],
+  "photoAlt": "Bennett Premier Line XPT, BXT and SST Trim Tab Systems"
 }

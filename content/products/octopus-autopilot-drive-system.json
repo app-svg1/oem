@@ -3,7 +3,7 @@
   "name": "Autopilot drive system",
   "brand": "Octopus",
   "category": "steering-and-controls",
-  "photo": null,
+  "photo": "/photos/products/octopus-autopilot-drive-system-aba5c5f6.webp",
   "specs": [],
   "specsCheckedOn": "2026-11-10",
   "sources": [
@@ -15,5 +15,6 @@
   "score": null,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "photoAlt": "Octopus Autopilot drive system"
 }

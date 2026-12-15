@@ -3,7 +3,7 @@
   "name": "100 Series Extreme Duty (XD) Performance Kits (12 V)",
   "brand": "Lenco Marine",
   "category": "trim-tabs",
-  "photo": null,
+  "photo": "/photos/products/lenco-100-series-extreme-duty-f864f513.webp",
   "specs": [
     {
       "label": "Type",
@@ -79,5 +79,6 @@
       "fact": "17x12 kit $1,361.06 (Powerboat Supply) + switch $211.99 (Defender), 20-40 ft = $39/ft (6); 5 yr (8)",
       "source": "https://powerboatsupply.com/trim-tabs/trim-tab-kits/lenco-17-x-12-extreme-duty-performance-trim-tab-kit-w-o-switch-kit-12v-15045101/"
     }
-  ]
+  ],
+  "photoAlt": "Lenco Marine 100 Series Extreme Duty (XD) Performance Kits (12 V)"
 }

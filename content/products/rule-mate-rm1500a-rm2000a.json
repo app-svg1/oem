@@ -3,7 +3,7 @@
   "name": "Rule-Mate RM1500A and RM2000A",
   "brand": "Rule",
   "category": "bilge-pumps",
-  "photo": null,
+  "photo": "/photos/products/rule-mate-rm1500a-rm2000a-3d42e56a.webp",
   "suitedTo": "Cruisers and sailboats of roughly 25 to 45 ft that want level sensing instead of a timed check",
   "specs": [
     {
@@ -82,5 +82,6 @@
       "fact": "RM1500A $275.28 at Fisheries Supply (15 Dec 2026): $0.229 per GPH at 1 m; 3 years from manufacture.",
       "source": "https://www.fisheriessupply.com/rule-1500-gph-mate-fully-automated-bilge-pump-with-integral-electronic-switch/rm1500a"
     }
-  ]
+  ],
+  "photoAlt": "Rule Rule-Mate RM1500A and RM2000A"
 }

@@ -3,7 +3,7 @@
   "name": "28V DC power system",
   "brand": "SmartPlug",
   "category": "switches-and-outlets",
-  "photo": null,
+  "photo": "/photos/products/smartplug-28v-dc-power-system-c24c835e.webp",
   "description": "DC power system for electric reels and pot pullers, with a locking connection and IP56 protection when mated.",
   "specs": [],
   "specsCheckedOn": "2026-11-10",
@@ -17,5 +17,6 @@
   "score": null,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "photoAlt": "SmartPlug 28V DC power system"
 }

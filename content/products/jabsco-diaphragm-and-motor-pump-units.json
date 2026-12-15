@@ -3,7 +3,7 @@
   "name": "Diaphragm and motor-driven pump units",
   "brand": "Jabsco",
   "category": "utility-pumps",
-  "photo": null,
+  "photo": "/photos/products/jabsco-diaphragm-and-motor-pump-units-e05a6be1.webp",
   "description": "Includes industrial diaphragm pumps (3 GPM and 4 GPM models), 12210 and 18655 bronze AC motor pump units and the 11810 Series DC bronze pump.",
   "models": [
     "12210",
@@ -22,5 +22,6 @@
   "score": null,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "photoAlt": "Jabsco Diaphragm and motor-driven pump units"
 }

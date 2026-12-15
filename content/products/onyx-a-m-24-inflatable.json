@@ -3,7 +3,7 @@
   "name": "A/M-24 Automatic/Manual Inflatable Life Jacket (1320)",
   "brand": "Onyx",
   "category": "inflatable-pfds",
-  "photo": null,
+  "photo": "/photos/products/onyx-a-m-24-inflatable-fdc7bebd.webp",
   "specs": [
     {
       "label": "Inflation",
@@ -81,5 +81,6 @@
       "fact": "Price not checked: our lookup budget ran out",
       "source": null
     }
-  ]
+  ],
+  "photoAlt": "Onyx A/M-24 Automatic/Manual Inflatable Life Jacket (1320)"
 }

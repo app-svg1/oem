@@ -3,7 +3,7 @@
   "name": "Couplers",
   "brand": "Dutton-Lainson",
   "category": "trailer-winches",
-  "photo": null,
+  "photo": "/photos/products/dutton-lainson-couplers-9beb0aed.webp",
   "description": "Couplers, accessories and coupler balls.",
   "specs": [],
   "specsCheckedOn": "2026-11-10",
@@ -17,5 +17,6 @@
   "score": null,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "photoAlt": "Dutton-Lainson Couplers"
 }

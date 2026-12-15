@@ -3,7 +3,7 @@
   "name": "Self-Leveling Tabs SLT10",
   "brand": "Bennett",
   "category": "trim-tabs",
-  "photo": null,
+  "photo": "/photos/products/bennett-slt10-self-leveling-tabs-b18eeffe.webp",
   "suitedTo": "Small boats of 17-20 ft that want set-and-forget tabs",
   "specs": [
     {
@@ -70,5 +70,6 @@
       "fact": "$158.99 at Defender for 17-20 ft = $8/ft (10); lifetime actuator, no other parts (10)",
       "source": "https://defender.com/en_us/bennett-self-leveling-trim-tab-kit-slt10"
     }
-  ]
+  ],
+  "photoAlt": "Bennett Self-Leveling Tabs SLT10"
 }

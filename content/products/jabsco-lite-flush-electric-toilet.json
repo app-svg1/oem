@@ -3,7 +3,7 @@
   "name": "Lite Flush Electric Toilet (58500 series)",
   "brand": "Jabsco",
   "category": "marine-toilets",
-  "photo": null,
+  "photo": "/photos/products/jabsco-lite-flush-electric-toilet-46401303.webp",
   "suitedTo": "Electric flush in a small head compartment, raw water only",
   "specs": [
     {
@@ -82,5 +82,6 @@
       "fact": "58500-0012 $895.80 (Fisheries, 15 Dec 2026); Jabsco toilets 1-year limited warranty.",
       "source": "https://www.fisheriessupply.com/jabsco-lite-flush-electric-toilet/58500-0012"
     }
-  ]
+  ],
+  "photoAlt": "Jabsco Lite Flush Electric Toilet (58500 series)"
 }

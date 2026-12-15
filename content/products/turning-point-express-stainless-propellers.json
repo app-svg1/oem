@@ -3,7 +3,7 @@
   "name": "Express Stainless Steel Propellers (Mach3, Mach3 OS, Mach4)",
   "brand": "Turning Point",
   "category": "propellers",
-  "photo": null,
+  "photo": "/photos/products/turning-point-express-stainless-propellers-a222cfc5.webp",
   "description": "Stainless steel 3 and 4 blade propellers made in TP17 stainless, including a dual-geometry 4 blade design.",
   "specs": [
     {
@@ -87,5 +87,6 @@
       "fact": "Mach3 EX-1419 $595 (Modern Bike) + $56.99 hub = $652, 2.9x cheapest aluminum",
       "source": "https://www.modernbike.com/turning-point-expressreg-mach3trade---right-hand---stainless-steel-propeller---ex-1419---3-blade---14.25-x-19-pitch"
     }
-  ]
+  ],
+  "photoAlt": "Turning Point Express Stainless Steel Propellers (Mach3, Mach3 OS, Mach4)"
 }

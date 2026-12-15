@@ -3,7 +3,7 @@
   "name": "Tecma Silence Plus 2G",
   "brand": "Thetford",
   "category": "marine-toilets",
-  "photo": null,
+  "photo": "/photos/products/thetford-tecma-silence-plus-2g-1f28ee6c.webp",
   "specs": [
     {
       "label": "Type",
@@ -85,5 +85,6 @@
       "fact": "Toilet from $1,747.50 + solenoid kit $51.31 (Fisheries, 15 Dec 2026); Tecma 2-year limited warranty.",
       "source": "https://www.thetfordmarine.com/wp-content/uploads/2014/08/TecmaWarranty4-6-09.pdf"
     }
-  ]
+  ],
+  "photoAlt": "Thetford Tecma Silence Plus 2G"
 }

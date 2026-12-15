@@ -3,7 +3,7 @@
   "name": "EQUATOR series underwater lights",
   "brand": "Astel",
   "category": "underwater-lights",
-  "photo": null,
+  "photo": "/photos/products/astel-equator-underwater-lights-7d443a82.webp",
   "description": "Marine underwater lights with an ultra-thin surface-mount design, presented as an alternative to thru-hull lighting.",
   "specs": [],
   "specsCheckedOn": "2026-11-10",
@@ -17,5 +17,6 @@
   "score": null,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "photoAlt": "Astel EQUATOR series underwater lights"
 }

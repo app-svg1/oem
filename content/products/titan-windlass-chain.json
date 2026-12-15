@@ -3,7 +3,7 @@
   "name": "Steel and stainless steel windlass chain",
   "brand": "Titan Marine Products",
   "category": "anchors",
-  "photo": null,
+  "photo": "/photos/products/titan-windlass-chain-86436a80.webp",
   "description": "Calibrated windlass chain in G30, G43 and G60 stainless, plus general-purpose/anchor, long-link mooring and lashing chain.",
   "models": [
     "BBB Windlass Chain G30",
@@ -25,5 +25,6 @@
   "score": null,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "photoAlt": "Titan Marine Products Steel and stainless steel windlass chain"
 }

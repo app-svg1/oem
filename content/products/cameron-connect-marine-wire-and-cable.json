@@ -3,7 +3,7 @@
   "name": "Marine wire and cable",
   "brand": "Cameron Connect",
   "category": "marine-wire",
-  "photo": null,
+  "photo": "/photos/products/cameron-connect-marine-wire-and-cable-52f31e52.webp",
   "description": "Marine primary wire, battery cable and multi-conductor boat cable.",
   "models": [
     "Marine Primary Wire (UL 1015)",
@@ -23,5 +23,6 @@
   "score": null,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "photoAlt": "Cameron Connect Marine wire and cable"
 }

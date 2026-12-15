@@ -3,7 +3,7 @@
   "name": "12V 100Ah 900 CCA Group 24 Dual Purpose Marine Lithium Battery",
   "brand": "LiTime",
   "category": "lithium-batteries",
-  "photo": null,
+  "photo": "/photos/products/litime-12v-100ah-group-24-dual-purpose-5041bd2c.webp",
   "specs": [
     {
       "label": "Capacity",
@@ -95,5 +95,6 @@
       "fact": "$399.99 / 1280 Wh = $0.31/Wh (9); 5-yr warranty (6); 7.5 rounds to 8",
       "source": "https://www.litime.com/pages/warranty-policy"
     }
-  ]
+  ],
+  "photoAlt": "LiTime 12V 100Ah 900 CCA Group 24 Dual Purpose Marine Lithium Battery"
 }

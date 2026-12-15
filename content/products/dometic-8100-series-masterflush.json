@@ -3,7 +3,7 @@
   "name": "8100 Series MasterFlush",
   "brand": "Dometic",
   "category": "marine-toilets",
-  "photo": null,
+  "photo": "/photos/products/dometic-8100-series-masterflush-fcbf1aa1.webp",
   "specs": [
     {
       "label": "Type",
@@ -80,5 +80,6 @@
       "fact": "304812020 $939.98 (Fisheries, 15 Dec 2026); one-year limited warranty from purchase.",
       "source": "https://www.fisheriessupply.com/dometic-8100-series-masterflush-electric-toilet-short-marine-bowl-models/304812020"
     }
-  ]
+  ],
+  "photoAlt": "Dometic 8100 Series MasterFlush"
 }

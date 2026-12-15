@@ -3,7 +3,7 @@
   "name": "Woodfinish Gloss",
   "brand": "Epifanes",
   "category": "marine-varnish",
-  "photo": null,
+  "photo": "/photos/products/epifanes-woodfinish-gloss-a12274b1.webp",
   "suitedTo": "Teak, iroco and oak, and fast build without sanding between coats",
   "specs": [
     {
@@ -81,5 +81,6 @@
       "fact": "$63.39/1000 ml (Hamilton Marine); 12 m2/L x 6 coats = $31.70 per m2",
       "source": "https://shop.hamiltonmarine.com/products/epifanes-woodfinish-gloss-varnish-uv-filter-1000-ml-8794.html"
     }
-  ]
+  ],
+  "photoAlt": "Epifanes Woodfinish Gloss"
 }

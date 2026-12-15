@@ -3,7 +3,7 @@
   "name": "MR60B Marine Speakers",
   "brand": "BOSS Audio",
   "category": "marine-speakers",
-  "photo": null,
+  "photo": "/photos/products/boss-audio-mr60b-marine-speakers-c446c444.webp",
   "specs": [
     {
       "label": "Continuous power",
@@ -80,5 +80,6 @@
       "fact": "$90.99/pair, no RMS rating (1); warranty length not found on maker pages (1)",
       "source": "https://bossaudio.com/products/791489250115"
     }
-  ]
+  ],
+  "photoAlt": "BOSS Audio MR60B Marine Speakers"
 }

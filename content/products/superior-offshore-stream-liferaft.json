@@ -3,7 +3,7 @@
   "name": "Offshore Stream Liferaft",
   "brand": "Superior Life-Saving",
   "category": "life-rafts",
-  "photo": null,
+  "photo": "/photos/products/superior-offshore-stream-liferaft-60c3da58.webp",
   "description": "Offshore liferaft in 4, 6 and 8 person capacities, soft pack or fiberglass container, with an offshore equipment pack.",
   "models": [
     "Offshore Stream 4 Person",
@@ -22,5 +22,6 @@
   "score": null,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "photoAlt": "Superior Life-Saving Offshore Stream Liferaft"
 }

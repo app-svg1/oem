@@ -3,7 +3,7 @@
   "name": "MARINE XP-700 Nano Protection and XP-900 Polymer Spray Sealant",
   "brand": "RUPES",
   "category": "ceramic-coatings",
-  "photo": null,
+  "photo": "/photos/products/rupes-marine-xp-700-and-xp-900-a9acd59d.webp",
   "suitedTo": "Keeping the shine after polishing",
   "specs": [
     {
@@ -75,5 +75,6 @@
       "fact": "Sizes published (500/1000 ml); usage per area not published, no maker price found",
       "source": "https://www.rupes.com/catalogue/marine/RUPES%20Marine_Brochure_EN.pdf"
     }
-  ]
+  ],
+  "photoAlt": "RUPES MARINE XP-700 Nano Protection and XP-900 Polymer Spray Sealant"
 }

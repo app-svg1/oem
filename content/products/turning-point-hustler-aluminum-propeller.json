@@ -3,7 +3,7 @@
   "name": "Hustler Aluminum Propeller",
   "brand": "Turning Point",
   "category": "propellers",
-  "photo": null,
+  "photo": "/photos/products/turning-point-hustler-aluminum-propeller-48328da3.webp",
   "description": "A squeeze-cast aluminum propeller line in 3- and 4-blade, left- and right-rotation models for 6 to 300+ hp (about 4.5 to 224 kW) outboards and sterndrives. Each propeller mounts on a separate MasterGuard hub kit chosen for the engine, so the same housing design covers many engine brands and the hub can outlast the prop.",
   "specs": [
     {
@@ -111,5 +111,6 @@
       "fact": "LE-1419 $166 (Marine King list) + MasterGuard $56.99 = $223; cheapest in 14 in class",
       "source": "https://themarineking.com/products/turning-point-hustler-right-hand-aluminum-propeller-le-1419-3-blade-14-25-x-19-pitch-21501911"
     }
-  ]
+  ],
+  "photoAlt": "Turning Point Hustler Aluminum Propeller"
 }

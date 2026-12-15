@@ -3,7 +3,7 @@
   "name": "Ceramic Pro Marine",
   "brand": "Ceramic Pro",
   "category": "ceramic-coatings",
-  "photo": null,
+  "photo": "/photos/products/ceramic-pro-marine-d1aaa66e.webp",
   "specs": [
     {
       "label": "Type",
@@ -74,5 +74,6 @@
       "fact": "Not published: no price, usage or size; quote from installer only",
       "source": null
     }
-  ]
+  ],
+  "photoAlt": "Ceramic Pro Ceramic Pro Marine"
 }

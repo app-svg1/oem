@@ -3,7 +3,7 @@
   "name": "Sport M80 and M120 Hydraulic Trim Tab Systems",
   "brand": "Bennett",
   "category": "trim-tabs",
-  "photo": null,
+  "photo": "/photos/products/bennett-sport-m80-m120-hydraulic-e9566af7.webp",
   "suitedTo": "Bass boats, flats boats and other small boats with little transom space, 17-23 ft",
   "specs": [
     {
@@ -66,5 +66,6 @@
       "fact": "M120 kit with rocker $699.99 at Defender for 19-23 ft = $30/ft (8); switch 3 yr (6)",
       "source": "https://defender.com/en_us/bennett-sport-hydraulic-trim-tab-kit-m120"
     }
-  ]
+  ],
+  "photoAlt": "Bennett Sport M80 and M120 Hydraulic Trim Tab Systems"
 }

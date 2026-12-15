@@ -3,7 +3,7 @@
   "name": "Enforcer 2-Rider Towable Tube",
   "brand": "Full Throttle",
   "category": "towables",
-  "photo": null,
+  "photo": "/photos/products/full-throttle-enforcer-2-rider-towable-f5aba5b8.webp",
   "description": "Two-rider towable tube for water sports.",
   "specs": [],
   "specsCheckedOn": "2026-11-10",
@@ -17,5 +17,6 @@
   "score": null,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "photoAlt": "Full Throttle Enforcer 2-Rider Towable Tube"
 }

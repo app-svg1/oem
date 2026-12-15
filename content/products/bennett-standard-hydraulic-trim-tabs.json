@@ -3,7 +3,7 @@
   "name": "Standard (Classic) Hydraulic Trim Tab System",
   "brand": "Bennett",
   "category": "trim-tabs",
-  "photo": null,
+  "photo": "/photos/products/bennett-standard-hydraulic-trim-tabs-2103d32f.webp",
   "description": "A pair of stainless steel trim planes moved by hydraulic actuators from one hydraulic power unit inside the boat. It covers every size on Bennett's sizing chart except the Sport M80 and M120 tabs, so the same system suits a 15 ft (4.6 m) runabout and a 50 ft (15 m) cruiser.",
   "models": [
     "129: Tab set without controls, 12 x 9 in",
@@ -149,5 +149,6 @@
       "fact": "249E kit with rocker $758.99 at Defender for 22-27 ft = $28/ft (8); switch warranty 3 yr (6)",
       "source": "https://defender.com/en_us/bennett-standard-hydraulic-trim-tab-kit-249e"
     }
-  ]
+  ],
+  "photoAlt": "Bennett Standard (Classic) Hydraulic Trim Tab System"
 }

@@ -3,7 +3,7 @@
   "name": "Automatic Bilge Pump (25SA)",
   "brand": "Rule",
   "category": "bilge-pumps",
-  "photo": null,
+  "photo": "/photos/products/rule-25sa-automatic-bilge-pump-67a24bf3.webp",
   "specs": [
     {
       "label": "Automatic control",
@@ -86,5 +86,6 @@
       "fact": "$106.35 at Fisheries Supply (15 Dec 2026): $0.226 per GPH at 1 m; 3-year limited warranty.",
       "source": "https://www.fisheriessupply.com/rule-500-gph-low-voltage-automatic-bilge-pump-with-electronic-sensing-and-check-valve/25sa"
     }
-  ]
+  ],
+  "photoAlt": "Rule Automatic Bilge Pump (25SA)"
 }

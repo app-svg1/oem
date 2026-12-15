@@ -3,7 +3,7 @@
   "name": "Teak maintenance and cleaning products",
   "brand": "Epifanes",
   "category": "marine-varnish",
-  "photo": null,
+  "photo": "/photos/products/epifanes-teak-maintenance-and-cleaning-c4bae460.webp",
   "specs": [],
   "specsCheckedOn": "2026-11-10",
   "makerUrl": "https://www.epifanes.com/",
@@ -55,5 +55,6 @@
       "fact": "No single product, price or coverage to compare",
       "source": null
     }
-  ]
+  ],
+  "photoAlt": "Epifanes Teak maintenance and cleaning products"
 }

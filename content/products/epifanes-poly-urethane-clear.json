@@ -3,7 +3,7 @@
   "name": "Poly-urethane Clear Gloss (or Satin)",
   "brand": "Epifanes",
   "category": "marine-varnish",
-  "photo": null,
+  "photo": "/photos/products/epifanes-poly-urethane-clear-2877b989.webp",
   "suitedTo": "Maximum hardness on plywood, tables and cabin soles (2-component)",
   "specs": [
     {
@@ -71,5 +71,6 @@
       "fact": "$91.99 per 750 g kit (Hamilton Marine); coverage not published",
       "source": "https://shop.hamiltonmarine.com/departments/varnish--amp--coatings-|PN|PTV.html"
     }
-  ]
+  ],
+  "photoAlt": "Epifanes Poly-urethane Clear Gloss (or Satin)"
 }

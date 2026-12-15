@@ -3,7 +3,7 @@
   "name": "MARINE sanding products",
   "brand": "RUPES",
   "category": "polishers-and-compounds",
-  "photo": null,
+  "photo": "/photos/products/rupes-marine-sanding-706c689d.webp",
   "description": "Surface preparation to remove imperfections, oxidation and old coatings on gelcoat and clearcoat.",
   "specs": [],
   "specsCheckedOn": "2026-11-10",
@@ -62,5 +62,6 @@
       "fact": "Coverage per bottle or per hour not published by any maker",
       "source": null
     }
-  ]
+  ],
+  "photoAlt": "RUPES MARINE sanding products"
 }

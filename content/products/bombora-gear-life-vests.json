@@ -3,7 +3,7 @@
   "name": "Life vests",
   "brand": "Bombora Gear",
   "category": "life-jackets",
-  "photo": null,
+  "photo": "/photos/products/bombora-gear-life-vests-b5241570.webp",
   "description": "Life vests sold under Ritchie's sister brand Bombora Gear.",
   "specs": [],
   "specsCheckedOn": "2026-11-10",
@@ -16,5 +16,6 @@
   "score": null,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "photoAlt": "Bombora Gear Life vests"
 }

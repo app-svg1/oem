@@ -3,7 +3,7 @@
   "name": "Wireless Steering",
   "brand": "Intellisteer",
   "category": "steering-and-controls",
-  "photo": null,
+  "photo": "/photos/products/intellisteer-wireless-steering-749ed2ec.webp",
   "specs": [],
   "specsCheckedOn": "2026-11-10",
   "sources": [
@@ -15,5 +15,6 @@
   "score": null,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "photoAlt": "Intellisteer Wireless Steering"
 }

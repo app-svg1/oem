@@ -3,7 +3,7 @@
   "name": "Zinc Traditional Anodes",
   "brand": "Martyr",
   "category": "anodes",
-  "photo": null,
+  "photo": "/photos/products/martyr-zinc-traditional-anodes-a0106ec6.webp",
   "suitedTo": "Salt water only, where the owner or the yard wants to stay with zinc",
   "specs": [
     {
@@ -84,5 +84,6 @@
       "fact": "CMX03 $15.23 (Fisheries, 15 Dec 2026) / 1.0 lb = $15.2/lb; 355 Ah/lb.",
       "source": "https://www.fisheriessupply.com/martyr-streamlined-shaft-anodes-zinc/cmx03"
     }
-  ]
+  ],
+  "photoAlt": "Martyr Zinc Traditional Anodes"
 }

@@ -3,7 +3,7 @@
   "name": "Fiberglass mooring whips",
   "brand": "Dock Edge+",
   "category": "dock-bumpers",
-  "photo": null,
+  "photo": "/photos/products/dock-edge-mooring-whips-e940daed.webp",
   "description": "Fiberglass mooring whips.",
   "specs": [],
   "specsCheckedOn": "2026-11-10",
@@ -17,5 +17,6 @@
   "score": null,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "photoAlt": "Dock Edge+ Fiberglass mooring whips"
 }

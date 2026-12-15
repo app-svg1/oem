@@ -3,7 +3,7 @@
   "name": "Performance Sport Tab Systems",
   "brand": "Bennett",
   "category": "trim-tabs",
-  "photo": null,
+  "photo": "/photos/products/bennett-performance-sport-tabs-dd051ae3.webp",
   "suitedTo": "Performance boats in the 40-60 mph range",
   "specs": [
     {
@@ -70,5 +70,6 @@
       "fact": "No price found and no boat length published (2); controls 3 yr (6)",
       "source": "https://bennetttrimtabs.com/product/performance-sport-tab-systems/"
     }
-  ]
+  ],
+  "photoAlt": "Bennett Performance Sport Tab Systems"
 }

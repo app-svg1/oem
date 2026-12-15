@@ -3,7 +3,7 @@
   "name": "PVC edge bumpers",
   "brand": "Dock Edge+",
   "category": "dock-bumpers",
-  "photo": null,
+  "photo": "/photos/products/dock-edge-pvc-edge-bumpers-dc16351a.webp",
   "description": "Premium, PRODOCK commercial grade, standard and economy PVC profiles for dock edges and pilings.",
   "models": [
     "Double D",
@@ -26,5 +26,6 @@
   "score": null,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "photoAlt": "Dock Edge+ PVC edge bumpers"
 }

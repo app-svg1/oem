@@ -3,7 +3,7 @@
   "name": "Rubbed Effect Varnish",
   "brand": "Epifanes",
   "category": "marine-varnish",
-  "photo": null,
+  "photo": "/photos/products/epifanes-rubbed-effect-varnish-2addf00b.webp",
   "suitedTo": "Interior satin: cabin sole, doors and trim",
   "specs": [
     {
@@ -72,5 +72,6 @@
       "fact": "$59.99/1000 ml (Hamilton Marine), 13 m2/L; 1-2 finish coats over another varnish",
       "source": "https://shop.hamiltonmarine.com/departments/varnish--amp--coatings-|PN|PTV.html"
     }
-  ]
+  ],
+  "photoAlt": "Epifanes Rubbed Effect Varnish"
 }

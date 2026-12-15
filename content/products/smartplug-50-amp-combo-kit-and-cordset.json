@@ -3,7 +3,7 @@
   "name": "50 Amp Combo Kit (B50ASSY) and 50 Amp Dual Configuration Cordset",
   "brand": "SmartPlug",
   "category": "shore-power-cords",
-  "photo": null,
+  "photo": "/photos/products/smartplug-50-amp-combo-kit-and-cordset-392adaaa.webp",
   "suitedTo": "50 amp boat (check the inlet and main breaker rating, since some larger boats have two 30 amp inlets instead)",
   "specs": [
     {
@@ -74,5 +74,6 @@
       "fact": "Push-in, no twisting, one-way fit",
       "source": "https://smartplug.com/smartplug-combokit/"
     }
-  ]
+  ],
+  "photoAlt": "SmartPlug 50 Amp Combo Kit (B50ASSY) and 50 Amp Dual Configuration Cordset"
 }

@@ -3,7 +3,7 @@
   "name": "Electric Marine Toilet (37010 series)",
   "brand": "Jabsco",
   "category": "marine-toilets",
-  "photo": null,
+  "photo": "/photos/products/jabsco-37010-electric-toilet-b3bd311f.webp",
   "suitedTo": "A single-button electric toilet with the lowest current draw in the range",
   "specs": [
     {
@@ -77,5 +77,6 @@
       "fact": "37010-3092 $691.86 (Fisheries, 15 Dec 2026); Jabsco toilets 1-year limited warranty.",
       "source": "https://www.fisheriessupply.com/jabsco-electric-marine-toilet-regular-bowl-12v/37010-3092"
     }
-  ]
+  ],
+  "photoAlt": "Jabsco Electric Marine Toilet (37010 series)"
 }

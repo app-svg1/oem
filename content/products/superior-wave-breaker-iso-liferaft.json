@@ -3,7 +3,7 @@
   "name": "Wave Breaker ISO Liferaft",
   "brand": "Superior Life-Saving",
   "category": "life-rafts",
-  "photo": null,
+  "photo": "/photos/products/superior-wave-breaker-iso-liferaft-2c965c94.webp",
   "description": "Self-righting liferaft described as ISO approved, with Vacuum Flow Technology that prevents it inflating upside down and an ISO 9650 equipment pack, in soft pack or container versions.",
   "models": [
     "Wave Breaker ISO 4 Person",
@@ -24,5 +24,6 @@
   "score": null,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "photoAlt": "Superior Life-Saving Wave Breaker ISO Liferaft"
 }

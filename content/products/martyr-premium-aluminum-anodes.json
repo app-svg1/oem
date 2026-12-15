@@ -3,7 +3,7 @@
   "name": "Premium Aluminum Anodes",
   "brand": "Martyr",
   "category": "anodes",
-  "photo": null,
+  "photo": "/photos/products/martyr-premium-aluminum-anodes-19834093.webp",
   "description": "An aluminum-zinc-indium anode alloy for salt and brackish water, sold across Martyr's range of engine kits, shaft collars, rudder and trim tab anodes and hull plates. It is the alloy that covers the most boats, because it is the one Martyr recommends for both salt and brackish water.",
   "models": [
     "CMX03AL: Streamlined shaft anode, aluminum, 1 in shaft (imperial)",
@@ -124,5 +124,6 @@
       "fact": "CMX03AL $13.88 (Fisheries, 15 Dec 2026) / 0.36 lb = $38.6/lb; 1,225 Ah/lb.",
       "source": "https://www.fisheriessupply.com/martyr-streamlined-shaft-anodes-aluminum/cmx03al"
     }
-  ]
+  ],
+  "photoAlt": "Martyr Premium Aluminum Anodes"
 }

@@ -3,7 +3,7 @@
   "name": "Hustler Dual Geometry (4 blade)",
   "brand": "Turning Point",
   "category": "propellers",
-  "photo": null,
+  "photo": "/photos/products/turning-point-hustler-dual-geometry-4-blade-a4c86d7f.webp",
   "suitedTo": "Heavier runabouts, deck boats and sterndrives with 90-300+ hp that carry loads or tow",
   "specs": [
     {
@@ -72,5 +72,6 @@
       "fact": "LE-1515 $182 (Modern Bike) + $56.99 hub = $239, 1.07x cheapest 14 in aluminum",
       "source": "https://www.modernbike.com/turning-point-hustlerreg---right-hand---aluminum-propeller---le-1515--4-blade---15-x-15-pitch"
     }
-  ]
+  ],
+  "photoAlt": "Turning Point Hustler Dual Geometry (4 blade)"
 }

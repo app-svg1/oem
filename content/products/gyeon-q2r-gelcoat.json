@@ -3,7 +3,7 @@
   "name": "Q2R GelCoat",
   "brand": "Gyeon",
   "category": "ceramic-coatings",
-  "photo": null,
+  "photo": "/photos/products/gyeon-q2r-gelcoat-d24fab19.webp",
   "specs": [
     {
       "label": "Type",
@@ -74,5 +74,6 @@
       "fact": "$199.99 per 100 ml (Gyeon USA, 2026-12-15); 3-5 ml/m2: ~$0.33/m2/month over 24 months",
       "source": "https://gyeonusa.com/products/q-r-gelcoat"
     }
-  ]
+  ],
+  "photoAlt": "Gyeon Q2R GelCoat"
 }

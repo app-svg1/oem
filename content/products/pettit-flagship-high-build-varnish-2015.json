@@ -3,7 +3,7 @@
   "name": "Flagship High Build Varnish 2015",
   "brand": "Pettit",
   "category": "marine-varnish",
-  "photo": null,
+  "photo": "/photos/products/pettit-flagship-high-build-varnish-2015-2bd7beeb.webp",
   "specs": [
     {
       "label": "Type and base",
@@ -85,5 +85,6 @@
       "fact": "$66.59/quart (Hamilton Marine); 11 m2/L x 4 coats = $25.59 per m2 (sealer coat not counted)",
       "source": "https://shop.hamiltonmarine.com/products/pettit-paint-flagship-varnish-quart-34696.html"
     }
-  ]
+  ],
+  "photoAlt": "Pettit Flagship High Build Varnish 2015"
 }

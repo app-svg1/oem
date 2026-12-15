@@ -3,7 +3,7 @@
   "name": "A/M-33 All Clear Automatic/Manual Inflatable (132802)",
   "brand": "Kent",
   "category": "inflatable-pfds",
-  "photo": null,
+  "photo": "/photos/products/kent-a-m-33-all-clear-inflatable-b34118d3.webp",
   "specs": [
     {
       "label": "Inflation",
@@ -81,5 +81,6 @@
       "fact": "Price not checked: our lookup budget ran out",
       "source": null
     }
-  ]
+  ],
+  "photoAlt": "Kent A/M-33 All Clear Automatic/Manual Inflatable (132802)"
 }

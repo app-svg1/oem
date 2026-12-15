@@ -3,7 +3,7 @@
   "name": "Automatic Bilge Pump, 2000 GPH (53S)",
   "brand": "Rule",
   "category": "bilge-pumps",
-  "photo": null,
+  "photo": "/photos/products/rule-53s-automatic-bilge-pump-2000-gph-67a24bf3.webp",
   "suitedTo": "Main bilge pump on a 32 to 45 ft boat, with no float switch",
   "specs": [
     {
@@ -77,5 +77,6 @@
       "fact": "$349.49 at Fisheries Supply (15 Dec 2026); no head flow to price against; 3-year warranty.",
       "source": "https://www.fisheriessupply.com/rule-2000-gph-bilge-pump-automatic-model/53s"
     }
-  ]
+  ],
+  "photoAlt": "Rule Automatic Bilge Pump, 2000 GPH (53S)"
 }

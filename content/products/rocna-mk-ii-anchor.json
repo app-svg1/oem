@@ -3,7 +3,7 @@
   "name": "Mk II anchor",
   "brand": "Rocna",
   "category": "anchors",
-  "photo": null,
+  "photo": "/photos/products/rocna-mk-ii-anchor-ea4a2d26.webp",
   "specs": [],
   "specsCheckedOn": "2026-11-10",
   "sources": [
@@ -15,5 +15,6 @@
   "score": null,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "photoAlt": "Rocna Mk II anchor"
 }

@@ -3,7 +3,7 @@
   "name": "Hustler Swept Cleaver (4 blade)",
   "brand": "Turning Point",
   "category": "propellers",
-  "photo": null,
+  "photo": "/photos/products/turning-point-hustler-swept-cleaver-4-blade-88e160c5.webp",
   "suitedTo": "Ski, wakeboard, tri-toon and bay boats with 40-150 hp that need hole shot and stern lift",
   "specs": [
     {
@@ -72,5 +72,6 @@
       "fact": "LE1/LE2-1319-4 $165 (Modern Bike) + $56.99 hub = $222, 1.08x cheapest 13 in aluminum",
       "source": "https://www.modernbike.com/turning-point-hustlerreg---right-hand---aluminum-propeller---le1-le2-1319-4---4-blade---13-x-19-pitch"
     }
-  ]
+  ],
+  "photoAlt": "Turning Point Hustler Swept Cleaver (4 blade)"
 }
