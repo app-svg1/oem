@@ -2,7 +2,7 @@
   "slug": "zipstiks-wire-management-strips",
   "name": "ZipStik wire management strips",
   "brand": "ZipStiks",
-  "category": "marine-wire",
+  "category": "wire-management",
   "photo": "/photos/products/zipstiks-wire-management-strips-596cd3df.webp",
   "photoAlt": "ZipStiks ZipStik wire management strips",
   "description": "Break-apart nylon strips with small and large zip-tie slots, sold as a 50-strip box (10 boxes per case).",
@@ -18,8 +18,35 @@
       "url": "https://www.xanigomarine.com/products/zipstiks-50pk"
     }
   ],
-  "score": null,
+  "score": 9.4,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Holding strength",
+      "points": 10,
+      "fact": "670 lb pull test with Plexus MA8110GB on unprepped fiberglass (zip ties failed first).",
+      "source": "https://www.xanigomarine.com/products/zipstiks-50pk"
+    },
+    {
+      "criterion": "Material and UV",
+      "points": 9,
+      "fact": "Nylon 6/6 with UV protection.",
+      "source": "https://www.xanigomarine.com/products/zipstiks-50pk"
+    },
+    {
+      "criterion": "Install",
+      "points": 10,
+      "fact": "Recommended adhesives named; small and large zip-tie slot sizes published.",
+      "source": "https://www.xanigomarine.com/products/zipstiks-50pk"
+    },
+    {
+      "criterion": "Value",
+      "points": 8,
+      "fact": "$125 list for 50 strips of 11 segments: about $0.23 per mounting point.",
+      "source": "https://www.xanigomarine.com/products/zipstiks-50pk"
+    }
+  ]
 }

@@ -133,7 +133,7 @@
     "name": "Marine wire and cable",
     "slug": "marine-wire",
     "department": "electrical-and-power",
-    "description": "Boat cable, battery cable, hook-up wire and wire management for DC and AC circuits. True gauge and tinning matter most.",
+    "description": "Boat cable, battery cable and hook-up wire for DC and AC circuits. True gauge and tinning matter most.",
     "criteria": [
       {
         "name": "True gauge",
@@ -164,6 +164,39 @@
         "weight": 15,
         "description": "Price per foot for the same gauge and conductor count, in the spool size most owners buy.",
         "rule": "Price per foot divided by total copper cross-section in kcmil (so different gauges and conductor counts compare fairly), at the lowest-cost size with a public per-foot price at a US marine retailer, read 15 Dec 2026 (makers here sell on quote only): $0.040 or less = 10, $0.041-0.055 = 8, $0.056-0.070 = 6, $0.071-0.090 = 4, over $0.090 = 3; no public price found = 2; not a wire = 1."
+      }
+    ],
+    "lastUpdated": "2026-12-15"
+  },
+  {
+    "name": "Wire management",
+    "slug": "wire-management",
+    "department": "electrical-and-power",
+    "description": "Mounts, strips and clips that hold wire runs in place under helms and along hull liners. Holding strength and UV life matter most.",
+    "criteria": [
+      {
+        "name": "Holding strength",
+        "weight": 35,
+        "description": "Published pull test on a boat surface.",
+        "rule": "Best published pull test with a named adhesive or fastener: 500 lb or more = 10, 250 to 499 lb = 8, under 250 lb = 5, none = 1."
+      },
+      {
+        "name": "Material and UV",
+        "weight": 25,
+        "description": "What it is made of and whether it is UV stabilized.",
+        "rule": "UV-stabilized nylon 6/6 or better stated = 9, plain nylon = 5, not stated = 1."
+      },
+      {
+        "name": "Install",
+        "weight": 20,
+        "description": "Whether the maker says how to mount it and which ties fit.",
+        "rule": "Mounting method or adhesive named and tie slot sizes published = 10; mounting described only = 6; nothing = 2."
+      },
+      {
+        "name": "Value",
+        "weight": 20,
+        "description": "Price per mounting point.",
+        "rule": "List price divided by mounting points: under $0.10 = 10, $0.10 to $0.24 = 8, $0.25 to $0.50 = 6, over $0.50 = 4, not published = 1."
       }
     ],
     "lastUpdated": "2026-12-15"
@@ -1112,10 +1145,10 @@
     "lastUpdated": "2026-12-15"
   },
   {
-    "name": "Life rafts and immersion suits",
+    "name": "Life rafts",
     "slug": "life-rafts",
     "department": "safety-and-flotation",
-    "description": "Coastal and offshore life rafts and immersion suits. Fast, reliable inflation and staying upright matter most.",
+    "description": "Coastal and offshore life rafts. Fast, reliable inflation and staying upright matter most.",
     "criteria": [
       {
         "name": "Deployment and inflation",
@@ -1152,6 +1185,39 @@
         "weight": 10,
         "description": "Price for the capacity and equipment pack.",
         "rule": "Maker's list price (superiorlifesaving.com or maker store, 15 Dec 2026) for the 6-person soft pack divided by 6 persons: $300 or less = 8, $300-350 = 7, $350-400 = 6, $400-450 = 5, $450-550 = 4, over $550 = 3; then +2 for an ISO 9650 equipment pack or +1 for an offshore pack with water and food; capped at 10. A one-person item (immersion suit) is priced per person the same way."
+      }
+    ],
+    "lastUpdated": "2026-12-15"
+  },
+  {
+    "name": "Immersion suits",
+    "slug": "immersion-suits",
+    "department": "safety-and-flotation",
+    "description": "Neoprene survival suits for crews working or crossing in cold or open water. Approval, visibility and warmth matter most.",
+    "criteria": [
+      {
+        "name": "Approval and standards",
+        "weight": 35,
+        "description": "Which approvals the maker states: USCG, SOLAS and the EU Marine Equipment Directive.",
+        "rule": "USCG plus SOLAS or MED approval stated = 10; USCG only = 7; other approval = 5; none stated = 2."
+      },
+      {
+        "name": "Visibility and rescue features",
+        "weight": 25,
+        "description": "Reflective tape, whistle, light or PLB attachment, lifting harness and buddy line.",
+        "rule": "Count of published features among SOLAS reflective tape, whistle, light or PLB attachment, lifting harness and buddy line: 5 = 10, 3 to 4 = 7, 1 to 2 = 4, none = 1."
+      },
+      {
+        "name": "Warmth and fit",
+        "weight": 20,
+        "description": "Neoprene thickness and how many body sizes the suit comes in.",
+        "rule": "5 mm or thicker neoprene stated = 7 (thinner or not stated = 3), plus 3 if three or more sizes are published."
+      },
+      {
+        "name": "Value",
+        "weight": 20,
+        "description": "Price for one suit.",
+        "rule": "Maker's list price for one suit: under $400 = 10, $400 to $599 = 7, $600 to $799 = 5, $800 or more = 3, not published = 1."
       }
     ],
     "lastUpdated": "2026-12-15"
@@ -1244,7 +1310,7 @@
     "name": "Dock bumpers and dock gear",
     "slug": "dock-bumpers",
     "department": "docking-mooring-and-anchoring",
-    "description": "Dock edge bumpers, corner protection, mooring whips and solar dock lights. Cushioning and sun life matter most.",
+    "description": "Dock edge bumpers, corner protection and mooring whips. Cushioning and sun life matter most.",
     "criteria": [
       {
         "name": "Cushioning",
@@ -1280,10 +1346,49 @@
     "lastUpdated": "2026-12-15"
   },
   {
-    "name": "Anchors, chain and rode",
+    "name": "Dock and deck lights",
+    "slug": "dock-lights",
+    "department": "docking-mooring-and-anchoring",
+    "description": "Solar marker and step lights for docks, pilings and decks. Run time, waterproofing and brightness matter most.",
+    "criteria": [
+      {
+        "name": "Run time",
+        "weight": 25,
+        "description": "Hours of light on a full charge.",
+        "rule": "Published run time on a full charge: 12 hours or more = 10, 8 to 11 = 7, 4 to 7 = 4, not published = 1."
+      },
+      {
+        "name": "Waterproofing",
+        "weight": 25,
+        "description": "The IP rating for water and dust.",
+        "rule": "IP68 = 10, IP67 = 8, IP65 or IP66 = 6, 'waterproof' with no rating = 3, nothing stated = 1."
+      },
+      {
+        "name": "Brightness",
+        "weight": 20,
+        "description": "Light output in lumens.",
+        "rule": "Published output: 50 lumens or more = 10, 20 to 49 = 7, under 20 = 4, not published = 1."
+      },
+      {
+        "name": "Battery",
+        "weight": 15,
+        "description": "Battery chemistry, which decides how many seasons it lasts in heat.",
+        "rule": "LiFePO4 stated = 10, other lithium = 7, NiMH = 5, not stated = 2."
+      },
+      {
+        "name": "Warranty",
+        "weight": 15,
+        "description": "Length of the maker's warranty.",
+        "rule": "3 years or more = 10, 2 years = 7, 1 year = 4, none published = 1."
+      }
+    ],
+    "lastUpdated": "2026-12-15"
+  },
+  {
+    "name": "Anchors",
     "slug": "anchors",
     "department": "docking-mooring-and-anchoring",
-    "description": "Anchors, windlass chain, rodes and shackles. How fast the anchor sets and how well the whole rode holds matter most.",
+    "description": "Anchors for every bottom. How fast the anchor sets and how well it holds matter most. Chain, rode and shackles have their own ranking.",
     "criteria": [
       {
         "name": "Setting",
@@ -1326,6 +1431,39 @@
         "weight": 10,
         "description": "Price for the measured holding and strength, plus warranty terms.",
         "rule": "Anchors, chain, rope and shackles share no performance figure that price could be divided by, and none publishes a measured holding figure, so Value uses the warranty part of the criterion: lifetime including bending and breakage = 8; lifetime against defects only = 7; 5 years = 5; 2 years = 4; 1 year = 3; none = 1."
+      }
+    ],
+    "lastUpdated": "2026-12-15"
+  },
+  {
+    "name": "Anchor chain, rode and shackles",
+    "slug": "anchor-chain-and-rode",
+    "department": "docking-mooring-and-anchoring",
+    "description": "Windlass chain, rope-and-chain rodes and shackles that connect the anchor to the boat. Rated strength and corrosion protection matter most.",
+    "criteria": [
+      {
+        "name": "Rated strength",
+        "weight": 35,
+        "description": "Working load limit per size and whether the maker proof tests it.",
+        "rule": "Working load limit published per size and proof tested or certified = 10; working load limit published = 8; breaking strength only = 5; nothing published = 1."
+      },
+      {
+        "name": "Windlass and hardware fit",
+        "weight": 20,
+        "description": "Whether the sizes you need to match a gypsy, chain or anchor are published.",
+        "rule": "Link or pin and body dimensions published per size = 10; grade or calibration stated without dimensions = 7; nothing published = 2."
+      },
+      {
+        "name": "Corrosion protection",
+        "weight": 25,
+        "description": "Galvanizing or stainless, and the steel grade.",
+        "rule": "Hot-dip galvanized or stainless stated = 8 (electro-galvanized or plain = 3, not stated = 1), plus 2 if a grade such as G30, G43, G60 or Type IV Grade A is stated; at most 10."
+      },
+      {
+        "name": "Warranty",
+        "weight": 20,
+        "description": "Length of the maker's warranty. Prices are left out because chain, rope and shackles share no figure to divide price by.",
+        "rule": "Lifetime = 10, 5 years = 8, 2 to 4 years = 6, 1 year = 4, none published = 1."
       }
     ],
     "lastUpdated": "2026-12-15"
