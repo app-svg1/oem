@@ -47,6 +47,7 @@ The content checker (`scripts/check-content.mjs`) enforces most of these. Don't 
 - **Criteria live on the category.** Weights add up to 100. Ranking pages and `/how-we-rank` read them from `categories.json`, so the published method is always the one used.
 - **No paid placement.** There is no `sponsored`, `paid`, `promoted` or `placement` field anywhere. The site says "No paid rankings".
 - **No invented listings.** Pros come only from real, phone-confirmed businesses (`verifiedDate`). A rating only if it comes from a named source.
+- **Brand facts are sourced.** `content/brands.json` holds only what a listed source says (about, founded, HQ, parent), and logos come from the maker's own site. Leave a field out rather than guess.
 - **No Stitch filler:** no Stitch or AI photos, no `[0.0] / 10` style placeholders, and no copy that describes a test that hasn't happened.
 
 ## Design
@@ -56,7 +57,7 @@ The content checker (`scripts/check-content.mjs`) enforces most of these. Don't 
 - 4px orange boot stripe under every navy header band and on top of every footer. The nav label is "Field Studies".
 - **Phones first:** people use it at the dock. Every page works at 390px, with no sideways scroll and tap targets of at least 44px.
 - Logo: `design/brand/README.md`. The dot is always `#FF7F4D`. `src/components/site/logo-paths.ts` is generated; don't hand-edit it.
-- Inline SVG icons, not icon fonts. Images go through `Photo` / `PhotoPlaceholder`.
+- Inline SVG icons, not icon fonts. Images go through `Photo` / `PhotoPlaceholder`; maker logos through `BrandLogo` (from `content/brands.json`).
 - Six pages have no Stitch design yet: category ranking, product, find a pro, pro profile, how we rank and list your shop. They are built in the same visual language until the designs arrive (milestone 7 in `docs/build-plan.md`).
 
 ## Content

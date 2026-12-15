@@ -39,6 +39,10 @@ To add a category: add its record to `categories.json`, add its slug to its depa
 | Problems | `problems.json` | The "Something wrong on board?" rows on `/rankings`: `problem` (in the owner's words) and the `category` slug it links to |
 | Library (source documents) | `library/library.json` | Every document listed on bestfor.boats/library (manufacturer pages, manuals, warranties, standards, reviews, owner accounts), cleaned and grouped, with the comparisons that cite each. Pulled 2026-12-11. Not shown on the site yet. The same list as `library/library.csv` (spreadsheet) and `library/library.md` (readable) |
 
+## Brands
+
+`brands.json` has one entry per maker. A product links to it through `brand`, spelled exactly as the brand's `name`; the checker warns when a product's brand has no entry. Each entry holds the maker's own logo (`logo`, a file in `public/brands/`; set `logoOn: "dark"` for a white logo so it sits on navy), a short factual `about` (what they make, for whom), and `founded`, `headquarters`, `parent` only where a listed source says so. Every fact needs a URL in `sources`. No opinions or marketing words, and no logos from logo sites or Wikimedia: take them from the maker's own site or press kit. Leave `logo` or `about` null rather than guess; the page shows a plain name tile and a pointer to the maker's site.
+
 ## Photos
 
 Put photos in `public/photos/` (for example `public/photos/products/`, `public/photos/pros/`, `public/photos/field-studies/`) and point to them as `/photos/...`. Until a photo exists, the site shows a grey placeholder that names the planned shot.

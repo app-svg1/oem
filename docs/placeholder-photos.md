@@ -14,6 +14,10 @@ These photos and the hero video stand in for the Stitch design's images until th
 
 Apart from the Pexels files (free to use under the Pexels licence), none of these are cleared for commercial use. They show other companies' boats and branding, so swap them before the site goes public.
 
+## Brand logos
+
+`public/brands/*` (72 files, added 2026-12-15) are the makers' own logos, downloaded from each maker's website (header logo or brand page; a few from the parent company's brand page). Rasters were resized to at most 640 px and their empty margins trimmed; SVGs had scripts and event handlers stripped and a width and height added. The page each came from is in that brand's `sources` or `website` in `content/brands.json`. Logos are trademarks used to identify the maker; check each maker's brand guidelines before launch. No logo yet for Attwood, Fusion, JL Audio, Kenwood and Le Tonkinois (sites block downloads or show no usable file).
+
 ## Product photos
 
 `public/photos/products/*.webp` (105 files, added 2026-12-11) are the makers' own product images, taken from the product page each product cites. A flat light background was turned white and the empty margin trimmed; nothing else was changed. `scripts/import-bestfor-boats/photos.json` lists every one with the image URL and page it came from; `content/products/*.json` points to them through `photo` and `photoAlt`. They are not cleared for commercial use either. Before launch, get permission from each maker (most share press or dealer images) or replace them with our own studio shots.

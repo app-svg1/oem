@@ -23,7 +23,7 @@ _As of 2026-12-11. Run `npm run check:content` for the current counts._
 
 - **Built:** all 12 routes in the build plan, milestones 1–6, plus first versions of the six milestone 7 pages (category ranking, product, find a pro, pro profile, how we rank, list your shop) in the same visual language. The six milestone 7 pages have no Stitch design yet.
 - **Design source:** the Stitch exports came from the claude.ai artifact "Best for Boats prototype" and are copied into `/design`. No `DESIGN.md` was ever supplied; `docs/DESIGN-SYSTEM.md` stands in for it.
-- **Content:** 10 departments, 43 categories (all with criteria and weights), 251 products imported from the bestfor.boats feed (maker specs and sources only, all untested and "Not yet ranked"; 105 have the maker's own product photo, 146 show a brand tile), 0 real pros, 2 Field Studies (both `tip` posts), 1 author ("Best for Boats Editors"). `content/library/` holds 611 source documents from bestfor.boats (not shown on any page yet).
+- **Content:** 10 departments, 43 categories (all with criteria and weights), 251 products imported from the bestfor.boats feed (maker specs and sources only, all untested and "Not yet ranked"; 105 have the maker's own product photo, 146 show a brand tile), 77 brands in `content/brands.json` (72 with the maker's own logo, all with a sourced About), 0 real pros, 2 Field Studies (both `tip` posts), 1 author ("Best for Boats Editors"). `content/library/` holds 611 source documents from bestfor.boats (not shown on any page yet).
 - **Deployed:** Vercel project `best-for-boats`, production at https://best-for-boats.vercel.app (public and indexable). It is deployed by the Vercel CLI from cloud sessions (see CLAUDE.md); the project is not linked to GitHub, so a push does not deploy. Last deploy: nav without the List your shop button, 2026-12-15. A stray Vercel project `oem` was created by mistake that day (a deploy from a clone with no `.vercel/project.json`); its GitHub connection was removed and it only holds two login-protected deploys. Delete it in Vercel if no one needs it. No custom domain yet. No environment variables are set, so the forms show "not connected yet".
 - **Checks:** `npm run check` (content + TypeScript + lint) and `npm run build` pass. On a fresh clone run `npx next typegen` first (see CLAUDE.md).
 - **Placeholder photos:** the six photos in `public/photos/` and the 105 product photos in `public/photos/products/` (the makers' own images) are not cleared for commercial use; see `docs/placeholder-photos.md`.
@@ -64,6 +64,7 @@ assets/fonts/            Barlow TTFs used by the social card image (OFL)
 content/                 ALL site data. Pages fill themselves from here.
   departments.json         10 departments: number, name, slug, bigWord, description, categories (ordered slugs)
   categories.json          43 categories: name, slug, department, description, criteria [{name, weight, description}] (weights sum to 100), lastUpdated, photo?
+  brands.json              77 makers, matched to products by `brand` (exact name): logo (public/brands/), logoOn, about, founded, headquarters, parent, website, sources, checkedOn. Shown in the product page's About the company section
   products/*.json          One file per product (251, built by scripts/import-bestfor-boats). `_example*.json` are examples (hidden unless CONTENT_INCLUDE_EXAMPLES=1)
   pros/*.json              One file per detailer/installer. `_example*.json` are examples
   field-studies/*.mdx      Posts with front matter (type: tested | tip). Files starting with `_` are drafts
@@ -78,6 +79,7 @@ design/                  Stitch exports (the visual spec, reference only; nothin
   field-studies.html, field-study-ceramic-coatings.html, coming-soon.html
   brand/                   Logo SVG/PNG files and build-logo.py
 docs/                    build-plan.md, DESIGN-SYSTEM.md, placeholder-photos.md
+public/brands/           Makers' own logos (SVG or PNG), one per brand in content/brands.json
 public/photos/           Photos served by the site (home/, categories/; products/, pros/, field-studies/ when they exist)
 scripts/
   check-content.mjs        Enforces the data rules (npm run check:content)
@@ -112,7 +114,7 @@ Every page is static, generated at build time. Dynamic routes set `dynamicParams
 | `/rankings/[department]` (×10) | `src/app/rankings/[department]/page.tsx` | departments, categories, products, pros | `design/batteries-and-power.html` |
 | `/rankings/featured` | `src/app/rankings/featured/page.tsx` | featured.json, departments, categories, products | `design/featured-list.html` |
 | `/rankings/[department]/[category]` (×43) | `src/app/rankings/[department]/[category]/page.tsx` | department, category criteria, products, pros, field studies | none yet (milestone 7) |
-| `/products/[product]` (×251) | `src/app/products/[product]/page.tsx` | products, department, category, pros, its test Field Study | none yet |
+| `/products/[product]` (×251) | `src/app/products/[product]/page.tsx` | products, brands.json, department, category, pros, its test Field Study | none yet. Hero card holds score, rank and specs (first 6, then "All N specs"); About the company (logo, facts, sources) sits below it |
 | `/field-studies` | `src/app/field-studies/page.tsx` | field-studies/*.mdx, departments, categories | `design/field-studies.html` |
 | `/field-studies/[post]` | `src/app/field-studies/[post]/page.tsx` | one .mdx, authors, department, category, products, pros | `design/field-study-ceramic-coatings.html` |
 | `/find-a-pro` | `src/app/find-a-pro/page.tsx` | pros, departments, categories | none yet |
@@ -177,6 +179,7 @@ Newest first. One or two lines per piece of work: what changed, where, and what'
 
 | Date (UTC) | Session | Work |
 | --- | --- | --- |
+| 2026-12-15 | Add brand logos and company info to products | Product page: specs moved into the hero product card beside score and rank (first 6, rest behind "All N specs"); new About the company section (maker logo, about, founded, based in, part of, website, sources) where the specs section was. New `content/brands.json` (77 makers) + `public/brands/` logos (72; missing Attwood, Fusion, JL Audio, Kenwood, Le Tonkinois), `Brand` type, `getBrand`, `BrandLogo`, brand checks in check-content. Logos and facts researched from makers' own sites 2026-12-15. 146 products still have no product photo. |
 | 2026-12-15 | Remove List your shop from nav | Removed the "List your shop" button from the nav bar (desktop button and the phone menu button) in `src/components/site/Nav.tsx`. The /list-your-shop page and its other links (footer, home, 404, find a pro, how we rank) are unchanged. |
 | 2026-12-11 | Product library data extraction | Polish pass for phones and desktop. While a category has no tested product, it is pictured by a lineup of its products (`ProductLineup` + `getLineup`: photos first, one per brand) on department rows ("N products listed"), the rankings hub cards, the Featured List and the home tiles without a photo, instead of a grey camera block. A product without a photo shows a studio tile with its brand (`PhotoPlaceholder` `label`). Product photos re-processed: flat light backgrounds turned white and margins trimmed, new hashed file names. Both shown at /components. |
 | 2026-12-11 | Product library data extraction | Product photos: 105 of 251 products now show the maker's own image (WebP in `public/photos/products/`, listed with source page in `scripts/import-bestfor-boats/photos.json`, logged in `docs/placeholder-photos.md`). `Photo` with `fit="contain"` multiplies white backgrounds into the studio grey; ranking-row thumbnails now fit the whole product. 146 products still need a photo (their pages cite only PDFs or dealer listings). |
