@@ -12,7 +12,7 @@ export const site = {
   region: "South Florida",
 };
 
-/** Main navigation, in order. "List your shop" sits apart at the right. */
+/** Main navigation, in order. */
 export const mainNav = [
   { label: "Rankings", href: "/rankings" },
   { label: "Find a pro", href: "/find-a-pro" },

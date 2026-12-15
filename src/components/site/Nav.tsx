@@ -4,7 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState, type FocusEvent, type PointerEvent as ReactPointerEvent } from "react";
 import { cx } from "@/components/ui/cx";
-import { listYourShop, mainNav } from "@/lib/site";
+import { mainNav } from "@/lib/site";
 import { Wordmark } from "./Wordmark";
 
 export type NavDepartment = { name: string; href: string; count: number };
@@ -42,8 +42,7 @@ function Label({ text, active, dark }: { text: string; active: boolean; dark: bo
 }
 
 /**
- * Site navigation, after arcboats.com: logo, then uppercase letter-spaced links, "List your shop" at
- * right. On the home page it floats over the hero video, transparent with white type, turns solid
+ * Site navigation, after arcboats.com: logo, then uppercase letter-spaced links. On the home page it floats over the hero video, transparent with white type, turns solid
  * white once the page scrolls, tucks away while scrolling down and comes back on any scroll up.
  * Elsewhere it is a solid sticky bar (the Rankings rail sits under it, so it never tucks away there).
  * "Rankings" opens a panel of all departments (hover with a mouse, or click; Escape or a click
@@ -171,7 +170,6 @@ export function Nav({ departments, categoryCount }: NavProps) {
   }
 
   const dark = menuOpen || (overHero && atTop && !panelOpen);
-  const shopActive = isActive(pathname, listYourShop.href);
   const hide = tucked && !menuOpen && !panelOpen;
 
   return (
@@ -306,21 +304,6 @@ export function Nav({ departments, categoryCount }: NavProps) {
           </nav>
 
           <div className="ml-auto flex items-center gap-sm">
-            <Link
-              href={listYourShop.href}
-              aria-current={shopActive ? "page" : undefined}
-              className={cx(
-                "hidden h-11 items-center rounded-sm border px-md transition-colors duration-200 sm:inline-flex",
-                navType,
-                dark
-                  ? "border-paper/55 text-paper hover:border-paper hover:bg-paper hover:text-ink"
-                  : shopActive
-                    ? "border-ink bg-ink text-paper"
-                    : "border-ink/20 text-ink hover:border-ink hover:bg-ink hover:text-paper",
-              )}
-            >
-              {listYourShop.label}
-            </Link>
             <button
               ref={menuButtonRef}
               type="button"
@@ -393,14 +376,6 @@ export function Nav({ departments, categoryCount }: NavProps) {
             )}
             style={{ transitionDelay: menuOpen ? "300ms" : "0ms" }}
           >
-            <Link
-              href={listYourShop.href}
-              aria-current={shopActive ? "page" : undefined}
-              onClick={() => setMenuOpen(false)}
-              className={cx("inline-flex h-12 items-center justify-center rounded-sm bg-paper px-lg text-ink", navType)}
-            >
-              {listYourShop.label}
-            </Link>
             <p className={cx(navType, "text-[12px] text-navy-muted")}>Free · No login · No paid rankings</p>
           </div>
         </nav>
