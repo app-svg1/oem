@@ -1,3 +1,4 @@
+import { SpeedInsights } from "@vercel/speed-insights/next";
 import type { Metadata, Viewport } from "next";
 import { Barlow, Barlow_Condensed } from "next/font/google";
 import { Footer } from "@/components/site/Footer";
@@ -59,6 +60,8 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           {children}
         </main>
         <Footer />
+        {/* Real visitors' page speed, reported to the Vercel dashboard (no cookies, nothing personal). */}
+        <SpeedInsights />
       </body>
     </html>
   );
