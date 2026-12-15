@@ -2,7 +2,7 @@
   "slug": "dock-edge-solar-dock-and-deck-lights",
   "name": "Solar dock and deck lights",
   "brand": "Dock Edge+",
-  "category": "dock-bumpers",
+  "category": "dock-lights",
   "photo": "/photos/products/dock-edge-solar-dock-and-deck-lights-c412748d.webp",
   "description": "Solar marker lights and solar dock and deck lights.",
   "models": [
@@ -18,9 +18,42 @@
       "url": "https://dockedge.com/"
     }
   ],
-  "score": null,
+  "score": 7.3,
   "verdict": null,
   "testedOn": null,
   "testLink": null,
-  "photoAlt": "Dock Edge+ Solar dock and deck lights"
+  "photoAlt": "Dock Edge+ Solar dock and deck lights",
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Run time",
+      "points": 10,
+      "fact": "Dock & Deck Light Thin runs 20 hours on a full charge.",
+      "source": "https://dockedge.com/product/dock-deck-light-thin/"
+    },
+    {
+      "criterion": "Waterproofing",
+      "points": 10,
+      "fact": "IP68 waterproof rating.",
+      "source": "https://dockedge.com/product/dock-deck-light-thin/"
+    },
+    {
+      "criterion": "Brightness",
+      "points": 1,
+      "fact": "Not published.",
+      "source": null
+    },
+    {
+      "criterion": "Battery",
+      "points": 10,
+      "fact": "LiFePO4 3.2 V 500 mAh battery.",
+      "source": "https://dockedge.com/product/dock-deck-light-thin/"
+    },
+    {
+      "criterion": "Warranty",
+      "points": 4,
+      "fact": "1-year warranty on solar lighting.",
+      "source": "https://dockedge.com/product/dock-deck-light-thin/"
+    }
+  ]
 }

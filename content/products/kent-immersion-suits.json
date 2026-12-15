@@ -2,7 +2,7 @@
   "slug": "kent-immersion-suits",
   "name": "Immersion suits",
   "brand": "Kent",
-  "category": "life-rafts",
+  "category": "immersion-suits",
   "photo": "/photos/products/kent-immersion-suits-25e68d43.webp",
   "photoAlt": "Kent Immersion suits",
   "description": "Immersion suits in 5mm flame-retardant neoprene for commercial fishing, workboats, shipping and offshore crews.",
@@ -15,8 +15,35 @@
       "url": "https://www.kentsafetyproducts.com/collections/immersion-suits"
     }
   ],
-  "score": null,
+  "score": 9.0,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Approval and standards",
+      "points": 10,
+      "fact": "USCG, SOLAS and MED approved; complies with IMO RES 207(81).",
+      "source": "https://www.kentsafetyproducts.com/products/uscg-solas-med-immersion-suit"
+    },
+    {
+      "criterion": "Visibility and rescue features",
+      "points": 10,
+      "fact": "SOLAS reflective, whistle, PLB pocket and light attachment, stainless lifting harness, buddy line.",
+      "source": "https://www.kentsafetyproducts.com/products/uscg-solas-med-immersion-suit"
+    },
+    {
+      "criterion": "Warmth and fit",
+      "points": 10,
+      "fact": "5 mm flame-retardant neoprene; Intermediate, Universal and Oversize sizes.",
+      "source": "https://www.kentsafetyproducts.com/products/uscg-solas-med-immersion-suit"
+    },
+    {
+      "criterion": "Value",
+      "points": 5,
+      "fact": "$739.99 for one suit (maker's regular price, 15 Dec 2026).",
+      "source": "https://www.kentsafetyproducts.com/products/uscg-solas-med-immersion-suit"
+    }
+  ]
 }

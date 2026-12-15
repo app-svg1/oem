@@ -256,5 +256,29 @@
     "fixes": "Having the right tools on board for basic fixes, and replacing rusty tools that strip fasteners.",
     "doesntFix": "Seized or corroded fasteners still need penetrating oil and time; a better tool just strips them less.",
     "chooseBy": "Corrosion resistance, a grip that works with wet hands, the sizes your boat actually uses, a compact kit that fits a locker, and torque tools where the engine or fittings call for a set torque."
+  },
+  {
+    "category": "immersion-suits",
+    "fixes": "Working on deck or crossing open water where falling in could mean a long wait for rescue: a suit keeps the body warm and floating far longer than a life jacket alone.",
+    "doesntFix": "Abandoning ship with nowhere to wait: a suit is worn with a life raft or rescue plan, not instead of one. It also has to be tried on and stowed where the crew can reach it fast.",
+    "chooseBy": "USCG and SOLAS approval, the right size for each crew member, reflective tape, whistle and light or PLB attachment, a lifting harness, and where it will be stowed."
+  },
+  {
+    "category": "anchor-chain-and-rode",
+    "fixes": "A rode that is too light, rusted chain, a worn shackle, or chain that jumps or jams in the windlass gypsy.",
+    "doesntFix": "An anchor that won't set: that is the anchor or the scope. Chain also can't make up for anchoring in a bottom the anchor doesn't suit.",
+    "chooseBy": "Working load limit for your boat's size, chain grade and calibration that match your windlass gypsy, hot-dip galvanizing, rope type and length for your depth, and a shackle rated at least as strong as the chain."
+  },
+  {
+    "category": "dock-lights",
+    "fixes": "A dark dock, steps or piling that are hard to see when coming in at night, without running power to the dock.",
+    "doesntFix": "Navigation lighting on the boat, or lighting bright enough to work by: these mark edges and steps.",
+    "chooseBy": "Run time on a full charge, IP68 waterproofing, LiFePO4 battery, brightness, how it mounts and the warranty."
+  },
+  {
+    "category": "wire-management",
+    "fixes": "Loose wire runs that chafe, rattle or sag under the helm and along hull liners, and zip ties with nothing solid to anchor to.",
+    "doesntFix": "Undersized or corroded wire: that needs new wire, not new mounts.",
+    "chooseBy": "Pull strength with the adhesive you'll use, UV-stabilized nylon, tie slot sizes, and price per mounting point."
   }
 ]

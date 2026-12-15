@@ -2,7 +2,7 @@
   "slug": "titan-windlass-chain",
   "name": "Steel and stainless steel windlass chain",
   "brand": "Titan Marine Products",
-  "category": "anchors",
+  "category": "anchor-chain-and-rode",
   "photo": "/photos/products/titan-windlass-chain-86436a80.webp",
   "description": "Calibrated windlass chain in G30, G43 and G60 stainless, plus general-purpose/anchor, long-link mooring and lashing chain.",
   "models": [
@@ -22,9 +22,36 @@
       "url": "https://titanmarineproducts.com/steel-chains/"
     }
   ],
-  "score": null,
+  "score": 8.1,
   "verdict": null,
   "testedOn": null,
   "testLink": null,
-  "photoAlt": "Titan Marine Products Steel and stainless steel windlass chain"
+  "photoAlt": "Titan Marine Products Steel and stainless steel windlass chain",
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Rated strength",
+      "points": 8,
+      "fact": "BBB G30: working load limit 1,300 to 2,650 lbf by size.",
+      "source": "https://titanmarineproducts.com/product/bbb-windlass-chain-g30/"
+    },
+    {
+      "criterion": "Windlass and hardware fit",
+      "points": 10,
+      "fact": "Wire diameter, inside length and width published per size for gypsy fit.",
+      "source": "https://titanmarineproducts.com/product/bbb-windlass-chain-g30/"
+    },
+    {
+      "criterion": "Corrosion protection",
+      "points": 10,
+      "fact": "Hot-dip galvanized, grade G30.",
+      "source": "https://titanmarineproducts.com/product/bbb-windlass-chain-g30/"
+    },
+    {
+      "criterion": "Warranty",
+      "points": 4,
+      "fact": "1-year limited warranty.",
+      "source": "https://titanmarineproducts.com/warranty-policy/"
+    }
+  ]
 }

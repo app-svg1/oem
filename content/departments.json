@@ -9,7 +9,8 @@
       "lithium-batteries",
       "shore-power-cords",
       "switches-and-outlets",
-      "marine-wire"
+      "marine-wire",
+      "wire-management"
     ]
   },
   {
@@ -78,6 +79,7 @@
       "life-jackets",
       "inflatable-pfds",
       "life-rafts",
+      "immersion-suits",
       "towables"
     ]
   },
@@ -90,7 +92,9 @@
     "categories": [
       "fenders",
       "dock-bumpers",
-      "anchors"
+      "dock-lights",
+      "anchors",
+      "anchor-chain-and-rode"
     ]
   },
   {
