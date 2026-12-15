@@ -18,6 +18,7 @@ import type {
   Problem,
   Product,
 } from "./types";
+import type { CategoryGuide, ProblemGuide } from "./ask/types";
 
 const CONTENT_DIR = path.join(process.cwd(), "content");
 
@@ -217,4 +218,18 @@ export function getFeaturedList(): FeaturedList {
 /** "Something wrong on board?" rows for the Rankings hub, in display order. */
 export function getProblems(): Problem[] {
   return readJson<Problem[]>("problems.json");
+}
+
+/* Ask (AI search answer) guides */
+
+/** Owner-reviewed problem guides that feed the search answers. Empty if the file is missing. */
+export function getProblemGuides(): ProblemGuide[] {
+  if (!fs.existsSync(path.join(CONTENT_DIR, "problem-guides.json"))) return [];
+  return readJson<ProblemGuide[]>("problem-guides.json");
+}
+
+/** One plain-words guide per category: what it fixes, what it doesn't, how to choose. */
+export function getCategoryGuides(): CategoryGuide[] {
+  if (!fs.existsSync(path.join(CONTENT_DIR, "category-guides.json"))) return [];
+  return readJson<CategoryGuide[]>("category-guides.json");
 }

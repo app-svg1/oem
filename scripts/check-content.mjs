@@ -7,6 +7,8 @@
  * - A product only has a score after it has been tested (testedOn set); scores are 0–10.
  * - No "sponsored" (or similar) field anywhere in ranking data.
  * - Hotspots, featured items, pros, Field Studies and authors point at records that exist.
+ * - Problem guides and category guides (the search answer's advice) are complete and point at real
+ *   categories, with exactly one category guide per category.
  */
 import fs from "node:fs";
 import path from "node:path";
@@ -207,6 +209,61 @@ else
     if (!catBySlug.has(p.category)) err(`problems.json item ${n + 1}: category "${p.category}" does not exist`);
   }
 
+// Ask guides: owner-reviewed advice that feeds the search answers.
+const isText = (v) => typeof v === "string" && v.trim() !== "";
+const textList = (v) => Array.isArray(v) && v.length > 0 && v.every(isText);
+let problemGuideCount = 0;
+if (fs.existsSync(path.join(root, "problem-guides.json"))) {
+  const guides = readJson("problem-guides.json");
+  if (!Array.isArray(guides)) err("problem-guides.json must be a list");
+  else {
+    problemGuideCount = guides.length;
+    const guideSlugs = new Set();
+    for (const [n, g] of guides.entries()) {
+      const where = `problem-guides.json ${g.slug ?? `item ${n + 1}`}`;
+      if (!SLUG.test(g.slug ?? "")) err(`${where}: bad slug`);
+      if (guideSlugs.has(g.slug)) err(`${where}: slug is used twice`);
+      guideSlugs.add(g.slug);
+      if (!isText(g.title)) err(`${where}: missing "title"`);
+      if (!textList(g.phrases)) err(`${where}: "phrases" must be a non-empty list of text`);
+      if (!textList(g.causes)) err(`${where}: "causes" must be a non-empty list of text`);
+      if (!Array.isArray(g.steps) || g.steps.length === 0) err(`${where}: needs at least one step`);
+      else
+        for (const [i, s] of g.steps.entries()) {
+          if (!isText(s.text)) err(`${where}: step ${i + 1} needs "text"`);
+          if (!Array.isArray(s.categories)) err(`${where}: step ${i + 1} "categories" must be a list (it can be empty)`);
+          else for (const c of s.categories) if (!catBySlug.has(c)) err(`${where}: step ${i + 1} category "${c}" does not exist`);
+        }
+      if (!["diy", "pro", "safety"].includes(g.level)) err(`${where}: level must be diy, pro or safety`);
+      if ((g.level === "pro" || g.level === "safety") && !isText(g.pro)) err(`${where}: level "${g.level}" needs "pro" (who to hire)`);
+      if (g.pro !== undefined && !isText(g.pro)) err(`${where}: "pro" must be text`);
+      for (const k of ["notFixedBy", "notCovered"])
+        if (g[k] !== undefined && !textList(g[k])) err(`${where}: "${k}" must be a non-empty list of text`);
+      scanBannedKeys(g, where);
+    }
+  }
+}
+let categoryGuideCount = 0;
+if (fs.existsSync(path.join(root, "category-guides.json"))) {
+  const guides = readJson("category-guides.json");
+  if (!Array.isArray(guides)) err("category-guides.json must be a list");
+  else {
+    categoryGuideCount = guides.length;
+    const covered = new Set();
+    for (const [n, g] of guides.entries()) {
+      const where = `category-guides.json ${g.category ?? `item ${n + 1}`}`;
+      if (!catBySlug.has(g.category)) err(`${where}: category "${g.category}" does not exist`);
+      if (covered.has(g.category)) err(`${where}: category has two guides`);
+      covered.add(g.category);
+      if (!isText(g.fixes)) err(`${where}: missing "fixes"`);
+      if (!isText(g.chooseBy)) err(`${where}: missing "chooseBy"`);
+      if (g.doesntFix !== undefined && !isText(g.doesntFix)) err(`${where}: "doesntFix" must be text`);
+      scanBannedKeys(g, where);
+    }
+    for (const c of categories) if (!covered.has(c.slug)) err(`category-guides.json: no guide for category "${c.slug}"`);
+  }
+}
+
 for (const w of warnings) console.warn(`warning: ${w}`);
 if (errors.length) {
   for (const e of errors) console.error(`error: ${e}`);
@@ -214,5 +271,5 @@ if (errors.length) {
   process.exit(1);
 }
 console.log(
-  `Content OK: ${departments.length} departments, ${categories.length} categories, ${products.length} products, ${posts.length} Field Studies.`
+  `Content OK: ${departments.length} departments, ${categories.length} categories, ${products.length} products, ${posts.length} Field Studies, ${problemGuideCount} problem guides, ${categoryGuideCount} category guides.`
 );

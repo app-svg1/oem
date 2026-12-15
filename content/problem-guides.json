@@ -1,0 +1,3451 @@
+[
+  {
+    "slug": "hazy-gelcoat",
+    "title": "Hazy, chalky or faded gelcoat",
+    "phrases": [
+      "my boat looks hazy",
+      "hull looks chalky",
+      "hull looks faded",
+      "oxidation",
+      "oxidized gelcoat",
+      "gelcoat lost its shine",
+      "white powder comes off on my hand",
+      "oxidaton on hull"
+    ],
+    "causes": [
+      "Sun has oxidized the top layer of gelcoat. In South Florida this happens fast on any surface left unprotected.",
+      "The wax or sealant wore off, or harsh cleaners stripped it.",
+      "Old gelcoat that has been compounded many times and is getting thin."
+    ],
+    "steps": [
+      {
+        "text": "Wash the boat with a wax-safe boat soap and let it dry, so you can see what is oxidation and what is dirt.",
+        "categories": [
+          "boat-soaps"
+        ]
+      },
+      {
+        "text": "Test a small spot: rub it with compound by hand. If the shine comes back, the gelcoat can be restored.",
+        "categories": [
+          "polishers-and-compounds"
+        ]
+      },
+      {
+        "text": "Compound the oxidized areas, then polish. A dual-action polisher is more forgiving for a first-timer than a rotary; heavy chalking needs a heavier-cut compound.",
+        "categories": [
+          "polishers-and-compounds"
+        ]
+      },
+      {
+        "text": "Protect the fresh finish right away with a wax, sealant or ceramic coating, or the haze returns within weeks in the sun.",
+        "categories": [
+          "ceramic-coatings"
+        ]
+      },
+      {
+        "text": "Wash with a wax-safe soap after each trip and top up the protection a few times a year.",
+        "categories": [
+          "boat-soaps"
+        ]
+      }
+    ],
+    "notFixedBy": [
+      "Scrubbing harder or using household cleaners",
+      "A wash-and-wax soap alone on heavy oxidation",
+      "A ceramic coating put over oxidized gelcoat: it seals the haze in"
+    ],
+    "level": "diy",
+    "pro": "a boat detailer",
+    "notCovered": [
+      "paste and liquid marine wax",
+      "gelcoat repair"
+    ]
+  },
+  {
+    "slug": "black-streaks",
+    "title": "Black streaks on the hull or cabin sides",
+    "phrases": [
+      "black streaks on my boat",
+      "black lines running down the hull",
+      "dirty streaks under the rails",
+      "black marks on gelcoat",
+      "rain streaks on boat"
+    ],
+    "causes": [
+      "Rain runs off rails, windows and fittings and carries dirt, soot and air pollution down the sides.",
+      "Mildew growing in the streaks where the boat stays damp."
+    ],
+    "steps": [
+      {
+        "text": "Wash the boat first with a boat soap.",
+        "categories": [
+          "boat-soaps"
+        ]
+      },
+      {
+        "text": "Use a hull or specialty cleaner made for streaks, with a soft cloth or sponge. Rinse well.",
+        "categories": [
+          "boat-cleaners"
+        ]
+      },
+      {
+        "text": "Protect the clean surface with a sealant or coating so new streaks wipe off easily.",
+        "categories": [
+          "ceramic-coatings"
+        ]
+      }
+    ],
+    "notFixedBy": [
+      "Abrasive scrub pads, which scratch gelcoat and let streaks stick even more"
+    ],
+    "level": "diy"
+  },
+  {
+    "slug": "waterline-stain",
+    "title": "Yellow or brown waterline stain or scum line",
+    "phrases": [
+      "yellow stain at the waterline",
+      "brown waterline",
+      "scum line on hull",
+      "waterline stain won't come off",
+      "boat has a brown mustache",
+      "bow stain brown"
+    ],
+    "causes": [
+      "Tannins, algae and iron in the water stain the gelcoat where the boat sits or where waves wash the bow.",
+      "Old wax or dirt at the waterline holds the stain in."
+    ],
+    "steps": [
+      {
+        "text": "Use a hull stain remover made for waterline stains. Acid-based ones (often oxalic acid) work fast; non-acid ones are gentler. Follow the label and wear gloves and eye protection.",
+        "categories": [
+          "boat-cleaners"
+        ]
+      },
+      {
+        "text": "Keep acid cleaners off aluminum, the trailer, bottom paint and your skin, and rinse thoroughly with fresh water.",
+        "categories": [
+          "boat-cleaners"
+        ]
+      },
+      {
+        "text": "Protect the waterline with a sealant or coating so the next stain lifts off easily.",
+        "categories": [
+          "ceramic-coatings"
+        ]
+      }
+    ],
+    "notFixedBy": [
+      "Regular boat soap",
+      "Compounding: the stain is usually in the surface, not oxidation, so a stain remover works faster and removes less gelcoat"
+    ],
+    "level": "diy",
+    "notCovered": [
+      "bottom paint",
+      "hull-cleaning divers"
+    ]
+  },
+  {
+    "slug": "rust-stains",
+    "title": "Rust stains or streaks from hardware",
+    "phrases": [
+      "rust stains on gelcoat",
+      "rust streaks under cleats",
+      "orange stains on my boat",
+      "rust running from screws",
+      "stainless is rusting"
+    ],
+    "causes": [
+      "A rusting screw, bolt or fitting, often a lower-grade stainless or a plain steel replacement.",
+      "Stainless that isn't rinsed gets surface rust (tea staining) from salt and heat.",
+      "Steel dust from grinding or steel wool, or rust from the trailer."
+    ],
+    "steps": [
+      {
+        "text": "Remove the stain with a rust or hull stain remover (often oxalic acid based). Follow the label, rinse well, and protect your hands.",
+        "categories": [
+          "boat-cleaners"
+        ]
+      },
+      {
+        "text": "Find the source. Replace any screw or bolt that is rusting with a good marine-grade stainless one.",
+        "categories": []
+      },
+      {
+        "text": "Clean and polish stainless fittings with a metal polish so they shed salt.",
+        "categories": [
+          "polishers-and-compounds"
+        ]
+      },
+      {
+        "text": "Rinse hardware with fresh water after each trip and protect the gelcoat around it.",
+        "categories": [
+          "ceramic-coatings"
+        ]
+      }
+    ],
+    "notFixedBy": [
+      "Steel wool, which leaves steel bits that rust",
+      "Scrubbing with abrasive pads"
+    ],
+    "level": "diy",
+    "notCovered": [
+      "marine stainless fasteners"
+    ]
+  },
+  {
+    "slug": "water-spots",
+    "title": "Water spots on gelcoat, glass or stainless",
+    "phrases": [
+      "water spots on my boat",
+      "spots after washing",
+      "salt spots won't come off",
+      "hard water spots on windshield",
+      "white spots on hull"
+    ],
+    "causes": [
+      "Salt and minerals left behind when water dries in the sun.",
+      "Washing in direct sun or letting the boat air-dry.",
+      "Spots left so long they etch into the finish."
+    ],
+    "steps": [
+      {
+        "text": "Wash in the shade or early in the day, and dry the boat with a chamois or microfiber towel.",
+        "categories": [
+          "boat-soaps"
+        ]
+      },
+      {
+        "text": "Use a soap that rinses clean without spotting.",
+        "categories": [
+          "boat-soaps"
+        ]
+      },
+      {
+        "text": "For spots that stay, use a light polish on gelcoat and stainless.",
+        "categories": [
+          "polishers-and-compounds"
+        ]
+      },
+      {
+        "text": "A sealant or ceramic coating makes water bead and run off, so fewer spots form.",
+        "categories": [
+          "ceramic-coatings"
+        ]
+      }
+    ],
+    "level": "diy",
+    "notCovered": [
+      "spot-free rinse filters",
+      "glass cleaners"
+    ]
+  },
+  {
+    "slug": "mildew-vinyl",
+    "title": "Mildew or stains on vinyl seats and cushions",
+    "phrases": [
+      "mildew on boat seats",
+      "black spots on vinyl",
+      "mold on cushions",
+      "boat seats dirty",
+      "pink stains on vinyl",
+      "moldy upholstery"
+    ],
+    "causes": [
+      "Heat, humidity and moisture trapped under covers let mildew grow on vinyl.",
+      "Dirt, sunscreen and body oils feed it.",
+      "Pink stains are often a bacteria that grows inside the vinyl and may not come out completely."
+    ],
+    "steps": [
+      {
+        "text": "Clean with a mildew remover made for marine vinyl, using a soft brush. Rinse well.",
+        "categories": [
+          "boat-cleaners"
+        ]
+      },
+      {
+        "text": "Let the cushions dry fully before covering them, and keep air moving under covers.",
+        "categories": []
+      },
+      {
+        "text": "Clean seats regularly with a mild boat soap so dirt and sunscreen don't build up.",
+        "categories": [
+          "boat-soaps"
+        ]
+      },
+      {
+        "text": "Keep the cabin and lockers from staying damp.",
+        "categories": [
+          "odor-control"
+        ]
+      }
+    ],
+    "notFixedBy": [
+      "Full-strength household bleach, which can weaken stitching and dry out vinyl",
+      "Magic-eraser type pads and stiff brushes, which wear the vinyl's surface"
+    ],
+    "level": "diy",
+    "pro": "a marine upholstery shop",
+    "notCovered": [
+      "vinyl protectants",
+      "seat and cushion replacement"
+    ]
+  },
+  {
+    "slug": "teak-gray",
+    "title": "Teak has turned gray",
+    "phrases": [
+      "teak gone gray",
+      "teak looks old",
+      "how to restore teak",
+      "teak turned silver",
+      "weathered teak"
+    ],
+    "causes": [
+      "Sun and rain wash the natural oils out of the surface. Gray teak is normal and isn't rot by itself."
+    ],
+    "steps": [
+      {
+        "text": "Decide what you want: bare gray teak is fine to leave and only needs gentle cleaning; golden teak needs regular oil, sealer or varnish.",
+        "categories": [
+          "marine-varnish"
+        ]
+      },
+      {
+        "text": "Clean with a teak cleaner (one or two-part), scrubbing gently across the grain with a soft pad. Rinse well.",
+        "categories": [
+          "marine-varnish"
+        ]
+      },
+      {
+        "text": "Let it dry fully, then apply teak oil, a sealer or varnish, and plan to keep it up.",
+        "categories": [
+          "marine-varnish"
+        ]
+      }
+    ],
+    "notFixedBy": [
+      "Pressure washing or stiff brushes along the grain, which wear away the soft wood and leave it ridged"
+    ],
+    "level": "diy"
+  },
+  {
+    "slug": "varnish-peeling",
+    "title": "Varnish peeling, cracking or turning cloudy",
+    "phrases": [
+      "varnish peeling",
+      "varnish flaking off teak",
+      "brightwork cracking",
+      "varnish turned white",
+      "varnish yellow and peeling"
+    ],
+    "causes": [
+      "Sun has broken down a varnish that was too thin or overdue for a maintenance coat.",
+      "Water got under the finish at end grain, screw holes or cracks."
+    ],
+    "steps": [
+      {
+        "text": "Sand or scrape the lifting areas back to sound varnish; if most of it is failing, strip it to bare wood.",
+        "categories": []
+      },
+      {
+        "text": "Let the wood dry fully and seal around fittings and end grain.",
+        "categories": []
+      },
+      {
+        "text": "Build back up with several coats of marine varnish, sanding lightly between coats. Outdoors in South Florida, more coats last longer.",
+        "categories": [
+          "marine-varnish"
+        ]
+      },
+      {
+        "text": "Add a fresh maintenance coat before it starts to break down, often once or twice a year in full sun.",
+        "categories": [
+          "marine-varnish"
+        ]
+      }
+    ],
+    "level": "diy",
+    "pro": "a marine varnish or brightwork specialist"
+  },
+  {
+    "slug": "dirty-nonskid",
+    "title": "Dirty or stained nonskid deck",
+    "phrases": [
+      "nonskid won't come clean",
+      "dirty boat deck",
+      "fish blood stains on deck",
+      "deck looks gray",
+      "how to clean non skid"
+    ],
+    "causes": [
+      "Dirt and grime settle into the textured surface.",
+      "Fish blood, bait and sunscreen stain it.",
+      "Mildew grows in the texture."
+    ],
+    "steps": [
+      {
+        "text": "Use a deck cleaner with a medium brush, let it sit as the label says, then scrub and rinse.",
+        "categories": [
+          "boat-cleaners"
+        ]
+      },
+      {
+        "text": "Wash down after every fishing trip so blood and bait don't set.",
+        "categories": [
+          "washdown-pumps"
+        ]
+      },
+      {
+        "text": "If you protect nonskid, use only a product labeled for nonskid. Regular wax makes it slippery.",
+        "categories": []
+      }
+    ],
+    "notFixedBy": [
+      "Wax or hull polish on the nonskid, which makes it slippery"
+    ],
+    "level": "diy"
+  },
+  {
+    "slug": "dull-stainless",
+    "title": "Dull or rusty-looking stainless rails",
+    "phrases": [
+      "stainless rails rusty",
+      "rails look dull",
+      "brown spots on stainless",
+      "polish stainless boat",
+      "tea staining"
+    ],
+    "causes": [
+      "Salt and heat leave surface rust (tea staining) on stainless that isn't rinsed.",
+      "Some fittings are a lower grade of stainless that stains more."
+    ],
+    "steps": [
+      {
+        "text": "Rinse stainless with fresh water after every trip.",
+        "categories": [
+          "boat-soaps"
+        ]
+      },
+      {
+        "text": "Remove the staining with a metal polish and a soft cloth.",
+        "categories": [
+          "polishers-and-compounds"
+        ]
+      },
+      {
+        "text": "Protect it with a sealant or coating rated for metal.",
+        "categories": [
+          "ceramic-coatings"
+        ]
+      }
+    ],
+    "notFixedBy": [
+      "Steel wool or wire brushes, which leave steel bits that rust"
+    ],
+    "level": "diy"
+  },
+  {
+    "slug": "gelcoat-cracks-chips",
+    "title": "Gelcoat cracks, chips or spider cracks",
+    "phrases": [
+      "spider cracks in gelcoat",
+      "gelcoat chipped",
+      "crack in my hull",
+      "stress cracks on deck",
+      "crazing gelcoat"
+    ],
+    "causes": [
+      "A hit or dropped item chipped the gelcoat.",
+      "Spider or stress cracks often come from flex: a loose fitting, a hard impact, or the structure underneath moving."
+    ],
+    "steps": [
+      {
+        "text": "Keep water out of a chip that reaches the fiberglass until it can be repaired.",
+        "categories": []
+      },
+      {
+        "text": "Have a fiberglass shop look at cracks, especially in a pattern around a fitting or on the hull, to find out whether it's just gelcoat or something underneath.",
+        "categories": []
+      },
+      {
+        "text": "Small chips are a common DIY gelcoat repair once you have matched the color.",
+        "categories": []
+      }
+    ],
+    "notFixedBy": [
+      "Polish or compound, which won't fill cracks",
+      "A coating over the cracks"
+    ],
+    "level": "pro",
+    "pro": "a fiberglass and gelcoat repair shop",
+    "notCovered": [
+      "gelcoat repair kits",
+      "fiberglass repair"
+    ]
+  },
+  {
+    "slug": "salt-crust",
+    "title": "Salt crust on hardware, engine and trailer",
+    "phrases": [
+      "salt buildup on boat",
+      "white crust on hardware",
+      "salt on my outboard",
+      "how to get salt off boat",
+      "salt corrosion"
+    ],
+    "causes": [
+      "Salt spray dries on every surface and pulls in moisture, which speeds up corrosion."
+    ],
+    "steps": [
+      {
+        "text": "Rinse the whole boat with fresh water after every trip, including hardware, the engine cowl and the trailer.",
+        "categories": []
+      },
+      {
+        "text": "Use a salt remover on hardware, the engine and the trailer to dissolve salt that water alone leaves behind.",
+        "categories": [
+          "boat-cleaners"
+        ]
+      },
+      {
+        "text": "Wash with boat soap regularly.",
+        "categories": [
+          "boat-soaps"
+        ]
+      },
+      {
+        "text": "Flush the outboard's cooling system with fresh water after salt water use, as the engine maker describes.",
+        "categories": []
+      }
+    ],
+    "level": "diy",
+    "notCovered": [
+      "engine flush attachments",
+      "corrosion-inhibitor sprays"
+    ]
+  },
+  {
+    "slug": "canvas-dirty-leaking",
+    "title": "Bimini, T-top or cover canvas dirty, faded or leaking",
+    "phrases": [
+      "bimini is leaking",
+      "boat cover mildew",
+      "canvas stained",
+      "t top canvas faded",
+      "sunbrella mildew"
+    ],
+    "causes": [
+      "Dirt and mildew build up on the fabric.",
+      "The water-repellent finish wears off in the sun.",
+      "Thread rots in UV before the fabric does."
+    ],
+    "steps": [
+      {
+        "text": "Brush off loose dirt, then wash with a mild boat soap and rinse well.",
+        "categories": [
+          "boat-soaps"
+        ]
+      },
+      {
+        "text": "Treat mildew with a cleaner labeled safe for marine canvas.",
+        "categories": [
+          "boat-cleaners"
+        ]
+      },
+      {
+        "text": "After cleaning, re-treat with a fabric water repellent so it sheds rain again.",
+        "categories": []
+      },
+      {
+        "text": "Have a canvas shop restitch seams or replace the canvas when the thread or fabric is failing.",
+        "categories": []
+      }
+    ],
+    "level": "diy",
+    "pro": "a marine canvas shop",
+    "notCovered": [
+      "fabric water repellents",
+      "canvas and covers"
+    ]
+  },
+  {
+    "slug": "oily-bilge",
+    "title": "Oily, dirty bilge",
+    "phrases": [
+      "oily bilge",
+      "dirty bilge water",
+      "sheen in bilge",
+      "how to clean bilge",
+      "bilge has oil"
+    ],
+    "causes": [
+      "A small oil leak from the engine or gear, or spilled oil during service.",
+      "Dirt, bait and debris settling where the bilge water sits.",
+      "Fuel in the bilge, which is a safety problem: see the fuel smell guide."
+    ],
+    "steps": [
+      {
+        "text": "If you smell fuel, stop: don't run the engine or the bilge pump, and follow the fuel smell guide.",
+        "categories": []
+      },
+      {
+        "text": "Find and fix the source of the oil.",
+        "categories": []
+      },
+      {
+        "text": "Soak up oil with absorbent pads, then clean the bilge with a bilge cleaner.",
+        "categories": [
+          "boat-cleaners"
+        ]
+      },
+      {
+        "text": "Clean the bilge pump's strainer while you're there.",
+        "categories": [
+          "bilge-pumps"
+        ]
+      }
+    ],
+    "notFixedBy": [
+      "Pumping oily water overboard: discharging oil that leaves a sheen is illegal"
+    ],
+    "level": "diy",
+    "pro": "a marine mechanic",
+    "notCovered": [
+      "oil-absorbent pads and bilge socks"
+    ]
+  },
+  {
+    "slug": "dull-aluminum",
+    "title": "Dull or stained aluminum pontoons and hulls",
+    "phrases": [
+      "pontoons look dull",
+      "aluminum pontoon stains",
+      "oxidized aluminum boat",
+      "clean pontoon tubes",
+      "jon boat aluminum stains"
+    ],
+    "causes": [
+      "Oxidation and water stains on bare aluminum.",
+      "Growth and scum where the tubes sit in the water."
+    ],
+    "steps": [
+      {
+        "text": "Use a cleaner and brightener made for bare aluminum, following the label and rinsing well.",
+        "categories": [
+          "boat-cleaners"
+        ]
+      },
+      {
+        "text": "For a shine, use a metal polish.",
+        "categories": [
+          "polishers-and-compounds"
+        ]
+      },
+      {
+        "text": "Keep acid-based gelcoat stain removers off aluminum unless the label says it's safe.",
+        "categories": []
+      }
+    ],
+    "level": "diy"
+  },
+  {
+    "slug": "battery-dies-overnight",
+    "title": "Battery dies overnight or while the boat sits",
+    "phrases": [
+      "battery dead every morning",
+      "battery keeps dying",
+      "boat battery drains overnight",
+      "battery dead after a week",
+      "something draining my battery",
+      "parasitic drain",
+      "battery dies when boat sits"
+    ],
+    "causes": [
+      "Something is drawing power while the boat sits: a light or radio left on, stereo memory, a bilge pump cycling, or a fault in the wiring (a parasitic drain).",
+      "The battery is old or damaged and can no longer hold a charge.",
+      "The battery isn't being charged: the engine's charging output or the onboard charger isn't working, or the battery is never fully charged."
+    ],
+    "steps": [
+      {
+        "text": "Turn the battery switch off when you leave the boat, unless an automatic bilge pump is wired to stay on, as it should be.",
+        "categories": [
+          "switches-and-outlets"
+        ]
+      },
+      {
+        "text": "Check that nothing is left on, and see if the bilge pump is cycling. A pump running often means water is coming in: see the bilge pump guide.",
+        "categories": [
+          "bilge-pumps"
+        ]
+      },
+      {
+        "text": "Charge the battery fully, let it sit a few hours, then check the voltage. A healthy 12 V lead-acid battery rests around 12.6 to 12.8 V. Many parts stores can load-test it for free.",
+        "categories": []
+      },
+      {
+        "text": "Test for a drain: with everything off, put a multimeter in series with the negative cable. More than a small draw (a few hundredths of an amp) means something is still on; pull fuses one at a time to find it.",
+        "categories": []
+      },
+      {
+        "text": "With the engine running, the voltage at the battery should rise to roughly 13.5 to 14.5 V. If it doesn't, the charging system needs a look.",
+        "categories": []
+      },
+      {
+        "text": "Clean and tighten the battery terminals and replace corroded cable.",
+        "categories": [
+          "marine-wire"
+        ]
+      },
+      {
+        "text": "If the battery is old or fails the load test, replace it. Lithium is one option, but only if your charging system is set up for it.",
+        "categories": [
+          "lithium-batteries"
+        ]
+      }
+    ],
+    "notFixedBy": [
+      "A bigger battery or lithium on its own: if there's a drain or no charging, it just takes longer to go flat"
+    ],
+    "level": "diy",
+    "pro": "a marine electrician",
+    "notCovered": [
+      "lead-acid and AGM batteries",
+      "battery chargers",
+      "battery monitors",
+      "multimeters"
+    ]
+  },
+  {
+    "slug": "battery-wont-hold-charge",
+    "title": "Battery won't hold a charge",
+    "phrases": [
+      "battery won't hold a charge",
+      "battery won't stay charged",
+      "battery goes dead fast",
+      "new battery still dies",
+      "battery won't charge"
+    ],
+    "causes": [
+      "The battery is worn out. Heat shortens lead-acid life, and in South Florida a few years is normal.",
+      "It was left flat for a while, which damages lead-acid batteries.",
+      "The charger is set for a different battery type, or isn't charging fully.",
+      "A loose or corroded connection keeps the charge from getting in or out."
+    ],
+    "steps": [
+      {
+        "text": "Clean and tighten the terminals on both ends of the cables.",
+        "categories": [
+          "marine-wire"
+        ]
+      },
+      {
+        "text": "Charge it fully, let it rest, then have it load-tested. A battery that fails a load test should be replaced.",
+        "categories": []
+      },
+      {
+        "text": "On flooded lead-acid batteries, check the water level and top up with distilled water only.",
+        "categories": []
+      },
+      {
+        "text": "Check that your charger's setting matches the battery type (flooded, AGM, gel or lithium).",
+        "categories": []
+      },
+      {
+        "text": "Replace a failed battery. Lithium holds up better in heat and deep use, but your charger and engine charging must suit it.",
+        "categories": [
+          "lithium-batteries"
+        ]
+      }
+    ],
+    "level": "diy",
+    "pro": "a marine electrician",
+    "notCovered": [
+      "lead-acid and AGM batteries",
+      "battery chargers",
+      "battery testers"
+    ]
+  },
+  {
+    "slug": "slow-cranking",
+    "title": "Engine cranks slowly or just clicks",
+    "phrases": [
+      "engine cranks slow",
+      "boat won't start just clicks",
+      "outboard turns over slowly",
+      "starter clicking",
+      "weak crank"
+    ],
+    "causes": [
+      "The starting battery is low or worn out.",
+      "Loose or corroded cable connections at the battery, battery switch, starter or engine ground.",
+      "A worn battery switch.",
+      "A failing starter or starter solenoid."
+    ],
+    "steps": [
+      {
+        "text": "Make sure the battery switch is on the right battery, then charge and load-test the battery.",
+        "categories": [
+          "switches-and-outlets"
+        ]
+      },
+      {
+        "text": "Clean and tighten every connection: both battery terminals, the battery switch and the engine ground. Replace cable that is green or crusty under the insulation.",
+        "categories": [
+          "marine-wire"
+        ]
+      },
+      {
+        "text": "If the battery switch is hard to turn or warm, replace it with one rated above the starting current.",
+        "categories": [
+          "switches-and-outlets"
+        ]
+      },
+      {
+        "text": "Replace a failed starting battery with one that meets the engine maker's cranking spec. A lithium battery is only an option if it is rated for cranking and your engine maker allows it.",
+        "categories": [
+          "lithium-batteries"
+        ]
+      },
+      {
+        "text": "If it's still slow with a good battery and clean connections, have a mechanic check the starter and solenoid.",
+        "categories": []
+      }
+    ],
+    "level": "diy",
+    "pro": "a marine mechanic",
+    "notCovered": [
+      "starting batteries (lead-acid and AGM)",
+      "starters and solenoids"
+    ]
+  },
+  {
+    "slug": "corroded-terminals",
+    "title": "Corroded battery terminals or cables",
+    "phrases": [
+      "corroded battery terminals",
+      "green crust on battery",
+      "white powder on battery post",
+      "battery cable corroded",
+      "clean battery terminals"
+    ],
+    "causes": [
+      "Salt air and moisture attack the lead and copper.",
+      "Flooded batteries vent acid vapor while charging.",
+      "A loose connection gets hot and corrodes faster."
+    ],
+    "steps": [
+      {
+        "text": "Turn off the battery switch and disconnect the negative cable first, then the positive.",
+        "categories": []
+      },
+      {
+        "text": "Clean posts and clamps with a baking soda and water mix and a wire brush, then rinse and dry.",
+        "categories": []
+      },
+      {
+        "text": "If corrosion has crept up inside the cable, cut it back or replace the cable with tinned marine battery cable and new terminals.",
+        "categories": [
+          "marine-wire"
+        ]
+      },
+      {
+        "text": "Reconnect positive first, then negative, tighten firmly, and coat with a terminal protector. Keep the terminals covered.",
+        "categories": []
+      }
+    ],
+    "level": "diy",
+    "notCovered": [
+      "terminal protector sprays",
+      "battery boxes and terminal covers"
+    ]
+  },
+  {
+    "slug": "nav-lights-not-working",
+    "title": "Navigation lights not working",
+    "phrases": [
+      "nav lights not working",
+      "running lights out",
+      "anchor light won't turn on",
+      "stern light not working",
+      "bow light dim",
+      "navigation light flickering"
+    ],
+    "causes": [
+      "A corroded plug or socket, especially on a removable stern or anchor light pole.",
+      "A blown bulb, a blown fuse or a tripped breaker.",
+      "A broken or corroded wire or a bad ground."
+    ],
+    "steps": [
+      {
+        "text": "Check the fuse or breaker and the switch.",
+        "categories": []
+      },
+      {
+        "text": "Pull the pole light and clean the contacts in the socket and on the pole; corrosion here is the most common fault.",
+        "categories": []
+      },
+      {
+        "text": "Swap the bulb, or test for power at the fixture with a multimeter.",
+        "categories": []
+      },
+      {
+        "text": "Replace a corroded or leaking fixture with a sealed LED light with the right visibility rating for your boat length.",
+        "categories": [
+          "navigation-lights"
+        ]
+      },
+      {
+        "text": "Repair damaged wiring with tinned marine wire and sealed, heat-shrink connectors.",
+        "categories": [
+          "marine-wire"
+        ]
+      }
+    ],
+    "notFixedBy": [
+      "Running without them: navigation lights are required from sunset to sunrise and in poor visibility"
+    ],
+    "level": "diy",
+    "pro": "a marine electrician"
+  },
+  {
+    "slug": "shore-power-plug-hot",
+    "title": "Shore power plug or inlet is hot, brown or melted",
+    "phrases": [
+      "shore power plug melting",
+      "shore power cord hot",
+      "power inlet burned",
+      "30 amp plug melted",
+      "shore cord plug brown",
+      "burning smell at power inlet"
+    ],
+    "causes": [
+      "A loose, worn or corroded connection creates heat at the contacts. This is the most common cause.",
+      "The plug isn't fully pushed in and twisted to lock.",
+      "Too many big loads at once (air conditioning, water heater, battery charger) on a 30 A cord.",
+      "A worn or damaged dock receptacle."
+    ],
+    "steps": [
+      {
+        "text": "Turn off the dock breaker before you touch or unplug the cord. Stop using it.",
+        "categories": []
+      },
+      {
+        "text": "Replace the heat-damaged cord end and the boat's inlet together. A burnt inlet ruins a new cord, and the reverse.",
+        "categories": [
+          "shore-power-cords"
+        ]
+      },
+      {
+        "text": "Have a marine electrician check the wiring behind the inlet, and tell the marina so they check the pedestal.",
+        "categories": []
+      },
+      {
+        "text": "From then on, push the plug fully in, twist to lock, tighten the sealing collar, and don't run more load than the cord is rated for.",
+        "categories": [
+          "shore-power-cords"
+        ]
+      }
+    ],
+    "notFixedBy": [
+      "Cleaning a burnt contact",
+      "Tape or adapters",
+      "Replacing only the cord when the inlet is also browned"
+    ],
+    "level": "safety",
+    "pro": "a marine electrician",
+    "notCovered": [
+      "dock pedestal repairs (the marina's job)"
+    ]
+  },
+  {
+    "slug": "shore-power-breaker-trips",
+    "title": "Shore power or dock breaker keeps tripping",
+    "phrases": [
+      "dock breaker keeps tripping",
+      "shore power keeps tripping",
+      "ELCI tripping",
+      "GFCI on dock trips",
+      "power keeps cutting out at the dock"
+    ],
+    "causes": [
+      "Too much running at once for the cord and breaker.",
+      "Current leaking to ground somewhere on board (water in an appliance, a damaged wire), which trips ELCI or ground-fault protection.",
+      "A short in an appliance or in the wiring."
+    ],
+    "steps": [
+      {
+        "text": "Turn off all AC loads, reset, then switch loads back on one at a time to see which one trips it.",
+        "categories": []
+      },
+      {
+        "text": "If it trips from too much load, run fewer big loads at once.",
+        "categories": []
+      },
+      {
+        "text": "If a ground-fault (ELCI or GFCI) breaker trips, treat it as a fault on board. Don't bypass it; have a marine electrician find the leak.",
+        "categories": []
+      },
+      {
+        "text": "Replace a damaged cord or inlet.",
+        "categories": [
+          "shore-power-cords"
+        ]
+      },
+      {
+        "text": "Don't swim near docks with shore power. Current leaking into the water can cause electric shock drowning.",
+        "categories": []
+      }
+    ],
+    "notFixedBy": [
+      "A bigger breaker",
+      "Plugging into a different outlet to get around the protection"
+    ],
+    "level": "pro",
+    "pro": "a marine electrician"
+  },
+  {
+    "slug": "electric-shock-in-water",
+    "title": "Tingling or shock in the water near the dock",
+    "phrases": [
+      "felt a shock in the water",
+      "tingling swimming at marina",
+      "electric shock drowning",
+      "water feels electric near dock",
+      "got shocked by the boat"
+    ],
+    "causes": [
+      "Current is leaking into the water from a boat or the dock because of a wiring fault."
+    ],
+    "steps": [
+      {
+        "text": "Get out of the water right away, swimming away from the dock or boat, and warn others.",
+        "categories": []
+      },
+      {
+        "text": "Never jump in to help someone who may be shocked. Turn off shore power at the pedestal, throw them something that floats, and call 911.",
+        "categories": []
+      },
+      {
+        "text": "Unplug your boat from shore power and tell the marina.",
+        "categories": []
+      },
+      {
+        "text": "Have a marine electrician test your boat for leakage before plugging in again. An ELCI breaker on the boat's shore power trips when current leaks.",
+        "categories": [
+          "shore-power-cords"
+        ]
+      }
+    ],
+    "level": "safety",
+    "pro": "911 in an emergency, then a marine electrician"
+  },
+  {
+    "slug": "electrical-burning-smell",
+    "title": "Burning smell, smoke or melted wiring",
+    "phrases": [
+      "burning smell on boat",
+      "wires melting",
+      "smoke from dashboard",
+      "electrical fire smell",
+      "hot wires on boat"
+    ],
+    "causes": [
+      "A loose or undersized connection or wire overheating.",
+      "A short in a device or wire.",
+      "A failing switch or breaker."
+    ],
+    "steps": [
+      {
+        "text": "Turn off the battery switches and shore power. Have a fire extinguisher ready and be ready to call for help.",
+        "categories": []
+      },
+      {
+        "text": "Don't turn anything back on until the cause is found.",
+        "categories": []
+      },
+      {
+        "text": "Have a marine electrician find and repair it, replacing damaged wire and terminals.",
+        "categories": [
+          "marine-wire"
+        ]
+      }
+    ],
+    "level": "safety",
+    "pro": "a marine electrician",
+    "notCovered": [
+      "fire extinguishers"
+    ]
+  },
+  {
+    "slug": "battery-switch-hot",
+    "title": "Battery switch hot, stiff or melted",
+    "phrases": [
+      "battery switch hot",
+      "battery switch melted",
+      "battery switch hard to turn",
+      "selector switch stuck",
+      "battery switch sparking"
+    ],
+    "causes": [
+      "Loose terminal nuts on the back of the switch create heat.",
+      "Worn contacts inside an old switch.",
+      "A switch rated too low for the load (a windlass, a big amplifier, a bow thruster)."
+    ],
+    "steps": [
+      {
+        "text": "Turn off loads and the engine. If it's melted or smoking, treat it as an electrical fire risk.",
+        "categories": []
+      },
+      {
+        "text": "With the batteries disconnected, check and tighten the nuts on the back of the switch.",
+        "categories": []
+      },
+      {
+        "text": "Replace a hot, stiff or damaged switch with one rated above your highest load.",
+        "categories": [
+          "switches-and-outlets"
+        ]
+      },
+      {
+        "text": "Replace any cable lug that shows heat damage.",
+        "categories": [
+          "marine-wire"
+        ]
+      }
+    ],
+    "level": "pro",
+    "pro": "a marine electrician"
+  },
+  {
+    "slug": "radio-crackling",
+    "title": "Stereo or speakers crackle, cut out or whine",
+    "phrases": [
+      "speakers crackling",
+      "boat radio cutting out",
+      "speaker static",
+      "stereo whine with engine",
+      "one speaker not working",
+      "blown boat speaker"
+    ],
+    "causes": [
+      "Corroded speaker wires or connections.",
+      "A speaker worn out by sun and water.",
+      "A whine that rises with engine speed usually means a ground or power wiring problem.",
+      "Water inside the stereo."
+    ],
+    "steps": [
+      {
+        "text": "Check and clean the connections at the speaker and the stereo. Reterminate corroded ends with tinned wire and heat-shrink connectors.",
+        "categories": [
+          "marine-wire"
+        ]
+      },
+      {
+        "text": "Swap left and right speaker wires to see if the problem follows the speaker or the stereo channel.",
+        "categories": []
+      },
+      {
+        "text": "Replace a damaged speaker with one that fits the cutout and matches the stereo's ohms.",
+        "categories": [
+          "marine-speakers"
+        ]
+      },
+      {
+        "text": "Replace a stereo that has water damage or a failing channel.",
+        "categories": [
+          "marine-stereos"
+        ]
+      },
+      {
+        "text": "For engine whine, check that the stereo's power and ground go to a solid point.",
+        "categories": []
+      }
+    ],
+    "level": "diy"
+  },
+  {
+    "slug": "trolling-motor-battery",
+    "title": "Need more battery for the trolling motor",
+    "phrases": [
+      "trolling motor battery dies",
+      "need more battery for trolling motor",
+      "trolling motor slows down",
+      "best trolling motor battery",
+      "spot lock drains battery",
+      "trolling motor runtime"
+    ],
+    "causes": [
+      "The battery bank is too small for how long you run the motor. Lead-acid gives only about half its rated capacity before you hurt it.",
+      "Undersized wiring loses power before it reaches the motor.",
+      "The batteries aren't getting a full charge between trips.",
+      "Anchor-lock mode in wind or current draws much more than slow trolling."
+    ],
+    "steps": [
+      {
+        "text": "Match the battery voltage to the motor: 12, 24 or 36 V.",
+        "categories": [
+          "lithium-batteries"
+        ]
+      },
+      {
+        "text": "Estimate what you need: the motor's current draw at your usual speed times the hours you run it. Add a margin.",
+        "categories": []
+      },
+      {
+        "text": "Lithium trolling batteries give most of their rated capacity and weigh much less, which often means a full day on the same size.",
+        "categories": [
+          "lithium-batteries"
+        ]
+      },
+      {
+        "text": "Check the wire size and circuit breaker against the trolling motor maker's chart.",
+        "categories": [
+          "marine-wire"
+        ]
+      },
+      {
+        "text": "Use an onboard charger set for your battery type, so the bank is full every trip.",
+        "categories": []
+      }
+    ],
+    "level": "diy",
+    "notCovered": [
+      "onboard battery chargers",
+      "trolling motors",
+      "circuit breakers"
+    ]
+  },
+  {
+    "slug": "house-battery-runs-low",
+    "title": "Not enough battery power at anchor or overnight",
+    "phrases": [
+      "battery runs low at anchor",
+      "not enough power for fridge",
+      "need more house battery",
+      "battery dies running fridge",
+      "add a second battery"
+    ],
+    "causes": [
+      "The bank is too small for the fridge, lights and electronics you run.",
+      "Lead-acid batteries only give about half their rated capacity.",
+      "The bank isn't fully recharged by the engine or charger."
+    ],
+    "steps": [
+      {
+        "text": "List what runs and for how long, and add up the amp-hours a day.",
+        "categories": []
+      },
+      {
+        "text": "Cut the load: switch to an LED anchor light and LED cabin lights, and turn off electronics you don't need.",
+        "categories": [
+          "navigation-lights"
+        ]
+      },
+      {
+        "text": "Add capacity, or move to lithium if your charging can be set up for it.",
+        "categories": [
+          "lithium-batteries"
+        ]
+      },
+      {
+        "text": "Set up charging to match: alternator, shore charger, a DC-DC charger or solar.",
+        "categories": []
+      },
+      {
+        "text": "Use a battery switch or separate switches so the starting battery is never drained.",
+        "categories": [
+          "switches-and-outlets"
+        ]
+      },
+      {
+        "text": "Have a marine electrician plan a house bank change, especially a lithium one.",
+        "categories": []
+      }
+    ],
+    "level": "diy",
+    "pro": "a marine electrician",
+    "notCovered": [
+      "solar panels",
+      "DC-DC chargers",
+      "battery chargers",
+      "battery monitors",
+      "inverters"
+    ]
+  },
+  {
+    "slug": "usb-charging",
+    "title": "Need to charge phones on board, or the USB outlet doesn't work",
+    "phrases": [
+      "usb charger on boat not working",
+      "add usb port to boat",
+      "charge phone on boat",
+      "12v socket not working",
+      "cigarette lighter socket dead"
+    ],
+    "causes": [
+      "A blown fuse or a corroded outlet.",
+      "An old 12 V socket with loose contacts."
+    ],
+    "steps": [
+      {
+        "text": "Check the fuse or breaker for that circuit.",
+        "categories": []
+      },
+      {
+        "text": "Replace a corroded or old outlet with a sealed marine USB or 12 V outlet.",
+        "categories": [
+          "switches-and-outlets"
+        ]
+      },
+      {
+        "text": "Wire new outlets on a fused circuit with tinned marine wire.",
+        "categories": [
+          "marine-wire"
+        ]
+      }
+    ],
+    "level": "diy"
+  },
+  {
+    "slug": "spotlight-night",
+    "title": "Can't see markers or crab pots at night",
+    "phrases": [
+      "can't see at night on boat",
+      "need a spotlight for boat",
+      "see channel markers at night",
+      "best boat spotlight",
+      "cockpit lights for fishing at night"
+    ],
+    "causes": [
+      "Navigation lights show where you are but don't light the way.",
+      "An old halogen light is weak or corroded."
+    ],
+    "steps": [
+      {
+        "text": "A spotlight with a narrow beam picks out markers and pots far ahead; use it in short sweeps and don't shine it at other boats.",
+        "categories": [
+          "spotlights-and-floodlights"
+        ]
+      },
+      {
+        "text": "Flood lights light the cockpit or deck for working at night.",
+        "categories": [
+          "spotlights-and-floodlights"
+        ]
+      },
+      {
+        "text": "Check the extra current draw against your battery and wiring.",
+        "categories": []
+      }
+    ],
+    "level": "diy"
+  },
+  {
+    "slug": "compass-bubble",
+    "title": "Compass has a bubble, is cloudy or sticks",
+    "phrases": [
+      "compass has a bubble",
+      "compass cloudy",
+      "compass card stuck",
+      "compass not accurate",
+      "compass yellowed"
+    ],
+    "causes": [
+      "Heat and age let fluid seep past the seal, leaving a bubble.",
+      "Sun clouds or yellows the dome.",
+      "Speakers, electronics or steel near the compass pull it off."
+    ],
+    "steps": [
+      {
+        "text": "Some compasses can be refilled or serviced by the maker; ask before replacing.",
+        "categories": []
+      },
+      {
+        "text": "Replace a damaged compass with one you can read from the helm in sun and at night.",
+        "categories": [
+          "compasses"
+        ]
+      },
+      {
+        "text": "Mount it away from speakers, electronics and steel, and check it against known headings.",
+        "categories": [
+          "compasses"
+        ]
+      }
+    ],
+    "level": "diy"
+  },
+  {
+    "slug": "vhf-radio",
+    "title": "VHF radio not working or not reaching anyone",
+    "phrases": [
+      "vhf not working",
+      "no one hears my radio",
+      "marine radio static",
+      "vhf radio check",
+      "which vhf radio to buy"
+    ],
+    "causes": [
+      "A corroded antenna connection or damaged coax cable.",
+      "Low voltage or a blown fuse.",
+      "LED lights or other gear causing radio interference."
+    ],
+    "steps": [
+      {
+        "text": "Check power and the fuse.",
+        "categories": []
+      },
+      {
+        "text": "Check the antenna connector and cable for corrosion and damage.",
+        "categories": []
+      },
+      {
+        "text": "Turn off LED lights one at a time to see if static goes away.",
+        "categories": []
+      },
+      {
+        "text": "Do a radio check with a working channel or an automated radio check service, not channel 16.",
+        "categories": []
+      },
+      {
+        "text": "Register an MMSI number and connect the radio to GPS so the distress button sends your position.",
+        "categories": []
+      }
+    ],
+    "level": "diy",
+    "pro": "a marine electronics installer",
+    "notCovered": [
+      "VHF radios",
+      "antennas"
+    ]
+  },
+  {
+    "slug": "bilge-pump-runs-constantly",
+    "title": "Bilge pump runs constantly or keeps cycling",
+    "phrases": [
+      "bilge pump won't shut off",
+      "bilge pump keeps running",
+      "bilge pump cycles every few minutes",
+      "bilge pump comes on by itself",
+      "bilge pump running all the time",
+      "bilge pump keeps kicking on"
+    ],
+    "causes": [
+      "Water is getting in: a shaft seal or stuffing box, a hose or through-hull, a livewell or washdown line, or rain through deck drains and hatches.",
+      "The float switch is stuck up by debris or has failed.",
+      "Water in the discharge hose runs back into the bilge after the pump stops (no check valve, or a long run with a loop)."
+    ],
+    "steps": [
+      {
+        "text": "If the water is rising faster than the pump can clear it, treat it as an emergency: see the guide for taking on water fast.",
+        "categories": []
+      },
+      {
+        "text": "Watch the bilge: is the water level actually rising, or does the pump run with little water?",
+        "categories": []
+      },
+      {
+        "text": "Taste a drop: salty water points to a leak from the sea; fresh water points to rain or the freshwater tank.",
+        "categories": []
+      },
+      {
+        "text": "Lift the float switch by hand and clear any debris around it. Replace a switch that sticks or doesn't release.",
+        "categories": [
+          "bilge-pumps"
+        ]
+      },
+      {
+        "text": "Check hoses, clamps, the shaft seal and every through-hull you can reach for drips. Fittings below the waterline are a job for a boatyard.",
+        "categories": [
+          "plumbing-parts"
+        ]
+      },
+      {
+        "text": "Once the leak is fixed, add a high-water backup pump and alarm if you don't have one.",
+        "categories": [
+          "bilge-pumps"
+        ]
+      }
+    ],
+    "notFixedBy": [
+      "Turning the pump off",
+      "A bigger pump without finding the leak"
+    ],
+    "level": "pro",
+    "pro": "a marine mechanic or boatyard",
+    "notCovered": [
+      "shaft seals and stuffing box packing",
+      "bilge alarms"
+    ]
+  },
+  {
+    "slug": "bilge-pump-wont-turn-on",
+    "title": "Bilge pump won't turn on",
+    "phrases": [
+      "bilge pump not working",
+      "bilge pump won't turn on",
+      "bilge pump dead",
+      "automatic bilge pump not coming on",
+      "float switch not working",
+      "bilge pump hums but no water"
+    ],
+    "causes": [
+      "A blown fuse or tripped breaker.",
+      "Corroded wiring or connectors in the bilge.",
+      "A stuck or failed float switch.",
+      "A failed motor, or an impeller jammed with debris."
+    ],
+    "steps": [
+      {
+        "text": "Try the manual position on the helm switch. If it runs on manual but not on automatic, the float switch or its wiring is the problem.",
+        "categories": []
+      },
+      {
+        "text": "Check the fuse and look for corroded connections. Lift the float by hand to test it.",
+        "categories": []
+      },
+      {
+        "text": "Clean hair, debris and growth from the pump's strainer and impeller.",
+        "categories": []
+      },
+      {
+        "text": "Check for 12 V at the pump while it's switched on. Power but no run means the pump has failed.",
+        "categories": []
+      },
+      {
+        "text": "Replace a failed pump or switch with an ignition-protected pump sized for your boat.",
+        "categories": [
+          "bilge-pumps"
+        ]
+      },
+      {
+        "text": "Repair wiring with tinned wire and sealed heat-shrink connectors kept above the bilge water. The automatic pump should be fused and wired so it works with the battery switch off.",
+        "categories": [
+          "marine-wire"
+        ]
+      }
+    ],
+    "level": "diy",
+    "pro": "a marine electrician",
+    "notCovered": [
+      "bilge alarms"
+    ]
+  },
+  {
+    "slug": "water-in-bilge",
+    "title": "Water in the bilge: finding where it comes from",
+    "phrases": [
+      "water in bilge",
+      "where is the water in my bilge coming from",
+      "boat taking on water slowly",
+      "bilge always wet",
+      "water in hull",
+      "water in the boat after rain"
+    ],
+    "causes": [
+      "Rain getting in through clogged deck drains, hatch gutters or seals.",
+      "A leaking livewell, washdown or freshwater line.",
+      "A dripping shaft seal or stuffing box on an inboard.",
+      "A leaking hose, through-hull or fitting below the waterline."
+    ],
+    "steps": [
+      {
+        "text": "Taste it: salty means sea water, fresh means rain or the freshwater system.",
+        "categories": []
+      },
+      {
+        "text": "Dry the bilge, then watch where new water appears. Check after rain and after running.",
+        "categories": []
+      },
+      {
+        "text": "Clear deck drains and hatch gutters, and replace hatch gaskets or seals that leak.",
+        "categories": [
+          "deck-hatches"
+        ]
+      },
+      {
+        "text": "Check livewell and washdown hoses and fittings for drips.",
+        "categories": [
+          "plumbing-parts"
+        ]
+      },
+      {
+        "text": "Have a boatyard check through-hulls, seacocks and below-waterline hoses; that's not a job to start in the water.",
+        "categories": [
+          "plumbing-parts"
+        ]
+      },
+      {
+        "text": "Make sure the bilge pump and float switch work while you look.",
+        "categories": [
+          "bilge-pumps"
+        ]
+      }
+    ],
+    "level": "pro",
+    "pro": "a boatyard or marine mechanic"
+  },
+  {
+    "slug": "taking-on-water-fast",
+    "title": "Boat is taking on water fast",
+    "phrases": [
+      "boat sinking",
+      "boat filling with water",
+      "water coming in fast",
+      "bilge pump can't keep up",
+      "forgot drain plug",
+      "boat flooding"
+    ],
+    "causes": [
+      "A missing or loose drain plug.",
+      "A failed hose, clamp or through-hull fitting below the waterline.",
+      "Hull damage from hitting something."
+    ],
+    "steps": [
+      {
+        "text": "Put life jackets on everyone now.",
+        "categories": []
+      },
+      {
+        "text": "Call for help: VHF channel 16 or 911. Give your position.",
+        "categories": []
+      },
+      {
+        "text": "Turn on every bilge pump. Head for shallow water or shore if you can do it safely.",
+        "categories": []
+      },
+      {
+        "text": "If it's safe, look for the source: check the drain plug, then close any seacock on a leaking hose.",
+        "categories": []
+      },
+      {
+        "text": "Afterwards, have a boatyard repair the cause, and add a high-water backup pump and alarm.",
+        "categories": [
+          "bilge-pumps"
+        ]
+      }
+    ],
+    "level": "safety",
+    "pro": "the Coast Guard (VHF 16) or 911, then a boatyard",
+    "notCovered": [
+      "VHF radios",
+      "emergency wooden plugs"
+    ]
+  },
+  {
+    "slug": "livewell-not-filling",
+    "title": "Livewell won't fill or fills slowly",
+    "phrases": [
+      "livewell not filling",
+      "livewell pump not working",
+      "baitwell won't fill",
+      "livewell pump loses prime",
+      "no water in livewell"
+    ],
+    "causes": [
+      "The intake strainer or pickup is clogged with weed or growth.",
+      "The seacock is closed.",
+      "The pump is air-locked or lost prime, often at speed or in waves.",
+      "The pump or its cartridge has failed, or the fuse blew."
+    ],
+    "steps": [
+      {
+        "text": "Check that the livewell seacock is open.",
+        "categories": []
+      },
+      {
+        "text": "Clean the intake strainer and pickup; growth builds fast in South Florida water.",
+        "categories": []
+      },
+      {
+        "text": "Check the fuse and listen for the pump running.",
+        "categories": []
+      },
+      {
+        "text": "If it runs but doesn't pump, stop the boat to let it prime, or check for an air leak at the intake fittings.",
+        "categories": []
+      },
+      {
+        "text": "Replace a worn cartridge or pump with one sized for your tank.",
+        "categories": [
+          "livewell-pumps"
+        ]
+      },
+      {
+        "text": "Replace cracked or leaking fittings.",
+        "categories": [
+          "plumbing-parts"
+        ]
+      }
+    ],
+    "level": "diy"
+  },
+  {
+    "slug": "bait-dying",
+    "title": "Bait dying in the livewell",
+    "phrases": [
+      "bait dying in livewell",
+      "shrimp dying",
+      "pilchards dying",
+      "livewell too hot",
+      "keep bait alive summer"
+    ],
+    "causes": [
+      "Warm water holds less oxygen, so summer heat kills bait fast.",
+      "Not enough fresh water flowing through.",
+      "Too much bait for the tank size."
+    ],
+    "steps": [
+      {
+        "text": "Run the livewell pump continuously in summer rather than on a timer.",
+        "categories": [
+          "livewell-pumps"
+        ]
+      },
+      {
+        "text": "If flow is weak, clean the strainer or upgrade to a pump sized for the tank.",
+        "categories": [
+          "livewell-pumps"
+        ]
+      },
+      {
+        "text": "Don't overload the tank, and keep it shaded.",
+        "categories": []
+      },
+      {
+        "text": "For buckets or a boat without a livewell, use a portable aerator.",
+        "categories": [
+          "livewell-pumps"
+        ]
+      }
+    ],
+    "level": "diy"
+  },
+  {
+    "slug": "washdown-weak",
+    "title": "Washdown pressure is weak, or the pump keeps cycling",
+    "phrases": [
+      "washdown pump weak",
+      "no pressure washdown",
+      "raw water washdown not working",
+      "washdown pump keeps turning on",
+      "washdown pump cycling"
+    ],
+    "causes": [
+      "A clogged intake strainer or a closed seacock.",
+      "An air leak at the intake fittings or a kinked hose.",
+      "A worn pump or low voltage.",
+      "Cycling with the nozzle closed: a small leak or a worn pressure switch."
+    ],
+    "steps": [
+      {
+        "text": "Open the seacock and clean the intake strainer.",
+        "categories": []
+      },
+      {
+        "text": "Check hoses for kinks and the intake fittings for air leaks.",
+        "categories": []
+      },
+      {
+        "text": "Check for a leak downstream if it cycles with the nozzle closed.",
+        "categories": []
+      },
+      {
+        "text": "Replace a worn pump with one rated for the pressure and flow you need; anchor chain needs more.",
+        "categories": [
+          "washdown-pumps"
+        ]
+      }
+    ],
+    "level": "diy"
+  },
+  {
+    "slug": "head-smells",
+    "title": "Marine head or holding tank smells",
+    "phrases": [
+      "boat toilet smells",
+      "head smells bad",
+      "holding tank odor",
+      "rotten egg smell from toilet",
+      "sewage smell on boat",
+      "smelly head"
+    ],
+    "causes": [
+      "Sanitation hoses that have absorbed odor (permeated). Rub a damp cloth on the hose and sniff it.",
+      "A blocked or undersized holding tank vent.",
+      "Sea water left in the flush line; sea life in it dies and makes a rotten-egg smell.",
+      "Worn seals or valves, or a tank that isn't pumped out often enough."
+    ],
+    "steps": [
+      {
+        "text": "Do the rag test on each hose; replace any that smell with good-quality sanitation hose.",
+        "categories": []
+      },
+      {
+        "text": "Check the tank vent is clear, and pump out regularly.",
+        "categories": []
+      },
+      {
+        "text": "Flush with fresh water before leaving the boat, so sea water doesn't sit in the lines.",
+        "categories": []
+      },
+      {
+        "text": "Clean the head compartment and use an odor remover, not a perfume.",
+        "categories": [
+          "odor-control"
+        ]
+      },
+      {
+        "text": "Replace a worn-out toilet or rebuild its seals and valves.",
+        "categories": [
+          "marine-toilets"
+        ]
+      },
+      {
+        "text": "Untreated sewage can't be discharged within 3 miles of shore, and the whole Florida Keys is a No Discharge Zone. Use pump-out stations.",
+        "categories": []
+      }
+    ],
+    "notFixedBy": [
+      "Air fresheners and sprays, which only cover it up"
+    ],
+    "level": "diy",
+    "pro": "a marine plumber or boatyard",
+    "notCovered": [
+      "sanitation hose",
+      "holding tank treatments",
+      "vent filters"
+    ]
+  },
+  {
+    "slug": "toilet-wont-flush",
+    "title": "Marine toilet won't flush or pump",
+    "phrases": [
+      "boat toilet won't flush",
+      "head won't pump",
+      "marine toilet clogged",
+      "toilet hard to pump",
+      "electric toilet not working",
+      "toilet fills with water"
+    ],
+    "causes": [
+      "A clog in the discharge hose, often from scale buildup or things that shouldn't be flushed.",
+      "The holding tank is full, or its vent is blocked.",
+      "A seacock is closed.",
+      "Worn valves or seals, or on electric heads a blown fuse, low voltage or a jammed macerator."
+    ],
+    "steps": [
+      {
+        "text": "Check the holding tank level and pump out if it's full.",
+        "categories": []
+      },
+      {
+        "text": "Make sure the intake and discharge seacocks are open.",
+        "categories": []
+      },
+      {
+        "text": "On electric heads, check the fuse and battery voltage.",
+        "categories": []
+      },
+      {
+        "text": "Hard pumping often means scale is narrowing the discharge hose; it usually needs replacing.",
+        "categories": []
+      },
+      {
+        "text": "Rebuild the pump's valves and seals, or replace the toilet.",
+        "categories": [
+          "marine-toilets"
+        ]
+      },
+      {
+        "text": "Flush only toilet paper made for marine use.",
+        "categories": []
+      }
+    ],
+    "notFixedBy": [
+      "Household drain cleaners, which can damage seals and hoses"
+    ],
+    "level": "diy",
+    "pro": "a marine plumber or boatyard",
+    "notCovered": [
+      "sanitation hose",
+      "toilet rebuild kits",
+      "holding tanks"
+    ]
+  },
+  {
+    "slug": "freshwater-pump-cycling",
+    "title": "Freshwater pump keeps cycling, or no water at the faucet",
+    "phrases": [
+      "water pump keeps turning on",
+      "freshwater pump cycling",
+      "no water from boat faucet",
+      "boat sink no pressure",
+      "pressure water pump runs constantly"
+    ],
+    "causes": [
+      "A slow leak in a fitting, faucet or water heater line.",
+      "The freshwater tank is empty, or the pump strainer is clogged.",
+      "A worn pressure switch or pump."
+    ],
+    "steps": [
+      {
+        "text": "Check the tank level and clean the pump's inlet strainer.",
+        "categories": []
+      },
+      {
+        "text": "Look for drips under sinks, at the shower and at the water heater.",
+        "categories": []
+      },
+      {
+        "text": "If nothing leaks and it still cycles, the pump or pressure switch is worn.",
+        "categories": []
+      }
+    ],
+    "level": "diy",
+    "notCovered": [
+      "freshwater pressure pumps",
+      "accumulator tanks"
+    ]
+  },
+  {
+    "slug": "seacock-stuck",
+    "title": "Seacock or through-hull valve stuck or seized",
+    "phrases": [
+      "seacock won't turn",
+      "through hull valve stuck",
+      "seacock frozen",
+      "can't close seacock",
+      "seized valve below waterline"
+    ],
+    "causes": [
+      "Growth and corrosion lock the valve when it isn't moved regularly.",
+      "Household brass or other non-marine parts that corroded."
+    ],
+    "steps": [
+      {
+        "text": "Don't force it with a long lever in the water; you can break the fitting below the waterline.",
+        "categories": []
+      },
+      {
+        "text": "Have it serviced or replaced at the next haul-out with a bronze or marine-rated composite seacock.",
+        "categories": [
+          "plumbing-parts"
+        ]
+      },
+      {
+        "text": "Once it's working, open and close every seacock a few times each month.",
+        "categories": []
+      }
+    ],
+    "level": "pro",
+    "pro": "a boatyard"
+  },
+  {
+    "slug": "zincs-wear-fast",
+    "title": "Zincs (anodes) wear out fast, or not at all",
+    "phrases": [
+      "zincs wear out fast",
+      "anodes disappearing",
+      "zincs gone in a month",
+      "zincs not wearing",
+      "how often change zincs",
+      "outboard zinc eaten"
+    ],
+    "causes": [
+      "Anodes wear fastest in warm salt water. Changing them every few months in South Florida can be normal.",
+      "Stray current from your boat, a neighbor or the dock speeds wear, especially on shore power.",
+      "A wrong alloy, or anodes that are painted over or not making good metal contact, won't wear and won't protect."
+    ],
+    "steps": [
+      {
+        "text": "Check anodes regularly and replace them when they are about half gone.",
+        "categories": [
+          "anodes"
+        ]
+      },
+      {
+        "text": "Use the right alloy: zinc or aluminum in salt water, never magnesium in salt water. Don't paint them.",
+        "categories": [
+          "anodes"
+        ]
+      },
+      {
+        "text": "Make sure each anode sits on clean, bare metal with tight fasteners.",
+        "categories": [
+          "anodes"
+        ]
+      },
+      {
+        "text": "If they go in weeks, or stop wearing at all, have a marine electrician do a corrosion survey of the boat and its shore power.",
+        "categories": []
+      }
+    ],
+    "notFixedBy": [
+      "Adding more anodes without finding a stray current"
+    ],
+    "level": "pro",
+    "pro": "a marine electrician (corrosion survey) or a hull-cleaning diver",
+    "notCovered": [
+      "galvanic isolators",
+      "bottom paint"
+    ]
+  },
+  {
+    "slug": "prop-damage-vibration",
+    "title": "Prop ding, bent blade or vibration",
+    "phrases": [
+      "prop dinged",
+      "bent prop",
+      "boat vibrates",
+      "vibration after hitting something",
+      "prop spinning but boat slow",
+      "hit a sandbar"
+    ],
+    "causes": [
+      "A bent, chipped or nicked blade.",
+      "A spun hub: the engine revs but the boat doesn't speed up.",
+      "Fishing line wrapped behind the prop.",
+      "A bent shaft or gearcase damage after a hard hit."
+    ],
+    "steps": [
+      {
+        "text": "Stop, tilt up or look, and check the blades for damage and fishing line. Line can cut the gearcase seal, so cut it off and remove the prop to check.",
+        "categories": []
+      },
+      {
+        "text": "A good prop shop can often repair dings and small bends.",
+        "categories": []
+      },
+      {
+        "text": "Replace a damaged prop or spun hub kit with the same size and pitch, or one that lets the engine reach its rated RPM.",
+        "categories": [
+          "propellers"
+        ]
+      },
+      {
+        "text": "If vibration stays after a new prop, have a mechanic check the shaft, gearcase and engine mounts. Milky gear oil means water got in.",
+        "categories": []
+      }
+    ],
+    "level": "diy",
+    "pro": "a marine mechanic",
+    "notCovered": [
+      "prop repair",
+      "gearcase oil and seals"
+    ]
+  },
+  {
+    "slug": "wont-plane-porpoising",
+    "title": "Boat won't plane, or porpoises (bounces bow up and down)",
+    "phrases": [
+      "boat won't get on plane",
+      "slow to plane",
+      "boat porpoising",
+      "bow bouncing",
+      "boat struggles to plane",
+      "bow rides too high"
+    ],
+    "causes": [
+      "Too much weight at the back, or an overloaded boat.",
+      "Hull growth slowing the boat; in South Florida a bottom fouls fast.",
+      "The wrong or damaged prop.",
+      "Porpoising usually comes from trimming the engine up too far, or too much weight aft."
+    ],
+    "steps": [
+      {
+        "text": "Trim the engine all the way down to get on plane, then trim up a little at a time. Trim down if the bow starts to bounce.",
+        "categories": []
+      },
+      {
+        "text": "Move weight and passengers forward.",
+        "categories": []
+      },
+      {
+        "text": "Have the bottom cleaned if there's growth.",
+        "categories": []
+      },
+      {
+        "text": "Check the prop for damage, and that the engine reaches its rated RPM at full throttle. If not, the pitch may be wrong.",
+        "categories": [
+          "propellers"
+        ]
+      },
+      {
+        "text": "Trim tabs help heavy-sterned boats plane sooner and stop porpoising.",
+        "categories": [
+          "trim-tabs"
+        ]
+      },
+      {
+        "text": "If the engine can't make its rated RPM with a good prop, have a mechanic check it.",
+        "categories": []
+      }
+    ],
+    "level": "diy",
+    "pro": "a marine mechanic",
+    "notCovered": [
+      "bottom paint",
+      "hull-cleaning divers"
+    ]
+  },
+  {
+    "slug": "boat-lists",
+    "title": "Boat leans to one side when running",
+    "phrases": [
+      "boat leans to one side",
+      "boat lists",
+      "boat runs crooked",
+      "boat tilts at speed",
+      "boat heels over"
+    ],
+    "causes": [
+      "Uneven weight: people, fuel, water or gear on one side.",
+      "Wind on the side, or prop torque.",
+      "Water trapped in the hull or a compartment, which needs checking first."
+    ],
+    "steps": [
+      {
+        "text": "Check the bilge and hull compartments for water before anything else.",
+        "categories": [
+          "bilge-pumps"
+        ]
+      },
+      {
+        "text": "Spread out people and gear.",
+        "categories": []
+      },
+      {
+        "text": "Use trim tabs to level the boat.",
+        "categories": [
+          "trim-tabs"
+        ]
+      },
+      {
+        "text": "If the steering pulls, adjust the small fin under the outboard's cavitation plate per the manual; on many outboards it is also an anode.",
+        "categories": [
+          "anodes"
+        ]
+      }
+    ],
+    "level": "diy"
+  },
+  {
+    "slug": "steering-stiff",
+    "title": "Steering is stiff, binding or loose",
+    "phrases": [
+      "steering is stiff",
+      "steering hard to turn",
+      "steering wheel binding",
+      "hydraulic steering leaking",
+      "steering has play"
+    ],
+    "causes": [
+      "Hydraulic steering: low fluid, air in the system, or a leaking seal at the helm or cylinder.",
+      "Cable steering: a corroded or worn cable, or a dry tilt tube.",
+      "The engine's steering pivot needs grease."
+    ],
+    "steps": [
+      {
+        "text": "If steering suddenly binds or fails underway, slow down and head in carefully.",
+        "categories": []
+      },
+      {
+        "text": "Look for fluid at the helm, lines and cylinder, and check the helm fluid level.",
+        "categories": []
+      },
+      {
+        "text": "Grease the tilt tube and pivot points as the engine maker's manual says.",
+        "categories": []
+      },
+      {
+        "text": "Have a mechanic bleed the system, replace seals, or replace a worn cable.",
+        "categories": []
+      }
+    ],
+    "level": "pro",
+    "pro": "a marine mechanic",
+    "notCovered": [
+      "steering cables",
+      "hydraulic steering parts"
+    ]
+  },
+  {
+    "slug": "engine-overheating",
+    "title": "Engine overheating, or weak tell-tale stream",
+    "phrases": [
+      "outboard overheating",
+      "engine overheat alarm",
+      "no water coming out of tell tale",
+      "weak pee stream outboard",
+      "engine running hot",
+      "overheat buzzer"
+    ],
+    "causes": [
+      "The water intake is blocked by a plastic bag, weed or growth.",
+      "A worn water pump impeller. They wear faster in warm, sandy salt water.",
+      "Just the tell-tale hole is plugged, while cooling is fine.",
+      "A stuck thermostat or salt buildup in the cooling passages."
+    ],
+    "steps": [
+      {
+        "text": "Throttle back and stop the engine when the alarm sounds. Running it hot can ruin it.",
+        "categories": []
+      },
+      {
+        "text": "Check the intake grates for a bag or weed, and clear them.",
+        "categories": []
+      },
+      {
+        "text": "Poke a small wire into the tell-tale outlet. If a strong stream returns, it was only blocked.",
+        "categories": []
+      },
+      {
+        "text": "Replace the water pump impeller on the maker's schedule, sooner if it overheats.",
+        "categories": [
+          "engine-parts"
+        ]
+      },
+      {
+        "text": "On inboards, check the raw water seacock and strainer, and the raw water pump impeller.",
+        "categories": [
+          "plumbing-parts",
+          "utility-pumps"
+        ]
+      },
+      {
+        "text": "Flush with fresh water after each salt water trip. If it still runs hot, have a mechanic look.",
+        "categories": []
+      }
+    ],
+    "notFixedBy": [
+      "Running it at lower speed and ignoring the alarm"
+    ],
+    "level": "pro",
+    "pro": "a marine mechanic",
+    "notCovered": [
+      "engine flush attachments",
+      "coolant"
+    ]
+  },
+  {
+    "slug": "engine-wont-start",
+    "title": "Outboard won't start",
+    "phrases": [
+      "outboard won't start",
+      "engine won't start",
+      "boat won't start",
+      "motor cranks but won't start",
+      "outboard won't turn over"
+    ],
+    "causes": [
+      "The kill-switch lanyard isn't attached, or the engine isn't in neutral.",
+      "A low battery or loose connection (see the slow cranking guide).",
+      "Fuel not reaching the engine: tank vent closed, primer bulb not pumped, a clogged filter.",
+      "Old fuel or water in the fuel."
+    ],
+    "steps": [
+      {
+        "text": "Clip on the lanyard and put the engine in neutral.",
+        "categories": []
+      },
+      {
+        "text": "Check the battery and connections.",
+        "categories": []
+      },
+      {
+        "text": "Open the fuel tank vent and squeeze the primer bulb until it's firm.",
+        "categories": []
+      },
+      {
+        "text": "Check the water-separating fuel filter for water; replace it on schedule.",
+        "categories": [
+          "engine-parts"
+        ]
+      },
+      {
+        "text": "If it still won't start, call a mechanic rather than keep cranking; that drains the battery.",
+        "categories": []
+      }
+    ],
+    "level": "pro",
+    "pro": "a marine mechanic",
+    "notCovered": [
+      "fuel stabilizers and treatments",
+      "fuel tanks"
+    ]
+  },
+  {
+    "slug": "fuel-smell",
+    "title": "Fuel smell, or fuel in the bilge",
+    "phrases": [
+      "smell gas on boat",
+      "fuel smell in bilge",
+      "gas in bilge",
+      "fuel leak boat",
+      "boat smells like gasoline"
+    ],
+    "causes": [
+      "A leaking fuel line, fitting, filter or primer bulb.",
+      "A loose fill or vent fitting.",
+      "Spilled fuel during fueling."
+    ],
+    "steps": [
+      {
+        "text": "Don't start the engine or use switches. Put out anything that could spark and keep people from smoking.",
+        "categories": []
+      },
+      {
+        "text": "Open hatches to air it out. If the smell is strong, get everyone off the boat and away.",
+        "categories": []
+      },
+      {
+        "text": "On inboard and sterndrive boats, run the bilge blower at least four minutes before starting, and sniff the engine space every time.",
+        "categories": [
+          "blowers"
+        ]
+      },
+      {
+        "text": "Have a mechanic find and fix the leak before using the boat. Fuel hoses and fittings need marine-rated parts.",
+        "categories": [
+          "plumbing-parts"
+        ]
+      },
+      {
+        "text": "Don't pump fuel or oily water overboard; soak it up and dispose of it properly.",
+        "categories": []
+      }
+    ],
+    "level": "safety",
+    "pro": "a marine mechanic",
+    "notCovered": [
+      "fuel hose",
+      "fuel vapor detectors",
+      "absorbent pads"
+    ]
+  },
+  {
+    "slug": "water-in-fuel",
+    "title": "Engine sputters or loses power: water or old fuel",
+    "phrases": [
+      "water in fuel",
+      "engine sputtering",
+      "boat loses power",
+      "ethanol problems boat",
+      "phase separation",
+      "bad gas boat"
+    ],
+    "causes": [
+      "Ethanol fuel absorbs water and can separate in the tank.",
+      "Water gets in through a bad fill cap seal or vent.",
+      "Fuel that sat for months."
+    ],
+    "steps": [
+      {
+        "text": "Check the water-separating fuel filter, drain it, and replace it.",
+        "categories": [
+          "engine-parts"
+        ]
+      },
+      {
+        "text": "Check the fill cap O-ring and the tank vent.",
+        "categories": [
+          "plumbing-parts"
+        ]
+      },
+      {
+        "text": "Use fresh fuel; ethanol-free fuel avoids much of the problem.",
+        "categories": []
+      },
+      {
+        "text": "If the tank has a lot of water, have a mechanic pump it out and check the engine.",
+        "categories": []
+      }
+    ],
+    "level": "pro",
+    "pro": "a marine mechanic",
+    "notCovered": [
+      "fuel stabilizers and treatments",
+      "fuel tanks"
+    ]
+  },
+  {
+    "slug": "trim-tabs-not-working",
+    "title": "Trim tabs not working, or one tab stuck",
+    "phrases": [
+      "trim tabs not working",
+      "one trim tab stuck",
+      "trim tab pump runs but tabs don't move",
+      "trim tabs slow",
+      "trim tab switch not working"
+    ],
+    "causes": [
+      "A blown fuse or corroded switch or wiring.",
+      "Low fluid or a leak in a hydraulic system.",
+      "A failed actuator.",
+      "Barnacles on the tabs and hinges."
+    ],
+    "steps": [
+      {
+        "text": "Check the fuse and the switch connections.",
+        "categories": []
+      },
+      {
+        "text": "On hydraulic tabs, listen for the pump, check the fluid level and look for leaks at the actuators.",
+        "categories": []
+      },
+      {
+        "text": "Clean growth off the tabs and hinges.",
+        "categories": []
+      },
+      {
+        "text": "Replace a failed actuator, or upgrade the system.",
+        "categories": [
+          "trim-tabs"
+        ]
+      }
+    ],
+    "level": "diy"
+  },
+  {
+    "slug": "life-jacket-rules",
+    "title": "Life jacket rules: what you must carry",
+    "phrases": [
+      "life jacket requirements florida",
+      "how many life jackets do i need",
+      "do i need a throwable",
+      "coast guard life jacket rules",
+      "pfd requirements",
+      "do kids have to wear life jackets in florida"
+    ],
+    "causes": [
+      "The rules are about having the right number, size and type on board, and some people must wear one."
+    ],
+    "steps": [
+      {
+        "text": "Carry one Coast Guard approved, wearable life jacket for each person on board, in the right size, in good condition and easy to reach (not in their bags).",
+        "categories": [
+          "life-jackets",
+          "inflatable-pfds"
+        ]
+      },
+      {
+        "text": "Boats 16 ft and longer (except canoes and kayaks) also need one throwable device, such as a ring or cushion, ready to throw.",
+        "categories": [
+          "life-jackets"
+        ]
+      },
+      {
+        "text": "In Florida, children under 6 must wear a life jacket while a boat under 26 ft is underway.",
+        "categories": [
+          "life-jackets"
+        ]
+      },
+      {
+        "text": "Anyone riding a personal watercraft or being towed (skiing, tubing) must wear one; inflatables don't count for those.",
+        "categories": [
+          "life-jackets"
+        ]
+      },
+      {
+        "text": "Rules can change. Check the FWC and Coast Guard rules for your boat, and get a free vessel safety check from the Coast Guard Auxiliary.",
+        "categories": []
+      }
+    ],
+    "level": "diy",
+    "notCovered": [
+      "flares and other visual distress signals",
+      "fire extinguishers",
+      "horns and whistles"
+    ]
+  },
+  {
+    "slug": "kids-life-jacket",
+    "title": "Which life jacket for my child or baby",
+    "phrases": [
+      "life jacket for kids",
+      "best life jacket for toddler",
+      "infant life jacket",
+      "what size life jacket for my child",
+      "baby life vest boat",
+      "kids pfd"
+    ],
+    "causes": [
+      "Kids need a jacket sized by their weight, with features that keep their head up."
+    ],
+    "steps": [
+      {
+        "text": "Choose by weight on the Coast Guard label: infant (under 30 lb), child (30 to 50 lb) and youth (50 to 90 lb) are the usual sizes.",
+        "categories": [
+          "life-jackets"
+        ]
+      },
+      {
+        "text": "For babies and small kids, look for a head support collar, a crotch strap and a grab handle.",
+        "categories": [
+          "life-jackets"
+        ]
+      },
+      {
+        "text": "Test the fit: buckle it, lift the child by the shoulders. It shouldn't ride up over the chin or ears.",
+        "categories": []
+      },
+      {
+        "text": "Use foam jackets for children. Inflatables are generally not approved for anyone under 16.",
+        "categories": [
+          "life-jackets"
+        ]
+      },
+      {
+        "text": "Let them try it in a pool so they know how it feels in the water.",
+        "categories": []
+      }
+    ],
+    "level": "diy"
+  },
+  {
+    "slug": "inflatable-vs-foam",
+    "title": "Inflatable or foam life jacket?",
+    "phrases": [
+      "inflatable vs foam life jacket",
+      "are inflatable life jackets good",
+      "belt pack life jacket",
+      "comfortable life jacket for heat",
+      "auto inflate pfd",
+      "manual vs automatic inflatable"
+    ],
+    "causes": [
+      "A life jacket only works if it's worn, and in South Florida heat many adults won't wear a bulky foam one."
+    ],
+    "steps": [
+      {
+        "text": "Foam is best for kids, non-swimmers, watersports and personal watercraft, and needs no upkeep.",
+        "categories": [
+          "life-jackets"
+        ]
+      },
+      {
+        "text": "Inflatables suit adults 16 and up who want to wear one all day in the heat.",
+        "categories": [
+          "inflatable-pfds"
+        ]
+      },
+      {
+        "text": "Automatic inflatables inflate when submerged; manual ones need you to pull the cord, which may not happen if you are hurt or knocked out.",
+        "categories": [
+          "inflatable-pfds"
+        ]
+      },
+      {
+        "text": "Check an inflatable before each season: the arming indicator, the gas cylinder screwed tight, and no damage. Rearm it after it fires with the kit made for that model.",
+        "categories": [
+          "inflatable-pfds"
+        ]
+      }
+    ],
+    "level": "diy",
+    "notCovered": [
+      "inflatable rearming kits"
+    ]
+  },
+  {
+    "slug": "offshore-safety",
+    "title": "Safety gear for going offshore or crossing to the Bahamas",
+    "phrases": [
+      "going offshore safety gear",
+      "crossing to bahamas what do i need",
+      "do i need a life raft",
+      "epirb or plb",
+      "ditch bag list"
+    ],
+    "causes": [
+      "Offshore, help can be hours away, so you need gear to call for help and to stay afloat until it arrives."
+    ],
+    "steps": [
+      {
+        "text": "Carry a VHF radio with DSC connected to GPS, and an EPIRB or personal locator beacons.",
+        "categories": []
+      },
+      {
+        "text": "Wear life jackets, and have one for everyone that fits.",
+        "categories": [
+          "life-jackets",
+          "inflatable-pfds"
+        ]
+      },
+      {
+        "text": "Consider a life raft rated for offshore, serviced on schedule.",
+        "categories": [
+          "life-rafts"
+        ]
+      },
+      {
+        "text": "Pack a ditch bag: handheld VHF, flares, water, a light, and copies of documents.",
+        "categories": []
+      },
+      {
+        "text": "File a float plan with someone ashore and check the weather and Gulf Stream conditions.",
+        "categories": []
+      }
+    ],
+    "level": "safety",
+    "pro": "a marine electronics installer for VHF and beacons",
+    "notCovered": [
+      "VHF radios",
+      "EPIRBs and PLBs",
+      "flares and visual distress signals",
+      "ditch bags"
+    ]
+  },
+  {
+    "slug": "towing-tubes",
+    "title": "Pulling a tube or skier safely",
+    "phrases": [
+      "best tube for kids",
+      "towing a tube behind boat",
+      "tubing safety",
+      "how fast to pull a tube",
+      "towable for two"
+    ],
+    "causes": [
+      "Most tubing injuries come from going too fast, sharp turns, or not watching the rider."
+    ],
+    "steps": [
+      {
+        "text": "Pick a towable rated for the number and weight of riders, with good handles.",
+        "categories": [
+          "towables"
+        ]
+      },
+      {
+        "text": "Use a tow rope rated for that towable.",
+        "categories": [
+          "towables"
+        ]
+      },
+      {
+        "text": "Every rider wears a properly fitted, non-inflatable life jacket.",
+        "categories": [
+          "life-jackets"
+        ]
+      },
+      {
+        "text": "Have someone besides the driver watch the rider. Florida requires an observer and doesn't allow towing at night.",
+        "categories": []
+      },
+      {
+        "text": "Go slower with kids, avoid sharp turns, and stay well clear of other boats, docks and shallows.",
+        "categories": []
+      }
+    ],
+    "level": "diy"
+  },
+  {
+    "slug": "fender-size",
+    "title": "What size fenders, and how many",
+    "phrases": [
+      "what size fenders do i need",
+      "how many fenders",
+      "fender size chart",
+      "where to hang fenders",
+      "best fenders for pilings"
+    ],
+    "causes": [
+      "Fenders that are too small or at the wrong height let the hull touch the dock."
+    ],
+    "steps": [
+      {
+        "text": "A common rule of thumb is about 1 inch of fender diameter for every 4 to 5 ft of boat length; go bigger for heavier boats or rough docks.",
+        "categories": [
+          "fenders"
+        ]
+      },
+      {
+        "text": "Use at least three per side for most boats, more on longer boats.",
+        "categories": [
+          "fenders"
+        ]
+      },
+      {
+        "text": "Hang them where the hull meets the dock. For fixed docks and pilings with tide, use longer fenders or round ball fenders.",
+        "categories": [
+          "fenders"
+        ]
+      },
+      {
+        "text": "Fender covers reduce marks on the hull.",
+        "categories": [
+          "fenders"
+        ]
+      },
+      {
+        "text": "Add dock edge bumpers at your home slip.",
+        "categories": [
+          "dock-bumpers"
+        ]
+      }
+    ],
+    "level": "diy"
+  },
+  {
+    "slug": "dock-rash",
+    "title": "Dock rash and scuffs on the hull",
+    "phrases": [
+      "dock rash",
+      "scuff marks on hull",
+      "boat hitting dock",
+      "gouge from piling",
+      "hull scratched by dock"
+    ],
+    "causes": [
+      "Fenders too small, too few, or at the wrong height.",
+      "Dock lines too loose, letting wakes and tide move the boat.",
+      "A bare dock edge or piling."
+    ],
+    "steps": [
+      {
+        "text": "Set spring lines so the boat can't move forward and back along the dock.",
+        "categories": []
+      },
+      {
+        "text": "Use enough fenders of the right size at the right height.",
+        "categories": [
+          "fenders"
+        ]
+      },
+      {
+        "text": "Add bumpers to the dock edge and corners, or mooring whips to hold the boat off.",
+        "categories": [
+          "dock-bumpers"
+        ]
+      },
+      {
+        "text": "Remove scuff marks with a hull cleaner, then polish.",
+        "categories": [
+          "boat-cleaners",
+          "polishers-and-compounds"
+        ]
+      },
+      {
+        "text": "Gouges into the gelcoat need gelcoat repair.",
+        "categories": []
+      }
+    ],
+    "level": "diy",
+    "pro": "a fiberglass and gelcoat repair shop",
+    "notCovered": [
+      "dock lines",
+      "gelcoat repair"
+    ]
+  },
+  {
+    "slug": "anchor-drags",
+    "title": "Anchor drags or won't set",
+    "phrases": [
+      "anchor won't hold",
+      "anchor keeps dragging",
+      "anchor not setting",
+      "boat drifting at anchor",
+      "how much anchor line"
+    ],
+    "causes": [
+      "Not enough rode out (scope).",
+      "The anchor wasn't set by backing down.",
+      "The wrong anchor or too light an anchor for the bottom; grass and hard bottom are hard to set in.",
+      "No chain, so the pull lifts the anchor's shank."
+    ],
+    "steps": [
+      {
+        "text": "Let out enough rode: at least 5 to 7 times the depth plus the bow height, more in wind.",
+        "categories": [
+          "anchors"
+        ]
+      },
+      {
+        "text": "Add a length of chain between the anchor and the rope.",
+        "categories": [
+          "anchors"
+        ]
+      },
+      {
+        "text": "Back down slowly to set it, then check against a landmark that you're not moving.",
+        "categories": []
+      },
+      {
+        "text": "Use an anchor type and weight suited to your boat and the local bottom.",
+        "categories": [
+          "anchors"
+        ]
+      },
+      {
+        "text": "Avoid anchoring on coral and seagrass; in many South Florida areas it's against the rules.",
+        "categories": []
+      }
+    ],
+    "level": "diy"
+  },
+  {
+    "slug": "anchor-stuck",
+    "title": "Anchor stuck on the bottom",
+    "phrases": [
+      "anchor stuck",
+      "can't pull up anchor",
+      "anchor caught on rocks",
+      "anchor won't come up"
+    ],
+    "causes": [
+      "The anchor is caught on rock, coral or debris, or buried deep."
+    ],
+    "steps": [
+      {
+        "text": "Motor slowly up over the anchor and a little past it, then pull from the opposite direction.",
+        "categories": []
+      },
+      {
+        "text": "Never tie the anchor line to a stern cleat to pull it free: it can pull the stern under.",
+        "categories": []
+      },
+      {
+        "text": "Next time, use a trip line or anchor retrieval setup where the bottom is rocky.",
+        "categories": [
+          "anchors"
+        ]
+      }
+    ],
+    "level": "diy"
+  },
+  {
+    "slug": "musty-cabin",
+    "title": "Musty or mildew smell in the cabin",
+    "phrases": [
+      "cabin smells musty",
+      "boat smells like mildew",
+      "moldy smell boat",
+      "damp smell in cuddy",
+      "boat smells when closed up"
+    ],
+    "causes": [
+      "Water leaking in through hatches, ports or deck fittings.",
+      "Humidity trapped while the boat is closed in the heat.",
+      "A wet bilge, or damp cushions and lockers.",
+      "An air conditioning drain pan or condensate line that doesn't drain."
+    ],
+    "steps": [
+      {
+        "text": "Find and stop leaks; hatch and port seals are common culprits.",
+        "categories": [
+          "deck-hatches"
+        ]
+      },
+      {
+        "text": "Keep the bilge dry and clean.",
+        "categories": [
+          "bilge-pumps",
+          "boat-cleaners"
+        ]
+      },
+      {
+        "text": "Clean mildew from vinyl, lockers and headliners.",
+        "categories": [
+          "boat-cleaners"
+        ]
+      },
+      {
+        "text": "Keep air moving or run a dehumidifier when the boat is closed.",
+        "categories": []
+      },
+      {
+        "text": "Use an odor remover once the source is fixed.",
+        "categories": [
+          "odor-control"
+        ]
+      }
+    ],
+    "notFixedBy": [
+      "Air fresheners, which only cover it up"
+    ],
+    "level": "diy",
+    "notCovered": [
+      "dehumidifiers",
+      "solar vents",
+      "air conditioning service"
+    ]
+  },
+  {
+    "slug": "bilge-smells",
+    "title": "Bilge smells",
+    "phrases": [
+      "bilge stinks",
+      "bad smell in bilge",
+      "fish smell in boat",
+      "boat smells rotten",
+      "stinky bilge water"
+    ],
+    "causes": [
+      "Stagnant water with oil, fish slime, bait or dirt.",
+      "Fuel, which is a safety problem: see the fuel smell guide.",
+      "A leaking sanitation hose or holding tank."
+    ],
+    "steps": [
+      {
+        "text": "If it smells like fuel, stop and follow the fuel smell guide.",
+        "categories": []
+      },
+      {
+        "text": "Pump out the bilge and clean it with a bilge cleaner.",
+        "categories": [
+          "boat-cleaners"
+        ]
+      },
+      {
+        "text": "Clean the pump strainer and any fish box or livewell drains.",
+        "categories": [
+          "bilge-pumps"
+        ]
+      },
+      {
+        "text": "Check sanitation hoses with a damp-cloth sniff test.",
+        "categories": []
+      },
+      {
+        "text": "Dry it out and use an odor remover.",
+        "categories": [
+          "odor-control"
+        ]
+      }
+    ],
+    "level": "diy"
+  },
+  {
+    "slug": "trailer-winch",
+    "title": "Trailer winch slips, sticks or is hard to crank",
+    "phrases": [
+      "trailer winch slipping",
+      "winch hard to crank",
+      "winch strap frayed",
+      "electric winch not working",
+      "tongue jack broken",
+      "trailer coupler won't latch"
+    ],
+    "causes": [
+      "Dry or rusted gears and a worn pawl.",
+      "A winch rated too low for the boat.",
+      "A frayed strap or kinked cable."
+    ],
+    "steps": [
+      {
+        "text": "Replace a frayed strap or kinked cable right away, and stand clear of it under load; a snapping strap can cause serious injury.",
+        "categories": [
+          "trailer-winches"
+        ]
+      },
+      {
+        "text": "Rinse and lubricate the gears and check the pawl locks.",
+        "categories": []
+      },
+      {
+        "text": "Replace a worn winch with one rated above the boat's weight; two-speed helps with heavier boats.",
+        "categories": [
+          "trailer-winches"
+        ]
+      },
+      {
+        "text": "Replace a rusted tongue jack or a coupler that won't latch.",
+        "categories": [
+          "trailer-winches"
+        ]
+      },
+      {
+        "text": "The winch isn't a tie-down: use a bow safety chain and transom straps when towing.",
+        "categories": []
+      }
+    ],
+    "level": "diy",
+    "notCovered": [
+      "tie-down straps"
+    ]
+  },
+  {
+    "slug": "trailer-rust",
+    "title": "Trailer rusting, bearings and brakes",
+    "phrases": [
+      "trailer rusting",
+      "trailer bearings hot",
+      "trailer brakes seized",
+      "salt water trailer maintenance",
+      "trailer rust prevention"
+    ],
+    "causes": [
+      "Salt water left on the frame, axles, bearings and brakes.",
+      "Hot hubs dunked in the water draw water into the bearings."
+    ],
+    "steps": [
+      {
+        "text": "Rinse the whole trailer with fresh water after each launch, including brakes and the frame inside.",
+        "categories": [
+          "boat-cleaners"
+        ]
+      },
+      {
+        "text": "Let the hubs cool before backing into the water.",
+        "categories": []
+      },
+      {
+        "text": "Check and grease wheel bearings regularly, and have brakes and bearings serviced before long trips.",
+        "categories": []
+      },
+      {
+        "text": "Replace a rusted winch, jack or coupler.",
+        "categories": [
+          "trailer-winches"
+        ]
+      }
+    ],
+    "level": "diy",
+    "pro": "a trailer repair shop",
+    "notCovered": [
+      "wheel bearings and bearing protectors",
+      "trailer brakes",
+      "trailer lights"
+    ]
+  },
+  {
+    "slug": "trailer-lights",
+    "title": "Trailer lights not working",
+    "phrases": [
+      "trailer lights not working",
+      "trailer brake lights out",
+      "trailer lights flicker",
+      "trailer plug corroded"
+    ],
+    "causes": [
+      "A corroded plug on the trailer or the vehicle.",
+      "A bad ground.",
+      "Water in an old bulb-type light."
+    ],
+    "steps": [
+      {
+        "text": "Clean the plug contacts on both the trailer and the vehicle.",
+        "categories": []
+      },
+      {
+        "text": "Check the ground wire is bolted to clean metal.",
+        "categories": []
+      },
+      {
+        "text": "Replace leaky lights with sealed LED trailer lights.",
+        "categories": []
+      }
+    ],
+    "level": "diy",
+    "notCovered": [
+      "trailer lights and wiring"
+    ]
+  },
+  {
+    "slug": "t-top-shade",
+    "title": "Need shade, or the T-top is loose or shaky",
+    "phrases": [
+      "need shade on center console",
+      "t top shaking",
+      "t-top loose",
+      "add a t top",
+      "hardtop vs t top",
+      "bimini or t top"
+    ],
+    "causes": [
+      "Loose or corroded mounting bolts.",
+      "Soft deck under the feet.",
+      "A light-duty frame for the weight it carries."
+    ],
+    "steps": [
+      {
+        "text": "Check the mounting bolts and backing plates and tighten what's loose.",
+        "categories": []
+      },
+      {
+        "text": "If the deck under the feet is soft, it needs repair before the top can stay solid.",
+        "categories": [
+          "boatbuilding-panels"
+        ]
+      },
+      {
+        "text": "A new top should fit your console and carry what you'll mount: electronics, lights, outriggers.",
+        "categories": [
+          "t-tops-and-towers"
+        ]
+      },
+      {
+        "text": "Have it installed through-bolted with proper backing plates.",
+        "categories": []
+      }
+    ],
+    "level": "pro",
+    "pro": "a T-top and tower installer",
+    "notCovered": [
+      "bimini tops and canvas"
+    ]
+  },
+  {
+    "slug": "hatch-leaks",
+    "title": "Hatch, port or door leaks",
+    "phrases": [
+      "hatch leaking",
+      "water coming in through hatch",
+      "port light leaks",
+      "console door leaking",
+      "leaky windows boat"
+    ],
+    "causes": [
+      "A worn or flattened gasket.",
+      "Failed sealant around the frame.",
+      "A cracked or crazed lens.",
+      "Clogged gutter drains around the hatch."
+    ],
+    "steps": [
+      {
+        "text": "Hose test with a helper inside to find the exact spot.",
+        "categories": []
+      },
+      {
+        "text": "Clear the gutter drains.",
+        "categories": []
+      },
+      {
+        "text": "Replace the gasket, or rebed the frame with marine sealant.",
+        "categories": []
+      },
+      {
+        "text": "Replace a cracked or crazed hatch or port light with one that fits the cutout.",
+        "categories": [
+          "deck-hatches"
+        ]
+      },
+      {
+        "text": "If the deck around it is soft, have a fiberglass shop repair the core.",
+        "categories": [
+          "boatbuilding-panels"
+        ]
+      }
+    ],
+    "level": "diy",
+    "pro": "a fiberglass repair shop",
+    "notCovered": [
+      "marine sealants"
+    ]
+  },
+  {
+    "slug": "soft-deck-rotten-transom",
+    "title": "Soft spots in the deck or a rotten transom",
+    "phrases": [
+      "soft spot in deck",
+      "deck feels spongy",
+      "rotten transom",
+      "transom flexing",
+      "wet core",
+      "stringers rotten"
+    ],
+    "causes": [
+      "Water got into the wood core through screw holes or fittings that weren't sealed."
+    ],
+    "steps": [
+      {
+        "text": "Have a surveyor or fiberglass shop check it. A flexing transom can fail under the engine.",
+        "categories": []
+      },
+      {
+        "text": "Repair means cutting out the wet core and replacing it; rot-proof panels are an option.",
+        "categories": [
+          "boatbuilding-panels"
+        ]
+      },
+      {
+        "text": "Seal every new hole through the deck or transom properly.",
+        "categories": []
+      }
+    ],
+    "level": "pro",
+    "pro": "a fiberglass repair shop or marine surveyor"
+  },
+  {
+    "slug": "hull-growth",
+    "title": "Barnacles and growth on the hull bottom",
+    "phrases": [
+      "barnacles on hull",
+      "growth on bottom of boat",
+      "boat bottom dirty",
+      "slime on hull",
+      "bottom paint worn"
+    ],
+    "causes": [
+      "Warm South Florida water grows marine life fast on any boat kept in the water.",
+      "Bottom paint that is worn out or overdue."
+    ],
+    "steps": [
+      {
+        "text": "Have a diver clean the bottom regularly, often monthly or more in summer.",
+        "categories": []
+      },
+      {
+        "text": "Have the diver check and change the anodes at the same time.",
+        "categories": [
+          "anodes"
+        ]
+      },
+      {
+        "text": "Have a boatyard renew bottom paint when it stops working.",
+        "categories": []
+      },
+      {
+        "text": "Clean the livewell and washdown intake strainers; they foul too.",
+        "categories": []
+      }
+    ],
+    "level": "pro",
+    "pro": "a hull-cleaning diver or boatyard",
+    "notCovered": [
+      "bottom paint",
+      "hull cleaning"
+    ]
+  },
+  {
+    "slug": "music-not-loud",
+    "title": "Can't hear the music over the engine and wind",
+    "phrases": [
+      "boat stereo not loud enough",
+      "speakers too quiet",
+      "add amplifier to boat",
+      "tower speakers",
+      "upgrade boat sound system"
+    ],
+    "causes": [
+      "Stereos alone have little power; wind and engine noise eat it.",
+      "Speakers aimed away from where people sit."
+    ],
+    "steps": [
+      {
+        "text": "Add an amplifier matched to the speakers' power and ohms.",
+        "categories": [
+          "marine-amplifiers"
+        ]
+      },
+      {
+        "text": "Add tower or more efficient speakers.",
+        "categories": [
+          "marine-speakers"
+        ]
+      },
+      {
+        "text": "Use a stereo with pre-amp outputs for an amplifier.",
+        "categories": [
+          "marine-stereos"
+        ]
+      },
+      {
+        "text": "Run the amplifier on wire and a fuse sized for its draw, and check your battery can keep up.",
+        "categories": [
+          "marine-wire"
+        ]
+      }
+    ],
+    "level": "diy"
+  },
+  {
+    "slug": "cable-leak-console",
+    "title": "Water leaking where cables go through the deck or console",
+    "phrases": [
+      "water leaking around cables",
+      "cable through deck leak",
+      "seal antenna cable",
+      "starlink cable through deck",
+      "water in console"
+    ],
+    "causes": [
+      "Cables pass through holes that were sealed with plain sealant, which fails in sun.",
+      "Mounts working loose and cracking the seal."
+    ],
+    "steps": [
+      {
+        "text": "Use a proper cable seal sized for your cables.",
+        "categories": [
+          "electronics-mounts"
+        ]
+      },
+      {
+        "text": "Firm up loose mounts.",
+        "categories": [
+          "electronics-mounts"
+        ]
+      },
+      {
+        "text": "Check the deck around old holes for soft core.",
+        "categories": []
+      }
+    ],
+    "level": "diy"
+  },
+  {
+    "slug": "boat-tool-kit",
+    "title": "What tools to keep on the boat",
+    "phrases": [
+      "tool kit for boat",
+      "what tools on boat",
+      "boat tool kit list",
+      "rust proof tools"
+    ],
+    "causes": [
+      "Most breakdowns are small fixes: a loose clamp, a fuse, a wire, a prop."
+    ],
+    "steps": [
+      {
+        "text": "Carry screwdrivers, wrenches and sockets that fit your boat's fasteners, in a kit that resists rust.",
+        "categories": [
+          "hand-tools"
+        ]
+      },
+      {
+        "text": "Add spare fuses, wire, connectors, hose clamps, tape and a multimeter.",
+        "categories": [
+          "marine-wire"
+        ]
+      },
+      {
+        "text": "Carry spares for your engine: impeller, fuel filter, plugs, and a spare prop and nut for outboards.",
+        "categories": [
+          "engine-parts",
+          "propellers"
+        ]
+      }
+    ],
+    "level": "diy",
+    "notCovered": [
+      "multimeters",
+      "spare fuses and connectors"
+    ]
+  },
+  {
+    "slug": "lithium-switch",
+    "title": "Should I switch to lithium batteries?",
+    "phrases": [
+      "should i switch to lithium",
+      "lithium vs agm",
+      "is lithium worth it",
+      "convert to lithium",
+      "lithium battery boat safe"
+    ],
+    "causes": [
+      "Lithium helps when weight, usable capacity or deep daily use matter; it doesn't fix a drain or a charging problem."
+    ],
+    "steps": [
+      {
+        "text": "Be clear on the problem: runtime, weight, or a battery that keeps failing. If batteries die overnight, find out why first.",
+        "categories": []
+      },
+      {
+        "text": "Pick the right voltage, group size and usable capacity, and a battery with its own management system.",
+        "categories": [
+          "lithium-batteries"
+        ]
+      },
+      {
+        "text": "Check your charger, engine charging and battery isolator can handle lithium; many need settings or a DC-DC charger.",
+        "categories": []
+      },
+      {
+        "text": "Check the engine maker's guidance before using lithium to start an engine.",
+        "categories": []
+      },
+      {
+        "text": "For a whole house bank, have a marine electrician plan it.",
+        "categories": []
+      }
+    ],
+    "level": "diy",
+    "pro": "a marine electrician",
+    "notCovered": [
+      "battery chargers",
+      "DC-DC chargers",
+      "battery monitors"
+    ]
+  },
+  {
+    "slug": "underwater-lights-want",
+    "title": "Adding lights under the boat",
+    "phrases": [
+      "underwater lights for boat",
+      "add lights under boat",
+      "fishing lights at night under boat",
+      "underwater light leaking"
+    ],
+    "causes": [
+      "Underwater lights look good and can draw bait at night."
+    ],
+    "steps": [
+      {
+        "text": "Surface-mount lights screw to the transom and are the easier install.",
+        "categories": [
+          "underwater-lights"
+        ]
+      },
+      {
+        "text": "Through-hull lights need a hole below the waterline: a job for a boatyard, out of the water.",
+        "categories": [
+          "underwater-lights"
+        ]
+      },
+      {
+        "text": "Check the current draw against your battery.",
+        "categories": []
+      },
+      {
+        "text": "A leaking through-hull light needs a haul-out to fix properly.",
+        "categories": []
+      }
+    ],
+    "level": "pro",
+    "pro": "a marine electrician or boatyard"
+  },
+  {
+    "slug": "shore-power-cord-choice",
+    "title": "Which shore power cord do I need",
+    "phrases": [
+      "which shore power cord",
+      "30 amp vs 50 amp shore power",
+      "shore power adapter",
+      "replace shore cord",
+      "plug boat into house outlet"
+    ],
+    "causes": [
+      "The cord has to match both the boat's inlet and the dock's outlet."
+    ],
+    "steps": [
+      {
+        "text": "Match the cord to your boat's inlet rating; 30 A 125 V and 50 A are most common in the US.",
+        "categories": [
+          "shore-power-cords"
+        ]
+      },
+      {
+        "text": "Choose a length that reaches without stretching, and locking ends with sealing collars.",
+        "categories": [
+          "shore-power-cords"
+        ]
+      },
+      {
+        "text": "Adapters are fine for occasional use if they're marine-rated; check they lock and don't run hot. Don't use household extension cords.",
+        "categories": [
+          "shore-power-cords"
+        ]
+      },
+      {
+        "text": "Replace any cord or inlet with browning or heat marks.",
+        "categories": [
+          "shore-power-cords"
+        ]
+      }
+    ],
+    "level": "diy",
+    "pro": "a marine electrician"
+  }
+]

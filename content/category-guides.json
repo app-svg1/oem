@@ -1,0 +1,260 @@
+[
+  {
+    "category": "lithium-batteries",
+    "fixes": "A house bank that runs out too soon, a heavy lead-acid bank you want to lighten, a trolling motor that fades before the day is done, or a battery that loses capacity in summer heat. Lithium (LiFePO4) gives most of its rated capacity, holds voltage steady as it drains and keeps far more charge cycles than lead-acid.",
+    "doesntFix": "A parasitic drain, a bad connection or a charging system that isn't charging: a new battery of any kind goes flat for the same reason. It also isn't a drop-in swap on every boat. Your charger, alternator or outboard charging and any battery isolator may need lithium settings or a DC-DC charger, which is a job to check before you buy.",
+    "chooseBy": "Voltage (12, 24 or 36 V to match the motor or system), usable amp-hours rather than headline amp-hours, group size and case so it fits the box and hold-downs, continuous and peak current (and cranking amps if it must start the engine), a built-in battery management system with low-temperature and high-temperature cut-off, Bluetooth or NMEA 2000 monitoring if you want to see state of charge, and the warranty terms."
+  },
+  {
+    "category": "shore-power-cords",
+    "fixes": "A shore power plug or inlet that gets hot, browns or melts, a cord with a cracked jacket, a loose or corroded connection at the dock pedestal or the boat inlet, and adding ELCI protection.",
+    "doesntFix": "Wiring faults inside the boat, a dock pedestal that is itself burnt or loose, or a breaker that trips because of a fault on board. A heat-damaged inlet means the inlet, the cord end and often the wire behind it all need replacing, not just the cord.",
+    "chooseBy": "Match the amp and volt rating to the boat inlet and the dock (30 A 125 V and 50 A 125/250 V are the most common in the US), locking connectors with a sealing collar, a cord long enough to reach without an adapter, a jacket that stays flexible in sun, and a new matching inlet if the old one shows any heat damage."
+  },
+  {
+    "category": "switches-and-outlets",
+    "fixes": "A battery switch that is hard to turn, warm or corroded, adding or isolating batteries, worn helm rocker switches, and adding 12 V, USB or AC outlets to charge phones and gear.",
+    "doesntFix": "A battery that won't hold charge, or wiring that is undersized or corroded behind the switch. A USB outlet won't help if the circuit feeding it has a voltage drop problem.",
+    "chooseBy": "Continuous and intermittent amp ratings above your largest load, the number of batteries and positions you need (on/off, 1-2-both, or separate switches per bank), sealing rating for where it sits, the USB charging standard and output, and terminal size that matches your cable."
+  },
+  {
+    "category": "marine-wire",
+    "fixes": "Green, corroded wire ends, voltage drop that dims lights or slows pumps, undersized or household wire left by a previous owner, and new circuits for added gear.",
+    "doesntFix": "A fault in the device itself, or a bad crimp or connector: new wire still needs proper marine terminals, heat-shrink and a fuse near the battery.",
+    "chooseBy": "Tinned copper, the right gauge for the current and the round-trip length (check a voltage-drop table), insulation rated for the engine room or wet areas, red/yellow or black color coding to match the boat, and duplex or triplex cable for tidy runs."
+  },
+  {
+    "category": "navigation-lights",
+    "fixes": "Running or anchor lights that are dim, flicker, have water inside or have failed, and changing old bulbs to LED to cut battery draw at anchor.",
+    "doesntFix": "A blown fuse, a corroded plug or socket on a removable pole light, or a broken wire at the switch panel. Those are often the real reason a light is out.",
+    "chooseBy": "Coast Guard visibility rating for your boat length (1 nm or 2 nm), correct color and cut-off angles, mount style and footprint that fits the old holes, sealed LED housings, and low radio interference if you run a VHF."
+  },
+  {
+    "category": "spotlights-and-floodlights",
+    "fixes": "Finding channel markers, crab pots and the dock at night, lighting the cockpit for fishing or cleaning fish, and replacing a corroded old halogen light.",
+    "doesntFix": "Navigation lights: spot and flood lights don't replace required running or anchor lights, and shining a spotlight at other boats blinds their helmsman.",
+    "chooseBy": "Beam type (narrow spot to see far, wide flood to light the deck), real output and reach, current draw on your battery, a sealed housing that survives salt and spray, remote or fixed aim, and low radio noise."
+  },
+  {
+    "category": "underwater-lights",
+    "fixes": "Lighting the water under the boat at the dock or at anchor for looks or to draw bait and fish at night.",
+    "doesntFix": "Safety or navigation lighting. A leak at an old through-hull light is a below-the-waterline repair, not a bulb swap.",
+    "chooseBy": "Surface-mount versus through-hull (through-hull means a hole below the waterline, usually a haul-out job), real output in the water, heat management, current draw, a housing that resists fouling and corrosion, and color."
+  },
+  {
+    "category": "compasses",
+    "fixes": "A compass with a bubble, a cloudy or yellowed dome, a card that swings or sticks, or no compass at all at the helm as a backup when electronics fail.",
+    "doesntFix": "Deviation from nearby speakers, electronics or steel: a new compass still needs to be mounted away from magnets and checked against known headings.",
+    "chooseBy": "Card size you can read from the helm, mount style (flush, bracket or binnacle) that fits the dash, steady damping in chop, night lighting, UV-proof dome, and built-in compensation."
+  },
+  {
+    "category": "marine-speakers",
+    "fixes": "Blown, crackling or sun-rotted speakers, sound you can't hear over wind and engine, and adding speakers to a tower, T-top or cabin.",
+    "doesntFix": "Crackling caused by a corroded wire, a bad ground or a failing stereo. Swapping speakers won't fix those.",
+    "chooseBy": "Size and cutout that match the existing hole, mounting depth, impedance (ohms) and power handling that match your stereo or amplifier, sensitivity (louder from less power), water and UV ratings, and grille color."
+  },
+  {
+    "category": "marine-stereos",
+    "fixes": "A stereo that died from water or sun, a screen you can't read in daylight, Bluetooth that drops, and adding zones so cabin and cockpit play at different volumes.",
+    "doesntFix": "A stereo that drains the battery while off is usually a wiring issue (memory wire on an unswitched feed); a new head unit wired the same way will drain too.",
+    "chooseBy": "Cutout size that fits the dash, water and UV rating, a screen readable in direct sun, number of zones and pre-amp outputs for amplifiers, Bluetooth and app control, NMEA 2000 if you want it on the chartplotter, and standby current draw."
+  },
+  {
+    "category": "marine-amplifiers",
+    "fixes": "Speakers that aren't loud or clear enough over wind and engine, adding tower speakers or a subwoofer, and distortion when the stereo is turned up.",
+    "doesntFix": "A weak battery or undersized power wire: a big amplifier on thin wire or a tired battery sounds worse, not better.",
+    "chooseBy": "Real RMS power per channel at your speakers' impedance, number of channels for your speakers and sub, current draw and fuse size against your battery and charging, size and mounting space, and sealing for where it sits."
+  },
+  {
+    "category": "electronics-mounts",
+    "fixes": "A radar, satellite dish, camera or tablet that shakes on its mount, rusting mount hardware, and water leaking in where cables pass through the deck or console.",
+    "doesntFix": "Leaks from other deck fittings, or a soft, wet deck around old holes. That core damage needs repair before a new mount goes on.",
+    "chooseBy": "The weight and footprint of the gear it carries, stiffness so the gear doesn't vibrate, material and finish for sun and salt, the right cable seal size for your plugs and cable count, and whether it bolts to existing holes."
+  },
+  {
+    "category": "propellers",
+    "fixes": "A bent, chipped or dinged prop, vibration after hitting something, a boat that struggles to get on plane, an engine that over-revs or can't reach its rated RPM, and a spun or worn hub.",
+    "doesntFix": "A bent prop shaft, worn engine mounts or a gearcase problem. If vibration stays after a new prop, have a mechanic check them.",
+    "chooseBy": "The exact fit for your engine and gearcase (spline and hub), rotation (right or left hand, matched pairs on twins), diameter and pitch that let the engine reach the top of its rated RPM range at full throttle with a normal load, aluminum versus stainless, and blade count (more blades for hole shot and grip, fewer for top speed)."
+  },
+  {
+    "category": "trim-tabs",
+    "fixes": "A bow that rides high, a boat that lists to one side from wind or uneven load, slow getting on plane, a pounding ride in chop, and leaky or slow old hydraulic tabs.",
+    "doesntFix": "A boat that is badly overloaded or overpowered, or a prop that is the wrong size. Tabs help balance, they don't fix a mismatch.",
+    "chooseBy": "Tab size for your boat length and weight (bigger for heavier, slower hulls), transom space, electric versus hydraulic actuators, the switch or auto-leveling control you want, and current draw."
+  },
+  {
+    "category": "anodes",
+    "fixes": "Protecting the outboard, sterndrive, prop shaft, trim tabs and other underwater metal from galvanic corrosion, and replacing anodes that are about half worn.",
+    "doesntFix": "Anodes that disappear in weeks or don't wear at all point to a stray current, bonding or shore power fault. More anodes won't cure that; a marine electrician should check it. Painted-over anodes also stop working.",
+    "chooseBy": "The alloy for your water (zinc or aluminum in salt water, magnesium only in fresh water, and aluminum also works in brackish water), the exact part made for your engine or shaft size, and fit with clean bare-metal contact. Don't mix alloys on one boat without checking with your engine maker."
+  },
+  {
+    "category": "steering-and-controls",
+    "fixes": "Holding a course hands-free with an autopilot, steering a trolling motor from anywhere on the boat, and keeping the wheel from swinging at the dock.",
+    "doesntFix": "Stiff or binding hydraulic or cable steering on the engine side. That needs the steering itself serviced or replaced, usually by a mechanic.",
+    "chooseBy": "Compatibility with your steering type (hydraulic, cable or trolling motor model), boat length and weight the system is rated for, how it links to your chartplotter, sealing, and what the install involves."
+  },
+  {
+    "category": "engine-parts",
+    "fixes": "Routine service parts (filters, water pump impellers, spark plugs, gaskets, thermostats) and worn parts on outboards, inboards and sterndrives.",
+    "doesntFix": "Diagnosis. A part only helps once you know which one failed; overheating, stalling or rough running needs a mechanic to find the cause first.",
+    "chooseBy": "Exact fit by engine make, model, horsepower, year and serial number, an OEM or published cross-reference part number, and how the part compares to the original for material and life."
+  },
+  {
+    "category": "bilge-pumps",
+    "fixes": "Keeping rain and spray water out of the hull, a pump that has died or runs weakly, a missing or failed automatic float switch, and adding a high-water backup pump.",
+    "doesntFix": "Where the water comes from. A pump that runs often is a warning that something is leaking, and no pump keeps up with a big hole or a failed through-hull. Find and fix the leak.",
+    "chooseBy": "Flow at your real head height (rated GPH is measured with no lift; expect much less through a real hose run), ignition protection if it sits near fuel or the engine, automatic (built-in sensor) versus a separate float switch, outlet and hose size, current draw and fuse size, and a strainer base you can clean."
+  },
+  {
+    "category": "livewell-pumps",
+    "fixes": "A livewell that won't fill or fills slowly, bait dying in summer heat, a pump that loses prime at speed, and adding aeration to a bait tank or bucket.",
+    "doesntFix": "A clogged intake strainer or a closed seacock, which are the usual reasons a livewell stops filling. Check those first.",
+    "chooseBy": "Flow to match the tank size (a common rule is to turn the water over several times an hour), flow at real head height, cartridge-style for easy replacement, a pickup that keeps prime underway, hose barb size, and current draw."
+  },
+  {
+    "category": "washdown-pumps",
+    "fixes": "Weak washdown pressure, a dead washdown pump, rinsing mud off the anchor and chain, and cleaning fish blood off the deck.",
+    "doesntFix": "A clogged intake strainer, a closed seacock or a kinked hose, which are the usual reasons for weak flow. A pump that cycles on and off with the nozzle closed often has a leak or a worn pressure switch.",
+    "chooseBy": "Pressure (PSI) and open flow (GPM) for the job (anchor chain needs more), a pressure switch that shuts off when the nozzle closes, self-priming, current draw and fuse size, and a hose and nozzle kit if you're starting from scratch."
+  },
+  {
+    "category": "marine-toilets",
+    "fixes": "A head that won't flush or pump, an old toilet with worn valves and seals, upgrading a manual head to electric, and a toilet that uses too much water.",
+    "doesntFix": "Holding tank smell from permeated hoses or a blocked vent, or a clog in the discharge hose. A new toilet often needs new hose too.",
+    "chooseBy": "Manual versus electric (electric needs battery capacity and a proper circuit), raw-water or fresh-water flush, bowl and seat height that fits the space, discharge hose size, water per flush (smaller holding tanks need less), current draw and fuse, and how easy it is to rebuild."
+  },
+  {
+    "category": "utility-pumps",
+    "fixes": "Transferring water or other liquids, dewatering, engine or generator cooling pumps, and rebuilding worn flexible-impeller pumps.",
+    "doesntFix": "Overheating caused by a clogged raw-water strainer, a blocked intake or a failed thermostat. Check those before replacing a pump.",
+    "chooseBy": "Pump type for the liquid (flexible impeller, diaphragm or centrifugal), flow and lift, whether it can self-prime and survive running dry, port size, current draw, and availability of rebuild kits."
+  },
+  {
+    "category": "plumbing-parts",
+    "fixes": "Seized or corroded seacocks, weeping through-hulls, clogged raw-water strainers, and old fuel fittings, filters and vent parts.",
+    "doesntFix": "Anything that is leaking right now below the waterline needs a pro and usually a haul-out. These are parts for a planned repair, not an emergency fix.",
+    "chooseBy": "Material rated for below the waterline (bronze or marine-rated composite, never household brass or PVC), size and thread type that match the existing fitting, a proper backing block, and for fuel parts, the right rating for fuel use."
+  },
+  {
+    "category": "blowers",
+    "fixes": "Clearing fuel vapor from an inboard or sterndrive engine compartment before starting, and replacing a blower that is weak, noisy or dead.",
+    "doesntFix": "A fuel leak. If you smell fuel, don't start the engine and don't count on the blower; find the leak first. Most outboard boats don't need a blower.",
+    "chooseBy": "Ignition protection, the hose size (usually 3 or 4 inch), airflow for the compartment size, flange or in-line mounting, and current draw."
+  },
+  {
+    "category": "life-jackets",
+    "fixes": "Having a Coast Guard approved life jacket that fits each person aboard, including kids and infants, replacing faded or torn jackets, and adding a throwable for boats 16 ft and over.",
+    "doesntFix": "A jacket that doesn't fit. Size is by chest for adults and by weight for kids. A jacket that rides up over the chin or is stuffed in a bag in a locker won't help in an emergency.",
+    "chooseBy": "Coast Guard approval and the right type for the activity, size by weight (infant, child, youth) or chest (adult), a snug fit that doesn't ride up, crotch straps and a head pillow on kids' jackets, comfort in heat so people actually wear it, and bright color."
+  },
+  {
+    "category": "inflatable-pfds",
+    "fixes": "Wearing a life jacket all day in South Florida heat without overheating, which is when a compact belt or vest inflatable makes sense for adults.",
+    "doesntFix": "Kids or weak swimmers: inflatables are generally approved only for people 16 and older, and most aren't approved for tubing, skiing or riding a personal watercraft. They also need checks and rearming.",
+    "chooseBy": "Coast Guard approval and age rating, automatic versus manual inflation (manual belt packs need you to pull the cord), buoyancy, a visible indicator that it's armed, how easy it is to rearm, and comfort for long days."
+  },
+  {
+    "category": "life-rafts",
+    "fixes": "Going offshore or crossing to the Bahamas, where a life raft and survival gear give the crew a place to wait for rescue if the boat is lost.",
+    "doesntFix": "Staying with the boat: if the boat is still floating, it's usually the better place to be. A raft also needs regular servicing to inflate properly.",
+    "chooseBy": "Coastal versus offshore rating, capacity for your crew, canister or valise packing and where it will mount, the equipment pack inside, the service interval and its cost, and weight."
+  },
+  {
+    "category": "towables",
+    "fixes": "A fun tube or ride-on to pull kids and adults behind the boat, and replacing a towable that leaks or has worn handles.",
+    "doesntFix": "Safety rules: riders still need life jackets, a spotter and a properly rated tow rope.",
+    "chooseBy": "Number of riders and the weight rating, handle style and knuckle guards, seating or lying position, tow rope rating that matches the towable, and how fast it inflates and packs."
+  },
+  {
+    "category": "fenders",
+    "fixes": "Dock rash and scuffs on the hull, protecting the boat when tied up or rafted, and replacing fenders that are flat, dirty or marking the hull.",
+    "doesntFix": "Loose dock lines. Fenders only work when lines hold the boat in position, and a fender hung at the wrong height does nothing.",
+    "chooseBy": "Diameter by boat length (a common rule is about 1 inch of diameter for every 4 to 5 ft of boat), length and shape for your dock (round ball fenders for pilings and rafting), how many (at least three per side is common), line attachment points, and covers to stop marking."
+  },
+  {
+    "category": "dock-bumpers",
+    "fixes": "Protecting the hull from the dock edge and corners, keeping the boat off the dock with mooring whips, and lighting the dock at night.",
+    "doesntFix": "Fenders on the boat: you still need fenders when you tie up at other docks.",
+    "chooseBy": "Profile and length to match the dock edge, cushioning for your boat size, sun and salt life, and how it fastens to wood, concrete or composite dock."
+  },
+  {
+    "category": "anchors",
+    "fixes": "An anchor that drags or won't set, short or worn rode, rusted chain, and choosing the right shackles and chain for a windlass.",
+    "doesntFix": "Too little scope or the wrong bottom: even a great anchor drags on a short rode or in thick grass. Let out enough rode and back down to set it.",
+    "chooseBy": "Anchor type and weight for your boat size and local bottom (sand, mud, grass, rock), chain length and size (a few feet of chain greatly helps holding), rope length for at least 5:1 to 7:1 scope in your usual depths, windlass fit (chain size and grade), and galvanized or stainless hardware with properly sized shackles."
+  },
+  {
+    "category": "boat-soaps",
+    "fixes": "Washing off salt, dirt and bird droppings after every trip, keeping wax or coatings working longer, and cutting the water spots that salt leaves.",
+    "doesntFix": "Oxidation, stains or mildew that are already set in. Those need a cleaner, compound or mildew remover, not a stronger wash.",
+    "chooseBy": "Safe for wax and coatings (pH-neutral), dilution and cost per wash, how well it rinses without spotting, and whether you want a wash-and-wax that leaves some protection."
+  },
+  {
+    "category": "boat-cleaners",
+    "fixes": "Yellow or brown waterline and scum line stains, rust streaks, black streaks, grimy nonskid, mildew on vinyl, oily bilges and salt crust on hardware.",
+    "doesntFix": "Faded, chalky gelcoat from oxidation needs compound and polish. Cleaners take off stains, not damaged gelcoat.",
+    "chooseBy": "The stain you're fighting (acid-based or non-acid hull cleaners for waterline and rust, mildew removers for vinyl, degreasers for bilges), safety for your surface (gelcoat, vinyl, aluminum, paint), dwell time, and whether you can use it in the water where you keep the boat."
+  },
+  {
+    "category": "ceramic-coatings",
+    "fixes": "Protecting clean, corrected gelcoat from UV and salt for longer than wax, making washing easier, and slowing oxidation in South Florida sun.",
+    "doesntFix": "Oxidation, swirls or stains already there: a coating locks in whatever is under it, so the gelcoat must be compounded and cleaned first.",
+    "chooseBy": "True ceramic coating versus spray sealant (coatings last longer, take more prep), published durability in sun and salt, application difficulty and cure time, surfaces it's safe for, and whether you'd apply it yourself or hire a detailer."
+  },
+  {
+    "category": "polishers-and-compounds",
+    "fixes": "Chalky, faded or oxidized gelcoat, swirl marks and light scratches, and dull stainless or aluminum.",
+    "doesntFix": "Gelcoat that is worn through, cracked or crazed needs gelcoat repair. Compounding alone also doesn't protect: finish with wax, sealant or a coating.",
+    "chooseBy": "How bad the oxidation is (heavy cut compound for chalky gelcoat, fine polish for dull or swirled), rotary versus dual-action polisher (rotary cuts faster but is easier to burn through with; dual-action is more forgiving), pad type, corded versus cordless, and weight for working on vertical sides."
+  },
+  {
+    "category": "marine-varnish",
+    "fixes": "Peeling, cracked or yellowed varnish on teak or brightwork, teak that has gone gray, and topside paint that has faded.",
+    "doesntFix": "Rot or water under the finish: lifting varnish often means water is getting in at a fitting or end grain, which must be dried and sealed first.",
+    "chooseBy": "Gloss or satin, one-part or two-part, UV protection for South Florida sun, number of coats and recoat time, whether you want varnish, oil or bare cleaned teak, and how much upkeep you'll do."
+  },
+  {
+    "category": "odor-control",
+    "fixes": "Musty smell in the cabin, lockers and cushions, a stale head compartment, and keeping mildew smell down while the boat sits closed.",
+    "doesntFix": "The source: a wet bilge, a leaking hatch or a permeated sanitation hose will keep smelling. Find the moisture or the bad hose first.",
+    "chooseBy": "Whether it removes odor or just masks it, use in closed spaces, safe on vinyl and fabric, how long one treatment lasts, and spray, gel or wipe format for the job."
+  },
+  {
+    "category": "deck-hatches",
+    "fixes": "Leaking or crazed hatches and port lights, broken hinges and latches, faded or cracked console doors, and adding storage or access plates.",
+    "doesntFix": "A leak from failed sealant around the frame: often you just need to rebed the existing hatch. Water in the core around an old hatch needs repair first.",
+    "chooseBy": "Exact cutout size and corner radius to fit the existing opening, watertightness for where it sits, UV-stable lens or panel, hinge and latch material, and how it fastens."
+  },
+  {
+    "category": "t-tops-and-towers",
+    "fixes": "Shade from South Florida sun on a center console, a place to mount electronics, lights, antennas and speakers, and replacing a shaky or corroded old frame.",
+    "doesntFix": "A loose frame caused by soft, rotted deck under the feet. The deck must be solid for any top to stay put.",
+    "chooseBy": "Fit to your console and deck layout, tube diameter and wall thickness for stiffness, weld quality and powder-coat or anodized finish, canvas or hardtop, height to clear the tallest person, and what it will carry (electronics, outriggers, lights)."
+  },
+  {
+    "category": "flagpoles-and-deck-accessories",
+    "fixes": "Flying a dive flag or burgee from a rod holder, holding the washdown hose neatly, and small deck add-ons that survive sun and salt.",
+    "doesntFix": "Required signals: in Florida a diver-down flag has size and display rules, so check the rules for your use.",
+    "chooseBy": "Fit to your rod holders, material for sun and salt, how well it stays put at speed, and the flag size it carries."
+  },
+  {
+    "category": "boatbuilding-panels",
+    "fixes": "Replacing rotted plywood in a transom, deck, sole, hatch or stringer with a material that won't rot.",
+    "doesntFix": "The labor: structural repairs to a transom or stringers are big jobs that usually need a fiberglass shop.",
+    "chooseBy": "Strength and stiffness for the part (structural transom versus hatch lid), thickness, weight, screw holding, how it bonds with your resin, and panel size."
+  },
+  {
+    "category": "trailer-winches",
+    "fixes": "A winch that is hard to crank, slips or rusts, a worn strap or cable, a broken or stiff tongue jack, and a coupler that won't lock on the ball.",
+    "doesntFix": "Trailer rust on the frame, axles, brakes and bearings, or lights that don't work. Those need trailer parts and service.",
+    "chooseBy": "Winch pulling rating above the boat and trailer weight on your ramp angle, gear ratio (two-speed for heavier boats), manual or electric, strap versus cable, jack capacity above tongue weight, coupler ball size and rating, and corrosion protection for salt water."
+  },
+  {
+    "category": "hand-tools",
+    "fixes": "Having the right tools on board for basic fixes, and replacing rusty tools that strip fasteners.",
+    "doesntFix": "Seized or corroded fasteners still need penetrating oil and time; a better tool just strips them less.",
+    "chooseBy": "Corrosion resistance, a grip that works with wet hands, the sizes your boat actually uses, a compact kit that fits a locker, and torque tools where the engine or fittings call for a set torque."
+  }
+]

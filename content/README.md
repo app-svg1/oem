@@ -14,6 +14,7 @@ Run `npm run check:content` after editing. It checks the rules below and tells y
 - **43 categories** (`categories.json`). Each belongs to exactly one department and is one ranking: `/rankings/<department>/<category>`. Its criteria and weights are also listed on `/how-we-rank#<category>`.
 - **Products**, **pros** and **Field Studies** point at categories by slug. A product belongs to one category; a pro lists the categories they install or detail; a Field Study can link to one category's ranking.
 - **Problems** (`problems.json`) are plain-language entry points ("My battery keeps dying") that each link to a category.
+- **Problem guides** (`problem-guides.json`) and **category guides** (`category-guides.json`) are owner-reviewed advice that feeds the search answers. The answer only repeats what is written there, so review every change to them: causes, steps, safety levels and who to hire.
 
 To add a category: add its record to `categories.json`, add its slug to its department's `categories` list, and run `npm run check:content`. Its ranking page, its How we rank entry and its sitemap entry appear on the next build.
 
@@ -37,6 +38,8 @@ To add a category: add its record to `categories.json`, add its slug to its depa
 | Home boat diagram | `boat-diagram.json` | `photo` (set it when the real boat photo exists) and `photoAlt`, and 15 `hotspots`: `label`, `blurb`, `category` slug, `x`/`y` (the numbered dot) and `tx`/`ty` (where its leader line points), all in percent |
 | Featured list | `featured.json` | `title`, `eyebrow` (small accent line, e.g. "#1"), `bigWord`, `intro`, `updated`, and `items` (`category` slug + a short `note`) for `/rankings/featured` and the Rankings hub |
 | Problems | `problems.json` | The "Something wrong on board?" rows on `/rankings`: `problem` (in the owner's words) and the `category` slug it links to |
+| Problem guides | `problem-guides.json` | Feeds the search answer ("Ask"). One record per boater problem: `slug`, `title`, `phrases` (how people type it, typos included), `causes` (most likely first), `steps` (`text` + `categories`, which can be empty), optional `notFixedBy`, `level` (`diy`, `pro` or `safety`), `pro` (who to hire; required for `pro` and `safety`) and optional `notCovered` (related things the site has no category for). Type: `ProblemGuide` in `src/lib/ask/types.ts` |
+| Category guides | `category-guides.json` | Feeds the search answer. Exactly one per category: `category` (slug), `fixes` (the problems and jobs it solves), optional `doesntFix` (common wrong expectations) and `chooseBy` (the specs that matter when picking one). General marine knowledge only: no product claims or test results. Type: `CategoryGuide` |
 | Library (source documents) | `library/library.json` | Every document listed on bestfor.boats/library (manufacturer pages, manuals, warranties, standards, reviews, owner accounts), cleaned and grouped, with the comparisons that cite each. Pulled 2026-12-11. Not shown on the site yet. The same list as `library/library.csv` (spreadsheet) and `library/library.md` (readable) |
 
 ## Photos
