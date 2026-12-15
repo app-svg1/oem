@@ -104,6 +104,20 @@ These are owner decisions. Do not undo them without asking.
 
 - **Nothing imports these any more:** `ScoreBreakdown.tsx` (the old one). `BrandLogo.tsx` only gained an `md` size.
 
+## Home page (second pass, same day)
+
+The owner marked up the live home page with 3 notes. A prototype (`prototypes/7-home-v2.html`) was approved, then ported:
+
+1. **Hero flows into the boat section.** The hero scrim now ends in solid `#081519`. The boat section uses `.bfb-fade-from-hero` (in `globals.css`): it starts in that same navy and fades to fog over 205px on phones and 270px from 640px up. The heading sits below the fade.
+2. **Part cards under the boat show the #1.** `BoatDiagram.tsx` cards now show the studio photo of the category's #1, the category name, the blurb, "#1 (tied with N), brand", the product name, a `ScoreChip`, "N ranked" and "See the ranking". The chip is orange only for the highest #1 among the open tab's cards. `DiagramPart` gained `rankedCount` and `pick`, filled in `src/app/page.tsx`.
+3. **Top rankings is a showroom.** New client component `src/components/home/TopShowroom.tsx` replaces the 4 equal tiles.
+   - **The stage:** a large studio stage shows the selected category's #1: photo, the category's first word large and faint behind it, a large chip, the name, and #2 and #3.
+   - **The index:** the 4 categories beside the stage (under it on phones). It is a tablist; arrow keys, Home and End work.
+   - **The button:** an orange button that names the chosen ranking.
+   - **Orange:** only for the highest #1 of the 4.
+   - **Data:** the first 4 `featured.json` categories that have a scored #1.
+   - **Removed:** `Tile`, `TileGrid` and `firstSentence` are no longer used on the home page.
+
 ## How it was checked
 
 - `npm run check` passes. The only lint warning is the existing `<img>` warning in `opengraph-image.tsx`.
