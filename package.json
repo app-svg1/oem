@@ -9,9 +9,12 @@
     "lint": "eslint",
     "typecheck": "tsc --noEmit",
     "check:content": "node scripts/check-content.mjs",
-    "check": "npm run check:content && npm run typecheck && npm run lint"
+    "eval:ask": "node scripts/ask-eval/run.mjs",
+    "check": "npm run check:content && npm run typecheck && npm run lint",
+    "test": "node --test \"src/lib/ask/__tests__/*.test.ts\""
   },
   "dependencies": {
+    "@anthropic-ai/sdk": "^1.21.0",
     "gray-matter": "^4.0.3",
     "next": "16.5.1",
     "next-mdx-remote": "^6.0.0",
