@@ -4,6 +4,7 @@ import type { CSSProperties } from "react";
 import { BoatDiagram, type DiagramPart, type DiagramZone } from "@/components/home/BoatDiagram";
 import { BoatSilhouette } from "@/components/home/BoatSilhouette";
 import { HeroVideo } from "@/components/home/HeroVideo";
+import { TopShowroom, type ShowroomItem } from "@/components/home/TopShowroom";
 import {
   Button,
   JsonLd,
@@ -13,8 +14,6 @@ import {
   ProGrid,
   SearchField,
   SectionHeader,
-  Tile,
-  TileGrid,
 } from "@/components/ui";
 import {
   categoryHref,
@@ -25,7 +24,6 @@ import {
   getDepartments,
   getFeaturedList,
   getHomeHero,
-  getLineup,
   getProducts,
   getPros,
   getRankedProducts,
@@ -49,12 +47,6 @@ export const metadata: Metadata = {
 /** How many featured rankings get a tile, and how many pros get a card, as in the export. */
 const TILE_COUNT = 4;
 const PRO_COUNT = 3;
-
-/** The first sentence of a description, so the tiles stay as short as the export's one-liners. */
-function firstSentence(text: string): string {
-  const match = text.match(/^.*?[.!?](?=\s|$)/);
-  return match ? match[0] : text;
-}
 
 /**
  * "How we rank" columns from the export. They describe the method, not finished tests, and are
@@ -85,6 +77,8 @@ export default function Home() {
     diagram.hotspots.map((h) => {
       const category = getCategory(h.category);
       const department = category ? getDepartment(category.department) : undefined;
+      const ranked = category ? getRankedProducts(category.slug) : [];
+      const top = ranked[0];
       return [
         h.number,
         {
@@ -98,6 +92,17 @@ export default function Home() {
           y: h.y,
           tx: h.tx,
           ty: h.ty,
+          rankedCount: ranked.length,
+          pick:
+            top && typeof top.score === "number"
+              ? {
+                  brand: top.brand,
+                  name: top.name,
+                  score: top.score,
+                  photo: top.photo,
+                  tiedWith: ranked.filter((p) => p.score === top.score).length - 1,
+                }
+              : undefined,
         },
       ];
     }),
@@ -109,9 +114,27 @@ export default function Home() {
     parts: z.hotspots.map((n) => parts.get(n)).filter((p) => p !== undefined),
   }));
 
-  const tiles = getFeaturedList()
+  // Top rankings showroom: the first featured categories that have a scored #1, with the next two in line.
+  const showroom: ShowroomItem[] = getFeaturedList()
     .items.map((item) => getCategory(item.category))
     .filter((c) => c !== undefined)
+    .flatMap((c) => {
+      const ranked = getRankedProducts(c.slug).filter((p) => typeof p.score === "number");
+      const [top, ...rest] = ranked;
+      if (!top || typeof top.score !== "number") return [];
+      const pick = (p: (typeof ranked)[number]) => ({ brand: p.brand, name: p.name, score: p.score as number, photo: p.photo });
+      return [
+        {
+          slug: c.slug,
+          name: c.name,
+          href: categoryHref(c),
+          count: ranked.length,
+          tiedWith: ranked.filter((p) => p.score === top.score).length - 1,
+          top: pick(top),
+          next: rest.slice(0, 2).map(pick),
+        },
+      ];
+    })
     .slice(0, TILE_COUNT);
 
   const pros = getPros();
@@ -180,7 +203,7 @@ export default function Home() {
         {/* Scrim: dark at the top for the nav, clear through the middle, deep at the bottom behind the copy. */}
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute inset-0 bg-[linear-gradient(to_bottom,rgba(8,21,25,0.55)_0%,rgba(8,21,25,0)_22%,rgba(8,21,25,0.05)_45%,rgba(8,21,25,0.72)_82%,rgba(8,21,25,0.85)_100%)]"
+          className="pointer-events-none absolute inset-0 bg-[linear-gradient(to_bottom,rgba(8,21,25,0.55)_0%,rgba(8,21,25,0)_22%,rgba(8,21,25,0.05)_45%,rgba(8,21,25,0.72)_80%,rgba(8,21,25,0.94)_94%,#081519_100%)]"
         />
         <div aria-hidden="true" className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(8,21,25,0.55),rgba(8,21,25,0)_70%)]" />
 
@@ -221,7 +244,7 @@ export default function Home() {
 
       {/* Boat diagram, laid out like the category section on thumbtack.com: a centred two-line heading with
           the second line in the accent, a row of icon tabs, then the boat with the open tab's parts and their cards. */}
-      <section id="boat-diagram" aria-labelledby="boat-diagram-title" className="bg-fog py-2xl lg:py-3xl">
+      <section id="boat-diagram" aria-labelledby="boat-diagram-title" className="bfb-fade-from-hero pt-[170px] pb-2xl sm:pt-[210px] lg:pb-3xl">
         <div className="page-container">
           <h2
             id="boat-diagram-title"
@@ -248,23 +271,10 @@ export default function Home() {
           <SectionHeader
             id="top-rankings-title"
             title="Top rankings"
-            action={{ label: "See all categories", href: "/rankings" }}
+            action={{ label: `See all ${getCategories().length} rankings`, href: "/rankings" }}
             className="mb-lg sm:mb-xl"
           />
-          <TileGrid>
-            {tiles.map((c) => (
-              <Tile
-                key={c.slug}
-                href={categoryHref(c)}
-                title={c.name}
-                description={firstSentence(c.description)}
-                photo={c.photo}
-                shot={`${c.name}, on a boat`}
-                lineup={getLineup(c.slug)}
-                rankedCount={getRankedProducts(c.slug).length}
-              />
-            ))}
-          </TileGrid>
+          <TopShowroom items={showroom} />
         </div>
       </section>
 

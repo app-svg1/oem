@@ -414,3 +414,18 @@
     animation: none;
   }
 }
+
+/* Home: the boat section starts in the hero's navy-deep and fades to fog, so the two read as one
+   (owner's note, Dec 15). Eased stops, no visible band. The hero's scrim ends in solid #081519. */
+.bfb-fade-from-hero {
+  background:
+    linear-gradient(to bottom, #081519 0, #0b1c21 30px, #132a31 70px, #3a5058 110px, #8a9a9f 145px, #cdd5d7 175px, var(--color-fog) 205px) top / 100% 205px no-repeat,
+    var(--color-fog);
+}
+@media (min-width: 640px) {
+  .bfb-fade-from-hero {
+    background:
+      linear-gradient(to bottom, #081519 0, #0b1c21 40px, #132a31 90px, #3a5058 140px, #8a9a9f 190px, #cdd5d7 230px, var(--color-fog) 270px) top / 100% 270px no-repeat,
+      var(--color-fog);
+  }
+}

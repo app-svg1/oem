@@ -3,6 +3,8 @@
 import Link from "next/link";
 import { useEffect, useId, useRef, useState, type CSSProperties, type KeyboardEvent, type ReactNode } from "react";
 import { cx } from "@/components/ui/cx";
+import { Photo } from "@/components/ui/Photo";
+import { ScoreChip } from "@/components/ui/ScoreChip";
 import type { ZoneIconName } from "@/lib/types";
 import { ZoneIcon } from "./ZoneIcon";
 
@@ -24,6 +26,10 @@ export type DiagramPart = {
   /** Point on the boat the leader line runs to, percent of the stage. */
   tx: number;
   ty: number;
+  /** How many products the ranking has scored. */
+  rankedCount: number;
+  /** The ranking's #1, shown on the card. Missing until something is scored. */
+  pick?: { brand: string; name: string; score: number; photo?: string | null; tiedWith: number };
 };
 
 export type DiagramZone = {
@@ -68,6 +74,8 @@ export function BoatDiagram({ zones, art }: BoatDiagramProps) {
   const zone = zones[activeIndex] ?? zones[0];
   const activeNumbers = new Set(zone.parts.map((p) => p.number));
   const allParts = zones.flatMap((z) => z.parts);
+  const scored = zone.parts.flatMap((p) => (p.pick ? [p.pick.score] : []));
+  const topScore = scored.length ? Math.max(...scored) : null;
   const panelId = `${base}-panel`;
   const tabId = (slug: string) => `${base}-tab-${slug}`;
 
@@ -283,29 +291,44 @@ export function BoatDiagram({ zones, art }: BoatDiagramProps) {
           </div>
         </div>
 
-        <ul key={`cards-${zone.slug}`} className="mt-lg flex flex-wrap justify-center gap-md sm:mt-xl">
+        {/* The open tab's parts, each with its ranking's #1 (owner's note, Dec 15: the plain text boxes looked bland).
+            Orange only on the highest #1 score among the cards shown. */}
+        <ul key={`cards-${zone.slug}`} className="mt-lg grid grid-cols-1 gap-md sm:mt-xl sm:grid-cols-2 lg:grid-cols-3">
           {zone.parts.map((p, i) => (
-            <li
-              key={p.number}
-              className="bfb-rise flex w-full sm:w-[calc((100%-16px)/2)] lg:w-[calc((100%-32px)/3)]"
-              style={{ "--rise-delay": `${i * 70}ms` } as CSSProperties}
-            >
+            <li key={p.number} className="bfb-rise flex" style={{ "--rise-delay": `${i * 70}ms` } as CSSProperties}>
               <Link
                 href={p.href}
                 {...hover(p.number)}
                 className={cx(
-                  "group flex w-full flex-col rounded-[14px] border bg-paper p-lg transition-[translate,box-shadow,border-color] duration-300 ease-out hover:-translate-y-1 hover:shadow-[0_20px_40px_-24px_rgba(12,30,36,0.45)] motion-reduce:transition-none motion-reduce:hover:translate-y-0",
-                  hot === p.number ? "border-accent" : "border-hairline",
+                  "group grid w-full grid-cols-[96px_1fr] grid-rows-[auto_1fr_auto] border bg-paper transition-[border-color,box-shadow] duration-200 ease-out hover:shadow-[0_18px_36px_-26px_rgba(12,30,36,0.55)] sm:grid-cols-[112px_1fr]",
+                  hot === p.number ? "border-navy" : "border-hairline hover:border-navy",
                 )}
               >
-                <span className="font-label text-label-caps uppercase text-ink-muted">{p.department}</span>
-                <span className="mt-sm font-body text-[20px] leading-[26px] font-semibold text-ink">{p.name}</span>
-                <span className="mt-xs font-body text-[15px] leading-[22px] text-ink-muted">{sentence(p.blurb)}</span>
-                <span className="mt-auto inline-flex items-center gap-sm pt-md font-label text-[12px] leading-none font-semibold tracking-[0.14em] text-ink uppercase">
-                  See the ranking
-                  <span aria-hidden="true" className="transition-transform duration-300 ease-out group-hover:translate-x-1">
-                    →
-                  </span>
+                <span className="row-span-3 flex items-center justify-center bg-studio p-[10px]">
+                  <Photo src={p.pick?.photo} alt="" decorative shot={p.name} aspect="1/1" fit="contain" compact sizes="112px" />
+                </span>
+                <span className="px-md pt-[14px]">
+                  <span className="block font-display text-[22px] leading-[1.05] font-bold text-ink">{p.name}</span>
+                  <span className="mt-xs block font-body text-[13px] leading-[1.3] text-ink-muted">{sentence(p.blurb)}</span>
+                </span>
+                <span className="flex items-start justify-between gap-sm px-md pt-[10px]">
+                  {p.pick ? (
+                    <>
+                      <span className="font-body text-[14px] leading-[1.3] font-medium text-ink">
+                        <span className="block text-[12px] font-semibold text-ink-muted">
+                          #1{p.pick.tiedWith > 0 ? ` (tied with ${p.pick.tiedWith})` : ""}, {p.pick.brand}
+                        </span>
+                        {p.pick.name}
+                      </span>
+                      <ScoreChip score={p.pick.score} size="sm" best={p.pick.score === topScore} />
+                    </>
+                  ) : (
+                    <span className="font-body text-[14px] text-ink-muted">Not yet ranked</span>
+                  )}
+                </span>
+                <span className="mt-sm flex items-center justify-between border-t border-hairline px-md py-[12px] font-body text-[13px] leading-none font-semibold">
+                  <span className="text-ink-muted tabular-nums">{p.rankedCount} ranked</span>
+                  <span className="text-sea group-hover:underline group-hover:underline-offset-[3px]">See the ranking</span>
                 </span>
               </Link>
             </li>
