@@ -158,11 +158,11 @@ export default function Home() {
 
       {/* Hero, after arcboats.com: a full-screen looping aerial video (the photo if there is no video) under a
           dark scrim, the nav floating over it, and the copy at the bottom left: an uppercase eyebrow, a large
-          sentence-case headline, and the search bar where Arc has its buttons. The copy rises in on load.
-          No overflow clipping here, so the search list can open past the bottom edge. */}
+          sentence-case headline, and the search bar, centred and large: it is the main way into the site.
+          The copy rises in on load. */}
       <section
         aria-labelledby="home-title"
-        className="relative flex min-h-[640px] flex-col justify-end bg-navy text-paper h-svh max-h-[1080px] max-sm:min-h-[600px]"
+        className="relative flex min-h-[640px] flex-col justify-center bg-navy text-paper h-svh max-h-[1080px] max-sm:min-h-[600px]"
       >
         {hero.heroVideo && hero.heroPoster ? (
           <HeroVideo
@@ -182,12 +182,12 @@ export default function Home() {
           aria-hidden="true"
           className="pointer-events-none absolute inset-0 bg-[linear-gradient(to_bottom,rgba(8,21,25,0.55)_0%,rgba(8,21,25,0)_22%,rgba(8,21,25,0.05)_45%,rgba(8,21,25,0.72)_82%,rgba(8,21,25,0.85)_100%)]"
         />
-        <div aria-hidden="true" className="pointer-events-none absolute inset-0 bg-[linear-gradient(to_right,rgba(8,21,25,0.45),rgba(8,21,25,0)_60%)]" />
+        <div aria-hidden="true" className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(8,21,25,0.55),rgba(8,21,25,0)_70%)]" />
 
         <div className="page-container relative pt-[112px] pb-xl md:pb-2xl">
-          <div className="max-w-[1040px]">
+          <div className="mx-auto flex max-w-[1040px] flex-col items-center text-center">
             <p
-              className="bfb-rise flex items-center gap-sm font-label text-[12px] leading-none font-semibold tracking-[0.16em] text-paper/90 uppercase md:text-[13px]"
+              className="bfb-rise flex items-center justify-center gap-sm font-label text-[12px] leading-none font-semibold tracking-[0.16em] text-paper/90 uppercase md:text-[13px]"
               style={{ "--rise-delay": "150ms" } as CSSProperties}
             >
               <LockIcon size={16} className="shrink-0" />
@@ -201,12 +201,12 @@ export default function Home() {
               <span className="sm:block">The right gear for your boat.</span>{" "}
               <span className="sm:block">The right pro to install it.</span>
             </h1>
-            <div className="bfb-rise relative z-20 mt-lg max-w-[780px] md:mt-xl" style={{ "--rise-delay": "380ms" } as CSSProperties}>
+            <div className="bfb-rise relative z-20 mt-lg w-full max-w-[920px] text-left md:mt-xl" style={{ "--rise-delay": "380ms" } as CSSProperties}>
               <SearchField variant="home" id="home-search" />
             </div>
             {/* Real counts only: tested products and pros appear once there are some. */}
             <ul
-              className="bfb-rise mt-lg flex flex-wrap items-center gap-x-lg gap-y-xs font-label text-[12px] leading-5 font-semibold tracking-[0.14em] text-paper/75 uppercase tabular-nums md:text-[13px]"
+              className="bfb-rise mt-lg flex flex-wrap items-center justify-center gap-x-lg gap-y-xs font-label text-[12px] leading-5 font-semibold tracking-[0.14em] text-paper/75 uppercase tabular-nums md:text-[13px]"
               style={{ "--rise-delay": "500ms" } as CSSProperties}
             >
               {stats.map((s) => (
