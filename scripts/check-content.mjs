@@ -12,9 +12,11 @@
  */
 import fs from "node:fs";
 import path from "node:path";
+import { fileURLToPath } from "node:url";
 import matter from "gray-matter";
 
-const root = path.join(path.dirname(new URL(import.meta.url).pathname), "..", "content");
+// fileURLToPath, not URL.pathname: the pathname keeps a leading "/C:/" on Windows.
+const root = path.join(path.dirname(fileURLToPath(import.meta.url)), "..", "content");
 const errors = [];
 const warnings = [];
 const err = (m) => errors.push(m);

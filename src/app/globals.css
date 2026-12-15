@@ -25,6 +25,19 @@
   /* Not in Stitch: accent-ink is 3.8:1 on stone; this darker shade keeps small orange text readable on stone/fog. */
   --color-accent-ink-deep: #ad4921;
 
+  /*
+   * Sea glass: the calm second colour (site design review, Dec 15 2026). Orange now means "best" and "act"
+   * (buttons, Top score, the boot stripe, the logo dot, the top product's bars); sea carries text links and
+   * info. Not in Stitch. Contrast: sea on paper 6.3:1, fog 5.8:1, stone 5.2:1, sea-light 5.4:1, sand 5.6:1.
+   */
+  --color-sea: #1d6a72;
+  /* Light sea glass for secondary links on navy bands (8.7:1 on navy, 7.6:1 on navy-surface). */
+  --color-sea-bright: #7fc4c9;
+  /* Tint behind "from maker specs" notes, tip boxes and the AI answer box (navy on it 14.7:1). */
+  --color-sea-light: #e3f0ef;
+  /* Warm editorial band, used instead of stone for Field Studies and About the company (navy on it 15.2:1). */
+  --color-sand: #f6f1e7;
+
   /* Radius: mostly square. 4px buttons, 10px tiles and search, pills for chips/badges/hotspots. */
   --radius-none: 0px;
   --radius-sm: 4px;
@@ -123,8 +136,8 @@
   }
 }
 
-/* Small orange text on the stone/fog tints uses the deeper shade for contrast. */
-:where(.bg-stone, .bg-fog) .text-accent-ink {
+/* Small orange text on the stone/fog/sand tints uses the deeper shade for contrast (accent-ink is 4.0:1 on sand). */
+:where(.bg-stone, .bg-fog, .bg-sand) .text-accent-ink {
   color: var(--color-accent-ink-deep);
 }
 

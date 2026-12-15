@@ -35,6 +35,7 @@ Who is changing what right now. Check this before you edit a shared file, add yo
 
 | Since (UTC) | Session | Doing | Files it will change |
 | --- | --- | --- | --- |
+| 2026-12-15 | Site design review (IDE) | Building the Dec 15 design review: score chip, "why it ranks", mini criteria bars, compare tray, quiet empty states, typographic covers, fuller footer, problem fallback in search, sticky phone score bar, maker logo strip, boat diagram rework, sea-glass second colour | `src/components/ui/*`, `src/components/site/*`, `src/components/home/BoatDiagram.tsx`, `src/app/page.tsx`, ranking, product, featured, field studies and find-a-pro pages, `globals.css`, `content/featured.json`, new `content/ranking-changes.json` |
 
 ## Docs: which one to read for what
 
