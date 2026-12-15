@@ -108,7 +108,7 @@ These are owner decisions. Do not undo them without asking.
 
 The owner marked up the live home page with 3 notes. A prototype (`prototypes/7-home-v2.html`) was approved, then ported:
 
-1. **Hero flows into the boat section.** The hero scrim now ends in solid `#081519`. The boat section uses `.bfb-fade-from-hero` (in `globals.css`): it starts in that same navy and fades to fog over 205px on phones and 270px from 640px up. The heading sits below the fade.
+1. **Hero flows into the boat section.** The hero scrim now ends in solid `#081519`. The boat section uses `.bfb-fade-from-hero` (in `globals.css`): it starts in that same navy and fades to fog over 260px on phones and 400px from 640px up, on a smootherstep curve (no visible edge). The heading sits below the fade.
 2. **Part cards under the boat show the #1.** `BoatDiagram.tsx` cards now show the studio photo of the category's #1, the category name, the blurb, "#1 (tied with N), brand", the product name, a `ScoreChip`, "N ranked" and "See the ranking". The chip is orange only for the highest #1 among the open tab's cards. `DiagramPart` gained `rankedCount` and `pick`, filled in `src/app/page.tsx`.
 3. **Top rankings is a showroom.** New client component `src/components/home/TopShowroom.tsx` replaces the 4 equal tiles.
    - **The stage:** a large studio stage shows the selected category's #1: photo, the category's first word large and faint behind it, a large chip, the name, and #2 and #3.

@@ -244,7 +244,7 @@ export default function Home() {
 
       {/* Boat diagram, laid out like the category section on thumbtack.com: a centred two-line heading with
           the second line in the accent, a row of icon tabs, then the boat with the open tab's parts and their cards. */}
-      <section id="boat-diagram" aria-labelledby="boat-diagram-title" className="bfb-fade-from-hero pt-[170px] pb-2xl sm:pt-[210px] lg:pb-3xl">
+      <section id="boat-diagram" aria-labelledby="boat-diagram-title" className="bfb-fade-from-hero pt-[200px] pb-2xl sm:pt-[300px] lg:pb-3xl">
         <div className="page-container">
           <h2
             id="boat-diagram-title"
