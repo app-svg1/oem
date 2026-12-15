@@ -1,16 +1,17 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { BigWordHeader, Button, JsonLd, ListHeader, RankList, RankRow } from "@/components/ui";
+import { DepartmentRankList } from "@/components/department/DepartmentRankList";
+import { BigWordHeader, Button, JsonLd, ListHeader } from "@/components/ui";
 import {
   categoryHref,
   getCategoriesForDepartment,
   getDepartment,
   getDepartments,
-  getLineup,
   getProductsForCategory,
   getPros,
   getRankedProducts,
   getTopPick,
+  ranksWithTies,
 } from "@/lib/content";
 import { formatDate, pad2, plural } from "@/lib/format";
 import { site } from "@/lib/site";
@@ -49,13 +50,16 @@ export default async function DepartmentPage({ params }: Props) {
   if (!dept) notFound();
 
   const categories = getCategoriesForDepartment(dept.slug);
-  const rows = categories.map((c) => ({
-    category: c,
-    topPick: getTopPick(c.slug),
-    rankedCount: getRankedProducts(c.slug).length,
-    productCount: getProductsForCategory(c.slug).length,
-    lineup: getLineup(c.slug),
-  }));
+  const rows = categories.map((c) => {
+    const ranked = getRankedProducts(c.slug);
+    return {
+      category: c,
+      topPick: getTopPick(c.slug),
+      rankedCount: ranked.length,
+      tiedForTop: ranksWithTies(ranked).filter((r) => r === 1).length,
+      productCount: getProductsForCategory(c.slug).length,
+    };
+  });
 
   // Meta line: real counts only, and a date only once a ranking has one.
   const testedCount = rows.reduce((n, r) => n + r.rankedCount, 0);
@@ -104,20 +108,20 @@ export default async function DepartmentPage({ params }: Props) {
           </h2>
           <ListHeader left={`Department ${number} · Ranked lists`} right="#1 pick & overall score" />
           {rows.length > 0 ? (
-            <RankList>
-              {rows.map((r, i) => (
-                <RankRow
-                  key={r.category.slug}
-                  number={i + 1}
-                  large={i === 0}
-                  category={{ name: r.category.name, description: r.category.description, href: categoryHref(r.category) }}
-                  topPick={r.topPick}
-                  rankedCount={r.rankedCount}
-                  productCount={r.productCount}
-                  lineup={r.lineup}
-                />
-              ))}
-            </RankList>
+            <DepartmentRankList
+              label={`${dept.name} rankings`}
+              items={rows.map((r) => ({
+                name: r.category.name,
+                description: r.category.description,
+                href: categoryHref(r.category),
+                topPick: r.topPick,
+                tiedForTop: r.tiedForTop,
+                rankedCount: r.rankedCount,
+                productCount: r.productCount,
+                criteriaCount: r.category.criteria.length,
+                lastUpdated: r.category.lastUpdated,
+              }))}
+            />
           ) : (
             <p className="py-xl font-body text-body-lg text-ink-muted">No rankings in this department yet.</p>
           )}

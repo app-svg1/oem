@@ -9,11 +9,13 @@ export type FeaturedRailItem = {
   number: string;
   /** Category name, shown in the active label. */
   title: string;
+  /** First item of a new department: a thin divider goes before it. */
+  startsGroup?: boolean;
 };
 
 /**
  * Sticky jump rail from design/featured-list.html: numbered links (the current one in a navy pill),
- * "01 / 09 · Lithium batteries" at the right, and a 4px orange progress bar for the page scroll.
+ * "01 / 47 · Lithium batteries" at the right, a thin divider between departments, and a 4px orange progress bar for the page scroll.
  * Sits under the sticky site nav (64px on phones, 72px from md up).
  */
 export function FeaturedRail({ items }: { items: FeaturedRailItem[] }) {
@@ -82,12 +84,18 @@ export function FeaturedRail({ items }: { items: FeaturedRailItem[] }) {
   return (
     <div className="sticky top-16 z-40 border-b border-hairline bg-paper/95 backdrop-blur-sm md:top-[72px]">
       <div className="page-container flex h-[52px] items-center justify-between gap-lg">
-        <nav ref={railRef} aria-label="Jump to a category" className="-mx-xs min-w-0 overflow-x-auto [scrollbar-width:none]">
+        <nav ref={railRef} aria-label="Jump to a category" className="-mx-xs min-w-0 overflow-x-auto [mask-image:linear-gradient(to_right,black_calc(100%-24px),transparent)] [scrollbar-width:none]">
           <ol className="flex items-center gap-xs px-xs">
             {items.map((item, i) => {
               const on = i === active;
               return (
-                <li key={item.id} className="shrink-0">
+                <li
+                  key={item.id}
+                  className={
+                    "shrink-0" +
+                    (item.startsGroup ? " ml-xs border-l border-hairline pl-sm" : "")
+                  }
+                >
                   <a
                     href={`#${item.id}`}
                     aria-current={on ? "location" : undefined}

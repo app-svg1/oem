@@ -26,6 +26,7 @@ export { ProCard, ProGrid, type ProCardProps } from "./ProCard";
 export { Prose } from "./Prose";
 export { ProductRankRow, RankList, RankRow, type ProductRankRowProps, type RankRowProps } from "./RankRow";
 export { Score, type ScoreProps, type ScoreSize } from "./Score";
+export { ScoreChip, type ScoreChipProps, type ScoreChipSize } from "./ScoreChip";
 export { SearchField, type SearchFieldProps, type SearchItem } from "./SearchField";
 export { SectionHeader, type SectionAction, type SectionHeaderProps } from "./SectionHeader";
 export { ShortAnswer, type ShortAnswerProps } from "./ShortAnswer";

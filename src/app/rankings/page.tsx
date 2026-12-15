@@ -1,26 +1,28 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { Suspense, type CSSProperties } from "react";
+import { Suspense } from "react";
+import { DepartmentList, type DepartmentListItem } from "@/components/rankings/DepartmentList";
+import { getNumberOnes } from "@/components/rankings/number-ones";
 import { RankingsAsk, RankingsSearchField, RankingsSearchResults } from "@/components/rankings/RankingsSearch";
 import {
   Arrow,
   BigWordHeader,
   FeaturedCard,
   FeaturedCards,
-  IndexRow,
   JsonLd,
-  ListHeader,
   ProblemList,
   SearchField,
 } from "@/components/ui";
 import {
   categoryHref,
   getCategories,
+  getCategoriesForDepartment,
   getDepartments,
   getFeaturedList,
   getLineup,
   getProblems,
   getProducts,
+  getProductsForCategory,
   getRankedProducts,
   getTopPick,
 } from "@/lib/content";
@@ -59,10 +61,13 @@ export default function RankingsPage() {
     .filter(Boolean)
     .join(" · ");
 
-  // Featured band: the first three featured categories that exist.
+  // Featured band: the first three featured categories that exist. It links to /rankings/featured,
+  // which lists the #1 of every ranked category; the count, date and card numbers come from that list.
   const featured = getFeaturedList();
+  const numberOnes = getNumberOnes();
+  const positionBySlug = new Map(numberOnes.items.map((n) => [n.category.slug, n.position]));
   const featuredItems = featured.items
-    .map((item, i) => ({ item, position: i + 1, category: catBySlug.get(item.category) }))
+    .map((item) => ({ item, position: positionBySlug.get(item.category), category: catBySlug.get(item.category) }))
     .filter((f): f is typeof f & { category: NonNullable<typeof f.category> } => Boolean(f.category))
     .slice(0, 3);
   const [lead, ...side] = featuredItems;
@@ -72,7 +77,18 @@ export default function RankingsPage() {
     .filter((p): p is { label: string; category: NonNullable<typeof p.category> } => Boolean(p.category))
     .map((p) => ({ label: p.label, href: categoryHref(p.category) }));
 
-  const rows = Math.ceil(departments.length / 2);
+  // Departments list: "N rankings, N products", counted from the content.
+  const departmentItems: DepartmentListItem[] = departments.map((d) => {
+    const cats = getCategoriesForDepartment(d.slug);
+    const products = cats.reduce((sum, c) => sum + getProductsForCategory(c.slug).length, 0);
+    return {
+      slug: d.slug,
+      number: d.number,
+      name: d.name,
+      description: d.description,
+      counts: `${plural(cats.length, "ranking")}, ${plural(products, "product")}`,
+    };
+  });
 
   return (
     <>
@@ -106,32 +122,13 @@ export default function RankingsPage() {
         <RankingsSearchResults />
       </Suspense>
 
-      {/* The index: one clean numbered list */}
+      {/* Departments: two-column list from prototypes/3-rankings.html, counts from /content */}
       <section aria-labelledby="department-index" className="bg-paper py-2xl">
-        <div className="page-container flex flex-col gap-xl lg:gap-2xl">
-          <h2 id="department-index" className="sr-only">
+        <div className="page-container">
+          <h2 id="department-index" className="mb-lg font-headline text-headline-lg text-ink max-sm:text-[34px]">
             Departments
           </h2>
-          <ListHeader
-            left={`Department index · ${pad2(departments[0]?.number ?? 1)}–${pad2(departments.at(-1)?.number ?? departments.length)}`}
-            right="Rankings"
-          />
-          <ol
-            style={{ "--index-rows": rows } as CSSProperties}
-            className="grid grid-cols-1 border-t border-hairline lg:grid-flow-col lg:grid-rows-[repeat(var(--index-rows),auto)] lg:gap-x-2xl [&>li]:border-b [&>li]:border-hairline"
-          >
-            {departments.map((d, i) => (
-              <IndexRow
-                key={d.slug}
-                number={d.number}
-                title={d.name}
-                subtitle={d.description}
-                href={`/rankings/${d.slug}`}
-                highlight={i === 0}
-                meta={plural(d.categories.length, "ranking")}
-              />
-            ))}
-          </ol>
+          <DepartmentList items={departmentItems} />
         </div>
       </section>
 
@@ -149,14 +146,15 @@ export default function RankingsPage() {
                     id="featured-title"
                     className="font-display text-display-lg text-ink transition-colors duration-150 ease-out group-hover:text-accent-ink max-sm:text-[52px]"
                   >
-                    Featured List
+                    #1 in every category
                   </h2>
                   <Arrow className="font-headline text-headline-lg text-accent-ink" />
                 </Link>
               </div>
               <div className="flex flex-col gap-xs sm:items-end sm:text-right">
                 <span className="font-label text-label-caps uppercase tabular-nums text-ink-muted">
-                  {plural(featured.items.length, "category", "categories")} · Updated {formatDate(featured.updated)}
+                  {plural(numberOnes.items.length, "category", "categories")}
+                  {numberOnes.updated ? ` · Updated ${formatDate(numberOnes.updated)}` : ""}
                 </span>
                 <Link
                   href="/rankings/featured"
@@ -181,7 +179,7 @@ export default function RankingsPage() {
               }
               side={
                 side.length > 0
-                  ? side.map((f) => (
+                  ? side.map((f, i) => (
                       <FeaturedCard
                         key={f.category.slug}
                         size="small"
@@ -189,7 +187,7 @@ export default function RankingsPage() {
                         title={f.category.name}
                         label={deptBySlug.get(f.category.department)?.name ?? ""}
                         topPick={getTopPick(f.category.slug)}
-                        number={f.position}
+                        number={i + 2}
                         shot={`${f.category.name}, studio shot`}
                         lineup={getLineup(f.category.slug)}
                       />
