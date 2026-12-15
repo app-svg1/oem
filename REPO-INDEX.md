@@ -35,7 +35,7 @@ Who is changing what right now. Check this before you edit a shared file, add yo
 
 | Since (UTC) | Session | Doing | Files it will change |
 | --- | --- | --- | --- |
-| 2026-12-15 | Site design review (IDE) | Building the Dec 15 design review: score chip, "why it ranks", mini criteria bars, compare tray, quiet empty states, typographic covers, fuller footer, problem fallback in search, sticky phone score bar, maker logo strip, boat diagram rework, sea-glass second colour | `src/components/ui/*`, `src/components/site/*`, `src/components/home/BoatDiagram.tsx`, `src/app/page.tsx`, ranking, product, featured, field studies and find-a-pro pages, `globals.css`, `content/featured.json`, new `content/ranking-changes.json` |
+| | | _Nobody right now._ | |
 
 ## Docs: which one to read for what
 
@@ -43,6 +43,7 @@ Who is changing what right now. Check this before you edit a shared file, add yo
 | --- | --- | --- |
 | `CLAUDE.md` | Working rules for AI sessions: commands, branch etiquette, data rules, deploy | Read first |
 | `REPO-INDEX.md` | This map, status and session log | Read second |
+| `docs/2026-12-15-redesign-port.md` | What the Dec 15 redesign changed on each page, the owner's decisions, and open items | Read before editing the rankings, department, category or product pages |
 | `docs/build-plan.md` | The product plan (Dec 9, 2026): pages, routes, data model, milestones, fixes to carry from design reviews, open decisions | Source of the requirements |
 | `docs/DESIGN-SYSTEM.md` | How to translate the Stitch exports, the fixes not to copy, data rules | Design spec for the build |
 | `content/README.md` | How to add or edit every content record, and the data rules | Content editing guide |
@@ -187,6 +188,7 @@ Newest first. One or two lines per piece of work: what changed, where, and what'
 
 | Date (UTC) | Session | Work |
 | --- | --- | --- |
+| 2026-12-15 | Dec 15 redesign port (IDE) | Ported the owner-approved parts of the Dec 15 prototypes: new footer on every page; `/rankings` 2-column Departments list and featured block renamed "#1 in every category"; `/rankings/featured` now lists the #1 of all 47 categories by department (rail 01–47); department rows with #1 product and score chip; category page ranking rows with score bars, median, sort-by-criterion chips, folded criteria, Field Studies cover and installer strip; product page score card with maker logo, "How the score adds up", spec rows, "Where it ranks", About the company with logo, sticky phone bar. New shared `ScoreChip`. Headers unchanged. Full write-up: `docs/2026-12-15-redesign-port.md`. Not deployed. |
 | 2026-12-15 | Make site search smarter | Search bar is bigger and centred in the home hero; the typeahead dropdown and the ZIP field are gone (`SearchField` is now a plain form). Every search, home or Rankings, goes to `/rankings?q=` and gets the AI summary on top (not only questions). Prompt rule 2 added for product, brand and category lookups. Cost: every new search is now one Haiku 5.5 call, about $0.001 to $0.006; repeats are served from the CDN cache. |
 | 2026-12-15 | Plan how product scores work | Four new categories so every product is scored on criteria that fit it: Immersion suits (from life rafts), Anchor chain, rode and shackles (from anchors), Dock and deck lights (from dock bumpers), Wire management (from marine wire), each with criteria, rules and a category guide. The six products moved there are scored; all 250 products now have a score. |
 | 2026-12-15 | Plan how product scores work | Scored the other 27 categories the same way (92 products): a `rule` per criterion, breakdowns, `lastUpdated` 2026-12-15. Every product now has a score from maker specs; six that their category's criteria don't measure were then left unscored (`9847e51`). Deployed to production 2026-12-15. |
