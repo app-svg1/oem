@@ -31,8 +31,41 @@
       "url": "https://bossaudio.com/products/791489129169"
     }
   ],
-  "score": null,
+  "score": 4.1,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Sound quality",
+      "points": 5,
+      "fact": "Not judged: no published measure of sound quality",
+      "source": null
+    },
+    {
+      "criterion": "Output over noise",
+      "points": 2,
+      "fact": "Only '500 W max' per pair; no RMS or sensitivity",
+      "source": "https://bossaudio.com/products/791489129169"
+    },
+    {
+      "criterion": "Sun, salt and water",
+      "points": 5,
+      "fact": "IPX6 (weatherproof/dustproof); no salt or UV statement",
+      "source": "https://bossaudio.com/products/791489129169"
+    },
+    {
+      "criterion": "Fit and install",
+      "points": 8,
+      "fact": "Swivel clamps for 2.25-2.5 in and 2.75-3 in OD tubes",
+      "source": "https://bossaudio.com/products/791489129169"
+    },
+    {
+      "criterion": "Value and warranty",
+      "points": 1,
+      "fact": "$161.04/pair, no RMS rating (1); warranty length not found ('Best Industry Warranty' only) (1)",
+      "source": "https://bossaudio.com/products/791489129169"
+    }
+  ]
 }

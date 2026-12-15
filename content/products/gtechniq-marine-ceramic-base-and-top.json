@@ -1,0 +1,100 @@
+{
+  "slug": "gtechniq-marine-ceramic-base-and-top",
+  "name": "Marine Ceramic Base + Ceramic Top",
+  "brand": "Gtechniq",
+  "category": "ceramic-coatings",
+  "photo": "/photos/products/gtechniq-marine-ceramic-base-51d7cbf6.webp",
+  "photoAlt": "Gtechniq Marine Ceramic Base",
+  "description": "Gtechniq's two-coat marine system for gelcoat and painted surfaces above the waterline: Ceramic Base, a wipe-on ceramic coating that becomes the functional surface, then Ceramic Top, which bonds to the Base layer and adds a UV filter. Sold as two bottles and applied together.",
+  "suitedTo": "Gelcoat or painted boats kept outdoors, applied by the owner or a Gtechniq certified detailer",
+  "models": [
+    "Marine Ceramic Base",
+    "Marine Ceramic Top"
+  ],
+  "specs": [
+    {
+      "label": "Published durability (Base)",
+      "value": "Up to 18 months or more, depending on usage and conditions",
+      "source": "https://www.gtechniq.co.uk/shop/marine/ceramic-coatings-marine/marine-ceramic-base/"
+    },
+    {
+      "label": "Second coat",
+      "value": "Ceramic Top goes over Ceramic Base; Gtechniq says it contains a UV filter and has an anti-static function",
+      "source": "https://www.gtechniq.co.uk/shop/marine/ceramic-coatings-marine/marine-ceramic-top/"
+    },
+    {
+      "label": "Usage",
+      "value": "5.5 to 7 ml per square metre (0.5 to 0.7 ml per square foot) (each coat)",
+      "source": "https://www.gtechniq.co.uk/shop/marine/ceramic-coatings-marine/marine-ceramic-base/"
+    },
+    {
+      "label": "Bottle sizes",
+      "value": "50 ml, 250 ml (each product)",
+      "source": "https://www.gtechniq.co.uk/shop/marine/ceramic-coatings-marine/marine-ceramic-base/"
+    },
+    {
+      "label": "Surfaces",
+      "value": "Gelcoat and painted surfaces, above the waterline",
+      "source": "https://www.gtechniq.co.uk/shop/marine/ceramic-coatings-marine/marine-ceramic-base/"
+    },
+    {
+      "label": "Working section",
+      "value": "No more than 2 ft x 2 ft (60 x 60 cm) at a time",
+      "source": "https://www.gtechniq.co.uk/shop/marine/ceramic-coatings-marine/marine-ceramic-base/"
+    },
+    {
+      "label": "Shelf life",
+      "value": "Opened: use within 3 months. Unopened: use within 12 months (each product)",
+      "source": "https://www.gtechniq.co.uk/shop/marine/ceramic-coatings-marine/marine-ceramic-base/"
+    }
+  ],
+  "specsCheckedOn": "2026-11-13",
+  "makerUrl": "https://www.gtechniq.co.uk/marine/",
+  "sources": [
+    {
+      "title": "Gtechniq Marine Ceramic Base: description, usage, application and FAQs",
+      "url": "https://www.gtechniq.co.uk/shop/marine/ceramic-coatings-marine/marine-ceramic-base/"
+    },
+    {
+      "title": "Gtechniq Marine Ceramic Top: description, usage and application",
+      "url": "https://www.gtechniq.co.uk/shop/marine/ceramic-coatings-marine/marine-ceramic-top/"
+    }
+  ],
+  "score": 7.2,
+  "verdict": null,
+  "testedOn": null,
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Durability",
+      "points": 10,
+      "fact": "Base: up to 18 months or more; Marine Guarantee 36 months (new boats) when a certified detailer applies Base + Top",
+      "source": "https://guarantee.gtechniq.co.uk/marine-guarantee-registration/?product_name=Gtechniq%20Ceramic%20Top"
+    },
+    {
+      "criterion": "UV protection",
+      "points": 8,
+      "fact": "Ceramic Top 'contains a strong UV filter to help prevent premature fading'",
+      "source": "https://www.gtechniq.co.uk/shop/marine/ceramic-coatings-marine/marine-ceramic-top/"
+    },
+    {
+      "criterion": "Easy cleaning",
+      "points": 5,
+      "fact": "Hydrophobic layer that reduces dirt, salt and grime bonding; no measured figure",
+      "source": "https://www.gtechniq.co.uk/shop/marine/ceramic-coatings-marine/marine-ceramic-base/"
+    },
+    {
+      "criterion": "Application",
+      "points": 5,
+      "fact": "Two wipe-on layers in 2 x 2 ft sections after polishing and Panel Wipe; skilled DIY allowed",
+      "source": "https://www.gtechniq.co.uk/shop/marine/ceramic-coatings-marine/marine-ceramic-base/"
+    },
+    {
+      "criterion": "Value",
+      "points": 4,
+      "fact": "$119.95 Base + $104.95 Top, 50 ml each (Sportfish Outfitters, 2026-12-15); 5.5-7 ml/m2 per layer: ~$0.78/m2/month over 36 months",
+      "source": "https://sportfishoutfitters.com/products/gtechniq-ceramic-base-50ml-mcb-0-05"
+    }
+  ]
+}

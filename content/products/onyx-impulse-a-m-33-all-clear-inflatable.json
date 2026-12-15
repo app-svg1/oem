@@ -45,8 +45,47 @@
       "url": "https://www.onyxoutdoor.com/products/impulse-a-m-33-all-clear-automatic-manual-inflatable-life-jacket"
     }
   ],
-  "score": null,
+  "score": 6.5,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Inflation",
+      "points": 10,
+      "fact": "Type II performance in automatic mode, 35 lb minimum; auto/manual",
+      "source": "https://issuu.com/absoluteoutdoor/docs/2025_onyx_outdoor_gear_and_full_throttle_waterspor/4"
+    },
+    {
+      "criterion": "Comfort",
+      "points": 5,
+      "fact": "No maker publishes comparable heat, weight-on-body or range-of-motion data",
+      "source": null
+    },
+    {
+      "criterion": "False-fire resistance",
+      "points": 6,
+      "fact": "Bobbin automatic; converts to manual only",
+      "source": "https://issuu.com/absoluteoutdoor/docs/2025_onyx_outdoor_gear_and_full_throttle_waterspor/4"
+    },
+    {
+      "criterion": "Rearming and checks",
+      "points": 6,
+      "fact": "Window visibility not stated on pages read (1); kit 1363 (5)",
+      "source": "https://issuu.com/absoluteoutdoor/docs/2025_onyx_outdoor_gear_and_full_throttle_waterspor/4"
+    },
+    {
+      "criterion": "Durability and leaks",
+      "points": 6,
+      "fact": "Onyx one-year warranty; heavy-duty nylon and Cordura cover",
+      "source": "https://www.onyxoutdoor.com/products/impulse-a-m-33-all-clear-automatic-manual-inflatable-life-jacket"
+    },
+    {
+      "criterion": "Value",
+      "points": 1,
+      "fact": "Price not checked: our lookup budget ran out",
+      "source": null
+    }
+  ]
 }

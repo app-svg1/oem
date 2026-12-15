@@ -35,8 +35,41 @@
       "url": "https://smartplug.com/categories/boat/"
     }
   ],
-  "score": null,
+  "score": 4.4,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Connection heat",
+      "points": 3,
+      "fact": "Breaker kit; nothing published about terminal connection heat",
+      "source": "https://smartplug.com/elci-sensor-breaker-combo-kit-white/"
+    },
+    {
+      "criterion": "Locking and strain relief",
+      "points": 5,
+      "fact": "No plug or lock in the listing: not applicable",
+      "source": "https://smartplug.com/elci-sensor-breaker-combo-kit-white/"
+    },
+    {
+      "criterion": "Water and corrosion",
+      "points": 5,
+      "fact": "'Sealed housing' with no IP rating (4); chemical- and UV-resistant enclosure (+1)",
+      "source": "https://smartplug.com/elci-sensor-breaker-combo-kit-white/"
+    },
+    {
+      "criterion": "Jacket durability",
+      "points": 5,
+      "fact": "No cord: not applicable",
+      "source": "https://smartplug.com/elci-sensor-breaker-combo-kit-white/"
+    },
+    {
+      "criterion": "Handling",
+      "points": 5,
+      "fact": "No plug: not applicable",
+      "source": "https://smartplug.com/elci-sensor-breaker-combo-kit-white/"
+    }
+  ]
 }

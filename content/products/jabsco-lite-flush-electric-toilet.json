@@ -40,8 +40,47 @@
       "url": "https://www.xylem.com/siteassets/brand/jabsco/resources/manual/user-guide-lite-flush.pdf"
     }
   ],
-  "score": null,
+  "score": 5.6,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Flushing",
+      "points": 7,
+      "fact": "Discharges up to 5 ft (1.5 m) above the toilet base.",
+      "source": "https://www.xylem.com/siteassets/brand/jabsco/resources/manual/user-guide-lite-flush.pdf"
+    },
+    {
+      "criterion": "Odor control",
+      "points": 2,
+      "fact": "Raw water only (not for pressurised fresh water); no dry-bowl function found.",
+      "source": "https://www.xylem.com/siteassets/brand/jabsco/resources/manual/user-guide-lite-flush.pdf"
+    },
+    {
+      "criterion": "Water and power use",
+      "points": 8,
+      "fact": "About 0.6 L added per press; 20 A at 12 V on 25 A fuse.",
+      "source": "https://www.xylem.com/siteassets/brand/jabsco/resources/manual/user-guide-lite-flush.pdf"
+    },
+    {
+      "criterion": "Reliability",
+      "points": 5,
+      "fact": "Not published (no maker publishes failure data).",
+      "source": null
+    },
+    {
+      "criterion": "Serviceability",
+      "points": 6,
+      "fact": "Kits listed (e.g. Hose Kit 58550-1000); no tool-free removal claim.",
+      "source": "https://www.xylem.com/siteassets/brand/jabsco/resources/manual/user-guide-lite-flush.pdf"
+    },
+    {
+      "criterion": "Value and warranty",
+      "points": 6,
+      "fact": "58500-0012 $895.80 (Fisheries, 15 Dec 2026); Jabsco toilets 1-year limited warranty.",
+      "source": "https://www.fisheriessupply.com/jabsco-lite-flush-electric-toilet/58500-0012"
+    }
+  ]
 }

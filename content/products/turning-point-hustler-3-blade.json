@@ -30,8 +30,47 @@
       "url": "https://turningpointpropellers.com/_CONTENT/hustler-aluminum-boat-propellers.php"
     }
   ],
-  "score": null,
+  "score": 6.0,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Hole shot",
+      "points": 5,
+      "fact": "3-blade aluminum for 6-74 hp; vented barrels only on 13-14 in models",
+      "source": "https://turningpointpropellers.com/_CONTENT/hustler-aluminum-boat-propellers.php"
+    },
+    {
+      "criterion": "Top speed",
+      "points": 6,
+      "fact": "Aluminum, 3 blades",
+      "source": "https://turningpointpropellers.com/_CONTENT/hustler-aluminum-boat-propellers.php"
+    },
+    {
+      "criterion": "Cruise efficiency",
+      "points": 5,
+      "fact": "No fuel-flow data published by any propeller maker",
+      "source": null
+    },
+    {
+      "criterion": "Grip in turns",
+      "points": 5,
+      "fact": "Aluminum 3-blade",
+      "source": "https://turningpointpropellers.com/_CONTENT/hustler-aluminum-boat-propellers.php"
+    },
+    {
+      "criterion": "Durability",
+      "points": 8,
+      "fact": "Squeeze-cast, Ultracoat powder coat, MasterGuard hub kit with lifetime consumer warranty",
+      "source": "https://turningpointpropellers.com/warranty/TP-Limited-Warranty.pdf"
+    },
+    {
+      "criterion": "Value",
+      "points": 10,
+      "fact": "H1-1013 $80.99 (Defender) + hub kit ($56.99 assumed) under Yamaha 11 1/8x13 at $195.29",
+      "source": "https://defender.com/en_us/turning-point-hustler-mid-range-3-blade-aluminum-propeller-h1-1013"
+    }
+  ]
 }

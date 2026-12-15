@@ -35,8 +35,47 @@
       "url": "https://www.epifanes.nl/include/php/download.php?filename=/UserFiles/product_files/57/en-011-epifanes-pp-varnish-extra.pdf"
     }
   ],
-  "score": null,
+  "score": 5.3,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "UV durability",
+      "points": 6,
+      "fact": "PS latest 2 yr: gloss Good, colour Good (avg 6.0); not in 2008-10 test",
+      "source": "https://www.practical-sailor.com/boat-maintenance/paints/exterior-wood-finish-update-at-2-years"
+    },
+    {
+      "criterion": "Moisture resistance",
+      "points": 5,
+      "fact": "No maker publishes a water, blush or blister test; not judgeable",
+      "source": null
+    },
+    {
+      "criterion": "Application",
+      "points": 6,
+      "fact": "10-30 C, 50-75% RH, recoat 2-3 h; pot life 1.5 h; no no-sand window or thinning ratio found",
+      "source": "https://www.epifanes.nl/include/php/download.php?filename=/UserFiles/product_files/57/en-011-epifanes-pp-varnish-extra.pdf"
+    },
+    {
+      "criterion": "Build per coat",
+      "points": 7,
+      "fact": "30-35 um dry (60-70 um wet) per coat",
+      "source": "https://www.epifanes.nl/include/php/download.php?filename=/UserFiles/product_files/57/en-011-epifanes-pp-varnish-extra.pdf"
+    },
+    {
+      "criterion": "Upkeep",
+      "points": 2,
+      "fact": "No maintenance recoat procedure found",
+      "source": null
+    },
+    {
+      "criterion": "Value",
+      "points": 3,
+      "fact": "$255.99 per 2000 ml kit (Hamilton Marine), 14 m2/L; full-system coat count not found",
+      "source": "https://shop.hamiltonmarine.com/departments/varnish--amp--coatings-|PN|PTV.html"
+    }
+  ]
 }

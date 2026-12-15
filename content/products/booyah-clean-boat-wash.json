@@ -86,8 +86,41 @@
       "url": "https://www.epa.gov/saferchoice/products"
     }
   ],
-  "score": null,
+  "score": 7.1,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Cleaning power",
+      "points": 5,
+      "fact": "No maker publishes a measured cleaning test; not judgeable",
+      "source": null
+    },
+    {
+      "criterion": "Wax and coating safety",
+      "points": 9,
+      "fact": "Lists ceramic coatings and pre-waxed surfaces among surfaces it can be used on",
+      "source": "https://www.booyahclean.com/products/booyah-boat-wash"
+    },
+    {
+      "criterion": "Rinsing and spotting",
+      "points": 7,
+      "fact": "Tech sheet: 'concentrated, streak-free, high-sudsing'",
+      "source": "https://www.booyahclean.com/pages/tech-sheet"
+    },
+    {
+      "criterion": "Cost per wash",
+      "points": 8,
+      "fact": "$63.95/gallon on maker site; 1 oz per gallon (label low end) = $0.50 per gallon of wash water",
+      "source": "https://www.booyahclean.com/products/booyah-boat-wash"
+    },
+    {
+      "criterion": "Label and ingredients",
+      "points": 9,
+      "fact": "1-2 oz/gal in directions but '4 oz' in headline; ingredient-disclosure page; EPA Safer Choice direct release",
+      "source": "https://www.booyahclean.com/products/booyah-boat-wash"
+    }
+  ]
 }

@@ -24,6 +24,7 @@ import {
   getFieldStudiesForCategory,
   getProductsForCategory,
   getProsForCategory,
+  ranksWithTies,
 } from "@/lib/content";
 import { formatDate, pad2, plural } from "@/lib/format";
 import { site } from "@/lib/site";
@@ -72,6 +73,7 @@ export default async function CategoryRankingPage({ params }: Props) {
   const products = getProductsForCategory(category.slug);
   const ranked = products.filter((p) => testedScore(p) !== null);
   const unranked = products.filter((p) => testedScore(p) === null);
+  const ranks = ranksWithTies(ranked);
   const pros = getProsForCategory(category.slug);
   const studies = getFieldStudiesForCategory(category.slug);
   const name = inSentence(category.name);
@@ -158,7 +160,7 @@ export default async function CategoryRankingPage({ params }: Props) {
               />
               <RankList label={`${category.name}, ranked`}>
                 {ranked.map((p, i) => (
-                  <ProductRankRow key={p.slug} product={p} rank={i + 1} href={`/products/${p.slug}`} />
+                  <ProductRankRow key={p.slug} product={p} rank={ranks[i]} href={`/products/${p.slug}`} />
                 ))}
               </RankList>
             </div>

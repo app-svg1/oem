@@ -44,8 +44,47 @@
       "url": "https://www.spxflow.com/johnson-pump-marine/products/ultima-bilge-automatic-submersible-bilge-pumps"
     }
   ],
-  "score": null,
+  "score": 6.2,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Real-world flow",
+      "points": 5,
+      "fact": "800 GPH at 3 ft (0.9 m), 13.6 V vs 1250 GPH rated: 64%.",
+      "source": "https://www.ittflowtechnologies.com/johnson-pump-marine/products/ultima-bilge-automatic-submersible-bilge-pumps"
+    },
+    {
+      "criterion": "Endurance",
+      "points": 2,
+      "fact": "No thermal cut-off or run-dry rating stated on the maker's page.",
+      "source": "https://www.ittflowtechnologies.com/johnson-pump-marine/products/ultima-bilge-automatic-submersible-bilge-pumps"
+    },
+    {
+      "criterion": "Debris handling",
+      "points": 10,
+      "fact": "Removable clip-on basket and impeller cover; field-effect switch, no float.",
+      "source": "https://www.ittflowtechnologies.com/johnson-pump-marine/products/ultima-bilge-automatic-submersible-bilge-pumps"
+    },
+    {
+      "criterion": "Current draw",
+      "points": 10,
+      "fact": "800 GPH at 3 ft on 3 A: 267 GPH/A.",
+      "source": "https://www.ittflowtechnologies.com/johnson-pump-marine/products/ultima-bilge-automatic-submersible-bilge-pumps"
+    },
+    {
+      "criterion": "Install and service",
+      "points": 10,
+      "fact": "Integrated switch; removable clip-on basket; 5 A fuse published.",
+      "source": "https://www.ittflowtechnologies.com/johnson-pump-marine/products/ultima-bilge-automatic-submersible-bilge-pumps"
+    },
+    {
+      "criterion": "Value and warranty",
+      "points": 7,
+      "fact": "32-47261-002 $142.60 at Fisheries Supply (15 Dec 2026): $0.178 per GPH at 0.9 m; limited 3-year warranty.",
+      "source": "https://www.fisheriessupply.com/johnson-pump-1250-gph-ultimabilge-pump/32-47261-002"
+    }
+  ]
 }

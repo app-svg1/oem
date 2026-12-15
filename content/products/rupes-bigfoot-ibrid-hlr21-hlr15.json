@@ -49,8 +49,53 @@
       "url": "https://www.rupes.com/product/random-orbital-polisher-bigfoot-hlr15-ibrid/"
     }
   ],
-  "score": null,
+  "score": 5.3,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Cut",
+      "points": 4,
+      "fact": "Machine only, no compound; dual-action",
+      "source": "https://www.rupes.com/product/random-orbital-polisher-bigfoot-hlr21-ibrid/"
+    },
+    {
+      "criterion": "Finish",
+      "points": 6,
+      "fact": "Machine only; dual-action",
+      "source": "https://www.rupes.com/product/random-orbital-polisher-bigfoot-hlr21-ibrid/"
+    },
+    {
+      "criterion": "Machine handling",
+      "points": 9,
+      "fact": "HLR21 1.95 kg (4.3 lb) without battery (band lowered); dual-action",
+      "source": "https://www.rupes.com/product/random-orbital-polisher-bigfoot-hlr21-ibrid/"
+    },
+    {
+      "criterion": "Open time",
+      "points": 5,
+      "fact": "Not published by any maker in the category",
+      "source": null
+    },
+    {
+      "criterion": "Dust and cleanup",
+      "points": 3,
+      "fact": "No dust or sling claim",
+      "source": "https://www.rupes.com/product/random-orbital-polisher-bigfoot-hlr21-ibrid/"
+    },
+    {
+      "criterion": "Durability",
+      "points": 4,
+      "fact": "RUPES professional tools: 1-year standard warranty; extension length not stated",
+      "source": "https://app.rupes.com/warrantyPlus/guide/Guideline-Warranty-Extension-EN.pdf"
+    },
+    {
+      "criterion": "Value",
+      "points": 5,
+      "fact": "Coverage per bottle or per hour not published by any maker",
+      "source": null
+    }
+  ]
 }

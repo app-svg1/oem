@@ -18,8 +18,47 @@
       "url": "https://turningpointpropellers.com/_CONTENT/masterguard-boat-propeller-hub-kit-systems.php"
     }
   ],
-  "score": null,
+  "score": 3.2,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Hole shot",
+      "points": 1,
+      "fact": "Hub kit, not a propeller",
+      "source": "https://turningpointpropellers.com/_CONTENT/masterguard-boat-propeller-hub-kit-systems.php"
+    },
+    {
+      "criterion": "Top speed",
+      "points": 1,
+      "fact": "Hub kit, not a propeller",
+      "source": "https://turningpointpropellers.com/_CONTENT/masterguard-boat-propeller-hub-kit-systems.php"
+    },
+    {
+      "criterion": "Cruise efficiency",
+      "points": 5,
+      "fact": "No fuel-flow data published by any propeller maker",
+      "source": null
+    },
+    {
+      "criterion": "Grip in turns",
+      "points": 1,
+      "fact": "Hub kit, not a propeller",
+      "source": "https://turningpointpropellers.com/_CONTENT/masterguard-boat-propeller-hub-kit-systems.php"
+    },
+    {
+      "criterion": "Durability",
+      "points": 6,
+      "fact": "Separate reusable hub; lifetime limited warranty in consumer use",
+      "source": "https://turningpointpropellers.com/warranty/TP-Limited-Warranty.pdf"
+    },
+    {
+      "criterion": "Value",
+      "points": 10,
+      "fact": "503 kit $56.99 list (Overton's) vs Michigan XHS 203 $74.89",
+      "source": "https://www.overtons.com/turning-point-masterguard-503-propeller-exchangeable-hub-kit-320260.html"
+    }
+  ]
 }

@@ -18,8 +18,53 @@
       "url": "https://www.flitz.com/flitz-polish-liquid/"
     }
   ],
-  "score": null,
+  "score": 3.5,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Cut",
+      "points": 2,
+      "fact": "Removes tarnish and light oxidation; gelcoat not named",
+      "source": "https://www.flitz.com/flitz-polish-liquid/"
+    },
+    {
+      "criterion": "Finish",
+      "points": 2,
+      "fact": "'Helps restore shine'; fiberglass only after a test patch, gelcoat finish not addressed",
+      "source": "https://www.flitz.com/flitz-polish-liquid/"
+    },
+    {
+      "criterion": "Machine handling",
+      "points": 5,
+      "fact": "Not applicable: listing has no machine (neutral 5)",
+      "source": null
+    },
+    {
+      "criterion": "Open time",
+      "points": 5,
+      "fact": "Not published by any maker in the category",
+      "source": null
+    },
+    {
+      "criterion": "Dust and cleanup",
+      "points": 3,
+      "fact": "Buff residue off with microfiber; no dust or sling claim",
+      "source": "https://www.flitz.com/flitz-polish-liquid/"
+    },
+    {
+      "criterion": "Durability",
+      "points": 5,
+      "fact": "Not applicable: liquid only (neutral 5)",
+      "source": null
+    },
+    {
+      "criterion": "Value",
+      "points": 5,
+      "fact": "Coverage per bottle or per hour not published by any maker",
+      "source": null
+    }
+  ]
 }

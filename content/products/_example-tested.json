@@ -6,11 +6,55 @@
   "photo": null,
   "photoAlt": "Example lithium battery on a studio grey background",
   "specs": [
-    { "label": "Capacity", "value": "100Ah" },
-    { "label": "Weight", "value": "24 lb" }
+    {
+      "label": "Capacity",
+      "value": "100Ah"
+    },
+    {
+      "label": "Weight",
+      "value": "24 lb"
+    }
   ],
-  "score": 8.7,
+  "score": 8.5,
   "verdict": "EXAMPLE ONLY. Shows how a tested product looks. Real scores come from testing.",
   "testedOn": "2026-01-01",
-  "testLink": null
+  "testLink": null,
+  "scoreBreakdown": [
+    {
+      "criterion": "Usable capacity",
+      "points": 9,
+      "fact": "EXAMPLE ONLY. The fact the points come from.",
+      "source": null
+    },
+    {
+      "criterion": "Battery protection",
+      "points": 8,
+      "fact": "EXAMPLE ONLY. The fact the points come from.",
+      "source": null
+    },
+    {
+      "criterion": "Heat tolerance",
+      "points": 9,
+      "fact": "EXAMPLE ONLY. The fact the points come from.",
+      "source": null
+    },
+    {
+      "criterion": "Capacity fade",
+      "points": 8,
+      "fact": "EXAMPLE ONLY. The fact the points come from.",
+      "source": null
+    },
+    {
+      "criterion": "Monitoring accuracy",
+      "points": 9,
+      "fact": "EXAMPLE ONLY. The fact the points come from.",
+      "source": null
+    },
+    {
+      "criterion": "Value and warranty",
+      "points": 8,
+      "fact": "EXAMPLE ONLY. The fact the points come from.",
+      "source": null
+    }
+  ]
 }

@@ -43,8 +43,47 @@
       "url": "https://www.pettitpaint.com/media/5854/pds-flagship-high-build-varnish-may-2024.pdf"
     }
   ],
-  "score": null,
+  "score": 7.0,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "UV durability",
+      "points": 6,
+      "fact": "PS latest 2 yr: gloss Very Good, colour Very Good; 2008-10 test 2 yr: integrity Fair, gloss Fair (avg 6.0)",
+      "source": "https://www.practical-sailor.com/boat-maintenance/paints/exterior-wood-finish-update-at-2-years"
+    },
+    {
+      "criterion": "Moisture resistance",
+      "points": 5,
+      "fact": "No maker publishes a water, blush or blister test; not judgeable",
+      "source": null
+    },
+    {
+      "criterion": "Application",
+      "points": 8,
+      "fact": "7-32 C; double dry times above 85% RH; recoat overnight; thin 5-10% on warm days; sand 220 between coats",
+      "source": "https://www.pettitpaint.com/media/5854/pds-flagship-high-build-varnish-may-2024.pdf"
+    },
+    {
+      "criterion": "Build per coat",
+      "points": 9,
+      "fact": "37 um dry (75 um wet) per coat",
+      "source": "https://www.pettitpaint.com/media/5854/pds-flagship-high-build-varnish-may-2024.pdf"
+    },
+    {
+      "criterion": "Upkeep",
+      "points": 8,
+      "fact": "Over sound varnish: wipe with 120 thinner, sand 180-220, at least two coats",
+      "source": "https://www.pettitpaint.com/media/5854/pds-flagship-high-build-varnish-may-2024.pdf"
+    },
+    {
+      "criterion": "Value",
+      "points": 8,
+      "fact": "$66.59/quart (Hamilton Marine); 11 m2/L x 4 coats = $25.59 per m2 (sealer coat not counted)",
+      "source": "https://shop.hamiltonmarine.com/products/pettit-paint-flagship-varnish-quart-34696.html"
+    }
+  ]
 }

@@ -98,8 +98,47 @@
       "url": "https://www.xylem.com/en-us/brand/rule/"
     }
   ],
-  "score": null,
+  "score": 7.3,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Flow",
+      "points": 7,
+      "fact": "Scored on the 603 (stated starting size): 600 GPH at 3.3 ft vs 800 open, 75%.",
+      "source": "https://www.xylem.com/siteassets/brand/rule/resources/manual/user-guide---livewell-pumps.pdf"
+    },
+    {
+      "criterion": "Priming underway",
+      "points": 10,
+      "fact": "Rule: withstands high-speed intake scoop pressure; 'advanced anti-airlock protection'.",
+      "source": "https://www.xylem.com/siteassets/brand/rule/resources/brochure/rule-livewell-sales-flyer-950-0040-rev-a.pdf"
+    },
+    {
+      "criterion": "Durability",
+      "points": 5,
+      "fact": "Not published (no maker publishes durability data).",
+      "source": null
+    },
+    {
+      "criterion": "Debris handling",
+      "points": 10,
+      "fact": "Strainer Model 73 named in manual; cartridge twists out for full impeller access.",
+      "source": "https://www.xylem.com/siteassets/brand/rule/resources/manual/user-guide---livewell-pumps.pdf"
+    },
+    {
+      "criterion": "Noise and current draw",
+      "points": 4,
+      "fact": "603: 600 GPH at 1 m on 4.1 A at 12 V: 146 GPH/A; noise not published.",
+      "source": "https://www.xylem.com/siteassets/brand/rule/resources/brochure/rule-livewell-sales-flyer-950-0040-rev-a.pdf"
+    },
+    {
+      "criterion": "Value",
+      "points": 6,
+      "fact": "603FC $74.29 + 66DR cartridge $54.72 (Fisheries, 15 Dec 2026): $0.215/GPH at 1 m; manual: 1-year warranty.",
+      "source": "https://www.fisheriessupply.com/rule-livewell-pump-straight-seacock-fc-series/603fc"
+    }
+  ]
 }

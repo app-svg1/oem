@@ -41,6 +41,12 @@ export function CriteriaList({ criteria, label }: { criteria: Criterion[]; label
                 </span>
               )}
               <p className="font-body text-body-md text-pretty text-ink-muted">{c.description}</p>
+              {c.rule && (
+                <p className="font-body text-body-md text-pretty text-ink">
+                  <span className="font-semibold">Points: </span>
+                  {c.rule}
+                </p>
+              )}
             </div>
           </li>
         );

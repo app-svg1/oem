@@ -49,8 +49,53 @@
       "url": "https://www.rupes.com/product/marine-xf-500-fine-polish/"
     }
   ],
-  "score": null,
+  "score": 6.1,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Cut",
+      "points": 3,
+      "fact": "XF-500 Fine Polish: final finishing step, no cut grade",
+      "source": "https://www.rupes.com/product/marine-xf-500-fine-polish/"
+    },
+    {
+      "criterion": "Finish",
+      "points": 9,
+      "fact": "'For final finishing on gelcoat and painted boats'; 'flawless final finish'",
+      "source": "https://www.rupes.com/product/marine-xf-500-fine-polish/"
+    },
+    {
+      "criterion": "Machine handling",
+      "points": 8,
+      "fact": "LHR21 Mark V 2.44 kg (5.38 lb); dual-action",
+      "source": "https://www.rupes.com/product/random-orbital-polisher-bigfoot-lhr21-mark-v/"
+    },
+    {
+      "criterion": "Open time",
+      "points": 5,
+      "fact": "Not published by any maker in the category",
+      "source": null
+    },
+    {
+      "criterion": "Dust and cleanup",
+      "points": 3,
+      "fact": "No dust, sling or residue claim",
+      "source": "https://www.rupes.com/product/marine-xf-500-fine-polish/"
+    },
+    {
+      "criterion": "Durability",
+      "points": 10,
+      "fact": "5-year extended warranty when registered after purchase",
+      "source": "https://www.rupes.com/product/random-orbital-polisher-bigfoot-lhr21-mark-v/"
+    },
+    {
+      "criterion": "Value",
+      "points": 5,
+      "fact": "Coverage per bottle or per hour not published by any maker",
+      "source": null
+    }
+  ]
 }

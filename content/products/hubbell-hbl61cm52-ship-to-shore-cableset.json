@@ -34,8 +34,41 @@
       "url": "https://www.hubbell.com/wiringdevice-kellems/en/products/locking-devices-twist-lock-marine-grade-ship-to-shore-cableset-50a-125250v-3-pole-4-wire-grounding-non-nema-yellow/p/19415218"
     }
   ],
-  "score": null,
+  "score": 5.7,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Connection heat",
+      "points": 6,
+      "fact": "Twist-Lock 50 A; 'thermoset contact carrier' named as arc and heat resistant",
+      "source": "https://www.hubbell.com/wiringdevice-kellems/en/products/locking-devices-twist-lock-marine-grade-ship-to-shore-cableset-50a-125250v-3-pole-4-wire-grounding-non-nema-yellow/p/19415218"
+    },
+    {
+      "criterion": "Locking and strain relief",
+      "points": 7,
+      "fact": "Twist-Lock (5); bull ring strain relief on the terminals (+2)",
+      "source": "https://www.hubbell.com/wiringdevice-kellems/en/products/locking-devices-twist-lock-marine-grade-ship-to-shore-cableset-50a-125250v-3-pole-4-wire-grounding-non-nema-yellow/p/19415218"
+    },
+    {
+      "criterion": "Water and corrosion",
+      "points": 6,
+      "fact": "IP56 suitability (boatside); no corrosion-resistant material named",
+      "source": "https://www.hubbell.com/wiringdevice-kellems/en/products/locking-devices-twist-lock-marine-grade-ship-to-shore-cableset-50a-125250v-3-pole-4-wire-grounding-non-nema-yellow/p/19415218"
+    },
+    {
+      "criterion": "Jacket durability",
+      "points": 4,
+      "fact": "PVC jacket named; no UV or abrasion claim",
+      "source": "https://www.hubbell.com/wiringdevice-kellems/en/products/locking-devices-twist-lock-marine-grade-ship-to-shore-cableset-50a-125250v-3-pole-4-wire-grounding-non-nema-yellow/p/19415218"
+    },
+    {
+      "criterion": "Handling",
+      "points": 4,
+      "fact": "Twist-Lock with locking ring; 41.95 lb for 50 ft",
+      "source": "https://www.hubbell.com/wiringdevice-kellems/en/products/locking-devices-twist-lock-marine-grade-ship-to-shore-cableset-50a-125250v-3-pole-4-wire-grounding-non-nema-yellow/p/19415218"
+    }
+  ]
 }

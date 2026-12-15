@@ -44,8 +44,47 @@
       "url": "https://www.xylem.com/siteassets/brand/rule/resources/manual/bilge-pump-standard-360-1100-gph.pdf"
     }
   ],
-  "score": null,
+  "score": 8.5,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Real-world flow",
+      "points": 10,
+      "fact": "790 GPH at 3.3 ft vs 800 GPH rated: 99%.",
+      "source": "https://www.xylem.com/siteassets/brand/rule/resources/manual/bilge-pump-standard-360-1100-gph.pdf"
+    },
+    {
+      "criterion": "Endurance",
+      "points": 6,
+      "fact": "Rule Automatic family: built-in thermal cut-off; no separate run-dry rating.",
+      "source": "https://www.xylem.com/en-us/products--services/pumps-packaged-pump-systems/pumps/submersible-pumps/bilge-pumps/automatic-bilge-pumps/"
+    },
+    {
+      "criterion": "Debris handling",
+      "points": 10,
+      "fact": "Snap-off strainer base; no float (impeller-load water check).",
+      "source": "https://www.xylem.com/en-us/products--services/pumps-packaged-pump-systems/pumps/submersible-pumps/bilge-pumps/automatic-bilge-pumps/"
+    },
+    {
+      "criterion": "Current draw",
+      "points": 8,
+      "fact": "790 GPH at 1 m on 3.4 A at 12 V: 232 GPH/A.",
+      "source": "https://www.xylem.com/siteassets/brand/rule/resources/specification/automatic-bilge-pumps-model-number-table-072424.pdf.pdf"
+    },
+    {
+      "criterion": "Install and service",
+      "points": 10,
+      "fact": "Automatic, no float; pump lifts off base by push tabs; 7.5 A fuse published.",
+      "source": "https://www.xylem.com/siteassets/brand/rule/resources/manual/bilge-pump-standard-360-1100-gph.pdf"
+    },
+    {
+      "criterion": "Value and warranty",
+      "points": 7,
+      "fact": "$131.42 at Fisheries Supply (15 Dec 2026): $0.166 per GPH at 1 m; 3-year limited warranty.",
+      "source": "https://www.fisheriessupply.com/rule-800-gph-low-voltage-automatic-bilge-pump-with-electronic-sensing-and-check-valve/20sa"
+    }
+  ]
 }

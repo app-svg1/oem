@@ -29,8 +29,47 @@
       "url": "https://www.epifanes.com/page/painting-wood"
     }
   ],
-  "score": null,
+  "score": 3.2,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "UV durability",
+      "points": 3,
+      "fact": "Not in PS tests; maker: 'high U.V. protection' (gloss)",
+      "source": "https://www.epifanes.com/page/clear-gloss-or-satin"
+    },
+    {
+      "criterion": "Moisture resistance",
+      "points": 5,
+      "fact": "No maker publishes a water, blush or blister test; not judgeable",
+      "source": null
+    },
+    {
+      "criterion": "Application",
+      "points": 4,
+      "fact": "Recoatable in 24 h; 24-48 h without sanding; no temperature, humidity or thinning data",
+      "source": "https://www.epifanes.com/page/painting-wood"
+    },
+    {
+      "criterion": "Build per coat",
+      "points": 2,
+      "fact": "Not published",
+      "source": "https://www.epifanes.com/page/clear-gloss-or-satin"
+    },
+    {
+      "criterion": "Upkeep",
+      "points": 2,
+      "fact": "Not stated",
+      "source": "https://www.epifanes.com/page/clear-gloss-or-satin"
+    },
+    {
+      "criterion": "Value",
+      "points": 2,
+      "fact": "$91.99 per 750 g kit (Hamilton Marine); coverage not published",
+      "source": "https://shop.hamiltonmarine.com/departments/varnish--amp--coatings-|PN|PTV.html"
+    }
+  ]
 }

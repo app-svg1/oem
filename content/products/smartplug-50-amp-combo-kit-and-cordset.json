@@ -38,8 +38,41 @@
       "url": "https://smartplug.com/dual-configuration-smartplug-cordset-w-shore-power-twist-type-connector/"
     }
   ],
-  "score": null,
+  "score": 7.6,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Connection heat",
+      "points": 8,
+      "fact": "Scored on B50ASSY combo kit: over 27x contact area vs twist-type (maker's claim)",
+      "source": "https://smartplug.com/faqs/"
+    },
+    {
+      "criterion": "Locking and strain relief",
+      "points": 8,
+      "fact": "Push-in side clips lock automatically (6); clips prevent pin stress from cord movement (+2)",
+      "source": "https://smartplug.com/smartplug-combokit/"
+    },
+    {
+      "criterion": "Water and corrosion",
+      "points": 8,
+      "fact": "IP56-rated connector seals (6); 316 stainless (+1); nickel-plated brass pins (+1)",
+      "source": "https://smartplug.com/articles/smartplug-cordsets-are-easier-more-efficient-to-use/"
+    },
+    {
+      "criterion": "Jacket durability",
+      "points": 5,
+      "fact": "Scored on the combo kit, which has no cord: not applicable",
+      "source": "https://smartplug.com/smartplug-combokit/"
+    },
+    {
+      "criterion": "Handling",
+      "points": 8,
+      "fact": "Push-in, no twisting, one-way fit",
+      "source": "https://smartplug.com/smartplug-combokit/"
+    }
+  ]
 }

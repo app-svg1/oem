@@ -38,8 +38,47 @@
       "url": "https://mustangsurvival.com/products/mit-100-convertible-a-m-inflatable-pfd-md2030"
     }
   ],
-  "score": null,
+  "score": 6.4,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Inflation",
+      "points": 8,
+      "fact": "Type III performance; minimum 25.1 lb (manual), 28 lb on product page; auto/manual",
+      "source": "https://mustangsurvival.com/products/mit-100-convertible-a-m-inflatable-pfd-md2030"
+    },
+    {
+      "criterion": "Comfort",
+      "points": 5,
+      "fact": "No maker publishes comparable heat, weight-on-body or range-of-motion data",
+      "source": null
+    },
+    {
+      "criterion": "False-fire resistance",
+      "points": 6,
+      "fact": "Convertible auto/manual by swapping inflator cap, both caps included",
+      "source": "https://mustangsurvival.com/products/mit-100-convertible-a-m-inflatable-pfd-md2030"
+    },
+    {
+      "criterion": "Rearming and checks",
+      "points": 6,
+      "fact": "Status indicator visibility not stated (1); Re-Arm Kit L 24g (5)",
+      "source": "https://mustangsurvival.com/products/mit-100-convertible-a-m-inflatable-pfd-md2030"
+    },
+    {
+      "criterion": "Durability and leaks",
+      "points": 7,
+      "fact": "Two-year warranty on inflatable flotation",
+      "source": "https://mustangsurvival.com/pages/warranty-repair"
+    },
+    {
+      "criterion": "Value",
+      "points": 5,
+      "fact": "$184.99 list + 3 x $29.99 = $275 / 25.1 lb = $11/lb (4); 2-yr warranty +1",
+      "source": "https://mustangsurvival.com/products/mit-100-convertible-a-m-inflatable-pfd-md2030"
+    }
+  ]
 }

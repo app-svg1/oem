@@ -64,8 +64,47 @@
       "url": "https://www.garmin.com/en-GB/p/537761/pn/010-02162-00/"
     }
   ],
-  "score": null,
+  "score": 7.4,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Measured power",
+      "points": 9,
+      "fact": "100 W x 8 at 4 ohm, 14.4 V, <1% THD+N (8); EIA/CEA-490A (+1)",
+      "source": "https://static.garmin.com/pumac/Fusion_Signature_8-channel_Amplifier_Install_SG-DA8200_EN-US.pdf"
+    },
+    {
+      "criterion": "Efficiency and draw",
+      "points": 8,
+      "fact": "800 W / 100 A max at 14.4 V = 8.0 W/A (7); idle under 2.5 A published (+1)",
+      "source": "https://static.garmin.com/pumac/Fusion_Signature_8-channel_Amplifier_Install_SG-DA8200_EN-US.pdf"
+    },
+    {
+      "criterion": "Heat handling",
+      "points": 7,
+      "fact": "Operating 0 to 50 C (6); over-temperature protection (+1)",
+      "source": "https://static.garmin.com/pumac/Fusion_Signature_8-channel_Amplifier_Install_SG-DA8200_EN-US.pdf"
+    },
+    {
+      "criterion": "Noise and distortion",
+      "points": 6,
+      "fact": "S/N 85 dB at rated power (53.1 dB at 1 W)",
+      "source": "https://static.garmin.com/pumac/Fusion_Signature_8-channel_Amplifier_Install_SG-DA8200_EN-US.pdf"
+    },
+    {
+      "criterion": "Corrosion resistance",
+      "points": 4,
+      "fact": "'Must be installed in a dry location' (2); conformal-coated PCBs (+1); salt-fog tested, no hours (+1)",
+      "source": "https://www.garmin.com/en-GB/p/537761/pn/010-02162-00/"
+    },
+    {
+      "criterion": "Value and warranty",
+      "points": 8,
+      "fact": "$629.95 (Cactus Navigation) / 800 W = $0.79/W (8); 3-yr warranty (8)",
+      "source": "https://www.cactusnav.com/fusion-da82000-signature-series-amplifier-channel-2000w-p-30597.html"
+    }
+  ]
 }

@@ -14,8 +14,53 @@
       "url": "https://rupes-marine.com/sanding-solutions/"
     }
   ],
-  "score": null,
+  "score": 5.1,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Cut",
+      "points": 10,
+      "fact": "Abrasives from P40; removes imperfections, oxidation and old coatings",
+      "source": "https://rupes-marine.com/sanding-solutions/"
+    },
+    {
+      "criterion": "Finish",
+      "points": 1,
+      "fact": "Discs prepare the surface 'prior to polishing'",
+      "source": "https://rupes-marine.com/sanding-solutions/"
+    },
+    {
+      "criterion": "Machine handling",
+      "points": 2,
+      "fact": "Range of sanders; no single machine weight for the listing",
+      "source": "https://rupes-marine.com/sanding-solutions/"
+    },
+    {
+      "criterion": "Open time",
+      "points": 5,
+      "fact": "Not published by any maker in the category",
+      "source": null
+    },
+    {
+      "criterion": "Dust and cleanup",
+      "points": 7,
+      "fact": "Multihole discs and S230/S245/KS300 dust extraction units",
+      "source": "https://rupes-marine.com/sanding-solutions/"
+    },
+    {
+      "criterion": "Durability",
+      "points": 4,
+      "fact": "RUPES professional tools: 1-year standard warranty",
+      "source": "https://app.rupes.com/warrantyPlus/guide/Guideline-Warranty-Extension-EN.pdf"
+    },
+    {
+      "criterion": "Value",
+      "points": 5,
+      "fact": "Coverage per bottle or per hour not published by any maker",
+      "source": null
+    }
+  ]
 }

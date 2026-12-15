@@ -34,8 +34,41 @@
       "url": "https://martyranodes.com/anode-kit-finder/"
     }
   ],
-  "score": null,
+  "score": 8.7,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Protection level",
+      "points": 10,
+      "fact": "Rated for salt and brackish water; -1100 mV vs Cu/CuSO4.",
+      "source": "https://martyranodes.com/understanding-alloy-specifications/"
+    },
+    {
+      "criterion": "Alloy purity",
+      "points": 10,
+      "fact": "MIL-DTL-24779C(SH); composition limits published; each alloy batch lab-tested, traceable.",
+      "source": "https://martyranodes.com/understanding-alloy-specifications/"
+    },
+    {
+      "criterion": "Even wear",
+      "points": 5,
+      "fact": "Not published (no maker publishes wear data).",
+      "source": null
+    },
+    {
+      "criterion": "Fit and contact",
+      "points": 10,
+      "fact": "CMY4060KITA fits Yamaha 4T 40-60 HP; kit includes installation hardware.",
+      "source": "https://martyranodes.com/anode-kit-finder/"
+    },
+    {
+      "criterion": "Value",
+      "points": 8,
+      "fact": "CMY4060KITA $27.15 at Powerboat Supply (15 Dec 2026; not at Fisheries) / 0.92 lb = $29.5/lb; 1,225 Ah/lb.",
+      "source": "https://powerboatsupply.com/boat-supplies-accessories/paint-maintenance/anodes/anode-kits/martyr-anodes-anode-yamaha-4t-40-60-hp-ob-aluminum-cmy4060kita/"
+    }
+  ]
 }

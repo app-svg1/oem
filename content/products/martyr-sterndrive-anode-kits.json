@@ -25,8 +25,41 @@
       "url": "https://martyranodes.com/wp-content/uploads/sites/13/2026/08/Martyr-Catalogue-2026-v5.pdf"
     }
   ],
-  "score": null,
+  "score": 8.7,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Protection level",
+      "points": 10,
+      "fact": "Rated for salt and brackish water; -1100 mV vs Cu/CuSO4.",
+      "source": "https://martyranodes.com/understanding-alloy-specifications/"
+    },
+    {
+      "criterion": "Alloy purity",
+      "points": 10,
+      "fact": "MIL-DTL-24779C(SH); composition limits published; each alloy batch lab-tested, traceable.",
+      "source": "https://martyranodes.com/understanding-alloy-specifications/"
+    },
+    {
+      "criterion": "Even wear",
+      "points": 5,
+      "fact": "Not published (no maker publishes wear data).",
+      "source": null
+    },
+    {
+      "criterion": "Fit and contact",
+      "points": 10,
+      "fact": "CMALPHAKITA fits Alpha I Gen II 1991-on; kits include installation hardware.",
+      "source": "https://martyranodes.com/anode-kit-finder/"
+    },
+    {
+      "criterion": "Value",
+      "points": 8,
+      "fact": "CMALPHAKITA $91.67 (Fisheries, 15 Dec 2026) / 2.60 lb = $35.3/lb; 1,225 Ah/lb.",
+      "source": "https://www.fisheriessupply.com/martyr-alpha-1-gen-ii-anode-kit-aluminum/cmalphakita"
+    }
+  ]
 }

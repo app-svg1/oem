@@ -26,8 +26,41 @@
       "url": "https://www.gtechniq.co.uk/shop/marine/coating-sealants-marine/synthetic-deck-sealant/"
     }
   ],
-  "score": null,
+  "score": 4.0,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Durability",
+      "points": 1,
+      "fact": "Not published: 'long-lasting' only",
+      "source": "https://www.gtechniq.co.uk/shop/marine/coating-sealants-marine/synthetic-deck-sealant/"
+    },
+    {
+      "criterion": "UV protection",
+      "points": 6,
+      "fact": "'Unrivalled defense against stains, UV damage'",
+      "source": "https://www.gtechniq.co.uk/shop/marine/coating-sealants-marine/synthetic-deck-sealant/"
+    },
+    {
+      "criterion": "Easy cleaning",
+      "points": 5,
+      "fact": "Repels dirt, water and spills; no measured figure",
+      "source": "https://www.gtechniq.co.uk/shop/marine/coating-sealants-marine/synthetic-deck-sealant/"
+    },
+    {
+      "criterion": "Application",
+      "points": 9,
+      "fact": "Saturate the clean, dry decking; dry 6 hours",
+      "source": "https://www.gtechniq.co.uk/shop/marine/coating-sealants-marine/synthetic-deck-sealant/"
+    },
+    {
+      "criterion": "Value",
+      "points": 2,
+      "fact": "From GBP 29.75 (500 ml); usage per area not published",
+      "source": "https://www.gtechniq.co.uk/shop/marine/coating-sealants-marine/synthetic-deck-sealant/"
+    }
+  ]
 }

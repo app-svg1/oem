@@ -41,8 +41,47 @@
       "url": "https://www.abyssbattery.com/products/24v-60ah-deep-cycle-lithium-marine-battery"
     }
   ],
-  "score": null,
+  "score": 8.2,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Usable capacity",
+      "points": 9,
+      "fact": "1536 Wh / 24.89 lb = 61.7 Wh/lb; no reserve (20 V cutoff)",
+      "source": "https://www.abyssbattery.com/products/24v-60ah-deep-cycle-lithium-marine-battery"
+    },
+    {
+      "criterion": "Battery protection",
+      "points": 8,
+      "fact": "Overvoltage, overcurrent, overheating, 20 V cutoff, heater; cell holders vs internal shorts only",
+      "source": "https://www.abyssbattery.com/products/24v-60ah-deep-cycle-lithium-marine-battery"
+    },
+    {
+      "criterion": "Heat tolerance",
+      "points": 8,
+      "fact": "Charge to 55 C, discharge to 60 C (7); IP67 (+1)",
+      "source": "https://www.abyssbattery.com/products/24v-60ah-deep-cycle-lithium-marine-battery"
+    },
+    {
+      "criterion": "Capacity fade",
+      "points": 9,
+      "fact": "4000 cycles @ 95% DOD",
+      "source": "https://www.abyssbattery.com/products/24v-60ah-deep-cycle-lithium-marine-battery"
+    },
+    {
+      "criterion": "Monitoring accuracy",
+      "points": 7,
+      "fact": "Bluetooth app (charge, voltage, current, temperature)",
+      "source": "https://www.abyssbattery.com/products/24v-60ah-deep-cycle-lithium-marine-battery"
+    },
+    {
+      "criterion": "Value and warranty",
+      "points": 7,
+      "fact": "$1,299.99 / 1536 Wh = $0.85/Wh (4); 10-yr repair/replace if registered (10)",
+      "source": "https://www.abyssbattery.com/pages/warranty-policy"
+    }
+  ]
 }

@@ -39,8 +39,47 @@
       "url": "https://www.epifanes.com/page/painting-wood"
     }
   ],
-  "score": null,
+  "score": 5.7,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "UV durability",
+      "points": 5,
+      "fact": "PS latest 2 yr: gloss Very Good, colour Good; 2008-10 test 2 yr: integrity Fair, gloss Poor (avg 5.0)",
+      "source": "https://www.practical-sailor.com/boat-maintenance/paints/exterior-wood-finish-update-at-2-years"
+    },
+    {
+      "criterion": "Moisture resistance",
+      "points": 5,
+      "fact": "No maker publishes a water, blush or blister test; not judgeable",
+      "source": null
+    },
+    {
+      "criterion": "Application",
+      "points": 6,
+      "fact": "Recoat 24 h at 20 C, no sanding within 72 h, first coat thinned 25%; no temperature or humidity range",
+      "source": "https://www.epifanes.nl/uk/the-epifanes-range-of-paints-amp-varnishes/yachting/clear-finishes/epifanes-hardhoutolievernis-met-uv-filter-47"
+    },
+    {
+      "criterion": "Build per coat",
+      "points": 8,
+      "fact": "Coverage 12 m2/L given at 35 um dry film",
+      "source": "https://www.epifanes.nl/uk/the-epifanes-range-of-paints-amp-varnishes/yachting/clear-finishes/epifanes-hardhoutolievernis-met-uv-filter-47"
+    },
+    {
+      "criterion": "Upkeep",
+      "points": 6,
+      "fact": "For maintaining intact existing varnishes; no grit or coat count given",
+      "source": "https://www.epifanes.nl/uk/the-epifanes-range-of-paints-amp-varnishes/yachting/clear-finishes/epifanes-hardhoutolievernis-met-uv-filter-47"
+    },
+    {
+      "criterion": "Value",
+      "points": 6,
+      "fact": "$63.39/1000 ml (Hamilton Marine); 12 m2/L x 6 coats = $31.70 per m2",
+      "source": "https://shop.hamiltonmarine.com/products/epifanes-woodfinish-gloss-varnish-uv-filter-1000-ml-8794.html"
+    }
+  ]
 }

@@ -90,8 +90,53 @@
       "url": "https://rupes-marine.com/polishing-solutions/"
     }
   ],
-  "score": null,
+  "score": 6.0,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Cut",
+      "points": 10,
+      "fact": "XC-100 removes P800/P1000 sanding marks on production gelcoat and severely oxidized boats",
+      "source": "https://www.rupes.com/product/marine-xc-100-extra-cut-compound/"
+    },
+    {
+      "criterion": "Finish",
+      "points": 3,
+      "fact": "Rotary step; RUPES procedure follows XC-100 with XF-500 and warns of rotary swirl marks",
+      "source": "https://www.rupes.com/catalogue/marine/Technical_Brochure_Marine_EN.pdf"
+    },
+    {
+      "criterion": "Machine handling",
+      "points": 8,
+      "fact": "LH19E weighs 2.2 kg (4.85 lb); rotary",
+      "source": "https://www.rupes.com/product/angle-polisher-lh19e-bigfoot/"
+    },
+    {
+      "criterion": "Open time",
+      "points": 5,
+      "fact": "Not published by any maker in the category",
+      "source": null
+    },
+    {
+      "criterion": "Dust and cleanup",
+      "points": 3,
+      "fact": "No dust, sling or residue claim for XC-100 or LH19E",
+      "source": "https://www.rupes.com/product/marine-xc-100-extra-cut-compound/"
+    },
+    {
+      "criterion": "Durability",
+      "points": 4,
+      "fact": "RUPES professional tools: 1-year standard warranty; extension length not stated",
+      "source": "https://app.rupes.com/warrantyPlus/guide/Guideline-Warranty-Extension-EN.pdf"
+    },
+    {
+      "criterion": "Value",
+      "points": 5,
+      "fact": "Coverage per bottle or per hour not published by any maker",
+      "source": null
+    }
+  ]
 }

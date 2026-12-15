@@ -35,8 +35,47 @@
       "url": "https://www.xylem.com/siteassets/brand/jabsco/resources/manual/user-guide-twist-n-lock-manual-marine-toilet/"
     }
   ],
-  "score": null,
+  "score": 6.8,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Flushing",
+      "points": 10,
+      "fact": "Discharges up to 3 m (9 ft) above the base.",
+      "source": "https://www.xylem.com/siteassets/brand/jabsco/resources/manual/user-guide-twist-n-lock-manual-marine-toilet/"
+    },
+    {
+      "criterion": "Odor control",
+      "points": 5,
+      "fact": "Raw water only; twist-lock handle locks outlet valve shut against backflow.",
+      "source": "https://www.xylem.com/siteassets/brand/jabsco/resources/manual/user-guide-twist-n-lock-manual-marine-toilet/"
+    },
+    {
+      "criterion": "Water and power use",
+      "points": 6,
+      "fact": "Water per flush not published; manual, no power.",
+      "source": "https://www.xylem.com/siteassets/brand/jabsco/resources/manual/user-guide-twist-n-lock-manual-marine-toilet/"
+    },
+    {
+      "criterion": "Reliability",
+      "points": 5,
+      "fact": "Not published (no maker publishes failure data).",
+      "source": null
+    },
+    {
+      "criterion": "Serviceability",
+      "points": 6,
+      "fact": "Service Kit 29045-3000 listed; no tool-free claim.",
+      "source": "https://www.xylem.com/siteassets/brand/jabsco/resources/manual/user-guide-twist-n-lock-manual-marine-toilet/"
+    },
+    {
+      "criterion": "Value and warranty",
+      "points": 8,
+      "fact": "29090-5000 compact $277.57 (Fisheries, 15 Dec 2026); Jabsco toilets 1-year limited warranty.",
+      "source": "https://www.fisheriessupply.com/jabsco-manual-toilets-with-twist-n-lock-piston/29090-5000"
+    }
+  ]
 }

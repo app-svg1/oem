@@ -30,8 +30,47 @@
       "url": "https://www.xylem.com/en-us/products--services/pumps-packaged-pump-systems/pumps/submersible-pumps/bilge-pumps/db412/"
     }
   ],
-  "score": null,
+  "score": 5.5,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Real-world flow",
+      "points": 10,
+      "fact": "4.0 GPM at 1 m vs 'up to 4.0 GPM' rated: 100% (a 240 GPH diaphragm pump).",
+      "source": "https://www.xylem.com/siteassets/brand/rule/resources/manual/user-guide--dry-bilge-pump.pdf"
+    },
+    {
+      "criterion": "Endurance",
+      "points": 6,
+      "fact": "'Dry running capability' stated; no thermal claim found.",
+      "source": "https://www.xylem.com/siteassets/brand/rule/resources/manual/user-guide--dry-bilge-pump.pdf"
+    },
+    {
+      "criterion": "Debris handling",
+      "points": 2,
+      "fact": "Manual says fit a strainer; none supplied, no fouling safeguard stated.",
+      "source": "https://www.xylem.com/siteassets/brand/rule/resources/manual/user-guide--dry-bilge-pump.pdf"
+    },
+    {
+      "criterion": "Current draw",
+      "points": 1,
+      "fact": "Current draw not published in the manual.",
+      "source": "https://www.xylem.com/siteassets/brand/rule/resources/manual/user-guide--dry-bilge-pump.pdf"
+    },
+    {
+      "criterion": "Install and service",
+      "points": 4,
+      "fact": "Panel switch, not automatic; end cover unclips; fuse size not found.",
+      "source": "https://www.xylem.com/siteassets/brand/rule/resources/manual/user-guide--dry-bilge-pump.pdf"
+    },
+    {
+      "criterion": "Value and warranty",
+      "points": 2,
+      "fact": "$341.68 at Fisheries Supply (15 Dec 2026): $1.42 per GPH at 1 m; warranty length not stated.",
+      "source": "https://www.fisheriessupply.com/rule-dry-bilge-pump/db412"
+    }
+  ]
 }

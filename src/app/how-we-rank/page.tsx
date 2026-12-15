@@ -65,7 +65,9 @@ export default function HowWeRankPage() {
       body: (
         <>
           A product only gets a score after it has been tested. Until then it&rsquo;s listed as not yet ranked, with no
-          number, no rank and no #1 badge. Nothing is estimated from spec sheets or reviews.
+          number, no rank and no top score badge. Where a category&rsquo;s test results aren&rsquo;t published yet, each
+          criterion is scored from the makers&rsquo; published facts by the rule shown for it below, every point links
+          to its source, and the score is labelled &ldquo;from maker specs&rdquo;.
         </>
       ),
       extra: <Badge tone="pending" />,
@@ -318,6 +320,12 @@ function CategoryCriteria({ category, testedCount }: { category: Category; teste
               </span>
               <span className="col-span-2 font-body text-body-md text-pretty text-ink-muted md:col-span-1 md:col-start-2 md:row-start-1">
                 {k.description}
+                {k.rule && (
+                  <span className="mt-xs block text-ink">
+                    <span className="font-semibold">Points: </span>
+                    {k.rule}
+                  </span>
+                )}
               </span>
             </li>
           ))}

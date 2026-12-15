@@ -35,8 +35,41 @@
       "url": "https://www.gtechniq.co.uk/shop/marine/coating-sealants-marine/ceramic-fast-coat/"
     }
   ],
-  "score": null,
+  "score": 4.5,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Durability",
+      "points": 2,
+      "fact": "Up to 3 months per application",
+      "source": "https://www.gtechniq.co.uk/shop/marine/coating-sealants-marine/rinse-on-ceramic/"
+    },
+    {
+      "criterion": "UV protection",
+      "points": 6,
+      "fact": "Described as 'UV-repelling'",
+      "source": "https://www.gtechniq.co.uk/shop/marine/coating-sealants-marine/rinse-on-ceramic/"
+    },
+    {
+      "criterion": "Easy cleaning",
+      "points": 5,
+      "fact": "Water repelling; no measured figure",
+      "source": "https://www.gtechniq.co.uk/shop/marine/coating-sealants-marine/rinse-on-ceramic/"
+    },
+    {
+      "criterion": "Application",
+      "points": 10,
+      "fact": "Fed through a hose attachment while rinsing, then rinse and dry",
+      "source": "https://www.gtechniq.co.uk/shop/marine/coating-sealants-marine/rinse-on-ceramic/"
+    },
+    {
+      "criterion": "Value",
+      "points": 2,
+      "fact": "GBP 15.95 per 500 ml; usage per area not published",
+      "source": "https://www.gtechniq.co.uk/shop/marine/coating-sealants-marine/rinse-on-ceramic/"
+    }
+  ]
 }

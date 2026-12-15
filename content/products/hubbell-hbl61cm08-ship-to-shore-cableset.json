@@ -34,8 +34,41 @@
       "url": "https://www.hubbell.com/wiringdevice-kellems/en/products/locking-devices-twist-lock-marine-grade-ship-to-shore-cableset-30a-125v-2-pole-3-wire-grounding-l5-30-yellow/p/19415206"
     }
   ],
-  "score": null,
+  "score": 5.6,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Connection heat",
+      "points": 5,
+      "fact": "Standard Twist-Lock L5-30, 30 A 125 VAC; no contact or heat figure",
+      "source": "https://www.hubbell.com/wiringdevice-kellems/en/products/locking-devices-twist-lock-marine-grade-ship-to-shore-cableset-30a-125v-2-pole-3-wire-grounding-l5-30-yellow/p/19415206"
+    },
+    {
+      "criterion": "Locking and strain relief",
+      "points": 8,
+      "fact": "Twist-Lock (5); strain-relief bull ring and molded flexneck (+3)",
+      "source": "https://www.hubbell.com/wiringdevice-kellems/en/products/locking-devices-twist-lock-marine-grade-ship-to-shore-cableset-30a-125v-2-pole-3-wire-grounding-l5-30-yellow/p/19415206"
+    },
+    {
+      "criterion": "Water and corrosion",
+      "points": 6,
+      "fact": "IP56 suitability (boatside); no corrosion-resistant material named",
+      "source": "https://www.hubbell.com/wiringdevice-kellems/en/products/locking-devices-twist-lock-marine-grade-ship-to-shore-cableset-30a-125v-2-pole-3-wire-grounding-l5-30-yellow/p/19415206"
+    },
+    {
+      "criterion": "Jacket durability",
+      "points": 4,
+      "fact": "PVC jacket named; no UV or abrasion claim",
+      "source": "https://www.hubbell.com/wiringdevice-kellems/en/products/locking-devices-twist-lock-marine-grade-ship-to-shore-cableset-30a-125v-2-pole-3-wire-grounding-l5-30-yellow/p/19415206"
+    },
+    {
+      "criterion": "Handling",
+      "points": 4,
+      "fact": "Twist-Lock with locking ring; 13.4 lb for 50 ft",
+      "source": "https://www.hubbell.com/wiringdevice-kellems/en/products/locking-devices-twist-lock-marine-grade-ship-to-shore-cableset-30a-125v-2-pole-3-wire-grounding-l5-30-yellow/p/19415206"
+    }
+  ]
 }

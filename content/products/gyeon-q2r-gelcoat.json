@@ -38,8 +38,41 @@
       "url": "https://gyeon.co/product/gelcoat/"
     }
   ],
-  "score": null,
+  "score": 7.5,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Durability",
+      "points": 9,
+      "fact": "Real-world lifespan 1-2 seasons ('one to two marine seasons'), counted as up to 24 months",
+      "source": "https://gyeon.co/product/gelcoat/"
+    },
+    {
+      "criterion": "UV protection",
+      "points": 6,
+      "fact": "'Prevents UV damage'; shields surfaces from UV exposure",
+      "source": "https://gyeon.co/product/gelcoat/"
+    },
+    {
+      "criterion": "Easy cleaning",
+      "points": 5,
+      "fact": "'Self-cleaning properties', 'water repellent'; no measured figure",
+      "source": "https://gyeon.co/product/gelcoat/"
+    },
+    {
+      "criterion": "Application",
+      "points": 6,
+      "fact": "Single layer wiped on after wash, decontamination and degreasing",
+      "source": "https://gyeon.co/product/gelcoat/"
+    },
+    {
+      "criterion": "Value",
+      "points": 10,
+      "fact": "$199.99 per 100 ml (Gyeon USA, 2026-12-15); 3-5 ml/m2: ~$0.33/m2/month over 24 months",
+      "source": "https://gyeonusa.com/products/q-r-gelcoat"
+    }
+  ]
 }

@@ -69,8 +69,47 @@
       "url": "https://turningpointpropellers.com/warranty/TP-Limited-Warranty.pdf"
     }
   ],
-  "score": null,
+  "score": 6.3,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Hole shot",
+      "points": 6,
+      "fact": "Representative 3-blade LE-1419; vented barrels on 13-14 in, 15P+ models for hole shot",
+      "source": "https://turningpointpropellers.com/_CONTENT/hustler-aluminum-boat-propellers.php"
+    },
+    {
+      "criterion": "Top speed",
+      "points": 6,
+      "fact": "Aluminum, 3 blades; no speed feature named",
+      "source": "https://turningpointpropellers.com/_CONTENT/hustler-aluminum-boat-propellers.php"
+    },
+    {
+      "criterion": "Cruise efficiency",
+      "points": 5,
+      "fact": "No fuel-flow data published by any propeller maker",
+      "source": null
+    },
+    {
+      "criterion": "Grip in turns",
+      "points": 5,
+      "fact": "Aluminum 3-blade; no cup or cornering feature named for it",
+      "source": "https://turningpointpropellers.com/_CONTENT/hustler-aluminum-boat-propellers.php"
+    },
+    {
+      "criterion": "Durability",
+      "points": 8,
+      "fact": "Squeeze-cast, Ultracoat powder coat, MasterGuard hub kit with lifetime consumer warranty",
+      "source": "https://turningpointpropellers.com/warranty/TP-Limited-Warranty.pdf"
+    },
+    {
+      "criterion": "Value",
+      "points": 10,
+      "fact": "LE-1419 $166 (Marine King list) + MasterGuard $56.99 = $223; cheapest in 14 in class",
+      "source": "https://themarineking.com/products/turning-point-hustler-right-hand-aluminum-propeller-le-1419-3-blade-14-25-x-19-pitch-21501911"
+    }
+  ]
 }

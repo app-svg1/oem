@@ -44,8 +44,53 @@
       "url": "https://www.flex-tools.com/en-gb/products/polishers/rotary-polishers/pe-14-2-150-230-bs"
     }
   ],
-  "score": null,
+  "score": 5.4,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Cut",
+      "points": 6,
+      "fact": "Machine only, no compound; rotary, 380-2100 rpm",
+      "source": "https://www.flex-tools.com/en-gb/products/polishers/rotary-polishers/pe-14-2-150-230-bs"
+    },
+    {
+      "criterion": "Finish",
+      "points": 3,
+      "fact": "Machine only; rotary",
+      "source": "https://www.flex-tools.com/en-gb/products/polishers/rotary-polishers/pe-14-2-150-230-bs"
+    },
+    {
+      "criterion": "Machine handling",
+      "points": 8,
+      "fact": "2.3 kg (EPTA, without cord); rotary",
+      "source": "https://www.flex-tools.com/en-gb/products/polishers/rotary-polishers/pe-14-2-150-230-bs"
+    },
+    {
+      "criterion": "Open time",
+      "points": 5,
+      "fact": "Not published by any maker in the category",
+      "source": null
+    },
+    {
+      "criterion": "Dust and cleanup",
+      "points": 3,
+      "fact": "Gentle start at 380 rpm, but no fling, dust or residue claim",
+      "source": "https://www.flex-tools.com/en-gb/products/polishers/rotary-polishers/pe-14-2-150-230-bs"
+    },
+    {
+      "criterion": "Durability",
+      "points": 8,
+      "fact": "FLEX UK: 36 months on a registered tool (12 months in professional use)",
+      "source": "https://www.flex-tools.com/en-gb/service/warranty"
+    },
+    {
+      "criterion": "Value",
+      "points": 5,
+      "fact": "Coverage per bottle or per hour not published by any maker",
+      "source": null
+    }
+  ]
 }

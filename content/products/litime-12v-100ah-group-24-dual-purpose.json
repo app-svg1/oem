@@ -53,8 +53,47 @@
       "url": "https://www.litime.com/products/12v-100ah-group-24-dual-purpose-marine-battery"
     }
   ],
-  "score": null,
+  "score": 7.9,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Usable capacity",
+      "points": 7,
+      "fact": "1280 Wh / 22.71 lb = 56.4 Wh/lb (8); keeps 15% Smart Power Reserve for restart (-1)",
+      "source": "https://www.litime.com/products/12v-100ah-group-24-dual-purpose-marine-battery"
+    },
+    {
+      "criterion": "Battery protection",
+      "points": 9,
+      "fact": "Overcharge, over-discharge, over-current, short circuit, low and high temperature named",
+      "source": "https://www.litime.com/products/12v-100ah-group-24-dual-purpose-marine-battery"
+    },
+    {
+      "criterion": "Heat tolerance",
+      "points": 7,
+      "fact": "Charge to 50 C, discharge to 60 C (50 C = 6); IP67 (+1)",
+      "source": "https://www.litime.com/products/12v-100ah-group-24-dual-purpose-marine-battery"
+    },
+    {
+      "criterion": "Capacity fade",
+      "points": 9,
+      "fact": "4000+ deep cycles at 100% DOD",
+      "source": "https://www.litime.com/products/12v-100ah-group-24-dual-purpose-marine-battery"
+    },
+    {
+      "criterion": "Monitoring accuracy",
+      "points": 7,
+      "fact": "Bluetooth app (SOC, voltage, current, temperature)",
+      "source": "https://www.litime.com/products/12v-100ah-group-24-dual-purpose-marine-battery"
+    },
+    {
+      "criterion": "Value and warranty",
+      "points": 8,
+      "fact": "$399.99 / 1280 Wh = $0.31/Wh (9); 5-yr warranty (6); 7.5 rounds to 8",
+      "source": "https://www.litime.com/pages/warranty-policy"
+    }
+  ]
 }

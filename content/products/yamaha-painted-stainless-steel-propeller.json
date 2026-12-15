@@ -43,8 +43,47 @@
       "url": "https://yamahaoutboards.com/propellers/medium-small-boats"
     }
   ],
-  "score": null,
+  "score": 6.0,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Hole shot",
+      "points": 6,
+      "fact": "3-blade stainless",
+      "source": "https://yamahaoutboards.com/propellers/medium-small-boats"
+    },
+    {
+      "criterion": "Top speed",
+      "points": 8,
+      "fact": "Stainless, 3 blades; no speed feature named",
+      "source": "https://yamahaoutboards.com/propellers/medium-small-boats"
+    },
+    {
+      "criterion": "Cruise efficiency",
+      "points": 5,
+      "fact": "No fuel-flow data published by any propeller maker",
+      "source": null
+    },
+    {
+      "criterion": "Grip in turns",
+      "points": 6,
+      "fact": "Stainless 3-blade; no cup feature named",
+      "source": "https://yamahaoutboards.com/propellers/medium-small-boats"
+    },
+    {
+      "criterion": "Durability",
+      "points": 8,
+      "fact": "Stainless steel, painted finish; pressed-in hub",
+      "source": "https://yamahaoutboards.com/propellers/medium-small-boats"
+    },
+    {
+      "criterion": "Value",
+      "points": 2,
+      "fact": "13x19 $873.09 regular (Wholesale Marine), 4.2x cheapest 13 in aluminum",
+      "source": "https://www.wholesalemarine.com/yamaha-688-45970-03-00-painted-ss-prop-13-x-19p-rh"
+    }
+  ]
 }

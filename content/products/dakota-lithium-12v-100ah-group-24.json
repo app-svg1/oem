@@ -39,8 +39,47 @@
       "url": "https://dakotalithium.com/products/12V-100Ah-LiFePO4-Deep-Cycle-Battery-Group-24"
     }
   ],
-  "score": null,
+  "score": 6.2,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Usable capacity",
+      "points": 6,
+      "fact": "1280 Wh / 27.6 lb = 46.4 Wh/lb",
+      "source": "https://dakotalithium.com/products/12V-100Ah-LiFePO4-Deep-Cycle-Battery-Group-24"
+    },
+    {
+      "criterion": "Battery protection",
+      "points": 9,
+      "fact": "Manual: overvoltage, undervoltage, overcurrent, short-circuit, temperature; page: low-temp charge protection, heater",
+      "source": "https://dakotalithium.com/cdn/shop/files/Dakota_Lithium_General_User_Manual.pdf"
+    },
+    {
+      "criterion": "Heat tolerance",
+      "points": 7,
+      "fact": "Discharge to 60 C (9); charge upper limit not published (-1); no IP rating published (-1)",
+      "source": "https://dakotalithium.com/products/12V-100Ah-LiFePO4-Deep-Cycle-Battery-Group-24"
+    },
+    {
+      "criterion": "Capacity fade",
+      "points": 2,
+      "fact": "Not published on maker's product page or manual",
+      "source": null
+    },
+    {
+      "criterion": "Monitoring accuracy",
+      "points": 2,
+      "fact": "No built-in monitoring listed",
+      "source": "https://dakotalithium.com/products/12V-100Ah-LiFePO4-Deep-Cycle-Battery-Group-24"
+    },
+    {
+      "criterion": "Value and warranty",
+      "points": 9,
+      "fact": "$599 / 1280 Wh = $0.47/Wh (8); 11-yr limited (repair, replace or store credit) (10)",
+      "source": "https://dakotalithium.com/wp-content/uploads/2023/09/11-Year-Warranty-Policy-for-Dakota-Lithium-Batteries-9.2023.pdf"
+    }
+  ]
 }

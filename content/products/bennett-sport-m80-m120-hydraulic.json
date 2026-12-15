@@ -30,8 +30,41 @@
       "url": "https://bennetttrimtabs.com/product/sport-m80-m120-limited-space-hydraulic-trim-systems/"
     }
   ],
-  "score": null,
+  "score": 5.2,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Running attitude",
+      "points": 7,
+      "fact": "Adjustable hydraulic tabs; no automatic control listed for the Sport set",
+      "source": "https://bennetttrimtabs.com/product/sport-m80-m120-limited-space-hydraulic-trim-systems/"
+    },
+    {
+      "criterion": "Actuator speed",
+      "points": 4,
+      "fact": "Bennett hydraulic manual: 8-10 s both tabs",
+      "source": "https://bennetttrimtabs.com/installManuals/owners_manual-052123.pdf"
+    },
+    {
+      "criterion": "Durability",
+      "points": 2,
+      "fact": "Sport actuator A1200SRC not named in Bennett's warranty table",
+      "source": "https://bennetttrimtabs.com/tech-help/the-bennett-warranty/"
+    },
+    {
+      "criterion": "Install and controls",
+      "points": 6,
+      "fact": "Pump and tubing inside (3); indicator control offered as option (3)",
+      "source": "https://bennetttrimtabs.com/product-category/indication-controls/"
+    },
+    {
+      "criterion": "Value and warranty",
+      "points": 7,
+      "fact": "M120 kit with rocker $699.99 at Defender for 19-23 ft = $30/ft (8); switch 3 yr (6)",
+      "source": "https://defender.com/en_us/bennett-sport-hydraulic-trim-tab-kit-m120"
+    }
+  ]
 }

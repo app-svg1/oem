@@ -30,8 +30,47 @@
       "url": "https://www.epifanes.nl/uk/the-epifanes-range-of-paints-amp-varnishes/yachting/clear-finishes/epifanes-eiglans-blank-52"
     }
   ],
-  "score": null,
+  "score": 2.6,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "UV durability",
+      "points": 1,
+      "fact": "Interior-only satin varnish; no UV claim",
+      "source": "https://www.epifanes.nl/uk/the-epifanes-range-of-paints-amp-varnishes/yachting/clear-finishes/epifanes-eiglans-blank-52"
+    },
+    {
+      "criterion": "Moisture resistance",
+      "points": 5,
+      "fact": "No maker publishes a water, blush or blister test; not judgeable",
+      "source": null
+    },
+    {
+      "criterion": "Application",
+      "points": 2,
+      "fact": "Recoat after 12 h at 20 C; no other application limits published",
+      "source": "https://www.epifanes.nl/uk/the-epifanes-range-of-paints-amp-varnishes/yachting/clear-finishes/epifanes-eiglans-blank-52"
+    },
+    {
+      "criterion": "Build per coat",
+      "points": 2,
+      "fact": "Not published",
+      "source": "https://www.epifanes.nl/uk/the-epifanes-range-of-paints-amp-varnishes/yachting/clear-finishes/epifanes-eiglans-blank-52"
+    },
+    {
+      "criterion": "Upkeep",
+      "points": 6,
+      "fact": "Maintains intact existing interior satin varnishes; no procedure",
+      "source": "https://www.epifanes.nl/uk/the-epifanes-range-of-paints-amp-varnishes/yachting/clear-finishes/epifanes-eiglans-blank-52"
+    },
+    {
+      "criterion": "Value",
+      "points": 3,
+      "fact": "$59.99/1000 ml (Hamilton Marine), 13 m2/L; 1-2 finish coats over another varnish",
+      "source": "https://shop.hamiltonmarine.com/departments/varnish--amp--coatings-|PN|PTV.html"
+    }
+  ]
 }

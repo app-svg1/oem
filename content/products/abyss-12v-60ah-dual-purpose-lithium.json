@@ -41,8 +41,47 @@
       "url": "https://www.abyssbattery.com/products/12v-60ah-dual-purpose-marine-lithium-battery"
     }
   ],
-  "score": null,
+  "score": 7.4,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Usable capacity",
+      "points": 6,
+      "fact": "768 Wh / 14.64 lb = 52.5 Wh/lb (7); 12 V cutoff holds a start reserve (-1)",
+      "source": "https://www.abyssbattery.com/products/12v-60ah-dual-purpose-marine-lithium-battery"
+    },
+    {
+      "criterion": "Battery protection",
+      "points": 8,
+      "fact": "Overvoltage, overcurrent, overheating, 12 V cutoff, heater; output short circuit not named",
+      "source": "https://www.abyssbattery.com/products/12v-60ah-dual-purpose-marine-lithium-battery"
+    },
+    {
+      "criterion": "Heat tolerance",
+      "points": 8,
+      "fact": "Charge to 55 C, discharge to 60 C (7); IP67 (+1)",
+      "source": "https://www.abyssbattery.com/products/12v-60ah-dual-purpose-marine-lithium-battery"
+    },
+    {
+      "criterion": "Capacity fade",
+      "points": 9,
+      "fact": "4000 cycles @ 95% DOD",
+      "source": "https://www.abyssbattery.com/products/12v-60ah-dual-purpose-marine-lithium-battery"
+    },
+    {
+      "criterion": "Monitoring accuracy",
+      "points": 7,
+      "fact": "Bluetooth app",
+      "source": "https://www.abyssbattery.com/products/12v-60ah-dual-purpose-marine-lithium-battery"
+    },
+    {
+      "criterion": "Value and warranty",
+      "points": 7,
+      "fact": "$699.99 / 768 Wh = $0.91/Wh (3); 10-yr repair/replace if registered (10); 6.5 rounds to 7",
+      "source": "https://www.abyssbattery.com/pages/warranty-policy"
+    }
+  ]
 }

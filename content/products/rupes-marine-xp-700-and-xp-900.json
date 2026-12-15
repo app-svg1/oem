@@ -39,8 +39,41 @@
       "url": "https://rupes-marine.com/surface-protection-solutions/"
     }
   ],
-  "score": null,
+  "score": 4.6,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Durability",
+      "points": 4,
+      "fact": "XP-700 up to 6 months; XP-900 up to 3 months",
+      "source": "https://www.rupes.com/catalogue/marine/RUPES%20Marine_Brochure_EN.pdf"
+    },
+    {
+      "criterion": "UV protection",
+      "points": 6,
+      "fact": "Both 'provide UV protection'; no named UV ingredient",
+      "source": "https://www.rupes.com/catalogue/marine/RUPES%20Marine_Brochure_EN.pdf"
+    },
+    {
+      "criterion": "Easy cleaning",
+      "points": 5,
+      "fact": "Hydrophobic water beading; no measured figure",
+      "source": "https://www.rupes.com/catalogue/marine/RUPES%20Marine_Brochure_EN.pdf"
+    },
+    {
+      "criterion": "Application",
+      "points": 6,
+      "fact": "Two products: XP-700 applied by machine, then XP-900 spray-on, wipe-off",
+      "source": "https://www.rupes.com/catalogue/marine/RUPES%20Marine_Brochure_EN.pdf"
+    },
+    {
+      "criterion": "Value",
+      "points": 2,
+      "fact": "Sizes published (500/1000 ml); usage per area not published, no maker price found",
+      "source": "https://www.rupes.com/catalogue/marine/RUPES%20Marine_Brochure_EN.pdf"
+    }
+  ]
 }

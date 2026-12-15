@@ -43,8 +43,41 @@
       "url": "https://www.kenwood.com/usa/car/marine/kfc-1653mrw/spec.html"
     }
   ],
-  "score": null,
+  "score": 4.7,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Sound quality",
+      "points": 5,
+      "fact": "Not judged: no published measure of sound quality",
+      "source": null
+    },
+    {
+      "criterion": "Output over noise",
+      "points": 6,
+      "fact": "86 dB + 50 W rated (CEA) = 103.0 dB",
+      "source": "https://www.kenwood.com/usa/car/marine/kfc-1653mrw/spec.html"
+    },
+    {
+      "criterion": "Sun, salt and water",
+      "points": 3,
+      "fact": "'Marine Quality', water-resistant PP cone; no IP code, no salt/UV statement",
+      "source": "https://www.kenwood.com/usa/car/marine/kfc-1653mrw/spec.html"
+    },
+    {
+      "criterion": "Fit and install",
+      "points": 6,
+      "fact": "Spec page 2-7/8 in vs features page 2-7/16 in; deeper used: 0.44 (6); cutout not found",
+      "source": "https://www.kenwood.com/usa/car/marine/kfc-1653mrw/spec.html"
+    },
+    {
+      "criterion": "Value and warranty",
+      "points": 4,
+      "fact": "$149/pair (Abt) / 100 W = $1.49/W (7); warranty term not found (Kenwood site blocked) (1)",
+      "source": "https://www.abt.com/Kenwood-6.5-2-Way-Marine-Speakers-KFC1653MRW/p/88573.html"
+    }
+  ]
 }

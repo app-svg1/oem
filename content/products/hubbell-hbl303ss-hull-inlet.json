@@ -34,8 +34,41 @@
       "url": "https://www.hubbell.com/wiringdevice-kellems/en/products/locking-devices-twist-lock-marine-grade-hull-inlet-30a-125v-2-pole-3-wire-grounding-l5-30p-screw-terminal-stainless-steel/p/19411442"
     }
   ],
-  "score": null,
+  "score": 6.1,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Connection heat",
+      "points": 5,
+      "fact": "Standard NEMA L5-30P Twist-Lock blades, 30 A 125 VAC; no contact or heat figure",
+      "source": "https://www.hubbell.com/wiringdevice-kellems/en/products/locking-devices-twist-lock-marine-grade-hull-inlet-30a-125v-2-pole-3-wire-grounding-l5-30p-screw-terminal-stainless-steel/p/19411442"
+    },
+    {
+      "criterion": "Locking and strain relief",
+      "points": 7,
+      "fact": "Twist-Lock (5); inlet only, no cord (neutral +2)",
+      "source": "https://www.hubbell.com/wiringdevice-kellems/en/products/locking-devices-twist-lock-marine-grade-hull-inlet-30a-125v-2-pole-3-wire-grounding-l5-30p-screw-terminal-stainless-steel/p/19411442"
+    },
+    {
+      "criterion": "Water and corrosion",
+      "points": 8,
+      "fact": "IP56 suitability (6); stainless, corrosion-resistant base and cover (+1); nickel-plated brass blades (+1)",
+      "source": "https://www.hubbell.com/wiringdevice-kellems/en/products/locking-devices-twist-lock-marine-grade-hull-inlet-30a-125v-2-pole-3-wire-grounding-l5-30p-screw-terminal-stainless-steel/p/19411442"
+    },
+    {
+      "criterion": "Jacket durability",
+      "points": 5,
+      "fact": "Inlet, no cord: not applicable",
+      "source": "https://www.hubbell.com/wiringdevice-kellems/en/products/locking-devices-twist-lock-marine-grade-hull-inlet-30a-125v-2-pole-3-wire-grounding-l5-30p-screw-terminal-stainless-steel/p/19411442"
+    },
+    {
+      "criterion": "Handling",
+      "points": 4,
+      "fact": "Twist-Lock with threaded locking ring",
+      "source": "https://www.hubbell.com/wiringdevice-kellems/en/products/locking-devices-twist-lock-marine-grade-hull-inlet-30a-125v-2-pole-3-wire-grounding-l5-30p-screw-terminal-stainless-steel/p/19411442"
+    }
+  ]
 }

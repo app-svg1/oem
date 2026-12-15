@@ -33,8 +33,41 @@
       "url": "https://smartplug.com/categories/boat/"
     }
   ],
-  "score": null,
+  "score": 6.6,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Connection heat",
+      "points": 8,
+      "fact": "Boat end is a SmartPlug connector (over 27x contact area, maker's claim)",
+      "source": "https://smartplug.com/faqs/"
+    },
+    {
+      "criterion": "Locking and strain relief",
+      "points": 8,
+      "fact": "Side clips lock plug into inlet (6); 'eliminating stress... from power cord movement' (+2)",
+      "source": "https://smartplug.com/15-amp-115v-30-amp-125v-4-cordset/"
+    },
+    {
+      "criterion": "Water and corrosion",
+      "points": 5,
+      "fact": "Weatherproof seals, no IP rating on the page (4); corrosion-resistant contacts (+1)",
+      "source": "https://smartplug.com/15-amp-115v-30-amp-125v-4-cordset/"
+    },
+    {
+      "criterion": "Jacket durability",
+      "points": 3,
+      "fact": "'Flexible and durable power cord' only; no jacket type or UV claim",
+      "source": "https://smartplug.com/15-amp-115v-30-amp-125v-4-cordset/"
+    },
+    {
+      "criterion": "Handling",
+      "points": 9,
+      "fact": "SmartPlug push-in boat end (8); flexible cord claimed (+1)",
+      "source": "https://smartplug.com/15-amp-115v-30-amp-125v-4-cordset/"
+    }
+  ]
 }

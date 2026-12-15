@@ -36,8 +36,47 @@
       "url": "https://www.abyssbattery.com/products/36v-60ah-deep-cycle-lithium-battery"
     }
   ],
-  "score": null,
+  "score": 8.4,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Usable capacity",
+      "points": 10,
+      "fact": "2304 Wh / 34.46 lb = 66.9 Wh/lb; no reserve",
+      "source": "https://www.abyssbattery.com/products/36v-60ah-deep-cycle-lithium-battery"
+    },
+    {
+      "criterion": "Battery protection",
+      "points": 8,
+      "fact": "Overvoltage, overcurrent, overheating, 30 V cutoff, heater; cell holders vs internal shorts only",
+      "source": "https://www.abyssbattery.com/products/36v-60ah-deep-cycle-lithium-battery"
+    },
+    {
+      "criterion": "Heat tolerance",
+      "points": 8,
+      "fact": "Charge to 55 C, discharge to 60 C (7); IP67 (+1)",
+      "source": "https://www.abyssbattery.com/products/36v-60ah-deep-cycle-lithium-battery"
+    },
+    {
+      "criterion": "Capacity fade",
+      "points": 9,
+      "fact": "4000 cycles @ 95% DOD",
+      "source": "https://www.abyssbattery.com/products/36v-60ah-deep-cycle-lithium-battery"
+    },
+    {
+      "criterion": "Monitoring accuracy",
+      "points": 7,
+      "fact": "Bluetooth app",
+      "source": "https://www.abyssbattery.com/products/36v-60ah-deep-cycle-lithium-battery"
+    },
+    {
+      "criterion": "Value and warranty",
+      "points": 7,
+      "fact": "$1,999.99 / 2304 Wh = $0.87/Wh (4); 10-yr repair/replace if registered (10)",
+      "source": "https://www.abyssbattery.com/pages/warranty-policy"
+    }
+  ]
 }

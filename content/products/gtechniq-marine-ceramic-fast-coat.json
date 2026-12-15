@@ -31,8 +31,41 @@
       "url": "https://www.gtechniq.co.uk/shop/marine/coating-sealants-marine/ceramic-fast-coat/"
     }
   ],
-  "score": null,
+  "score": 4.6,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Durability",
+      "points": 4,
+      "fact": "Up to six months",
+      "source": "https://www.gtechniq.co.uk/shop/marine/coating-sealants-marine/ceramic-fast-coat/"
+    },
+    {
+      "criterion": "UV protection",
+      "points": 4,
+      "fact": "'Non-yellowing and UV resistant'; no claim it protects the surface",
+      "source": "https://www.gtechniq.co.uk/shop/marine/coating-sealants-marine/ceramic-fast-coat/"
+    },
+    {
+      "criterion": "Easy cleaning",
+      "points": 5,
+      "fact": "Repels dirt and water; no measured figure",
+      "source": "https://www.gtechniq.co.uk/shop/marine/coating-sealants-marine/ceramic-fast-coat/"
+    },
+    {
+      "criterion": "Application",
+      "points": 9,
+      "fact": "Spray onto microfibre, spread, buff with a second microfibre",
+      "source": "https://www.gtechniq.co.uk/shop/marine/coating-sealants-marine/ceramic-fast-coat/"
+    },
+    {
+      "criterion": "Value",
+      "points": 2,
+      "fact": "From GBP 24.50 (500 ml); usage per area not published",
+      "source": "https://www.gtechniq.co.uk/shop/marine/coating-sealants-marine/ceramic-fast-coat/"
+    }
+  ]
 }

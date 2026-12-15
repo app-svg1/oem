@@ -15,8 +15,47 @@
       "url": "https://www.onyxoutdoor.com/collections/rearming-kits"
     }
   ],
-  "score": null,
+  "score": 3.7,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Inflation",
+      "points": 1,
+      "fact": "Rearming kit, not a life jacket",
+      "source": "https://www.onyxoutdoor.com/pages/rearming-kits"
+    },
+    {
+      "criterion": "Comfort",
+      "points": 5,
+      "fact": "No maker publishes comparable heat, weight-on-body or range-of-motion data",
+      "source": null
+    },
+    {
+      "criterion": "False-fire resistance",
+      "points": 1,
+      "fact": "Rearming kit, not a life jacket",
+      "source": null
+    },
+    {
+      "criterion": "Rearming and checks",
+      "points": 6,
+      "fact": "Is the named rearm kit (5); no indicator (1). Scored on A/M-24 All Clear kit 1357",
+      "source": "https://www.onyxoutdoor.com/products/a-m-24-all-clear-rearming-kit"
+    },
+    {
+      "criterion": "Durability and leaks",
+      "points": 5,
+      "fact": "Onyx one-year warranty",
+      "source": "https://www.onyxoutdoor.com/pages/warranty-registration"
+    },
+    {
+      "criterion": "Value",
+      "points": 8,
+      "fact": "Kit 1357 $37.99 vs Mustang $29.99 (1.27x) and Spinlock $40",
+      "source": "https://www.onyxoutdoor.com/products/a-m-24-all-clear-rearming-kit"
+    }
+  ]
 }

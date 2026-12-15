@@ -41,8 +41,47 @@
       "url": "https://www.abyssbattery.com/products/12v-206ah-dual-purpose-marine-lithium-battery"
     }
   ],
-  "score": null,
+  "score": 7.9,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Usable capacity",
+      "points": 7,
+      "fact": "2637 Wh / 44.0 lb = 59.9 Wh/lb (8); 12 V cutoff holds a start reserve (-1)",
+      "source": "https://www.abyssbattery.com/products/12v-206ah-dual-purpose-marine-lithium-battery"
+    },
+    {
+      "criterion": "Battery protection",
+      "points": 8,
+      "fact": "Overvoltage, overcurrent, overheating, 12 V discharge cutoff, built-in heater; short circuit not named",
+      "source": "https://www.abyssbattery.com/products/12v-206ah-dual-purpose-marine-lithium-battery"
+    },
+    {
+      "criterion": "Heat tolerance",
+      "points": 8,
+      "fact": "Charge to 55 C, discharge to 60 C (7); IP67 (+1)",
+      "source": "https://www.abyssbattery.com/products/12v-206ah-dual-purpose-marine-lithium-battery"
+    },
+    {
+      "criterion": "Capacity fade",
+      "points": 9,
+      "fact": "4000 cycles @ 95% DOD",
+      "source": "https://www.abyssbattery.com/products/12v-206ah-dual-purpose-marine-lithium-battery"
+    },
+    {
+      "criterion": "Monitoring accuracy",
+      "points": 8,
+      "fact": "NMEA 2000 and Bluetooth app",
+      "source": "https://www.abyssbattery.com/products/12v-206ah-dual-purpose-marine-lithium-battery"
+    },
+    {
+      "criterion": "Value and warranty",
+      "points": 8,
+      "fact": "$1,999.99 / 2637 Wh = $0.76/Wh (5); 10-yr repair/replace if registered (10)",
+      "source": "https://www.abyssbattery.com/pages/warranty-policy"
+    }
+  ]
 }

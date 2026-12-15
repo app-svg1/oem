@@ -46,8 +46,47 @@
       "url": "https://modusglobal.com/products/mza6m"
     }
   ],
-  "score": null,
+  "score": 3.9,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Measured power",
+      "points": 8,
+      "fact": "150 W x 6 at 4 ohm (10); no voltage or THD conditions stated (-2)",
+      "source": "https://modusglobal.com/products/mza6m"
+    },
+    {
+      "criterion": "Efficiency and draw",
+      "points": 2,
+      "fact": "Not published (no current draw, fuse or supply voltage)",
+      "source": null
+    },
+    {
+      "criterion": "Heat handling",
+      "points": 2,
+      "fact": "Not published (no temperature range or thermal protection listed)",
+      "source": null
+    },
+    {
+      "criterion": "Noise and distortion",
+      "points": 2,
+      "fact": "Not published",
+      "source": null
+    },
+    {
+      "criterion": "Corrosion resistance",
+      "points": 3,
+      "fact": "No water rating (2); Deutsch-style connectors (+1)",
+      "source": "https://modusglobal.com/products/mza6m"
+    },
+    {
+      "criterion": "Value and warranty",
+      "points": 4,
+      "fact": "'Coming soon', no price (1); 2-yr warranty (6); 3.5 rounds to 4",
+      "source": "https://modusglobal.com/pages/warranty"
+    }
+  ]
 }

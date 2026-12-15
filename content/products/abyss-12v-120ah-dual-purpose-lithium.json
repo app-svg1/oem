@@ -89,8 +89,47 @@
       "url": "https://www.abyssbattery.com/products/12v-120ah-lithium-marine-cranking-battery"
     }
   ],
-  "score": null,
+  "score": 7.9,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Usable capacity",
+      "points": 8,
+      "fact": "1536 Wh / 24.27 lb = 63.3 Wh/lb (9); 12 V cutoff holds an emergency-start reserve (-1)",
+      "source": "https://www.abyssbattery.com/products/12v-120ah-lithium-marine-cranking-battery"
+    },
+    {
+      "criterion": "Battery protection",
+      "points": 8,
+      "fact": "Names overvoltage, overcurrent, overheating, 12 V discharge cutoff, built-in heater; no output short-circuit protection named",
+      "source": "https://www.abyssbattery.com/products/12v-120ah-lithium-marine-cranking-battery"
+    },
+    {
+      "criterion": "Heat tolerance",
+      "points": 8,
+      "fact": "Charge -20 to 55 C, discharge -20 to 60 C (55 C = 7); IP67 (+1)",
+      "source": "https://www.abyssbattery.com/products/12v-120ah-lithium-marine-cranking-battery"
+    },
+    {
+      "criterion": "Capacity fade",
+      "points": 9,
+      "fact": "4000 cycles @ 95% DOD",
+      "source": "https://www.abyssbattery.com/products/12v-120ah-lithium-marine-cranking-battery"
+    },
+    {
+      "criterion": "Monitoring accuracy",
+      "points": 7,
+      "fact": "Bluetooth app (Android/iOS); NMEA 2000 not on this model; no SOC accuracy published",
+      "source": "https://www.abyssbattery.com/products/12v-120ah-lithium-marine-cranking-battery"
+    },
+    {
+      "criterion": "Value and warranty",
+      "points": 7,
+      "fact": "$1,299.99 / 1536 Wh = $0.85/Wh (4); 10-yr repair/replace if registered in 90 days (10)",
+      "source": "https://www.abyssbattery.com/pages/warranty-policy"
+    }
+  ]
 }

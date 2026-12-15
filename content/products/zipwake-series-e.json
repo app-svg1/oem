@@ -44,8 +44,41 @@
       "url": "https://zipwake.com/series-e/"
     }
   ],
-  "score": null,
+  "score": 7.4,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Running attitude",
+      "points": 9,
+      "fact": "Interceptors with automatic trim and motion control in the kit box",
+      "source": "https://zipwake.com/series-e/"
+    },
+    {
+      "criterion": "Actuator speed",
+      "points": 10,
+      "fact": "40 mm/s blade rate, 60 mm stroke = 1.5 s",
+      "source": "https://zipwake.com/series-e/"
+    },
+    {
+      "criterion": "Durability",
+      "points": 5,
+      "fact": "2 years from date of purchase",
+      "source": "https://zipwake.com/series-e/"
+    },
+    {
+      "criterion": "Install and controls",
+      "points": 8,
+      "fact": "Wiring only (4); included 2.8 in panel, better visibility, no stated position readout (4)",
+      "source": "https://zipwake.com/series-e/"
+    },
+    {
+      "criterion": "Value and warranty",
+      "points": 5,
+      "fact": "KB400-E $5,799.20 (Citi Marine), boats up to 100 ft = $58/ft (4); 2 yr (5)",
+      "source": "https://citimarinestore.com/en/zipwake/21853-zipwake-kit-box-400-e-15-74-400mm-dynamic-trim-control-system.html"
+    }
+  ]
 }

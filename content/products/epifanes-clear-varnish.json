@@ -73,8 +73,47 @@
       "url": "https://www.epifanes.com/cle/clear-finishes"
     }
   ],
-  "score": null,
+  "score": 6.4,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "UV durability",
+      "points": 5,
+      "fact": "PS latest 2 yr: gloss Very Good, colour Good; 2008-10 test 2 yr: integrity Fair-, gloss Fair- (avg 5.0)",
+      "source": "https://www.practical-sailor.com/boat-maintenance/paints/exterior-wood-finish-update-at-2-years"
+    },
+    {
+      "criterion": "Moisture resistance",
+      "points": 5,
+      "fact": "No maker publishes a water, blush or blister test; not judgeable",
+      "source": null
+    },
+    {
+      "criterion": "Application",
+      "points": 8,
+      "fact": "5-30 C, 50-85% RH, recoat 24 h at 20 C, thinning 50/25/15%; sand between coats",
+      "source": "https://www.epifanes.nl/include/php/download.php?filename=/UserFiles/product_files/45/en-001-epifanes-clear-varnish.pdf"
+    },
+    {
+      "criterion": "Build per coat",
+      "points": 7,
+      "fact": "60-70 um wet = 30-35 um dry per coat",
+      "source": "https://www.epifanes.nl/include/php/download.php?filename=/UserFiles/product_files/45/en-001-epifanes-clear-varnish.pdf"
+    },
+    {
+      "criterion": "Upkeep",
+      "points": 8,
+      "fact": "Over sound old varnish: degrease, sand, first coat thinned 10%, two or more coats",
+      "source": "https://www.epifanes.nl/include/php/download.php?filename=/UserFiles/product_files/45/en-001-epifanes-clear-varnish.pdf"
+    },
+    {
+      "criterion": "Value",
+      "points": 8,
+      "fact": "$54.99/1000 ml (Hamilton Marine); 15 m2/L x 7 coats = $25.66 per m2",
+      "source": "https://shop.hamiltonmarine.com/products/epifanes-clear-gloss-varnish-uv-filters-1000-ml-or-1-057-qt-8879.html"
+    }
+  ]
 }

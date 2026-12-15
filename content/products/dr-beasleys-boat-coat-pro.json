@@ -39,8 +39,41 @@
       "url": "https://www.drbeasleys.com/boat-coat-pro.html"
     }
   ],
-  "score": null,
+  "score": 5.6,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Durability",
+      "points": 7,
+      "fact": "Up to a year or more in most environments",
+      "source": "https://www.drbeasleys.com/boat-coat-pro.html"
+    },
+    {
+      "criterion": "UV protection",
+      "points": 6,
+      "fact": "Inhibits chemical reactions from the sun's UV rays to keep gelcoat from fading",
+      "source": "https://www.drbeasleys.com/boat-coat-pro.html"
+    },
+    {
+      "criterion": "Easy cleaning",
+      "points": 5,
+      "fact": "Resists grime build-up so it releases during washing; no measured figure",
+      "source": "https://www.drbeasleys.com/boat-coat-pro.html"
+    },
+    {
+      "criterion": "Application",
+      "points": 6,
+      "fact": "Wipe on, remove excess before it dries, on clean decontaminated gelcoat; 24-48 h cure",
+      "source": "https://www.drbeasleys.com/boat-coat-pro.html"
+    },
+    {
+      "criterion": "Value",
+      "points": 2,
+      "fact": "$499.99 on maker page; bottle size and usage not published",
+      "source": "https://www.drbeasleys.com/boat-coat-pro.html"
+    }
+  ]
 }

@@ -36,8 +36,41 @@
       "url": "https://www.booyahclean.com/products/wash-wax"
     }
   ],
-  "score": null,
+  "score": 6.7,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Cleaning power",
+      "points": 5,
+      "fact": "No maker publishes a measured cleaning test; not judgeable",
+      "source": null
+    },
+    {
+      "criterion": "Wax and coating safety",
+      "points": 9,
+      "fact": "'Can be used on all surfaces: Ceramic Coatings, Pre-Waxed Surfaces'",
+      "source": "https://www.booyahclean.com/products/wash-wax"
+    },
+    {
+      "criterion": "Rinsing and spotting",
+      "points": 6,
+      "fact": "Carnauba leaves beading coat 'reducing salt and hard water deposits'; no streak/spot-free claim",
+      "source": "https://www.booyahclean.com/products/wash-wax"
+    },
+    {
+      "criterion": "Cost per wash",
+      "points": 7,
+      "fact": "$72.05/gallon on maker site; 1 oz per gallon = $0.56 per gallon of wash water",
+      "source": "https://www.booyahclean.com/products/wash-wax"
+    },
+    {
+      "criterion": "Label and ingredients",
+      "points": 9,
+      "fact": "At least 1-2 oz/gal (tech sheet: 4 oz); ingredient-disclosure page; EPA Safer Choice direct release",
+      "source": "https://www.booyahclean.com/products/wash-wax"
+    }
+  ]
 }

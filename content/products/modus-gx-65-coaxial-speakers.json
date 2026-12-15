@@ -35,8 +35,41 @@
       "url": "https://images.salsify.com/image/upload/s--zHAXO6vT--/oux6ydhgz5gatt22gfw3.pdf"
     }
   ],
-  "score": null,
+  "score": 6.4,
   "verdict": null,
   "testedOn": null,
-  "testLink": null
+  "testLink": null,
+  "scoreBasis": "specs",
+  "scoreBreakdown": [
+    {
+      "criterion": "Sound quality",
+      "points": 5,
+      "fact": "Not judged: no published measure of sound quality",
+      "source": null
+    },
+    {
+      "criterion": "Output over noise",
+      "points": 7,
+      "fact": "88 dB + 50 W RMS = 105.0 dB",
+      "source": "https://images.salsify.com/image/upload/s--zHAXO6vT--/oux6ydhgz5gatt22gfw3.pdf"
+    },
+    {
+      "criterion": "Sun, salt and water",
+      "points": 6,
+      "fact": "Manual: IP65 (product page says IP66; lower used) (5); salt/UV claims, no hours (+1)",
+      "source": "https://images.salsify.com/image/upload/s--zHAXO6vT--/oux6ydhgz5gatt22gfw3.pdf"
+    },
+    {
+      "criterion": "Fit and install",
+      "points": 9,
+      "fact": "2.44 in depth / 6.5 in = 0.375 (8); 5.16 in cutout published (+1)",
+      "source": "https://images.salsify.com/image/upload/s--zHAXO6vT--/oux6ydhgz5gatt22gfw3.pdf"
+    },
+    {
+      "criterion": "Value and warranty",
+      "points": 7,
+      "fact": "$149.99/pair / 100 W RMS = $1.50/W (7); 2-yr warranty (6); 6.5 rounds to 7",
+      "source": "https://modusglobal.com/pages/warranty"
+    }
+  ]
 }
