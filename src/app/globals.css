@@ -445,3 +445,34 @@
   background: linear-gradient(to bottom, var(--brand-band), color-mix(in srgb, var(--brand-band) 92%, black));
   border-bottom: 4px solid var(--brand-accent);
 }
+
+/*
+ * Whole-page maker theme (owner's call 2026-12-17). The product page sets our colour tokens to the
+ * maker's colours on .bfb-brand-page (src/lib/brand-theme.ts). .bfb-brand-keep puts ours back for the
+ * parts that stay Best for Boats: score chips (on a white tile) and maker logo tiles. --bfb-* hold the
+ * site defaults, resolved at the root before any remap.
+ */
+:root {
+  --bfb-paper: var(--color-paper);
+  --bfb-ink: var(--color-ink);
+  --bfb-ink-muted: var(--color-ink-muted);
+  --bfb-navy: var(--color-navy);
+  --bfb-hairline: var(--color-hairline);
+  --bfb-studio: var(--color-studio);
+}
+.bfb-brand-page .bfb-brand-keep {
+  --color-paper: var(--bfb-paper);
+  --color-ink: var(--bfb-ink);
+  --color-ink-muted: var(--bfb-ink-muted);
+  --color-navy: var(--bfb-navy);
+  --color-hairline: var(--bfb-hairline);
+  --color-studio: var(--bfb-studio);
+}
+.bfb-brand-page .bfb-score-tile {
+  background: var(--bfb-paper);
+}
+.bfb-brand-page #score-card {
+  background: var(--brand-surface);
+  border-color: var(--color-hairline);
+  border-top-color: var(--brand-accent);
+}

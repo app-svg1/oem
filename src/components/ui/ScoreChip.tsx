@@ -47,6 +47,9 @@ export function ScoreChip({ score, label = "Score", best = false, size = "md", w
     <span
       className={cx(
         "inline-grid content-center justify-items-start leading-none tabular-nums",
+        // On maker-themed product pages the score keeps our look (globals.css .bfb-brand-keep).
+        "bfb-brand-keep",
+        !best && !dark && "bfb-score-tile",
         pad[size],
         best ? "bg-accent text-on-accent" : dark ? "text-paper" : "text-navy",
         className,

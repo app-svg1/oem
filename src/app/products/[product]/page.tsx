@@ -28,6 +28,7 @@ import {
 import { formatScore, pad2 } from "@/lib/format";
 import { site } from "@/lib/site";
 import type { CSSProperties } from "react";
+import { brandThemeStyle } from "@/lib/brand-theme";
 import type { Category, Product, ProductSource, Spec } from "@/lib/types";
 
 type Params = { product: string };
@@ -118,25 +119,18 @@ export default async function ProductPage({ params }: Props) {
   // free stand-in for its heading type. Everything else stays ours. No theme: the page as it was.
   const theme = brand?.theme;
   const font = theme ? brandFont(theme.type) : null;
-  const onDark = theme?.ink === "#ffffff";
-  const bandStyle = theme
-    ? ({
-        "--brand-band": theme.band,
-        "--brand-ink": theme.ink,
-        "--brand-ink-muted": `color-mix(in srgb, ${theme.ink} 75%, transparent)`,
-        "--brand-accent": theme.accent,
-        "--brand-font": font?.family,
-      } as CSSProperties)
-    : undefined;
+  const bandStyle = theme && font ? brandThemeStyle(theme, font.family) : undefined;
   const brandType: CSSProperties | undefined = theme ? { fontFamily: "var(--brand-font)" } : undefined;
   const upper = theme?.case === "upper" ? "uppercase tracking-[0.01em]" : "";
   const inkText = theme ? "text-(--brand-ink)" : "text-ink";
   const mutedText = theme ? "text-(--brand-ink-muted)" : "text-ink-muted";
-  // Our orange stays on the rank: it is our scoring, not the maker's. The light shade reads on dark bands.
-  const rankOrange = theme && onDark ? "text-accent" : "text-accent-ink";
+  // The rank takes the maker's accent on themed pages (--color-accent-ink is remapped to a readable
+  // shade of it); only the score and the main button keep our orange.
+  const rankOrange = "text-accent-ink";
   const breadcrumbs = (
     <Breadcrumbs
-      tone={theme && onDark ? "dark" : "light"}
+      // On themed pages "light" reads our remapped ink tokens, so it works on dark and light bands.
+      tone="light"
       items={[
         { label: "Rankings", href: "/rankings" },
         { label: `${pad2(department.number)} ${department.name}`, href: deptHref },
@@ -186,7 +180,7 @@ export default async function ProductPage({ params }: Props) {
       <JsonLd data={breadcrumbLd} />
 
       <section
-        className={cx("bg-paper pb-2xl lg:pb-3xl", theme ? cx("overflow-x-clip", font?.variableClass) : "pt-lg")}
+        className={cx("bg-paper pb-2xl lg:pb-3xl", theme ? cx("bfb-brand-page overflow-x-clip", font?.variableClass) : "pt-lg")}
         style={bandStyle}
       >
         <div className="page-container flex flex-col gap-xl lg:gap-2xl">
