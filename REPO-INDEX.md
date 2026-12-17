@@ -8,6 +8,7 @@ The repo `app-svg1/oem` holds two separate projects on two branches. They share 
 
 | Branch | Project | What's in it |
 | --- | --- | --- |
+| 2026-12-17 | Replace ranking sort with smart search | Typing effect (owner's ask): the home search and every ranking Ask bar type out example questions as their placeholder, erase and move to the next (`useTypedExamples` in `src/components/ui`, caret `.bfb-type-caret`); stops on focus or typing, still for reduced motion. Questions live in `content/smart-search-examples.json` (5 for home, 3 per category, via `getSmartSearchExamples`). Also: AI summary split only at real sentence ends. Deployed to production. |
 | 2026-12-17 | Replace ranking sort with smart search | Ranking Ask bar now always gives an AI answer (owner's ask): it asks the AI by itself when typing pauses (850 ms), including "sort by" queries; answers are kept per visit. New prompt: a direct 2–3 sentence answer for that category naming the products that fit, with the banned words spelled out. Summary checks now drop only the failing sentence instead of swapping in generic text (that was why answers felt canned). 160 tests. Deployed to production. |
 | 2026-12-17 | Replace ranking sort with smart search | Home hero search redone smaller and quieter (owner: "too AI vibe-coded, less big and wide"): 560px wide, 52/56px tall, plain frosted glass with a hairline rim, search glyph, small white round arrow button; removed the sparkle, sheen, colour ring and orange "Find the best" button. Deployed to production. |
 | 2026-12-17 | Replace ranking sort with smart search | Home hero search bar restyled in liquid glass (owner's ask): frosted clear pill with bright rim and sheen, white type, sparkle, orange glass orb button, colour ring on focus (`.bfb-hero-glass` in `globals.css`, `SearchField` home variant). Phones get a short placeholder ("Search gear or a problem") instead of a cut-off one. Same form to `/rankings?q=`. Deployed to production. |
@@ -82,6 +83,7 @@ content/                 ALL site data. Pages fill themselves from here.
   problems.json            "Something wrong on board?" rows: {problem, category}
   problem-guides.json      77 owner-reviewed problem guides (phrases, causes, ordered steps -> categories, level diy/pro/safety). Feed the AI search answer
   category-guides.json     One per category: fixes, doesntFix, chooseBy. Feed the AI search answer
+  smart-search-examples.json  Example questions the search bars type out as placeholders: "home" list + 3 per category (no prices, product names or claims)
   library/                 bestfor.boats source documents (JSON, CSV, MD). Not used by any page yet
 design/                  Stitch exports (the visual spec, reference only; nothing ships)
   index.html, rankings.html, batteries-and-power.html, featured-list.html,

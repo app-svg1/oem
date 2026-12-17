@@ -265,3 +265,12 @@ export function getCategoryGuides(): CategoryGuide[] {
   if (!fs.existsSync(path.join(CONTENT_DIR, "category-guides.json"))) return [];
   return readJson<CategoryGuide[]>("category-guides.json");
 }
+
+type SmartSearchExamples = { home: string[]; categories: Record<string, string[]> };
+
+/** Example questions the smart search bars type out as their placeholder (content/smart-search-examples.json). */
+export function getSmartSearchExamples(categorySlug?: string): string[] {
+  if (!fs.existsSync(path.join(CONTENT_DIR, "smart-search-examples.json"))) return [];
+  const all = readJson<SmartSearchExamples>("smart-search-examples.json");
+  return categorySlug ? (all.categories[categorySlug] ?? []) : all.home;
+}

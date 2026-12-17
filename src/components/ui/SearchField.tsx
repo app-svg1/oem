@@ -5,6 +5,7 @@ import { useId, useRef, useState, type FormEvent } from "react";
 import { askHref } from "@/components/search/ask-rule";
 import { cx } from "./cx";
 import { SearchIcon } from "./icons";
+import { useTypedExamples } from "./useTypedExamples";
 
 /** One thing the keyword results on /rankings?q= can link to. Served as /search-index.json (buildSearchIndex() in "@/lib/search"). */
 export type SearchItem = {
@@ -32,6 +33,8 @@ export type SearchFieldProps = {
   /** Accessible name for the query input. Default: the placeholder's question. */
   label?: string;
   className?: string;
+  /** Home only: example questions typed out as the placeholder (content/smart-search-examples.json). */
+  examples?: string[];
 };
 
 /** Field classes from the exports. */
@@ -51,6 +54,7 @@ export function SearchField({
   id,
   label,
   className,
+  examples = [],
 }: SearchFieldProps) {
   const home = variant === "home";
   const router = useRouter();
@@ -61,6 +65,9 @@ export function SearchField({
 
   const [query, setQuery] = useState(defaultQuery);
   const inputRef = useRef<HTMLInputElement>(null);
+  const [focused, setFocused] = useState(false);
+  const typed = useTypedExamples(home ? examples : [], focused || !!query);
+  const showTyped = home && examples.length > 0 && !focused;
 
   function onSubmit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
@@ -83,6 +90,8 @@ export function SearchField({
       placeholder={home ? undefined : placeholderText}
       value={query}
       onChange={(e) => setQuery(e.target.value)}
+      onFocus={() => setFocused(true)}
+      onBlur={() => setFocused(false)}
       // 16px minimum on phones: iOS zooms the page into any input set smaller than 16px.
       className={cx(
         inputClasses,
@@ -112,8 +121,17 @@ export function SearchField({
           <div className="relative h-full min-w-0 flex-1">
             {!query && (
               <span aria-hidden="true" className="pointer-events-none absolute inset-0 flex items-center overflow-hidden font-body text-[16px] whitespace-nowrap text-white/60">
-                <span className="truncate sm:hidden">{placeholder ?? "Search gear or a problem"}</span>
-                <span className="truncate max-sm:hidden">{placeholderText}</span>
+                {showTyped ? (
+                  <span className="truncate">
+                    {typed.text}
+                    {typed.typing && <span className="bfb-type-caret" />}
+                  </span>
+                ) : (
+                  <>
+                    <span className="truncate sm:hidden">{placeholder ?? "Search gear or a problem"}</span>
+                    <span className="truncate max-sm:hidden">{placeholderText}</span>
+                  </>
+                )}
               </span>
             )}
             {queryInput}

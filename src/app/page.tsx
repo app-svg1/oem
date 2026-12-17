@@ -26,6 +26,7 @@ import {
   getHomeHero,
   getProducts,
   getPros,
+  getSmartSearchExamples,
   getRankedProducts,
 } from "@/lib/content";
 import { listYourShop, site } from "@/lib/site";
@@ -225,7 +226,7 @@ export default function Home() {
               <span className="sm:block">The right pro to install it.</span>
             </h1>
             <div className="bfb-rise relative z-20 mt-lg w-full max-w-[560px] text-left md:mt-xl" style={{ "--rise-delay": "380ms" } as CSSProperties}>
-              <SearchField variant="home" id="home-search" />
+              <SearchField variant="home" id="home-search" examples={getSmartSearchExamples()} />
             </div>
             {/* Real counts only: tested products and pros appear once there are some. */}
             <ul

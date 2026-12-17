@@ -193,7 +193,7 @@ export function checkRankAnswer(
   // Keep every sentence that passes the checks; drop only the ones that don't.
   const said = typeof r.summary === "string" ? cut(r.summary, MAX_SUMMARY) : "";
   // Split only where a sentence ends and a new one starts, so "1.5 ft" or "No. 2" stay whole.
-  const sentences = said.split(/(?<=[.!?])\s+(?=[A-Z0-9"“'(])/).map((x) => x.trim()).filter(Boolean);
+  const sentences = said.split(/(?<=[.!?])\s+(?=[A-Z"“'(])/).map((x) => x.trim()).filter(Boolean);
   const kept = sentences.filter((x) => safe(x, catalogText));
   if (kept.length < sentences.length) {
     clean = false;

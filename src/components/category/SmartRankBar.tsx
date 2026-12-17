@@ -1,8 +1,9 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useRef, useState } from "react";
+import { useRef, useState } from "react";
 import { cx } from "@/components/ui/cx";
+import { useTypedExamples } from "@/components/ui/useTypedExamples";
 
 export type SmartState =
   | { status: "idle" }
@@ -56,18 +57,10 @@ export function SmartRankBar({
   categoryName,
 }: Props) {
   const input = useRef<HTMLInputElement>(null);
-  const [hint, setHint] = useState(0);
+  const [focused, setFocused] = useState(false);
   const thinking = ai.status === "thinking";
-
-  // Rotate the example in the placeholder while the bar is empty.
-  useEffect(() => {
-    if (query || examples.length < 2) return;
-    const t = setInterval(
-      () => setHint((h) => (h + 1) % examples.length),
-      3200,
-    );
-    return () => clearInterval(t);
-  }, [query, examples.length]);
+  // Example questions typed out in the empty bar; they stop while the visitor is in the field.
+  const typed = useTypedExamples(examples, focused || !!query);
 
   return (
     <div className="bfb-smart mt-lg flex flex-col gap-sm">
@@ -97,18 +90,27 @@ export function SmartRankBar({
           <label htmlFor="smart-rank" className="sr-only">
             Ask this ranking
           </label>
-          <input
-            ref={input}
-            id="smart-rank"
-            type="search"
-            enterKeyHint="search"
-            autoComplete="off"
-            maxLength={200}
-            value={query}
-            onChange={(e) => onQuery(e.target.value)}
-            placeholder={`Ask: “${examples[hint] ?? "what matters to you"}”`}
-            className="min-w-0 flex-1 bg-transparent font-body text-[16px] leading-none text-ink outline-none placeholder:text-ink-muted/80 lg:text-[17px]"
-          />
+          <div className="relative flex min-w-0 flex-1 items-center self-stretch">
+            {!query && (
+              <span aria-hidden="true" className="pointer-events-none absolute inset-0 flex items-center overflow-hidden font-body text-[16px] whitespace-nowrap text-ink-muted lg:text-[17px]">
+                {focused ? "Ask anything about these" : typed.text}
+                {!focused && typed.typing && <span className="bfb-type-caret" />}
+              </span>
+            )}
+            <input
+              ref={input}
+              id="smart-rank"
+              type="search"
+              enterKeyHint="search"
+              autoComplete="off"
+              maxLength={200}
+              value={query}
+              onChange={(e) => onQuery(e.target.value)}
+              onFocus={() => setFocused(true)}
+              onBlur={() => setFocused(false)}
+              className="relative w-full min-w-0 bg-transparent font-body text-[16px] leading-none text-ink outline-none lg:text-[17px]"
+            />
+          </div>
           {query && (
             <button
               type="button"

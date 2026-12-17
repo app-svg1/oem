@@ -19,6 +19,7 @@ import {
   getDepartment,
   getFieldStudiesForCategory,
   getProductsForCategory,
+  getSmartSearchExamples,
   getProsForCategory,
 } from "@/lib/content";
 import { formatDate, pad2, plural } from "@/lib/format";
@@ -175,6 +176,7 @@ export default async function CategoryRankingPage({ params }: Props) {
             label={`${category.name}, ranked`}
             category={category.slug}
             categoryName={category.name}
+            askExamples={getSmartSearchExamples(category.slug)}
           />
         )}
 

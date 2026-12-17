@@ -24,6 +24,8 @@ export type RankingBoardProps = {
   category: string;
   /** Category name as shown, e.g. "Anchors". */
   categoryName: string;
+  /** Example questions the Ask bar types out (content/smart-search-examples.json). */
+  askExamples?: string[];
 };
 
 /**
@@ -41,6 +43,7 @@ export function RankingBoard({
   label,
   category,
   categoryName,
+  askExamples = [],
 }: RankingBoardProps) {
   const [query, setQuery] = useState("");
   const [ai, setAi] = useState<SmartState>({ status: "idle" });
@@ -174,16 +177,10 @@ export function RankingBoard({
     }
   };
 
-  const examples = useMemo(() => {
-    const ex: string[] = [];
-    const heavy = [...criteria].sort((a, b) => b.weight - a.weight);
-    if (heavy[0]) ex.push(`best ${heavy[0].name.toLowerCase()}`);
-    const brand = items.find((p) => p.brand)?.brand;
-    if (heavy[1]) ex.push(`sort by ${heavy[1].name.toLowerCase()}`);
-    if (brand) ex.push(brand);
-    ex.push("which is easiest to install?");
-    return ex;
-  }, [criteria, items]);
+  const examples = useMemo(
+    () => (askExamples.length ? askExamples : [`Which has the best ${(criteria[0]?.name ?? "score").toLowerCase()}?`]),
+    [askExamples, criteria],
+  );
 
   return (
     <div className="flex flex-col">

@@ -1047,3 +1047,25 @@ html {
   }
 }
 
+
+/* Typing caret for the smart search bars' example questions (useTypedExamples). */
+.bfb-type-caret {
+  display: inline-block;
+  width: 1.5px;
+  height: 1.1em;
+  margin-left: 2px;
+  vertical-align: -0.15em;
+  background: currentColor;
+  opacity: 0.7;
+  animation: bfb-caret 1s steps(1) infinite;
+}
+@keyframes bfb-caret {
+  50% {
+    opacity: 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .bfb-type-caret {
+    display: none;
+  }
+}

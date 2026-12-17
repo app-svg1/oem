@@ -1,0 +1,247 @@
+{
+ "_note": "Example questions the smart search bars type out as their placeholder. Plain boater questions only: no prices, no product names, no claims.",
+ "home": [
+  "My boat is hazy",
+  "Best bilge pump for a center console",
+  "Battery dies overnight",
+  "Which anchor holds in mud?",
+  "Lithium battery for a trolling motor"
+ ],
+ "categories": {
+  "lithium-batteries": [
+   "Which one runs a 36V trolling motor all day?",
+   "Best for a house bank on a sailboat",
+   "Which handles summer heat best?"
+  ],
+  "shore-power-cords": [
+   "Which cord runs coolest at the plug?",
+   "Best for a 30 amp marina hookup",
+   "Which holds up to salt and sun?"
+  ],
+  "switches-and-outlets": [
+   "Which switch is most waterproof?",
+   "Best USB outlet for the helm",
+   "Which is easiest to wire in?"
+  ],
+  "marine-wire": [
+   "Which wire is true to its gauge?",
+   "Best for wiring a bilge pump",
+   "Which resists corrosion best?"
+  ],
+  "wire-management": [
+   "Which holds cables tightest?",
+   "Best for an open center console",
+   "Which lasts in full sun?"
+  ],
+  "navigation-lights": [
+   "Which is most visible at night?",
+   "Best for a small bowrider",
+   "Which won't cause radio noise?"
+  ],
+  "spotlights-and-floodlights": [
+   "Which reaches farthest at night?",
+   "Best for spotting markers in a channel",
+   "Which is easiest to mount and aim?"
+  ],
+  "underwater-lights": [
+   "Which is brightest in the water?",
+   "Best for a center console transom",
+   "Which resists growth and corrosion?"
+  ],
+  "compasses": [
+   "Which compass is easiest to read?",
+   "Best for a small center console",
+   "Which holds up to sun and salt?"
+  ],
+  "marine-speakers": [
+   "Which sounds best at speed?",
+   "Best speakers for a wake boat",
+   "Which survive spray and sun?"
+  ],
+  "marine-stereos": [
+   "Which screen is easiest to read in sun?",
+   "Best stereo with Bluetooth and phone control",
+   "Which draws the least battery?"
+  ],
+  "marine-amplifiers": [
+   "Which amp has the most real power?",
+   "Best for a tower speaker setup",
+   "Which runs coolest?"
+  ],
+  "electronics-mounts": [
+   "Which mount holds a big screen steady?",
+   "Best cable seal for a dry deck",
+   "Which is easiest to install?"
+  ],
+  "propellers": [
+   "Which gives the best hole shot?",
+   "Best prop for cruising efficiency",
+   "Which grips best in tight turns?"
+  ],
+  "trim-tabs": [
+   "Which levels the boat fastest?",
+   "Best tabs for a 22 ft bay boat",
+   "Which is easiest to install?"
+  ],
+  "anodes": [
+   "Which gives the most protection in salt water?",
+   "Best anodes for an outboard in salt water",
+   "Which wears most evenly?"
+  ],
+  "steering-and-controls": [
+   "Which steering feels smoothest?",
+   "Best for a trolling motor setup",
+   "Which holds up in salt water?"
+  ],
+  "engine-parts": [
+   "Which parts match the original best?",
+   "Best for finding the right part number",
+   "Which last longest?"
+  ],
+  "bilge-pumps": [
+   "Which pump moves the most water?",
+   "Best for a 22 ft center console",
+   "Which handles debris best?"
+  ],
+  "livewell-pumps": [
+   "Which keeps bait alive best?",
+   "Best pump that primes while running",
+   "Which is quietest?"
+  ],
+  "washdown-pumps": [
+   "Which has the strongest pressure?",
+   "Best for washing down fish blood",
+   "Which draws the least power?"
+  ],
+  "marine-toilets": [
+   "Which toilet controls odor best?",
+   "Best for a small cabin cruiser",
+   "Which uses the least water?"
+  ],
+  "utility-pumps": [
+   "Which self-primes best?",
+   "Best pump for draining a cockpit",
+   "Which is easiest to service?"
+  ],
+  "plumbing-parts": [
+   "Which seacock seals best?",
+   "Best thru-hull for salt water",
+   "Which is easiest to fit?"
+  ],
+  "blowers": [
+   "Which blower moves the most air?",
+   "Best for an inboard engine bay",
+   "Which draws the least power?"
+  ],
+  "life-jackets": [
+   "Which is coolest on hot days?",
+   "Best life jacket for kids",
+   "Which is easiest to put on?"
+  ],
+  "inflatable-pfds": [
+   "Which is most comfortable all day?",
+   "Best inflatable for offshore fishing",
+   "Which is least likely to go off by accident?"
+  ],
+  "life-rafts": [
+   "Which raft deploys fastest?",
+   "Best raft for 4 people offshore",
+   "Which is most stable to board?"
+  ],
+  "immersion-suits": [
+   "Which suit is warmest?",
+   "Best for cold water offshore",
+   "Which is easiest to see in a rescue?"
+  ],
+  "towables": [
+   "Which tube rides most stable?",
+   "Best towable for young kids",
+   "Which has the best handles?"
+  ],
+  "fenders": [
+   "Which fender cushions best?",
+   "Best fenders for a 30 ft boat",
+   "Which won't mark the hull?"
+  ],
+  "dock-bumpers": [
+   "Which bumper protects best?",
+   "Best for a concrete dock",
+   "Which is easiest to install?"
+  ],
+  "dock-lights": [
+   "Which light runs longest at night?",
+   "Best solar dock lights",
+   "Which is brightest?"
+  ],
+  "anchors": [
+   "Which anchor sets fastest?",
+   "Best anchor for mud and sand",
+   "Which holds best in wind?"
+  ],
+  "anchor-chain-and-rode": [
+   "Which chain is strongest?",
+   "Best rode for my windlass",
+   "Which resists rust best?"
+  ],
+  "boat-soaps": [
+   "Which soap is safe on ceramic coatings?",
+   "Best soap for a quick freshwater rinse",
+   "Which rinses without spots?"
+  ],
+  "boat-cleaners": [
+   "Which removes waterline stains best?",
+   "Best cleaner for non-skid decks",
+   "Which is safe on gelcoat?"
+  ],
+  "ceramic-coatings": [
+   "Which coating lasts longest?",
+   "Best ceramic for an older gelcoat",
+   "Which is easiest to apply?"
+  ],
+  "polishers-and-compounds": [
+   "Which compound cuts oxidation fastest?",
+   "Best polisher for a beginner",
+   "Which leaves the best finish?"
+  ],
+  "marine-varnish": [
+   "Which varnish lasts longest in sun?",
+   "Best for teak on a center console",
+   "Which builds fastest per coat?"
+  ],
+  "odor-control": [
+   "Which kills mildew smell best?",
+   "Best for a closed-up cabin",
+   "Which lasts longest?"
+  ],
+  "deck-hatches": [
+   "Which hatch stays driest?",
+   "Best hatch for a fishing boat deck",
+   "Which has the strongest hinges?"
+  ],
+  "t-tops-and-towers": [
+   "Which T-top is stiffest?",
+   "Best for a 24 ft center console",
+   "Which has the best welds and finish?"
+  ],
+  "flagpoles-and-deck-accessories": [
+   "Which holds tightest underway?",
+   "Best flagpole for a T-top",
+   "Which lasts in sun and salt?"
+  ],
+  "boatbuilding-panels": [
+   "Which panel is strongest for its weight?",
+   "Best for replacing a rotten deck",
+   "Which is easiest to work with?"
+  ],
+  "trailer-winches": [
+   "Which winch pulls easiest?",
+   "Best winch for a 20 ft boat",
+   "Which resists rust best?"
+  ],
+  "hand-tools": [
+   "Which tools resist rust best?",
+   "Best tools to keep on board",
+   "Which have the best grip?"
+  ]
+ }
+}
