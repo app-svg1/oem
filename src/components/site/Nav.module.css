@@ -78,18 +78,6 @@
     radial-gradient(90% 120% at 18% -30%, rgb(255 255 255 / 0.45), transparent 50%),
     radial-gradient(60% 90% at 92% 130%, rgb(255 255 255 / 0.18), transparent 60%);
 }
-/* Sheets and dropdowns: the same glass, a little thicker so lists stay readable. */
-.liquidThick {
-  -webkit-backdrop-filter: blur(26px) saturate(190%) brightness(1.05);
-  backdrop-filter: blur(26px) saturate(190%) brightness(1.05);
-  backdrop-filter: url(#bfb-liquid-lens) blur(22px) saturate(200%) brightness(1.05);
-}
-.liquidThick[data-tone="light"] {
-  --tint-a: 0.62;
-}
-.liquidThick[data-tone="dark"] {
-  --tint-a: 0.6;
-}
 /* The active tab in the dock sits in a small glass bubble. */
 .bubble[data-tone="light"] {
   background: rgb(255 255 255 / 0.5);
@@ -102,14 +90,6 @@
   box-shadow:
     inset 0 1px 1px rgb(255 255 255 / 0.35),
     0 2px 8px -2px rgb(0 0 0 / 0.4);
-}
-.tile[data-tone="light"] {
-  background: rgb(255 255 255 / 0.45);
-  box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.9), 0 0 0 1px rgb(12 30 36 / 0.06);
-}
-.tile[data-tone="dark"] {
-  background: rgb(255 255 255 / 0.07);
-  box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.18), 0 0 0 1px rgb(255 255 255 / 0.06);
 }
 @media (prefers-reduced-transparency: reduce) {
   .liquid {

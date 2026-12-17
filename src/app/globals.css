@@ -1016,13 +1016,18 @@
 }
 
 /* The nav floats over the page (Nav.tsx): the first section's own background runs up under it, and phones leave room
-   at the bottom for the dock. --nav-space and --nav-bottom-space are set by the nav (0 on the home page's video hero). */
+   at the bottom for the dock (inside the footer). --nav-space and --nav-bottom-space are set by the nav (0 on the home page's video hero). */
 html[data-nav-float] main > :nth-child(1 of :not(script, style, link, template)) {
   border-top: var(--nav-space, 0px) solid transparent;
 }
 html[data-nav-float] .bfb-brand-band::before {
   top: calc(-1 * var(--nav-space, 0px));
 }
-html[data-nav-float] body {
-  padding-bottom: var(--nav-bottom-space, 0px);
+/* Room for the phone dock goes inside the navy footer (not under the body), so nothing white shows below it behind
+   Safari's see-through toolbar. html is navy so overscroll past the footer stays navy too. */
+html[data-nav-float] body > footer {
+  border-bottom: var(--nav-bottom-space, 0px) solid var(--color-navy);
+}
+html {
+  background-color: var(--color-navy);
 }
