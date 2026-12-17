@@ -3,7 +3,6 @@
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { cx } from "@/components/ui/cx";
-import type { RankCriterion } from "./ranking-data";
 
 export type SmartState =
   | { status: "idle" }
@@ -13,16 +12,10 @@ export type SmartState =
   | { status: "offline" };
 
 type Props = {
-  criteria: RankCriterion[];
   query: string;
   onQuery: (q: string) => void;
   onSubmit: () => void;
   onClear: () => void;
-  /** Sort chosen by a chip (no query): -1 overall, else criterion index. */
-  chipSort: number;
-  onChip: (i: number) => void;
-  /** The sort in force now, from the chip, the words or the AI. */
-  activeSort: number;
   ai: SmartState;
   /** One line from the instant matcher, shown until the AI answers. */
   instant: string | null;
@@ -50,17 +43,13 @@ function Sparkle({ className }: { className?: string }) {
 /**
  * The glass "Ask this ranking" bar that replaced the Sort by chips (owner's call 2026-12-17).
  * Typing re-sorts and filters at once from our own data; Return (or the arrow) asks the AI, which
- * can only pick a sort and products from this ranking. The criteria stay one tap away as chips.
+ * can only pick a sort and products from this ranking. To sort by one criterion, type it ("sort by endurance"); there are no filter chips (owner's call).
  */
 export function SmartRankBar({
-  criteria,
   query,
   onQuery,
   onSubmit,
   onClear,
-  chipSort,
-  onChip,
-  activeSort,
   ai,
   instant,
   examples,
@@ -79,12 +68,6 @@ export function SmartRankBar({
     );
     return () => clearInterval(t);
   }, [query, examples.length]);
-
-  const chip = (on: boolean) =>
-    cx(
-      "bfb-glass-chip inline-flex min-h-11 flex-none items-center gap-1 rounded-full px-md font-body text-[14px] leading-none font-semibold whitespace-nowrap snap-start",
-      on && "is-on",
-    );
 
   return (
     <div className="bfb-smart mt-lg flex flex-col gap-sm">
@@ -167,38 +150,6 @@ export function SmartRankBar({
           </button>
         </div>
       </form>
-
-      {/* The criteria, one tap away (they were the Sort by chips). */}
-      <div className="flex flex-col gap-xs max-lg:-mr-5 max-lg:md:-mr-10">
-        <div
-          role="group"
-          aria-label="Or sort by"
-          className="bfb-no-scrollbar -my-1 -ml-1 flex snap-x snap-proximity gap-sm overflow-x-auto p-1 max-lg:pr-5 max-lg:md:pr-10"
-        >
-          <button
-            type="button"
-            aria-pressed={!query && chipSort < 0}
-            onClick={() => onChip(-1)}
-            className={chip(query ? activeSort < 0 : chipSort < 0)}
-          >
-            Overall score
-          </button>
-          {criteria.map((c, i) => (
-            <button
-              key={c.name}
-              type="button"
-              aria-pressed={!query && chipSort === i}
-              onClick={() => onChip(i)}
-              className={chip(activeSort === i)}
-            >
-              {c.name}
-              <span className="bfb-chip-w font-medium tabular-nums">
-                {c.weight}%<span className="sr-only"> of the score</span>
-              </span>
-            </button>
-          ))}
-        </div>
-      </div>
 
       {/* What the bar did: the instant line, then the AI summary. */}
       <div aria-live="polite" className="min-h-0 lg:max-w-[820px]">

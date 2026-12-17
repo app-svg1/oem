@@ -30,7 +30,7 @@ export type RankingBoardProps = {
  * The category ranking from prototypes/5-category.html, with the smart bar (SmartRankBar) in place of
  * the old "Sort by" label (owner's call 2026-12-17). Typing sorts and filters at once from our own data
  * (src/lib/rank-search/local.ts); Return asks the AI (/api/rank-search), which may only choose a sort
- * and pick products from this list, with a short reason each. The criteria chips stay one tap away.
+ * and pick products from this list, with a short reason each. No filter chips (owner's call): type "sort by <criterion>".
  * Rows: rank ("#1"; ties share a place and say "Tied"), studio photo, logo or brand, name, the AI's
  * reason when there is one, "why it ranks", a 0–10 bar with a dotted median line and the score chip.
  * Ranks and order always come from our scores, never from the AI. Server-rendered in the overall order.
@@ -42,7 +42,6 @@ export function RankingBoard({
   category,
   categoryName,
 }: RankingBoardProps) {
-  const [chipSort, setChipSort] = useState(-1); // -1 = weighted score
   const [query, setQuery] = useState("");
   const [ai, setAi] = useState<SmartState>({ status: "idle" });
   const [aiAnswer, setAiAnswer] = useState<{
@@ -65,7 +64,7 @@ export function RankingBoard({
   // The AI answer counts only while the words it answered are still in the bar.
   const answer = aiAnswer && aiAnswer.q === q ? aiAnswer : null;
 
-  const sortBy = answer ? answer.sort : local ? local.sort : chipSort;
+  const sortBy = answer ? answer.sort : local ? local.sort : -1; // -1 = weighted score
   // Which products fit: the AI's picks (unless it picked them all), else the words that matched.
   const allPicked = answer && answer.picks.length >= items.length;
   const fit: Set<string> | null = answer
@@ -190,7 +189,6 @@ export function RankingBoard({
   return (
     <div className="flex flex-col">
       <SmartRankBar
-        criteria={criteria}
         categoryName={categoryName}
         query={query}
         onQuery={(v) => {
@@ -215,18 +213,6 @@ export function RankingBoard({
             setQuery("");
             setListQuery("");
             setAiAnswer(null);
-          });
-        }}
-        chipSort={chipSort}
-        activeSort={sortBy}
-        onChip={(i) => {
-          pending.current?.abort();
-          setAi({ status: "idle" });
-          animate(() => {
-            setQuery("");
-            setListQuery("");
-            setAiAnswer(null);
-            setChipSort(i);
           });
         }}
         ai={ai}
@@ -254,28 +240,14 @@ export function RankingBoard({
           {ai.status !== "answer" && (
             <p className="mt-1.5 max-w-[40rem] font-body text-[15px] leading-[1.45] text-ink-muted">
               {local?.unsupported === "price"
-                ? "We don't list prices yet. Try what matters most to you instead, or tap a criterion below."
-                : "Try other words, like what the boat is or what you need it to do, or tap a criterion."}
+                ? "We don't list prices yet. Try what matters most to you instead."
+                : `Try other words, like what the boat is or what you need it to do, or “sort by ${criteria[0]?.name.toLowerCase() ?? "score"}”.`}
             </p>
           )}
           <div className="mt-md flex flex-wrap gap-sm">
-            {examples.slice(0, 3).map((ex) => (
-              <button
-                key={ex}
-                type="button"
-                className="bfb-glass-chip inline-flex min-h-11 items-center rounded-full px-md font-body text-[14px] font-semibold"
-                onClick={() => {
-                  setQuery(ex);
-                  animate(() => setListQuery(ex));
-                  void ask(ex);
-                }}
-              >
-                {ex}
-              </button>
-            ))}
             <Link
               href={`/rankings?q=${encodeURIComponent(q)}`}
-              className="inline-flex min-h-11 items-center px-sm font-body text-[14px] font-semibold text-accent-ink underline underline-offset-2"
+              className="inline-flex min-h-11 items-center font-body text-[14px] font-semibold text-accent-ink underline underline-offset-2"
             >
               Search the whole site
             </Link>
@@ -302,7 +274,7 @@ export function RankingBoard({
             type="button"
             aria-expanded={showOthers}
             onClick={() => animate(() => setShowOthers((v) => !v))}
-            className="bfb-glass-chip inline-flex min-h-11 items-center gap-2 rounded-full px-md font-body text-[14px] font-semibold"
+            className="inline-flex min-h-11 items-center gap-2 font-body text-[14px] font-semibold text-ink underline underline-offset-4"
           >
             {showOthers ? "Hide" : "Show"} the other {others.length} in this
             ranking
