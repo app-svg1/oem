@@ -292,7 +292,9 @@ export function Nav() {
       </div>
 
       {/* ---------- Phones: liquid glass dock ---------- */}
-      <div className="pointer-events-none fixed inset-x-0 bottom-0 z-50 px-3 pb-[max(12px,env(safe-area-inset-bottom))] *:pointer-events-auto lg:hidden">
+      {/* Floats 12px above the screen edge and never touches it: iOS Safari 26 paints the background of any fixed
+          element touching the bottom edge into its toolbar area (a white band); this way the page shows there instead. */}
+      <div className="pointer-events-none fixed inset-x-3 bottom-[max(12px,env(safe-area-inset-bottom))] z-50 *:pointer-events-auto lg:hidden">
         <div ref={dockRef} data-tone={dock.tone} style={tint(dock.tint)} className={cx(s.liquid, s.dock, "mx-auto max-w-[480px] rounded-[30px]")}>
           <nav aria-label="Primary" className="relative z-[2] grid h-[66px] grid-cols-4 gap-[2px] p-[5px]">
             {mainNav.map((item) => {
