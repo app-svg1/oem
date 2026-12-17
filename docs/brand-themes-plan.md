@@ -97,7 +97,7 @@ How to make it original:
 | --- | --- | --- |
 | `glows` | up to 5 glows: position, size, strength | Fusion: five stage-light spots; Recmar: one wide wash from the top |
 | `headerGlow` | where the light sits behind the header | Gtechniq and Fusion: behind the logo on the left |
-| `edge` | how the header ends: `glow-line`, `double`, `wave`, `angle` | Gtechniq: slanted cut; Kanberra: wave; Recmar: double line |
+| `edge` | how the header ends: `glow-line`, `double`, `wave`, `angle` (the page leaves extra room under the text for the slant) | Gtechniq: slanted cut; Kanberra: wave; Recmar: double line |
 | `rule` | the mark under section headings: `bar`, `dots`, `double`, `slash` | Gtechniq: slash; Kanberra and Fusion: dots; Recmar: double |
 | `panel` | `glass`, `outline`, `top-edge` | Gtechniq: bold top edge; Kanberra and Recmar: outline |
 | `radius` | panel corners, 0 to 24 px | Recmar 2 (machined), Kanberra 22 (soft) |
