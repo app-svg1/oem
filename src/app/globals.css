@@ -441,6 +441,7 @@
   --bfb-navy: var(--color-navy);
   --bfb-hairline: var(--color-hairline);
   --bfb-studio: var(--color-studio);
+  --bfb-accent-ink: var(--color-accent-ink);
 }
 .bfb-brand-page {
   position: relative;
@@ -716,4 +717,37 @@
 }
 .bfb-brand-page[data-motif-place="side"]::before {
   mask-image: var(--brand-motif), linear-gradient(to left, #000 0, rgb(0 0 0 / 0.6) 30%, transparent 60%);
+}
+
+/*
+ * Category ranking cards in the maker's colours (owner's calls 2026-12-17: the maker's colour fill and
+ * its own background drawing, no accent glow; rank number and score stay ours; maker name stays text).
+ * Each themed <li> is also a .bfb-brand-page, so the token remap, photo spotlight, score bar and
+ * orange-ring rules above apply; the page glows are switched off here.
+ */
+.bfb-rank-card {
+  border-radius: var(--brand-radius);
+  color: var(--brand-ink);
+  background-color: var(--brand-band);
+  background-image: linear-gradient(120deg, var(--brand-deep), var(--brand-band) 70%);
+  box-shadow: inset 0 -2px 0 var(--brand-accent);
+}
+/* The maker's own drawing (scripts/motifs/<slug>.mjs) across the whole card, a little stronger than on the page. */
+.bfb-rank-card::before {
+  opacity: calc(var(--brand-motif-opacity) * 1.6);
+  mask-image: var(--brand-motif);
+  mask-size: calc(var(--brand-motif-size) * 0.6);
+  mask-repeat: repeat;
+  mask-position: 0 0;
+  mask-composite: add;
+}
+/* No glows on cards: score bars stay flat in the accent. */
+.bfb-rank-card .bg-navy {
+  box-shadow: none;
+}
+/* The photo spotlight sits on the card with small corners and no edge. */
+.bfb-rank-card .bg-studio {
+  border-radius: 6px;
+  box-shadow: none;
+  border: 0;
 }

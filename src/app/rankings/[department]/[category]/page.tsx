@@ -10,8 +10,10 @@ import { UnrankedRows } from "@/components/category/UnrankedRows";
 import { CategoryHeader } from "@/components/category-product/CategoryHeader";
 import { inSentence } from "@/components/category-product/text";
 import { EmptyState, JsonLd, ListHeader, testedScore } from "@/components/ui";
+import { rankCardTheme } from "@/lib/brand-theme";
 import {
   categoryHref,
+  getBrand,
   getCategories,
   getCategory,
   getDepartment,
@@ -73,7 +75,13 @@ export default async function CategoryRankingPage({ params }: Props) {
 
   const products = getProductsForCategory(category.slug);
   // Ranked = a real score with a breakdown on every criterion; the rest say "Not yet ranked".
-  const { ranked, unranked } = buildRanking(category, products);
+  const { ranked: rankedPlain, unranked } = buildRanking(category, products);
+  // Each card takes a light version of its maker's theme; makers without a theme keep our plain row.
+  const ranked = rankedPlain.map((r) => {
+    const brand = getBrand(r.brand);
+    if (!brand?.theme) return r;
+    return { ...r, card: rankCardTheme(brand.theme, brand.slug) };
+  });
   const pros = getProsForCategory(category.slug);
   const studies = getFieldStudiesForCategory(category.slug);
   const name = inSentence(category.name);

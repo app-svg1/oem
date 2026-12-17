@@ -1,3 +1,4 @@
+import type { RankCardTheme } from "@/lib/brand-theme";
 import type { Category, Product } from "@/lib/types";
 
 /**
@@ -21,6 +22,8 @@ export type RankItem = {
    * or null when it is not above the median on any criterion.
    */
   why: number | null;
+  /** The maker's card colours, when the maker has a theme (content/themes/<slug>.json). Added by the page. */
+  card?: RankCardTheme;
 };
 
 export type RankCriterion = { name: string; weight: number };

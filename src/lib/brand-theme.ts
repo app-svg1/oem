@@ -136,3 +136,25 @@ function lum(hex: string): number {
   });
   return 0.2126 * r + 0.7152 * g + 0.0722 * b;
 }
+
+/**
+ * A light version of the maker's theme for one product card in a category ranking (owner's ask
+ * 2026-12-17: each ranking card in its maker's colourway, like the product page). Same token remap as
+ * the product page, without the maker's stand-in font; the card's CSS is `.bfb-rank-card` in globals.css.
+ * Computed on the server and passed to the client RankingBoard as plain data.
+ */
+export type RankCardTheme = {
+  style: Record<string, string>;
+  light: boolean;
+  nearOrange: boolean;
+  ring: boolean;
+};
+
+export function rankCardTheme(theme: BrandTheme, slug: string): RankCardTheme {
+  return {
+    style: brandThemeStyle(theme, slug, "inherit") as Record<string, string>,
+    light: isLightBand(theme),
+    nearOrange: accentNearOrange(theme),
+    ring: needsOrangeRing(theme),
+  };
+}

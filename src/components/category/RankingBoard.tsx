@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import type { CSSProperties } from "react";
 import { useState } from "react";
 import { Photo, ScoreChip } from "@/components/ui";
 import { cx } from "@/components/ui/cx";
@@ -36,6 +37,10 @@ export function RankingBoard({ criteria, items, label }: RankingBoardProps) {
     sortBy < 0
       ? "Best weighted score first. Bars run from 0 to 10."
       : `Best ${criteria[sortBy].name.toLowerCase()} first: points out of 10 on this one criterion.`;
+
+  // Any maker theme on the list: every row becomes its own card (themed in the maker's colours, the
+  // rest in our plain colours with a hairline), so the list keeps one rhythm.
+  const cards = items.some((p) => p.card);
 
   const chipClass = (on: boolean) =>
     cx(
@@ -78,7 +83,10 @@ export function RankingBoard({ criteria, items, label }: RankingBoardProps) {
         </span>
       </div>
 
-      <ol aria-label={label} className="divide-y divide-hairline border-b border-hairline">
+      <ol
+        aria-label={label}
+        className={cards ? "mt-md flex flex-col gap-sm lg:gap-md" : "divide-y divide-hairline border-b border-hairline"}
+      >
         {list.map((p, i) => {
           const v = values[i];
           const rank = values.indexOf(v) + 1; // competition ranking: 1, 1, 3, 3, 5...
@@ -86,7 +94,18 @@ export function RankingBoard({ criteria, items, label }: RankingBoardProps) {
           const best = v === top;
           const wi = sortBy < 0 ? p.why : sortBy;
           return (
-            <li key={p.slug}>
+            <li
+              key={p.slug}
+              className={cx(
+                p.card && "bfb-brand-page bfb-rank-card overflow-hidden",
+                cards && !p.card && "rounded-[12px] border border-hairline",
+                cards && "px-md lg:px-lg",
+              )}
+              style={p.card?.style as CSSProperties | undefined}
+              data-band={p.card ? (p.card.light ? "light" : "dark") : undefined}
+              data-orange-ring={p.card?.ring ? "" : undefined}
+              data-near-orange={p.card?.nearOrange ? "" : undefined}
+            >
               <Link
                 href={`/products/${p.slug}`}
                 className={cx(
@@ -97,7 +116,7 @@ export function RankingBoard({ criteria, items, label }: RankingBoardProps) {
                 <span
                   className={cx(
                     "col-start-1 row-start-1 font-display text-[30px] leading-[0.9] font-bold tabular-nums lg:text-[44px]",
-                    best ? "text-accent-ink" : "text-ink",
+                    best ? (p.card ? (p.card.light ? "text-(--bfb-accent-ink)" : "text-accent") : "text-accent-ink") : "text-ink",
                   )}
                 >
                   <span className="sr-only">Rank </span>
