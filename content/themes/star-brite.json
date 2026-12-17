@@ -1,0 +1,48 @@
+{
+  "band": "#0e1e3d",
+  "ink": "#ffffff",
+  "accent": "#f4e726",
+  "type": "geometric",
+  "case": "none",
+  "checkedOn": "2026-12-17",
+  "source": "site",
+  "logo": "as-is",
+  "motif": {
+    "family": "custom",
+    "seed": 1973,
+    "density": 1,
+    "opacity": 0.15
+  },
+  "design": {
+    "glows": [
+      {
+        "x": 85,
+        "y": 0,
+        "size": 34,
+        "strength": 24
+      },
+      {
+        "x": 10,
+        "y": 40,
+        "size": 24,
+        "strength": 12
+      },
+      {
+        "x": 90,
+        "y": 85,
+        "size": 30,
+        "strength": 14
+      }
+    ],
+    "headerGlow": {
+      "x": 20,
+      "y": 40,
+      "strength": 32
+    },
+    "edge": "double",
+    "rule": "dots",
+    "panel": "top-edge",
+    "radius": 14,
+    "motifPlace": "full"
+  }
+}

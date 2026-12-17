@@ -1,0 +1,49 @@
+{
+  "band": "#000d1a",
+  "ink": "#ffffff",
+  "accent": "#138fbd",
+  "type": "grotesk",
+  "case": "none",
+  "checkedOn": "2026-12-17",
+  "source": "site",
+  "logo": "as-is",
+  "logoFile": "/brands/zipstiks-band.png",
+  "motif": {
+    "family": "custom",
+    "seed": 8808,
+    "density": 1,
+    "opacity": 0.15
+  },
+  "design": {
+    "glows": [
+      {
+        "x": 100,
+        "y": 0,
+        "size": 44,
+        "strength": 32
+      },
+      {
+        "x": 0,
+        "y": 60,
+        "size": 36,
+        "strength": 20
+      },
+      {
+        "x": 60,
+        "y": 100,
+        "size": 40,
+        "strength": 16
+      }
+    ],
+    "headerGlow": {
+      "x": 26,
+      "y": 40,
+      "strength": 42
+    },
+    "edge": "angle",
+    "rule": "dots",
+    "panel": "outline",
+    "radius": 4,
+    "motifPlace": "full"
+  }
+}

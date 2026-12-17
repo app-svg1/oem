@@ -1,0 +1,49 @@
+{
+  "band": "#000000",
+  "ink": "#ffffff",
+  "accent": "#1e88e5",
+  "type": "condensed",
+  "case": "upper",
+  "checkedOn": "2026-12-17",
+  "source": "site",
+  "logo": "as-is",
+  "logoFile": "/brands/turning-point-band.png",
+  "motif": {
+    "family": "custom",
+    "seed": 3407,
+    "density": 1,
+    "opacity": 0.17
+  },
+  "design": {
+    "glows": [
+      {
+        "x": 60,
+        "y": 0,
+        "size": 56,
+        "strength": 36
+      },
+      {
+        "x": 100,
+        "y": 45,
+        "size": 30,
+        "strength": 18
+      },
+      {
+        "x": 20,
+        "y": 85,
+        "size": 36,
+        "strength": 18
+      }
+    ],
+    "headerGlow": {
+      "x": 28,
+      "y": 45,
+      "strength": 46
+    },
+    "edge": "glow-line",
+    "rule": "slash",
+    "panel": "outline",
+    "radius": 0,
+    "motifPlace": "side"
+  }
+}
