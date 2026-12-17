@@ -128,6 +128,9 @@ export default async function ProductPage({ params }: Props) {
   // 560 px, so the logo still leads the header; the text below keeps its 504 px measure.
   const heroLogoRatio = theme ? logoRatio(pageBrand?.logo) : null;
   const wideLogo = heroLogoRatio !== null && heroLogoRatio > 6;
+  // Square, round and tall logos (narrower than 2:1, e.g. a badge or a tile mark) would hit the height cap at
+  // about 160 px wide, so they get up to 240 px tall on desktop and 144 px on phones, and the name drops a size.
+  const compactLogo = heroLogoRatio !== null && heroLogoRatio < 2;
   const brandType: CSSProperties | undefined = theme ? { fontFamily: "var(--brand-font)" } : undefined;
   const upper = theme?.case === "upper" ? "uppercase tracking-[0.01em]" : "";
   const inkText = theme ? "text-(--brand-ink)" : "text-ink";
@@ -226,7 +229,11 @@ export default async function ProductPage({ params }: Props) {
                     <div
                       className={cx(
                         "bfb-hero-logo relative w-full",
-                        wideLogo ? "max-w-[800px]" : "h-24 max-w-[560px] sm:h-32 lg:h-40",
+                        wideLogo
+                          ? "max-w-[800px]"
+                          : compactLogo
+                            ? "h-36 max-w-[560px] sm:h-48 lg:h-60"
+                            : "h-24 max-w-[560px] sm:h-32 lg:h-40",
                       )}
                       style={wideLogo && heroLogoRatio ? { aspectRatio: String(heroLogoRatio) } : undefined}
                     >
@@ -287,10 +294,11 @@ export default async function ProductPage({ params }: Props) {
                 )}
                 <h1
                   className={cx(
-                    // Wide maker faces (tech) take the smaller size, so long names stay on a few lines.
+                    // Wide maker faces (tech) take the smaller size, so long names stay on a few lines; next to a compact
+                    // (square or round) logo the name drops a size so the logo stays the biggest thing.
                     theme?.type === "tech"
                       ? "font-headline text-headline-lg text-balance break-words max-sm:text-[28px]"
-                      : longName
+                      : longName || compactLogo
                         ? "font-headline text-headline-lg text-balance break-words max-sm:text-[36px]"
                         : "font-display text-display-lg text-balance break-words max-sm:text-[48px]",
                     inkText,
