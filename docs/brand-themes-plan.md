@@ -1,6 +1,16 @@
 # Plan: brand-themed product pages
 
-**For:** a Claude Code session working on `claude/best-for-boats`. **Written:** 2026-12-17. **Status:** plan only. No site code has been changed for this yet.
+**For:** a Claude Code session working on `claude/best-for-boats`. **Written:** 2026-12-17 (updated the same day with the screenshots). **Status:** plan only. No site code has been changed for this yet.
+
+## Files for this job
+
+- **This plan:** `docs/brand-themes-plan.md`. It has the theme for every maker (table and ready-to-merge JSON below).
+- **Screenshots of the makers' sites:** `docs/brand-themes/`.
+  - `contact-sheet-1.jpg` to `contact-sheet-8.jpg`: all 65 sites on 8 images, labelled by brand slug. Start here.
+  - `screenshots/<slug>.jpg`: each site's first screen at 1440×900. `screenshots/<slug>-2.jpg` is one screen further down.
+  - `screenshots/<slug>.json`: what the page's styles say (main colours by area, text colours, fonts, heading font, weight and case, button colours).
+  - The 12 blocked makers have no screenshots (see **How the themes were found**).
+- Open the screenshots when a theme looks off, or to match a maker's mood more closely. They are reference only: never put them on the site.
 
 ## What the owner wants
 
