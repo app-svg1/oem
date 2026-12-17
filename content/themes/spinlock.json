@@ -1,0 +1,43 @@
+{
+  "band": "#1d405e",
+  "ink": "#ffffff",
+  "accent": "#ffd700",
+  "type": "condensed",
+  "case": "upper",
+  "checkedOn": "2026-12-17",
+  "source": "site",
+  "logo": "as-is",
+  "logoFile": "/brands/spinlock-band.svg",
+  "motif": {
+    "family": "custom",
+    "seed": 1984,
+    "density": 1,
+    "opacity": 0.11
+  },
+  "design": {
+    "glows": [
+      {
+        "x": 100,
+        "y": 0,
+        "size": 40,
+        "strength": 24
+      },
+      {
+        "x": 0,
+        "y": 100,
+        "size": 40,
+        "strength": 20
+      }
+    ],
+    "headerGlow": {
+      "x": 90,
+      "y": 10,
+      "strength": 26
+    },
+    "edge": "angle",
+    "rule": "double",
+    "panel": "outline",
+    "radius": 0,
+    "motifPlace": "full"
+  }
+}
