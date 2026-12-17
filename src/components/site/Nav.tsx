@@ -51,7 +51,7 @@ function lumAt(x: number, y: number, skip: HTMLElement | null): number | null {
   return c ? lum(c) : null;
 }
 /** The colour painted at one point (first solid background or gradient stop), ignoring the nav itself. */
-function colorAt(x: number, y: number, skip: HTMLElement | null): RGB | null {
+function colorAt(x: number, y: number, skip: HTMLElement | null, base = false): RGB | null {
   const stack = document.elementsFromPoint(x, y).filter((el) => !skip?.contains(el));
   for (const top of stack) {
     if (top.tagName === "VIDEO") return [12, 30, 36, 1];
@@ -61,7 +61,8 @@ function colorAt(x: number, y: number, skip: HTMLElement | null): RGB | null {
       for (const pseudo of [getComputedStyle(el, "::before"), cs]) {
         const img = pseudo.backgroundImage;
         if (img && img !== "none" && img.includes("gradient")) {
-          const cols = parseColors(img).filter((c) => c[3] > 0.35);
+          // base: use the last gradient layer (the base colour; layers before it are glows painted on top).
+          const cols = parseColors(base ? img.slice(img.lastIndexOf("gradient(")) : img).filter((c) => c[3] > 0.35);
           if (cols.length) return cols[0];
         }
       }
@@ -109,7 +110,7 @@ function useToneUnder(ref: RefObject<HTMLElement | null>, deps: unknown[] = []):
 }
 
 /** Like useToneUnder, but also returns the page colour behind the element, so the glass can pick it up. */
-function useGlassUnder(ref: RefObject<HTMLElement | null>, deps: unknown[] = []): { tone: Tone; tint: string } {
+function useGlassUnder(ref: RefObject<HTMLElement | null>, deps: unknown[] = [], base = false): { tone: Tone; tint: string } {
   const [state, setState] = useState<{ tone: Tone; tint: string }>({ tone: "light", tint: "255 255 255" });
   useEffect(() => {
     let frame = 0;
@@ -122,7 +123,7 @@ function useGlassUnder(ref: RefObject<HTMLElement | null>, deps: unknown[] = [])
       const mid = r.top + r.height / 2;
       const y = mid < space - window.scrollY ? space - window.scrollY + 8 : mid;
       const cols = [0.12, 0.35, 0.5, 0.65, 0.88]
-        .map((f) => colorAt(r.left + r.width * f, y, el))
+        .map((f) => colorAt(r.left + r.width * f, y, el, base))
         .filter((c): c is RGB => c !== null);
       if (!cols.length) return;
       const avg = [0, 1, 2].map((i) => Math.round(cols.reduce((a, c) => a + c[i], 0) / cols.length));
@@ -252,12 +253,22 @@ export function Nav() {
   const pill = useGlassUnder(pillRef, [pathname, wide]);
   const dock = useGlassUnder(dockRef, [pathname, wide]);
   const logoTone = useToneUnder(logoRef, [pathname, wide]);
+  // iOS Safari 26 tints its status bar area from a fixed element touching the top edge, else from the (white) body:
+  // this hairline at the top carries the colour of the page right under it, so the top edge matches the page.
+  const edgeRef = useRef<HTMLDivElement>(null);
+  const edge = useGlassUnder(edgeRef, [pathname, wide], true);
 
   const tint = (t: string) => ({ ["--tint" as string]: t });
 
   return (
     <>
       <LiquidLens />
+      <div
+        ref={edgeRef}
+        aria-hidden="true"
+        className="pointer-events-none fixed inset-x-0 top-0 z-[60] h-px"
+        style={{ backgroundColor: `rgb(${edge.tint})` }}
+      />
 
       {/* ---------- Desktop: liquid glass pill ---------- */}
       <header className="pointer-events-none fixed inset-x-0 top-0 z-50 hidden px-md pt-md lg:block">
@@ -282,7 +293,7 @@ export function Nav() {
       </header>
 
       {/* ---------- Phones: logo on the page (scrolls away) ---------- */}
-      <div className="absolute inset-x-0 top-0 z-40 lg:hidden">
+      <div className="pointer-events-none absolute inset-x-0 top-0 z-40 lg:hidden [&_a]:pointer-events-auto">
         <div className="page-container flex h-16 items-center">
           <Link ref={logoRef} href="/" className={cx("flex items-center transition-colors", logoTone === "dark" || pathname === "/" ? "text-white" : "text-ink")}>
             <Logo className="block h-[24px] w-auto" />
