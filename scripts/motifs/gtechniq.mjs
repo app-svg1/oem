@@ -1,4 +1,4 @@
-// Gtechniq: water beading on a freshly coated surface. Droplets of many sizes, each with a small
+// Gtechniq (marine): water beading off a freshly coated hull. Droplets of many sizes, each with a small
 // highlight arc, gathered in loose clusters. Our own drawing.
 export function draw({ rand, T, density, h }) {
   const { wrap, r } = h;
