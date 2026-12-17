@@ -79,3 +79,9 @@ test("AI summary: only the failing sentence is dropped", () => {
   const r = checkRankAnswer(raw, category, products, "Rule Automatic 1100", "", { brands: ["Rule", "Johnson"] })!;
   assert.equal(r.body.summary, "The Rule Automatic 1100 fits a small center console.");
 });
+
+test("AI summary: decimals don't split sentences", () => {
+  const raw = { sortBy: "overall", picks: [{ slug: "a", reason: "" }], summary: "The Rule Automatic 1100 moves 1100 GPH at 13.6 V. It suits a small boat.", covered: true };
+  const r = checkRankAnswer(raw, category, products, "Rule Automatic 1100 GPH at 13.6 V", "", { brands: ["Rule"] })!;
+  assert.equal(r.body.summary, raw.summary);
+});
