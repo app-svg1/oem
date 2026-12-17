@@ -1,8 +1,8 @@
 {
-  "band": "#0b0b0b",
+  "band": "#011a33",
   "ink": "#ffffff",
-  "accent": "#ff0000",
-  "type": "tech",
+  "accent": "#00abb0",
+  "type": "geometric",
   "case": "none",
   "checkedOn": "2026-12-17",
   "source": "site",
@@ -17,22 +17,28 @@
   "design": {
     "glows": [
       {
-        "x": 15,
-        "y": 4,
-        "size": 40,
-        "strength": 46
+        "x": 12,
+        "y": 3,
+        "size": 42,
+        "strength": 40
       },
       {
         "x": 105,
-        "y": 30,
-        "size": 34,
-        "strength": 22
+        "y": 28,
+        "size": 36,
+        "strength": 24
       },
       {
         "x": -5,
-        "y": 70,
-        "size": 36,
-        "strength": 18
+        "y": 68,
+        "size": 38,
+        "strength": 20
+      },
+      {
+        "x": 90,
+        "y": 98,
+        "size": 34,
+        "strength": 22
       }
     ],
     "headerGlow": {
@@ -40,7 +46,7 @@
       "y": 45,
       "strength": 50
     },
-    "edge": "angle",
+    "edge": "glow-line",
     "rule": "slash",
     "panel": "top-edge",
     "radius": 4,
