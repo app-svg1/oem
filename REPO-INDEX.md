@@ -89,7 +89,7 @@ docs/                    build-plan.md, DESIGN-SYSTEM.md, placeholder-photos.md,
 public/brands/           Makers' own logos (SVG or PNG), one per brand in content/brands.json; <slug>-band.* are cleaned versions for maker-themed pages
 public/themes/           <slug>.svg: each themed maker's own background drawing, made by scripts/make-motif.mjs
 public/video/home/       Hero video: MP4 (1920, 1280), AV1 WebM copies, poster JPEG. Browsers cache /photos and /video 30 days (next.config.ts)
-public/photos/           Photos served by the site (home/, categories/; products/, pros/, field-studies/ when they exist)
+public/photos/           Photos served by the site (home/, categories/; products/, cutouts/ = #1 picks with the white background removed, pros/, field-studies/ when they exist)
 scripts/
   check-content.mjs        Enforces the data rules (npm run check:content)
   import-bestfor-boats/    Python: rebuilds departments, categories and products from bestfor.boats/facts.json (see its README)
@@ -100,7 +100,7 @@ scripts/
 src/app/                 Routes (App Router); see the route table below
 src/components/
   ui/                      Shared components, import from "@/components/ui". Every one is shown at /components
-  site/                    Nav, Footer, BootStripe, Wordmark/Logo (logo-paths.ts is generated, don't hand-edit)
+  site/                    Nav (+ Nav.module.css: liquid glass pill on desktop, bottom dock on phones), Footer, BootStripe, Wordmark/Logo (logo-paths.ts is generated, don't hand-edit)
   home/                    BoatDiagram, BoatSilhouette
   rankings/                FeaturedRail, RankingsSearch (+ RankingsAsk, the AI answer above ?q= results)
   search/                  AskAnswer (AI summary box), ask-rule.ts (when a query gets an AI answer), samples for /components
@@ -199,6 +199,8 @@ Newest first. One or two lines per piece of work: what changed, where, and what'
 
 | Date (UTC) | Session | Work |
 | --- | --- | --- |
+| 2026-12-17 | Prototype nav bar redesigns | New "liquid glass" nav (owner's pick from 4 prototypes): floating glass pill on desktop, glass dock at the bottom on phones with a Rankings sheet (search + departments in 3 groups). Clear glass tinted from the page behind, light/dark type to match, SVG refraction in Chrome/Edge. `Nav.tsx` rewritten + `Nav.module.css`; `html[data-nav-float]` rules in `globals.css`; Featured rail sticks at top-0 on phones and 80px on desktop; department picker scroll padding 0 on phones. Deployed to production. |
+| 2026-12-17 | Bring department category cards to life | Department pages now scroll like a picker wheel (owner's call): one category per screen, scroll-snap + `PickerScroll.tsx` for wheels, tilt on turn; #1 photos as white-background cut-outs (`scripts/make-cutouts.py`, `public/photos/cutouts/`, 36 files). Deployed to production. |
 | 2026-12-17 | Bring department category cards to life | Department pages redesigned as "Chapters" (owner's pick): light opening with name and line only, then one full-width navy/light band per category with an orange stripe between, wave lines, and the #1 pick on a pool of light with its score; no list numbers, no BigWordHeader. New `src/components/department/DepartmentChapters.tsx` + `.module.css`; `DepartmentRankList.tsx` removed. Deployed to production 2026-12-17 (`f05e6eb`). |
 | 2026-12-17 | Theme ranking cards by maker | Category ranking cards take their maker's theme: colour fill, the maker's own background drawing, accent foot line, maker corners, and the maker's logo in place of its name (`rankCardTheme` in `src/lib/brand-theme.ts`, `card`/`logo` on `RankItem`, `.bfb-rank-card` in `globals.css`). No glows; our type, rank colours, score tile and orange bar kept. Ranks now read `#1` not `01`. No-theme makers (Kenwood, Bombora Gear, Rocna, Ritchie) get a plain white card. Previews in project files `previews/ranking-cards/`. Deployed fe40efe; all 47 ranking pages checked live at 390 px (200, logos load, no sideways scroll, no console errors, no `01`-style ranks). |
 | 2026-12-17 | Rewrite brand theme plan from Abyss (deploy) | Deployed ebf1784 to production: brand-themed product pages for all 73 themed makers. `npm run check` and `npm run build` passed; every themed product page checked live at 390 and 1440 px (status 200, theme on, logo or wordmark shown, no sideways scroll, no console errors), plus Rocna as a no-theme page. |

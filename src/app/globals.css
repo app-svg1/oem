@@ -1014,3 +1014,15 @@
     transition: none !important;
   }
 }
+
+/* The nav floats over the page (Nav.tsx): the first section's own background runs up under it, and phones leave room
+   at the bottom for the dock. --nav-space and --nav-bottom-space are set by the nav (0 on the home page's video hero). */
+html[data-nav-float] main > :nth-child(1 of :not(script, style, link, template)) {
+  border-top: var(--nav-space, 0px) solid transparent;
+}
+html[data-nav-float] .bfb-brand-band::before {
+  top: calc(-1 * var(--nav-space, 0px));
+}
+html[data-nav-float] body {
+  padding-bottom: var(--nav-bottom-space, 0px);
+}

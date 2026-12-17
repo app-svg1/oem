@@ -1,20 +1,25 @@
 "use client";
 
+
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useEffect, useRef, useState, type FocusEvent, type PointerEvent as ReactPointerEvent } from "react";
+import { useEffect, useRef, useState, type ReactNode, type RefObject } from "react";
 import { cx } from "@/components/ui/cx";
 import { mainNav } from "@/lib/site";
-import { Wordmark } from "./Wordmark";
+import s from "./Nav.module.css";
+import { Logo } from "./Wordmark";
 
 export type NavDepartment = { name: string; href: string; count: number };
 
 export type NavProps = {
-  /** Departments for the Rankings panel, in order. */
+  /** Departments for the Rankings menus, in order. */
   departments: NavDepartment[];
-  /** Number of ranking categories, for the panel's summary line. */
+  /** Number of ranking categories, for the menus' summary line. */
   categoryCount: number;
 };
+type Tone = "light" | "dark";
+
+const navType = "font-label text-[13px] leading-none font-semibold tracking-[0.14em] uppercase";
 
 function isActive(pathname: string, href: string): boolean {
   if (href === "/rankings") return pathname.startsWith("/rankings") || pathname.startsWith("/products/");
@@ -22,363 +27,533 @@ function isActive(pathname: string, href: string): boolean {
   return pathname === href || pathname.startsWith(`${href}/`);
 }
 
-/** Uppercase, letter-spaced nav type, as on arcboats.com. */
-const navType = "font-label text-[13px] leading-none font-semibold tracking-[0.14em] uppercase";
+/* ---------- Tone under the nav: the glass tints light or dark to match what is behind it ---------- */
 
-/** Link text with an underline that wipes in from the left on hover; the current page keeps an orange one. */
-function Label({ text, active, dark }: { text: string; active: boolean; dark: boolean }) {
+function parseColors(str: string): [number, number, number, number][] {
+  const out: [number, number, number, number][] = [];
+  let m: RegExpExecArray | null;
+  // rgb()/rgba() and color(srgb r g b / a) (what color-mix() computes to), in the order they appear.
+  const re2 = /rgba?\(([^)]+)\)|color\(srgb ([^)]+)\)/g;
+  while ((m = re2.exec(str))) {
+    if (m[1]) {
+      const parts = m[1].split(/[\s,/]+/).filter(Boolean).map(Number);
+      out.push([parts[0], parts[1], parts[2], parts[3] ?? 1]);
+    } else {
+      const parts = m[2].split(/[\s/]+/).filter(Boolean).map(Number);
+      out.push([parts[0] * 255, parts[1] * 255, parts[2] * 255, parts[3] ?? 1]);
+    }
+  }
+  return out;
+}
+function lum([r, g, b]: [number, number, number, number]) {
+  const f = (c: number) => {
+    c /= 255;
+    return c <= 0.03928 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4;
+  };
+  return 0.2126 * f(r) + 0.7152 * f(g) + 0.0722 * f(b);
+}
+type RGB = [number, number, number, number];
+/** Luminance of what is painted at one point, ignoring the nav itself. */
+function lumAt(x: number, y: number, skip: HTMLElement | null): number | null {
+  const c = colorAt(x, y, skip);
+  return c ? lum(c) : null;
+}
+/** The colour painted at one point (first solid background or gradient stop), ignoring the nav itself. */
+function colorAt(x: number, y: number, skip: HTMLElement | null): RGB | null {
+  const stack = document.elementsFromPoint(x, y).filter((el) => !skip?.contains(el));
+  for (const top of stack) {
+    if (top.tagName === "VIDEO") return [12, 30, 36, 1];
+    let el: Element | null = top;
+    while (el) {
+      const cs = getComputedStyle(el);
+      for (const pseudo of [getComputedStyle(el, "::before"), cs]) {
+        const img = pseudo.backgroundImage;
+        if (img && img !== "none" && img.includes("gradient")) {
+          const cols = parseColors(img).filter((c) => c[3] > 0.35);
+          if (cols.length) return cols[0];
+        }
+      }
+      const bg = parseColors(cs.backgroundColor)[0];
+      if (bg && bg[3] > 0.5) return bg;
+      el = el.parentElement;
+    }
+  }
+  return null;
+}
+function useToneUnder(ref: RefObject<HTMLElement | null>, deps: unknown[] = []): Tone {
+  const [tone, setTone] = useState<Tone>("light");
+  useEffect(() => {
+    let frame = 0;
+    const measure = () => {
+      frame = 0;
+      const el = ref.current;
+      if (!el) return;
+      const r = el.getBoundingClientRect();
+      // Near the top, the space above the page is the first section's transparent border: look just below it.
+      const space = parseFloat(getComputedStyle(document.documentElement).getPropertyValue("--nav-space")) || 0;
+      const mid = r.top + r.height / 2;
+      const ys = [mid < space - window.scrollY ? space - window.scrollY + 8 : mid];
+      const xs = [r.left + r.width * 0.15, r.left + r.width * 0.5, r.left + r.width * 0.85];
+      const vals = xs.flatMap((x) => ys.map((y) => lumAt(x, y, el))).filter((v): v is number => v !== null);
+      if (!vals.length) return;
+      const avg = vals.reduce((a, b) => a + b, 0) / vals.length;
+      setTone(avg < 0.35 ? "dark" : "light");
+    };
+    const on = () => {
+      if (!frame) frame = requestAnimationFrame(measure);
+    };
+    const t = window.setTimeout(measure, 60);
+    window.addEventListener("scroll", on, { passive: true });
+    window.addEventListener("resize", on);
+    return () => {
+      window.clearTimeout(t);
+      window.removeEventListener("scroll", on);
+      window.removeEventListener("resize", on);
+      if (frame) cancelAnimationFrame(frame);
+    };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [ref, ...deps]);
+  return tone;
+}
+
+/** Like useToneUnder, but also returns the page colour behind the element, so the glass can pick it up. */
+function useGlassUnder(ref: RefObject<HTMLElement | null>, deps: unknown[] = []): { tone: Tone; tint: string } {
+  const [state, setState] = useState<{ tone: Tone; tint: string }>({ tone: "light", tint: "255 255 255" });
+  useEffect(() => {
+    let frame = 0;
+    const measure = () => {
+      frame = 0;
+      const el = ref.current;
+      if (!el) return;
+      const r = el.getBoundingClientRect();
+      const space = parseFloat(getComputedStyle(document.documentElement).getPropertyValue("--nav-space")) || 0;
+      const mid = r.top + r.height / 2;
+      const y = mid < space - window.scrollY ? space - window.scrollY + 8 : mid;
+      const cols = [0.12, 0.35, 0.5, 0.65, 0.88]
+        .map((f) => colorAt(r.left + r.width * f, y, el))
+        .filter((c): c is RGB => c !== null);
+      if (!cols.length) return;
+      const avg = [0, 1, 2].map((i) => Math.round(cols.reduce((a, c) => a + c[i], 0) / cols.length));
+      const l = cols.reduce((a, c) => a + lum(c), 0) / cols.length;
+      setState({ tone: l < 0.35 ? "dark" : "light", tint: avg.join(" ") });
+    };
+    const on = () => {
+      if (!frame) frame = requestAnimationFrame(measure);
+    };
+    const t = window.setTimeout(measure, 60);
+    window.addEventListener("scroll", on, { passive: true });
+    window.addEventListener("resize", on);
+    return () => {
+      window.clearTimeout(t);
+      window.removeEventListener("scroll", on);
+      window.removeEventListener("resize", on);
+      if (frame) cancelAnimationFrame(frame);
+    };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [ref, ...deps]);
+  return state;
+}
+
+/* ---------- Shared bits ---------- */
+
+/** Space the page leaves for a floating nav: the first section's own background runs up under the glass. */
+function useNavSpace(space: string, bottom = "0px") {
+  const pathname = usePathname() || "/";
+  useEffect(() => {
+    const html = document.documentElement;
+    html.dataset.navFloat = "";
+    html.style.setProperty("--nav-space", pathname === "/" ? "0px" : space);
+    html.style.setProperty("--nav-bottom-space", bottom);
+    return () => {
+      delete html.dataset.navFloat;
+      html.style.removeProperty("--nav-space");
+      html.style.removeProperty("--nav-bottom-space");
+    };
+  }, [pathname, space, bottom]);
+}
+
+function useEscape(open: boolean, close: () => void) {
+  useEffect(() => {
+    if (!open) return;
+    const onKey = (e: KeyboardEvent) => e.key === "Escape" && close();
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [open, close]);
+}
+
+function useCloseOnRoute(close: () => void) {
+  const pathname = usePathname();
+  const [last, setLast] = useState(pathname);
+  if (pathname !== last) {
+    setLast(pathname);
+    close();
+  }
+}
+
+function Chevron({ open }: { open: boolean }) {
   return (
-    <span className="relative py-[6px]">
-      {text}
-      <span
+    <svg
+      width="10"
+      height="10"
+      viewBox="0 0 10 10"
+      aria-hidden="true"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="1.6"
+      className={cx("transition-transform duration-300", open && "rotate-180")}
+    >
+      <path d="m2 3.5 3 3 3-3" />
+    </svg>
+  );
+}
+
+function muted(tone: Tone) {
+  return tone === "dark" ? "text-white/70" : "text-ink-muted";
+}
+function line(tone: Tone) {
+  return tone === "dark" ? "border-white/12" : "border-ink/10";
+}
+
+function InlineLinks({ pathname, tone, rankingsOpen, onRankings }: { pathname: string; tone: Tone; rankingsOpen: boolean; onRankings: () => void }) {
+  return (
+    <>
+      {mainNav.map((item) => {
+        const active = isActive(pathname, item.href);
+        const color = active ? "" : tone === "dark" ? "text-white/80 hover:text-white" : "text-ink-muted hover:text-ink";
+        const underline = (
+          <span
+            aria-hidden="true"
+            className={cx("absolute inset-x-0 -bottom-[3px] h-[2px] origin-left bg-accent transition-transform", active ? "scale-x-100" : "scale-x-0")}
+          />
+        );
+        if (item.href === "/rankings")
+          return (
+            <button
+              key={item.href}
+              type="button"
+              aria-expanded={rankingsOpen}
+              onClick={onRankings}
+              className={cx("flex h-11 items-center gap-[6px] px-xs", navType, color)}
+            >
+              <span className="relative">
+                {item.label}
+                {underline}
+              </span>
+              <Chevron open={rankingsOpen} />
+            </button>
+          );
+        return (
+          <Link key={item.href} href={item.href} aria-current={active ? "page" : undefined} className={cx("flex h-11 items-center px-xs", navType, color)}>
+            <span className="relative">
+              {item.label}
+              {underline}
+            </span>
+          </Link>
+        );
+      })}
+    </>
+  );
+}
+
+const dockIcons: Record<string, ReactNode> = {
+  "/rankings": (
+    <path d="M5 20V10M12 20V4M19 20v-7" strokeLinecap="round" />
+  ),
+  "/find-a-pro": (
+    <path d="M14.7 6.3a4 4 0 0 0-5.4 5.2L4 16.8V20h3.2l5.3-5.3a4 4 0 0 0 5.2-5.4l-2.4 2.4-2.3-.6-.6-2.3 2.3-2.5Z" strokeLinejoin="round" />
+  ),
+  "/field-studies": (
+    <path d="M4 5.5C6.5 4.5 9.5 4.5 12 6c2.5-1.5 5.5-1.5 8-.5V19c-2.5-1-5.5-1-8 .5-2.5-1.5-5.5-1.5-8-.5V5.5ZM12 6v13.5" strokeLinejoin="round" />
+  ),
+  "/how-we-rank": (
+    <>
+      <path d="M12 3v18M5 7h14M5 7l-2.5 6a2.5 2.5 0 0 0 5 0L5 7Zm14 0-2.5 6a2.5 2.5 0 0 0 5 0L19 7ZM8 21h8" strokeLinejoin="round" />
+    </>
+  ),
+};
+const dockLabels: Record<string, string> = {
+  "/rankings": "Rankings",
+  "/find-a-pro": "Find a pro",
+  "/field-studies": "Studies",
+  "/how-we-rank": "Method",
+};
+
+
+/** The SVG lens the liquid glass bends the page through (Chrome and Edge; others get blur only). */
+function LiquidLens() {
+  return (
+    <svg aria-hidden="true" width="0" height="0" style={{ position: "absolute" }}>
+      <filter id="bfb-liquid-lens" x="0" y="0" width="100%" height="100%" colorInterpolationFilters="sRGB">
+        <feTurbulence type="fractalNoise" baseFrequency="0.006 0.014" numOctaves="2" seed="11" result="noise" />
+        <feGaussianBlur in="noise" stdDeviation="2.5" result="soft" />
+        <feDisplacementMap in="SourceGraphic" in2="soft" scale="34" xChannelSelector="R" yChannelSelector="G" />
+      </filter>
+    </svg>
+  );
+}
+
+/** Departments grouped for scanning (prototype grouping; slugs from content/departments.json). */
+const deptGroups: { title: string; slugs: string[] }[] = [
+  {
+    title: "Systems aboard",
+    slugs: ["electrical-and-power", "lighting-and-navigation", "audio-and-electronics", "pumps-and-plumbing", "propulsion-trim-and-anodes"],
+  },
+  { title: "On deck and at the dock", slugs: ["docking-mooring-and-anchoring", "safety-and-flotation", "hardware-and-boatbuilding"] },
+  { title: "Care and haul-out", slugs: ["cleaning-polishing-and-coatings", "trailering-and-tools"] },
+];
+function grouped(departments: NavDepartment[]) {
+  const bySlug = new Map(departments.map((d) => [d.href.split("/").pop() ?? "", d]));
+  const used = new Set<string>();
+  const groups = deptGroups.map((g) => ({
+    title: g.title,
+    items: g.slugs.flatMap((sl) => {
+      const d = bySlug.get(sl);
+      if (!d) return [];
+      used.add(sl);
+      return [d];
+    }),
+  }));
+  const rest = departments.filter((d) => !used.has(d.href.split("/").pop() ?? ""));
+  if (rest.length) groups.push({ title: "More", items: rest });
+  return groups.filter((g) => g.items.length);
+}
+
+function SearchField({ tone, onDone }: { tone: Tone; onDone?: () => void }) {
+  return (
+    <form action="/rankings" role="search" onSubmit={() => onDone?.()} className="relative">
+      <label htmlFor="nav-q" className="sr-only">
+        Search products and problems
+      </label>
+      <svg
         aria-hidden="true"
+        width="18"
+        height="18"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="2"
+        className={cx("pointer-events-none absolute top-1/2 left-md -translate-y-1/2", muted(tone))}
+      >
+        <circle cx="11" cy="11" r="6.5" />
+        <path d="m16 16 4 4" strokeLinecap="round" />
+      </svg>
+      <input
+        id="nav-q"
+        name="q"
+        type="search"
+        placeholder="Search products or problems"
+        data-tone={tone}
         className={cx(
-          "absolute inset-x-0 bottom-0 h-[2px] origin-left transition-transform duration-300 ease-out motion-reduce:transition-none",
-          active ? "scale-x-100 bg-accent" : cx("scale-x-0 group-hover:scale-x-100", dark ? "bg-paper" : "bg-ink"),
+          s.tile,
+          "h-12 w-full rounded-full pr-md pl-[44px] font-body text-[16px] outline-none placeholder:opacity-70 focus-visible:ring-2 focus-visible:ring-accent",
+          tone === "dark" ? "text-white placeholder:text-white" : "text-ink placeholder:text-ink-muted",
         )}
       />
-    </span>
+    </form>
+  );
+}
+
+function GroupedDepts({ departments, tone, onPick, wide = false }: { departments: NavDepartment[]; tone: Tone; onPick: () => void; wide?: boolean }) {
+  return (
+    <div className={cx("flex flex-col gap-lg", wide && "grid grid-cols-3 gap-lg")}>
+      {grouped(departments).map((g) => (
+        <section key={g.title}>
+          <h3 className={cx(navType, "mb-sm text-[11px]", muted(tone))}>{g.title}</h3>
+          <ul className={cx("grid gap-[6px]", wide ? "grid-cols-1" : "grid-cols-2")}>
+            {g.items.map((d) => (
+              <li key={d.href}>
+                <Link
+                  href={d.href}
+                  onClick={onPick}
+                  data-tone={tone}
+                  className={cx(
+                    s.tile,
+                    "flex h-full min-h-[56px] flex-col justify-center gap-[2px] rounded-[16px] px-md py-[10px] transition-transform active:scale-[0.97]",
+                  )}
+                >
+                  <span className="font-body text-[14px] leading-[18px] font-semibold">{d.name}</span>
+                  <span className={cx("font-body text-[12px] tabular-nums", muted(tone))}>
+                    {d.count} {d.count === 1 ? "ranking" : "rankings"}
+                  </span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </section>
+      ))}
+    </div>
   );
 }
 
 /**
- * Site navigation, after arcboats.com: logo, then uppercase letter-spaced links. On the home page it floats over the hero video, transparent with white type, turns solid
- * white once the page scrolls, tucks away while scrolling down and comes back on any scroll up.
- * Elsewhere it is a solid sticky bar (the Rankings rail sits under it, so it never tucks away there).
- * "Rankings" opens a panel of all departments (hover with a mouse, or click; Escape or a click
- * outside closes it). Phones get a full-screen navy menu that locks the page behind it.
+ * Site navigation in "liquid glass" (owner's pick, 2026-12-17).
+ * Desktop (lg+): a floating glass pill at the top; Rankings opens a glass dropdown of departments in groups.
+ * Phones and tablets: the logo sits on the page and scrolls away; a floating glass dock at the bottom holds
+ * the four main links, and Rankings opens a glass sheet with search and the grouped departments.
+ * The glass is very clear: it samples the page colour behind it (useGlassUnder) to tint itself and to pick
+ * light or dark type. Chrome and Edge also bend the page through an SVG lens; other browsers get blur only.
+ * The nav floats over the page, so the first section's own background runs up under it (globals.css, data-nav-float).
  */
 export function Nav({ departments, categoryCount }: NavProps) {
   const pathname = usePathname() || "/";
-  const overHero = pathname === "/";
-
-  const [atTop, setAtTop] = useState(true);
-  const [tucked, setTucked] = useState(false);
-  const [menuOpen, setMenuOpen] = useState(false);
-  const [panelOpen, setPanelOpen] = useState(false);
-
-  // Close everything when the page changes (adjusting state during render, as React recommends).
-  const [lastPath, setLastPath] = useState(pathname);
-  if (pathname !== lastPath) {
-    setLastPath(pathname);
-    setMenuOpen(false);
-    setPanelOpen(false);
-    setTucked(false);
-  }
-
-  const menuButtonRef = useRef<HTMLButtonElement>(null);
-  const panelButtonRef = useRef<HTMLButtonElement>(null);
-  const panelWrapRef = useRef<HTMLDivElement>(null);
-  const hoverTimer = useRef<number | undefined>(undefined);
-  const hoverOpenedAt = useRef(0);
-
-  // Scroll position: solid bar once scrolled; on the home page, tuck away scrolling down, return scrolling up.
+  const pillRef = useRef<HTMLDivElement>(null);
+  const dockRef = useRef<HTMLDivElement>(null);
+  const logoRef = useRef<HTMLAnchorElement>(null);
+  const [sheet, setSheet] = useState(false);
+  const [panel, setPanel] = useState(false);
+  const [wide, setWide] = useState(true);
+  const close = () => {
+    setSheet(false);
+    setPanel(false);
+  };
+  useCloseOnRoute(close);
+  useEscape(sheet || panel, close);
   useEffect(() => {
-    let lastY = window.scrollY;
-    let frame = 0;
-    const update = () => {
-      frame = 0;
-      const y = Math.max(0, window.scrollY);
-      setAtTop(y < 24);
-      const dy = y - lastY;
-      if (Math.abs(dy) < 8) return;
-      lastY = y;
-      setPanelOpen(false);
-      if (overHero) setTucked(dy > 0 && y > 160);
+    const mq = window.matchMedia("(min-width: 1024px)");
+    const on = () => {
+      setWide(mq.matches);
+      setSheet(false);
+      setPanel(false);
     };
-    const onScroll = () => {
-      if (!frame) frame = requestAnimationFrame(update);
-    };
-    frame = requestAnimationFrame(update);
-    window.addEventListener("scroll", onScroll, { passive: true });
-    return () => {
-      window.removeEventListener("scroll", onScroll);
-      if (frame) cancelAnimationFrame(frame);
-    };
-  }, [overHero]);
+    on();
+    mq.addEventListener("change", on);
+    return () => mq.removeEventListener("change", on);
+  }, []);
+  useNavSpace(wide ? "84px" : "64px", wide ? "0px" : "100px");
+  const pill = useGlassUnder(pillRef, [pathname, wide]);
+  const dock = useGlassUnder(dockRef, [pathname, wide]);
+  const logoTone = useToneUnder(logoRef, [pathname, wide]);
 
-  // Phone menu: lock the page, close on Escape, and close if the window grows to desktop width.
+  // The sheet locks the page behind it.
   useEffect(() => {
-    if (!menuOpen) return;
+    if (!sheet) return;
     const html = document.documentElement;
-    const previous = html.style.overflow;
+    const prev = html.style.overflow;
     html.style.overflow = "hidden";
-    const onKey = (e: KeyboardEvent) => {
-      if (e.key === "Escape") {
-        setMenuOpen(false);
-        menuButtonRef.current?.focus();
-      }
-    };
-    const wide = window.matchMedia("(min-width: 1024px)");
-    const onWide = () => {
-      if (wide.matches) setMenuOpen(false);
-    };
-    window.addEventListener("keydown", onKey);
-    wide.addEventListener("change", onWide);
     return () => {
-      html.style.overflow = previous;
-      window.removeEventListener("keydown", onKey);
-      wide.removeEventListener("change", onWide);
+      html.style.overflow = prev;
     };
-  }, [menuOpen]);
+  }, [sheet]);
 
-  // Rankings panel: Escape (focus back to its button) or a click outside closes it.
-  useEffect(() => {
-    if (!panelOpen) return;
-    const onKey = (e: KeyboardEvent) => {
-      if (e.key === "Escape") {
-        setPanelOpen(false);
-        panelButtonRef.current?.focus();
-      }
-    };
-    const onDown = (e: PointerEvent) => {
-      if (!panelWrapRef.current?.contains(e.target as Node)) setPanelOpen(false);
-    };
-    window.addEventListener("keydown", onKey);
-    document.addEventListener("pointerdown", onDown);
-    return () => {
-      window.removeEventListener("keydown", onKey);
-      document.removeEventListener("pointerdown", onDown);
-    };
-  }, [panelOpen]);
-
-  useEffect(() => () => window.clearTimeout(hoverTimer.current), []);
-
-  // Mouse hover opens the panel after a beat and closes it a little after leaving, so crossing the gap is safe.
-  function onPanelPointerEnter(e: ReactPointerEvent) {
-    if (e.pointerType !== "mouse") return;
-    window.clearTimeout(hoverTimer.current);
-    hoverTimer.current = window.setTimeout(() => {
-      hoverOpenedAt.current = Date.now();
-      setPanelOpen(true);
-    }, 90);
-  }
-  function onPanelPointerLeave(e: ReactPointerEvent) {
-    if (e.pointerType !== "mouse") return;
-    window.clearTimeout(hoverTimer.current);
-    hoverTimer.current = window.setTimeout(() => setPanelOpen(false), 220);
-  }
-  function onPanelBlur(e: FocusEvent<HTMLDivElement>) {
-    // Keyboard focus moving elsewhere closes it (clicks outside are handled above).
-    const next = e.relatedTarget as Node | null;
-    if (next && !e.currentTarget.contains(next)) setPanelOpen(false);
-  }
-  function onPanelButtonClick() {
-    window.clearTimeout(hoverTimer.current);
-    // A click right after hover opened it should not shut it again.
-    setPanelOpen((open) => (Date.now() - hoverOpenedAt.current < 600 ? true : !open));
-  }
-
-  const dark = menuOpen || (overHero && atTop && !panelOpen);
-  const hide = tucked && !menuOpen && !panelOpen;
+  const tint = (t: string) => ({ ["--tint" as string]: t });
 
   return (
     <>
-      <header
-        className={cx(
-          overHero ? "fixed inset-x-0 top-0" : "sticky top-0",
-          "z-50 transition-[background-color,color,box-shadow,translate] duration-300 ease-out motion-reduce:transition-none",
-          dark ? "bg-transparent text-paper" : "bg-paper text-ink shadow-[inset_0_-1px_0_var(--color-hairline)]",
-          hide && "-translate-y-full",
-        )}
-      >
-        <div className="page-container flex h-16 items-center gap-lg md:h-[72px]">
-          <Wordmark className={cx("transition-colors duration-300", dark ? "text-paper" : "text-ink")} />
+      <LiquidLens />
 
-          <nav aria-label="Primary" className="ml-lg hidden h-full items-center gap-xl lg:flex xl:ml-xl">
-            {mainNav.map((item) => {
-              const active = isActive(pathname, item.href);
-              const linkColor = dark
-                ? active
-                  ? "text-paper"
-                  : "text-paper/85 hover:text-paper"
-                : active
-                  ? "text-ink"
-                  : "text-ink-muted hover:text-ink";
-
-              if (item.href === "/rankings") {
-                return (
-                  <div
-                    key={item.href}
-                    ref={panelWrapRef}
-                    className="flex h-full items-center"
-                    onPointerEnter={onPanelPointerEnter}
-                    onPointerLeave={onPanelPointerLeave}
-                    onBlur={onPanelBlur}
-                  >
-                    <button
-                      ref={panelButtonRef}
-                      type="button"
-                      aria-expanded={panelOpen}
-                      aria-controls="nav-rankings-panel"
-                      onClick={onPanelButtonClick}
-                      className={cx("group flex h-full items-center gap-[6px] transition-colors duration-200", navType, linkColor)}
-                    >
-                      <Label text={item.label} active={active} dark={dark} />
-                      <svg
-                        width="10"
-                        height="10"
-                        viewBox="0 0 10 10"
-                        aria-hidden="true"
-                        fill="none"
-                        stroke="currentColor"
-                        strokeWidth="1.6"
-                        className={cx("transition-transform duration-300 ease-out motion-reduce:transition-none", panelOpen && "rotate-180")}
-                      >
-                        <path d="m2 3.5 3 3 3-3" />
-                      </svg>
-                    </button>
-
-                    <div
-                      id="nav-rankings-panel"
-                      className={cx(
-                        "absolute inset-x-0 top-full border-t border-hairline bg-paper text-ink shadow-[0_32px_64px_-32px_rgba(12,30,36,0.45)] duration-200 ease-out motion-reduce:transition-none",
-                        panelOpen ? "visible translate-y-0 opacity-100" : "invisible -translate-y-2 opacity-0",
-                      )}
-                      // Visible (and focusable) at once on open; visibility waits for the fade only on close.
-                      style={{ transitionProperty: panelOpen ? "opacity, translate" : "opacity, translate, visibility" }}
-                    >
-                      <div className="page-container grid grid-cols-12 gap-xl py-xl">
-                        <div className="col-span-4 flex flex-col items-start gap-md border-r border-hairline pr-xl xl:col-span-3">
-                          <p className={cx(navType, "text-[12px] text-ink-muted")}>Rankings</p>
-                          <p className="font-body text-[28px] leading-[32px] font-medium tracking-[-0.02em] text-balance text-ink">
-                            {categoryCount} categories in {departments.length} departments.
-                          </p>
-                          <p className="font-body text-[15px] leading-[22px] text-ink-muted">
-                            Criteria published before we test. No brand pays for placement.
-                          </p>
-                          <Link
-                            href="/rankings"
-                            onClick={() => setPanelOpen(false)}
-                            className={cx(
-                              "group mt-sm inline-flex h-11 items-center gap-sm rounded-sm bg-navy px-lg text-paper transition-colors duration-200 hover:bg-accent hover:text-on-accent",
-                              navType,
-                            )}
-                          >
-                            All rankings
-                            <span aria-hidden="true" className="transition-transform duration-200 group-hover:translate-x-1">
-                              →
-                            </span>
-                          </Link>
-                        </div>
-                        <ul className="col-span-8 grid grid-cols-2 content-start gap-x-xl xl:col-span-9 xl:grid-cols-3">
-                          {departments.map((d) => (
-                            <li key={d.href}>
-                              <Link
-                                href={d.href}
-                                onClick={() => setPanelOpen(false)}
-                                className="group flex items-center justify-between gap-md border-b border-hairline py-[11px] font-body text-[15px] leading-5 text-ink transition-colors duration-150 hover:text-accent-ink"
-                              >
-                                <span>{d.name}</span>
-                                <span className="flex items-center gap-sm font-body text-[13px] text-ink-muted tabular-nums">
-                                  {d.count}
-                                  <span className="sr-only"> rankings</span>
-                                  <span
-                                    aria-hidden="true"
-                                    className="-translate-x-1 text-accent-ink opacity-0 transition-[opacity,translate] duration-200 group-hover:translate-x-0 group-hover:opacity-100"
-                                  >
-                                    →
-                                  </span>
-                                </span>
-                              </Link>
-                            </li>
-                          ))}
-                        </ul>
-                      </div>
-                    </div>
-                  </div>
-                );
-              }
-
-              return (
+      {/* ---------- Desktop: liquid glass pill ---------- */}
+      <header className="pointer-events-none fixed inset-x-0 top-0 z-50 hidden px-md pt-md lg:block">
+        <div ref={pillRef} data-tone={pill.tone} style={tint(pill.tint)} className={cx(s.liquid, "pointer-events-auto mx-auto max-w-[1120px] rounded-full")}>
+          <div className="relative z-[2] flex h-14 items-center gap-md pr-xs pl-lg">
+            <Link href="/" className="flex shrink-0 items-center">
+              <Logo className="block h-[22px] w-auto" />
+              <span className="sr-only">bestfor.boats, home</span>
+            </Link>
+            <nav aria-label="Primary" className="ml-auto flex items-center gap-md">
+              <InlineLinks pathname={pathname} tone={pill.tone} rankingsOpen={panel} onRankings={() => setPanel((v) => !v)} />
+            </nav>
+            <Link href="/rankings" className={cx("ml-sm flex h-11 items-center gap-sm rounded-full bg-accent px-lg text-on-accent [text-shadow:none]", navType)}>
+              <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4">
+                <circle cx="11" cy="11" r="6.5" />
+                <path d="m16 16 4 4" strokeLinecap="round" />
+              </svg>
+              Search
+            </Link>
+          </div>
+        </div>
+        {panel && (
+          <div
+            data-tone={pill.tone}
+            style={tint(pill.tint)}
+            className={cx(s.liquid, s.liquidThick, "pointer-events-auto mx-auto mt-sm max-w-[1120px] rounded-[28px] p-xl")}
+          >
+            <div className="relative z-[2] grid grid-cols-12 gap-xl">
+              <div className={cx("col-span-3 flex flex-col gap-md border-r pr-xl", line(pill.tone))}>
+                <p className={cx(navType, "text-[12px]", muted(pill.tone))}>Rankings</p>
+                <p className="font-body text-[26px] leading-[30px] font-medium tracking-[-0.02em] text-balance">
+                  {categoryCount} categories in {departments.length} departments.
+                </p>
                 <Link
-                  key={item.href}
-                  href={item.href}
-                  aria-current={active ? "page" : undefined}
-                  className={cx("group flex h-full items-center transition-colors duration-200", navType, linkColor)}
+                  href="/rankings"
+                  onClick={close}
+                  className={cx("mt-sm inline-flex h-11 w-fit items-center rounded-full bg-accent px-lg text-on-accent [text-shadow:none]", navType)}
                 >
-                  <Label text={item.label} active={active} dark={dark} />
+                  All rankings →
+                </Link>
+              </div>
+              <div className="col-span-9">
+                <GroupedDepts departments={departments} tone={pill.tone} onPick={close} wide />
+              </div>
+            </div>
+          </div>
+        )}
+      </header>
+
+      {/* ---------- Phones: logo on the page (scrolls away) ---------- */}
+      <div className="absolute inset-x-0 top-0 z-40 lg:hidden">
+        <div className="page-container flex h-16 items-center">
+          <Link ref={logoRef} href="/" className={cx("flex items-center transition-colors", logoTone === "dark" || pathname === "/" ? "text-white" : "text-ink")}>
+            <Logo className="block h-[24px] w-auto" />
+            <span className="sr-only">bestfor.boats, home</span>
+          </Link>
+        </div>
+      </div>
+
+      {/* ---------- Phones: liquid glass dock + Rankings sheet ---------- */}
+      {sheet && <div className="fixed inset-0 z-40 bg-navy/20 lg:hidden" onClick={close} aria-hidden="true" />}
+      <div className="pointer-events-none fixed inset-x-0 bottom-0 z-50 px-3 pb-[max(12px,env(safe-area-inset-bottom))] *:pointer-events-auto lg:hidden">
+        {sheet && (
+          <div
+            role="dialog"
+            aria-label="Rankings"
+            data-tone={dock.tone}
+            style={tint(dock.tint)}
+            className={cx(s.liquid, s.liquidThick, "mx-auto mb-sm max-w-[480px] rounded-[30px]")}
+          >
+            <div className="relative z-[2] max-h-[calc(100dvh-140px)] overflow-y-auto px-md pt-sm pb-lg">
+              <div aria-hidden="true" className={cx("mx-auto mb-md h-[5px] w-10 rounded-full", dock.tone === "dark" ? "bg-white/30" : "bg-ink/20")} />
+              <div className="mb-md flex items-baseline justify-between px-xs">
+                <h2 className="font-body text-[22px] leading-7 font-semibold tracking-[-0.01em]">Rankings</h2>
+                <Link href="/rankings" onClick={close} className={cx(navType, "text-[12px]", dock.tone === "dark" ? "text-accent" : "text-accent-ink")}>
+                  All {categoryCount} →
+                </Link>
+              </div>
+              <div className="mb-lg">
+                <SearchField tone={dock.tone} onDone={close} />
+              </div>
+              <GroupedDepts departments={departments} tone={dock.tone} onPick={close} />
+            </div>
+          </div>
+        )}
+        <div ref={dockRef} data-tone={dock.tone} style={tint(dock.tint)} className={cx(s.liquid, s.dock, "mx-auto max-w-[480px] rounded-[30px]")}>
+          <nav aria-label="Primary" className="relative z-[2] grid h-[66px] grid-cols-4 gap-[2px] p-[5px]">
+            {mainNav.map((item) => {
+              const active = item.href === "/rankings" ? sheet || (isActive(pathname, item.href) && !sheet) : !sheet && isActive(pathname, item.href);
+              const icon = (
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true">
+                  {dockIcons[item.href]}
+                </svg>
+              );
+              const cls = cx(
+                "flex min-h-11 flex-col items-center justify-center gap-[3px] rounded-[24px] font-label text-[11px] font-semibold tracking-[0.04em] transition-colors",
+                active ? cx(s.bubble, dock.tone === "dark" ? "text-accent" : "text-accent-ink") : dock.tone === "dark" ? "text-white" : "text-ink",
+              );
+              if (item.href === "/rankings")
+                return (
+                  <button key={item.href} type="button" data-tone={dock.tone} aria-expanded={sheet} onClick={() => setSheet((v) => !v)} className={cls}>
+                    {icon}
+                    {dockLabels[item.href]}
+                  </button>
+                );
+              return (
+                <Link key={item.href} href={item.href} data-tone={dock.tone} aria-current={active ? "page" : undefined} className={cls}>
+                  {icon}
+                  {dockLabels[item.href]}
                 </Link>
               );
             })}
           </nav>
-
-          <div className="ml-auto flex items-center gap-sm">
-            <button
-              ref={menuButtonRef}
-              type="button"
-              className="-mr-sm inline-flex size-11 items-center justify-center lg:hidden"
-              aria-expanded={menuOpen}
-              aria-controls="mobile-menu"
-              aria-label={menuOpen ? "Close menu" : "Open menu"}
-              onClick={() => setMenuOpen((v) => !v)}
-            >
-              <span aria-hidden="true" className="relative block h-3 w-[22px]">
-                <span
-                  className={cx(
-                    "absolute left-0 h-[2px] w-full bg-current transition-[top,rotate] duration-300 ease-out motion-reduce:transition-none",
-                    menuOpen ? "top-[5px] rotate-45" : "top-0",
-                  )}
-                />
-                <span
-                  className={cx(
-                    "absolute left-0 h-[2px] w-full bg-current transition-[top,rotate] duration-300 ease-out motion-reduce:transition-none",
-                    menuOpen ? "top-[5px] -rotate-45" : "top-[10px]",
-                  )}
-                />
-              </span>
-            </button>
-          </div>
         </div>
-      </header>
-
-      {/* Phone and tablet menu: full screen, navy, links rise in one after another. */}
-      <div
-        id="mobile-menu"
-        className={cx(
-          "fixed inset-0 z-40 overflow-y-auto bg-navy text-paper duration-300 ease-out motion-reduce:transition-none lg:hidden",
-          menuOpen ? "visible opacity-100" : "invisible opacity-0",
-        )}
-        style={{ transitionProperty: menuOpen ? "opacity" : "opacity, visibility" }}
-      >
-        <nav aria-label="Primary" className="page-container flex min-h-full flex-col pt-[88px] pb-xl md:pt-[104px]">
-          <ul className="flex flex-col">
-            {mainNav.map((item, i) => {
-              const active = isActive(pathname, item.href);
-              return (
-                <li
-                  key={item.href}
-                  className={cx(
-                    "border-b border-navy-border transition-[opacity,translate] duration-500 ease-out motion-reduce:transition-none",
-                    menuOpen ? "translate-y-0 opacity-100" : "translate-y-3 opacity-0",
-                  )}
-                  style={{ transitionDelay: menuOpen ? `${80 + i * 50}ms` : "0ms" }}
-                >
-                  <Link
-                    href={item.href}
-                    aria-current={active ? "page" : undefined}
-                    onClick={() => setMenuOpen(false)}
-                    className="group flex min-h-16 items-center justify-between gap-md py-md font-body text-[34px] leading-[38px] font-medium tracking-[-0.02em]"
-                  >
-                    <span className={active ? "text-accent" : undefined}>{item.label}</span>
-                    <span aria-hidden="true" className="text-[22px] text-navy-muted transition-transform duration-200 group-hover:translate-x-1">
-                      →
-                    </span>
-                  </Link>
-                </li>
-              );
-            })}
-          </ul>
-          <div
-            className={cx(
-              "mt-auto flex flex-col gap-md pt-xl transition-opacity duration-500 ease-out motion-reduce:transition-none",
-              menuOpen ? "opacity-100" : "opacity-0",
-            )}
-            style={{ transitionDelay: menuOpen ? "300ms" : "0ms" }}
-          >
-            <p className={cx(navType, "text-[12px] text-navy-muted")}>Free · No login · No paid rankings</p>
-          </div>
-        </nav>
       </div>
     </>
   );
