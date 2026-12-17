@@ -89,7 +89,7 @@ docs/                    build-plan.md, DESIGN-SYSTEM.md, placeholder-photos.md,
 public/brands/           Makers' own logos (SVG or PNG), one per brand in content/brands.json; <slug>-band.* are cleaned versions for maker-themed pages
 public/themes/           <slug>.svg: each themed maker's own background drawing, made by scripts/make-motif.mjs
 public/video/home/       Hero video: MP4 (1920, 1280), AV1 WebM copies, poster JPEG. Browsers cache /photos and /video 30 days (next.config.ts)
-public/photos/           Photos served by the site (home/, categories/; products/, pros/, field-studies/ when they exist)
+public/photos/           Photos served by the site (home/, categories/; products/, cutouts/ = #1 picks with the white background removed, pros/, field-studies/ when they exist)
 scripts/
   check-content.mjs        Enforces the data rules (npm run check:content)
   import-bestfor-boats/    Python: rebuilds departments, categories and products from bestfor.boats/facts.json (see its README)
