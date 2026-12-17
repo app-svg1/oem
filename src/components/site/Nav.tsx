@@ -229,7 +229,7 @@ function LiquidLens() {
 
 /**
  * Site navigation in "liquid glass" (owner's picks, 2026-12-17).
- * Desktop (lg+): a floating glass pill at the top with the four main links and Search.
+ * Desktop (lg+): a floating glass pill at the top with the logo and the four main links (no Search button: owner's call).
  * Phones and tablets: the logo sits on the page and scrolls away; a floating glass dock at the bottom holds the
  * four main links. Every link goes straight to its page (no dropdowns or sheets: owner's call).
  * The glass is very clear: it samples the page colour behind it (useGlassUnder) to tint itself and to pick
@@ -272,8 +272,8 @@ export function Nav() {
 
       {/* ---------- Desktop: liquid glass pill ---------- */}
       <header className="pointer-events-none fixed inset-x-0 top-0 z-50 hidden px-md pt-md lg:block">
-        <div ref={pillRef} data-tone={pill.tone} style={tint(pill.tint)} className={cx(s.liquid, "pointer-events-auto mx-auto max-w-[1120px] rounded-full")}>
-          <div className="relative z-[2] flex h-14 items-center gap-md pr-xs pl-lg">
+        <div ref={pillRef} data-tone={pill.tone} style={tint(pill.tint)} className={cx(s.liquid, "pointer-events-auto mx-auto max-w-[920px] rounded-full")}>
+          <div className="relative z-[2] flex h-14 items-center gap-md pr-md pl-lg">
             <Link href="/" className="flex shrink-0 items-center">
               <Logo className="block h-[22px] w-auto" />
               <span className="sr-only">bestfor.boats, home</span>
@@ -281,13 +281,6 @@ export function Nav() {
             <nav aria-label="Primary" className="ml-auto flex items-center gap-md">
               <InlineLinks pathname={pathname} tone={pill.tone} />
             </nav>
-            <Link href="/rankings" className={cx("ml-sm flex h-11 items-center gap-sm rounded-full bg-accent px-lg text-on-accent [text-shadow:none]", navType)}>
-              <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4">
-                <circle cx="11" cy="11" r="6.5" />
-                <path d="m16 16 4 4" strokeLinecap="round" />
-              </svg>
-              Search
-            </Link>
           </div>
         </div>
       </header>
