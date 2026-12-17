@@ -17,7 +17,7 @@ export type SearchItem = {
 
 export type SearchFieldProps = {
   /**
-   * "home": the home hero bar, liquid glass over the video: sparkle + query input + orange glass orb button.
+   * "home": the home hero bar, quiet frosted glass over the video: search glyph + input + small white round button.
    * "rankings": the Rankings hub field. Search icon + input + orange "Search" button.
    * Default "rankings".
    */
@@ -87,7 +87,7 @@ export function SearchField({
       className={cx(
         inputClasses,
         home ? "text-white caret-accent" : "text-ink",
-        "relative text-[17px] leading-[24px] md:text-[19px] [&::-webkit-search-cancel-button]:hidden",
+        home ? "relative text-[16px] leading-[24px] [&::-webkit-search-cancel-button]:hidden" : "text-[17px] leading-[24px] md:text-[19px] [&::-webkit-search-cancel-button]:hidden",
       )}
     />
   );
@@ -100,29 +100,26 @@ export function SearchField({
   return (
     <form role="search" action="/rankings" method="get" onSubmit={onSubmit} className={cx("relative w-full", className)}>
       {home ? (
-        // The home hero bar (owner's call 2026-12-17): Apple-style liquid glass over the video. Clear
-        // frosted glass with a bright rim, white type, and an orange glass orb for the button. The
-        // placeholder is drawn behind the input so phones get a short line and wider screens the full one.
-        <div className="bfb-hero-glass group/bar flex h-16 items-center gap-sm rounded-full p-[6px] pl-[18px] md:h-[76px] md:gap-md md:p-[8px] md:pl-[26px]">
-          <svg viewBox="0 0 24 24" aria-hidden="true" className="bfb-hero-spark size-[22px] shrink-0 md:size-6" fill="currentColor">
-            <path d="M12 2.5c.4 4.6 2.9 7.1 7.5 7.5-4.6.4-7.1 2.9-7.5 7.5-.4-4.6-2.9-7.1-7.5-7.5 4.6-.4 7.1-2.9 7.5-7.5Z" />
-            <path d="M19 15.5c.2 2 1.2 3 3.2 3.2-2 .2-3 1.2-3.2 3.2-.2-2-1.2-3-3.2-3.2 2-.2 3-1.2 3.2-3.2Z" opacity=".7" />
-          </svg>
+        // The home hero bar (owner's calls 2026-12-17): quiet frosted glass over the video, in the
+        // restrained style of Apple and Linear: a thin hairline rim, a faint top highlight, white type,
+        // a plain search glyph and a small white round button. No glow, sheen or colour. The placeholder
+        // is drawn behind the input so phones get a short line and wider screens the full one.
+        <div className="bfb-hero-glass flex h-[52px] items-center gap-[10px] rounded-full py-[6px] pr-[6px] pl-[18px] md:h-14 md:pl-5">
+          <SearchIcon size={18} className="shrink-0 text-white/70" />
           <label htmlFor={inputId} className="sr-only">
             {inputLabel}
           </label>
           <div className="relative h-full min-w-0 flex-1">
             {!query && (
-              <span aria-hidden="true" className="pointer-events-none absolute inset-0 flex items-center overflow-hidden font-body text-[17px] whitespace-nowrap text-white/75 md:text-[19px]">
+              <span aria-hidden="true" className="pointer-events-none absolute inset-0 flex items-center overflow-hidden font-body text-[16px] whitespace-nowrap text-white/60">
                 <span className="truncate sm:hidden">{placeholder ?? "Search gear or a problem"}</span>
                 <span className="truncate max-sm:hidden">{placeholderText}</span>
               </span>
             )}
             {queryInput}
           </div>
-          <button type="submit" aria-label={buttonLabel ?? "Find the best"} className="bfb-hero-go group/go inline-flex h-full shrink-0 items-center justify-center gap-sm rounded-full font-label text-[13px] leading-none font-semibold tracking-[0.14em] whitespace-nowrap uppercase md:text-[14px]">
-            <span className="max-md:hidden">{buttonLabel ?? "Find the best"}</span>
-            <svg viewBox="0 0 24 24" aria-hidden="true" className="size-5 transition-transform duration-200 ease-out group-hover/go:translate-x-0.5 motion-reduce:transition-none" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round">
+          <button type="submit" aria-label={buttonLabel ?? "Search"} className="bfb-hero-go grid aspect-square h-full shrink-0 place-items-center rounded-full">
+            <svg viewBox="0 0 24 24" aria-hidden="true" className="size-[18px]" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
               <path d="M5 12h13M13 6l6 6-6 6" />
             </svg>
           </button>
