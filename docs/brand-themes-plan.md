@@ -39,6 +39,7 @@ These turn the owner's calls into rules a builder can follow without asking.
 
 ### 1. Colours
 
+- **Marine first.** When a maker has a marine site or a marine section (Gtechniq's `/marine/`, RUPES Marine, Garmin's marine pages and so on), take the colours, logo, type and mood from that, not from its car, home or tools site. Owner's call (2026-12-17), after the Gtechniq sample was first built from the car site. Re-check each maker's `website` in `brands.json` points at the marine pages before reading it.
 - `band` is the page colour, `ink` is the text colour (white or our navy `#0c1e24`, at least 4.5:1 on band; the checker enforces it).
 - `accent` drives glows, lines, the motif, panel edges and score bars. `brand-theme.ts` makes a readable shade of it (`--brand-strong`, 4.5:1) for links and small text. Never put the raw accent on text when it is under 4.5:1.
 - **Grey, white or black accents make weak glows** (Bennett, Kent, Polyform, Yamaha, Battle Born, Makita, Recmar, Dometic, Thetford and others). Give those makers a `glow` colour: a second colour from the maker's own site if it has one, otherwise a lighter tint of the band (band mixed 35% towards white). Never invent a colour the maker doesn't use.
@@ -326,7 +327,7 @@ Contrast is shown against the band. "stripe only" means the accent is under 3:1 
 | Wera | 6 | `#141414` | `#ffffff` (18.4:1) | `#00a57f` (5.9:1) | sans | none | Wera Regular (own) | Black, Wera green, playful "Tool Rebel" | site |
 | Dock Edge+ | 5 | `#003070` | `#ffffff` (12.7:1) | `#7090b0` (3.8:1) | sans | none | unknown (blocked) | From logo: navy | logo only |
 | Full Throttle | 5 | `#0f0f0f` | `#ffffff` (19.2:1) | `#008fad` (5.0:1) | condensed | upper | Archivo Narrow 600 | Near-black, teal, family watersports | site |
-| Gtechniq | 5 | `#0b0b0b` | `#ffffff` (19.7:1) | `#ff0000` (4.9:1) | tech | none | Bai Jamjuree 700 | Red logo bar, dark ocean hero | site |
+| Gtechniq | 5 | `#011a33` | `#ffffff` (17.5:1) | `#00abb0` (6.2:1) | geometric | none | Bai Jamjuree 700 (capitalised) | Marine site: deep-ocean hero, teal buttons and links, red logo block | site (marine) |
 | Cobra Wire & Cable | 4 | `#002169` | `#ffffff` (14.8:1) | `#e56325` (4.3:1) | sans | none | Roboto | Corporate navy with orange, catalogue feel | site |
 | Dutton-Lainson | 4 | `#006aba` | `#ffffff` (5.6:1) | `#ffffff` (5.6:1) | serif | upper | Times New Roman caps / Roboto | Mid blue, old-company serif caps | site |
 | Scanstrut | 4 | `#475561` | `#ffffff` (7.7:1) | `#ffffff` (7.7:1) | grotesk | none | Neue Haas Grotesk | Slate grey, studio product shots, minimal | site |
@@ -410,7 +411,7 @@ Keyed by brand slug. Add `"checkedOn": "2026-12-17"` and `"source": "site"` (or 
   "wera": {"band": "#141414", "ink": "#ffffff", "accent": "#00a57f", "type": "sans", "case": "none"},
   "dock-edge-plus": {"band": "#003070", "ink": "#ffffff", "accent": "#7090b0", "type": "sans", "case": "none"},
   "full-throttle": {"band": "#0f0f0f", "ink": "#ffffff", "accent": "#008fad", "type": "condensed", "case": "upper"},
-  "gtechniq": {"band": "#0b0b0b", "ink": "#ffffff", "accent": "#ff0000", "type": "tech", "case": "none"},
+  "gtechniq": {"band": "#011a33", "ink": "#ffffff", "accent": "#00abb0", "type": "geometric", "case": "none"},
   "cobra-wire-and-cable": {"band": "#002169", "ink": "#ffffff", "accent": "#e56325", "type": "sans", "case": "none"},
   "dutton-lainson": {"band": "#006aba", "ink": "#ffffff", "accent": "#ffffff", "type": "serif", "case": "upper"},
   "scanstrut": {"band": "#475561", "ink": "#ffffff", "accent": "#ffffff", "type": "grotesk", "case": "none"},
