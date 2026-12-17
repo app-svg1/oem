@@ -1,0 +1,50 @@
+{
+  "band": "#122963",
+  "ink": "#ffffff",
+  "accent": "#e7e9ef",
+  "type": "grotesk",
+  "case": "none",
+  "checkedOn": "2026-12-17",
+  "source": "site",
+  "logo": "white",
+  "logoFile": "/brands/thetford-band.png",
+  "glow": "#0086ce",
+  "motif": {
+    "family": "custom",
+    "seed": 1963,
+    "density": 1,
+    "opacity": 0.12
+  },
+  "design": {
+    "glows": [
+      {
+        "x": 80,
+        "y": 0,
+        "size": 50,
+        "strength": 40
+      },
+      {
+        "x": 10,
+        "y": 45,
+        "size": 44,
+        "strength": 26
+      },
+      {
+        "x": 70,
+        "y": 95,
+        "size": 50,
+        "strength": 30
+      }
+    ],
+    "headerGlow": {
+      "x": 50,
+      "y": 10,
+      "strength": 44
+    },
+    "edge": "wave",
+    "rule": "dots",
+    "panel": "glass",
+    "radius": 22,
+    "motifPlace": "fade"
+  }
+}

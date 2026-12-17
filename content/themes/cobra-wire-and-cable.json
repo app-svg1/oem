@@ -1,0 +1,43 @@
+{
+  "band": "#002169",
+  "ink": "#ffffff",
+  "accent": "#e56325",
+  "type": "sans",
+  "case": "none",
+  "checkedOn": "2026-12-17",
+  "source": "site",
+  "logo": "white",
+  "logoFile": "/brands/cobra-wire-and-cable-band.png",
+  "motif": {
+    "family": "custom",
+    "seed": 3307,
+    "density": 1,
+    "opacity": 0.16
+  },
+  "design": {
+    "glows": [
+      {
+        "x": 70,
+        "y": 0,
+        "size": 52,
+        "strength": 30
+      },
+      {
+        "x": 0,
+        "y": 85,
+        "size": 36,
+        "strength": 20
+      }
+    ],
+    "headerGlow": {
+      "x": 22,
+      "y": 25,
+      "strength": 42
+    },
+    "edge": "glow-line",
+    "rule": "double",
+    "panel": "glass",
+    "radius": 6,
+    "motifPlace": "header"
+  }
+}
