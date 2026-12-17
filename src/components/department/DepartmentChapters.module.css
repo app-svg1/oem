@@ -68,10 +68,10 @@
 /* ---- Picker scroll (prototype): every screen locks onto one category, like a date picker wheel. ---- */
 :global(html):has(.snapRoot) {
   scroll-snap-type: y mandatory;
-  scroll-padding-top: 64px; /* the sticky nav */
+  scroll-padding-top: 0; /* phones: the nav is a dock at the bottom */
 }
 @media (min-width: 1024px) {
-  :global(html):has(.snapRoot) { scroll-padding-top: 72px; }
+  :global(html):has(.snapRoot) { scroll-padding-top: 72px; } /* the floating glass nav pill */
 }
 :global(html):has(.snapRoot) :global(footer) { scroll-snap-align: end; }
 .screen {

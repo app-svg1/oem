@@ -16,7 +16,7 @@ export type FeaturedRailItem = {
 /**
  * Sticky jump rail from design/featured-list.html: numbered links (the current one in a navy pill),
  * "01 / 47 · Lithium batteries" at the right, a thin divider between departments, and a 4px orange progress bar for the page scroll.
- * Sits under the sticky site nav (64px on phones, 72px from md up).
+ * Sticks to the top on phones (the nav is a dock at the bottom there) and under the floating glass nav pill (80px) on desktop.
  */
 export function FeaturedRail({ items }: { items: FeaturedRailItem[] }) {
   const [active, setActive] = useState(0);
@@ -82,7 +82,7 @@ export function FeaturedRail({ items }: { items: FeaturedRailItem[] }) {
   const total = String(items.length).padStart(2, "0");
 
   return (
-    <div className="sticky top-16 z-40 border-b border-hairline bg-paper/95 backdrop-blur-sm md:top-[72px]">
+    <div className="sticky top-0 z-40 border-b border-hairline bg-paper/95 backdrop-blur-sm lg:top-[80px]">
       <div className="page-container flex h-[52px] items-center justify-between gap-lg">
         <nav ref={railRef} aria-label="Jump to a category" className="-mx-xs min-w-0 overflow-x-auto [mask-image:linear-gradient(to_right,black_calc(100%-24px),transparent)] [scrollbar-width:none]">
           <ol className="flex items-center gap-xs px-xs">
