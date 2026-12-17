@@ -1,93 +1,255 @@
-# Plan: brand-themed product pages
+# Plan: brand-themed product pages (v2, from the approved Abyss page)
 
-**For:** a Claude Code session working on `claude/best-for-boats`. **Written:** 2026-12-17 (updated the same day with the screenshots). **Status:** plan only. No site code has been changed for this yet.
+**For:** Claude Code sessions working on `claude/best-for-boats`. **Written:** 2026-12-17, rewritten the same day after the owner approved the Abyss Battery test page (commit `2261d14`, live). **Status:** plan only. Abyss is the only themed maker. Nothing below is built yet; wait for the owner's OK of this plan, and deploy only when the owner asks.
 
-## Files for this job
+This version replaces the first plan. The first plan put the maker's colours on a header band only. The owner rejected that and approved a much bolder page. Everything below is written from what the owner actually approved.
 
-- **This plan:** `docs/brand-themes-plan.md`. It has the theme for every maker (table and ready-to-merge JSON below).
-- **Screenshots of the makers' sites:** `docs/brand-themes/`.
-  - `contact-sheet-1.jpg` to `contact-sheet-8.jpg`: all 65 sites on 8 images, labelled by brand slug. Start here.
-  - `screenshots/<slug>.jpg`: each site's first screen at 1440×900. `screenshots/<slug>-2.jpg` is one screen further down.
-  - `screenshots/<slug>.json`: what the page's styles say (main colours by area, text colours, fonts, heading font, weight and case, button colours).
-  - The 12 blocked makers have no screenshots (see **How the themes were found**).
-- Open the screenshots when a theme looks off, or to match a maker's mood more closely. They are reference only: never put them on the site.
+## What the owner approved (Abyss Battery, v4)
 
-## What the owner wants
+Reference: `src/lib/brand-theme.ts`, `.bfb-brand-page` in `src/app/globals.css`, the themed branch of `src/app/products/[product]/page.tsx`, `src/components/product/brand-fonts.ts`. Screenshots (in project files, not the repo): `best-for-boats-docs/previews/brand-themes/2026-12-17-v4-abyss-*.png`.
 
-When someone taps a product card and lands on a product page, the page should feel like that maker's world: the maker's colours, its type style and its mood around the top of the page, so it almost feels like you've stepped onto their site. Best for Boats' own design and UX stay: our nav, logo, layout, score card, footer and the way everything works don't change. Only the backdrop and styling of the product's hero area take on the maker's theme.
+**The approved look:**
 
-## Before you start
+- **The whole page takes the maker's colours,** top to bottom, behind the nav and down to the footer. The page background is the maker's `band` colour, the text is the maker's `ink`, and links, rank text and score bars use a readable shade of the maker's accent.
+- **Only two things keep Best for Boats' colours:** the score (the number reads in the page's ink, the orange "best" fill stays orange) and the main orange button ("See the ranking").
+- **Immersive, not boxed.** The page breathes the maker's theme:
+  - soft glows of the accent colour across the page,
+  - a faint line pattern drawn by us (the "motif"; Abyss has contour lines), strongest at the top and bottom,
+  - a glowing accent line under the header,
+  - cards and the photo frame as dark glass panels with an accent edge and accent glow, never white or light tiles,
+  - score bars that glow in the accent,
+  - a short glowing accent rule under each section heading.
+- **The maker's logo leads the header.** It is the biggest thing in the header (up to 560 px wide, 96 to 160 px tall), with a soft glow in the accent. No tile behind it.
+- **The header has no big rank number and no repeated maker name.** The rank lives in the score card ("#6 of 12"). The maker's name appears once, as the logo.
+- **Order of the header:** breadcrumbs, category link, big logo, product name (in the maker's stand-in font and case), "Made for", the independence line.
+- **Independence line, always:** "Styled after {maker}'s colors. Best for Boats is independent, with no paid rankings."
+- **Ours, outside the theme for now:** the white nav, the footer and the phone score bar (see **Questions for the owner**).
 
-1. Follow `CLAUDE.md`: fetch and merge `origin/claude/best-for-boats`, read `REPO-INDEX.md`, and add yourself to **Work in progress**. This touches `src/components/ui/*` and the product page, which other sessions also edit.
-2. **Owner approval:** the owner wants to approve edits. Before rolling out to every brand, send screenshots of 4 sample product pages (one dark band, one light band, one serif brand, one blocked brand on the default) at 390 px and 1440 px. Push only once they've said yes, and deploy only when asked.
+**What the owner rejected on the way** (screenshots v1 to v3, same folder):
 
-## Rules
-
-- **Our frame stays.** Keep the nav (with its orange boot stripe), breadcrumbs, the score card (white, our tokens), the photo frame, the sections below the fold, the phone score bar and the footer. Rank numbers and "best" stay in our orange: they are our scoring system, not the maker's.
-- **Colours and a free font style only.** Don't download or copy maker fonts, images, backgrounds or page layouts. Fonts named "(own)" in the table are the maker's licensed type: use the mapped free font instead.
-- **Independence stays clear.** The maker's logo is already on the page (`BrandLogo`). Add one small line under the band, for example "Styled after {brand}'s colours. Best for Boats is independent, no paid rankings." Nothing may suggest the page is the maker's or that the maker sponsors it.
-- **Contrast.** Text on the band must reach 4.5:1 (all `ink` values below do). An accent under 3:1 against its band (flagged "stripe only" in the table) may be used only for stripes, rules and large shapes, never for text or icons.
-- **Phones first.** 390 px with no sideways scroll, tap targets of at least 44 px, and the same LCP as today (the band is CSS colour only; no new images).
-- **Fallback.** A brand with no theme (4 today) or a product without a brand record shows the page exactly as it is now.
-- Run `npm run check` and `npm run build` before every commit.
-
-## Build steps
-
-### 1. Data: `theme` on each brand in `content/brands.json`
-
-```ts
-// src/lib/types.ts: add to Brand
-theme?: {
-  band: string;      // hero band background, #rrggbb
-  ink: "#ffffff" | "#0c1e24"; // text colour on the band (chosen for contrast)
-  accent: string;    // maker's accent: stripe and details; text only if >= 3:1 on band
-  type: "sans" | "condensed" | "geometric" | "grotesk" | "serif" | "tech";
-  case: "upper" | "none"; // heading case on the maker's site
-  checkedOn: string; // date the maker's site was looked at, 2026-12-17
-  source: "site" | "logo"; // where the colours came from
-};
-```
-
-Merge the values from **Theme data** below into each brand record, adding `checkedOn` and `source` (`"logo"` for the 8 blocked sites marked "logo only" in the table). Extend `scripts/check-content.mjs`: hex format, `ink` one of the two values, `type` and `case` from the lists, and a computed contrast of `ink` on `band` of at least 4.5. Don't loosen any existing rule.
-
-### 2. Fonts
-
-Load the extra faces with `next/font/google` and `preload: false` in a small module imported only by the product page, so they download only on pages that use them. Apply the theme font to the `h1` and the maker label only; body copy stays Barlow.
-
-| `type` | Font | Brands it stands in for |
+| Version | What it did | Owner's verdict |
 | --- | --- | --- |
-| `sans` | Barlow (already loaded) | Roboto, Open Sans, Arial, PT Sans, Helvetica, Raleway, Work Sans and similar |
-| `condensed` | Barlow Condensed (already loaded) | Oswald, Archivo Narrow, Rajdhani, Antonio, Bebas Neue, Barlow (Semi) Condensed, GT America Compressed, Makita Condensed |
-| `geometric` | Montserrat | Montserrat, Poppins, Figtree, Gotham, Museo Sans, Avenir, Outfit, Rubik |
-| `grotesk` | Inter | Inter, Helvetica Neue, Neue Haas Grotesk, Graphik |
-| `serif` | Source Serif 4 | Gelasio, Georgia, Times New Roman |
-| `tech` | Orbitron | Ethnocentric (Abyss), Bai Jamjuree (Gtechniq) |
+| v1, v2 | Maker colours on a header band only; white score card and white page below | "The whole page needs to have the same colors", other than the score and main button |
+| v3 | Whole page themed, but a big "06" rank, the logo in a small white tile next to the repeated maker name, a giant outlined "ABYSS" word behind the header | "Those white boxes don't look good… it needs to not look like we just randomly pasted blocks into it"; wants it immersive, with designs and accent colours in the background; "remove the number and the repeat company name and enlarge the logo" |
+| v4 | What is described above | Approved ("Yes!") |
 
-`case: "upper"` adds `uppercase` with slight letter-spacing (about 0.01em) to the `h1` and the maker label.
+## Rules for every maker
 
-### 3. Product page (`src/app/products/[product]/page.tsx`)
+These turn the owner's calls into rules a builder can follow without asking.
 
-- Read `brand?.theme`. If set, put the CSS variables `--brand-band`, `--brand-ink` and `--brand-accent` and the font class on the top `<section>`.
-- **The band:** a full-width block behind the breadcrumbs and the header column (rank, category link, maker, name, description, "Made for"). Use `--brand-band` as the background with a soft gradient to about 8% darker at the bottom, `--brand-ink` for text (muted text at 75% opacity of ink), and a 4 px `--brand-accent` stripe along its bottom edge.
-  - On desktop the band ends just below the header column. The score card stays white and overlaps the band edge a little, which keeps "our" card clearly on top of "their" backdrop.
-  - On phones the band covers breadcrumbs and header, and the score card sits on white below it.
-- `Breadcrumbs`: use `tone="dark"` when ink is white, `tone="light"` when ink is navy (check the component's prop names).
-- The rank number stays `text-accent-ink` on light bands. On dark bands use our `accent` (#FF7F4D), which reads on dark.
-- The photo block below keeps the studio grey. Optional: a 2 px `--brand-accent` rule on top of the photo frame.
-- Below the fold: optionally give section headings (`ScoreAddsUp`, `SpecRows`, `AboutCompany`) a short `--brand-accent` underline. Everything else unchanged.
-- Add the independence line from **Rules**.
-- `PhoneScoreBar`, `generateMetadata` and JSON-LD: unchanged.
+### 1. Colours
 
-### 4. Components page
+- `band` is the page colour, `ink` is the text colour (white or our navy `#0c1e24`, at least 4.5:1 on band; the checker enforces it).
+- `accent` drives glows, lines, the motif, panel edges and score bars. `brand-theme.ts` makes a readable shade of it (`--brand-strong`, 4.5:1) for links and small text. Never put the raw accent on text when it is under 4.5:1.
+- **Grey, white or black accents make weak glows** (Bennett, Kent, Polyform, Yamaha, Battle Born, Makita, Recmar, Dometic, Thetford and others). Give those makers a `glow` colour: a second colour from the maker's own site if it has one, otherwise a lighter tint of the band (band mixed 35% towards white). Never invent a colour the maker doesn't use.
+- **Our orange must still stand out.** When our orange button is under 3:1 against the band (about 14 makers: BOOYAH, Bennett, Kent, Dutton-Lainson, Johnson Pump, SEAFLO, South Wind, Cameron, EDURA, Makita, Recmar, Kanberra, Interactive Technologies, Le Tonkinois), the shared code gives the button and the "best" fill a 2 px ink ring. Don't change the orange.
+- **Light bands** (Kanberra, Interactive Technologies, Le Tonkinois): the same look turned around. The header deepens towards a slightly darker tint, not black. Glows are softer (about half strength). Panels are light glass (band mixed 6% towards ink) with an accent edge, and the photo spotlight is white. They must not read as white boxes: no panel may be plain `#ffffff`, and each panel needs its accent edge and glow.
+- Bright bands (BOOYAH blue, Recmar red, Makita teal, EDURA green) keep the true colour on the whole page, as the owner asked. Check long text for comfort in the screenshots. If it is tiring to read, say so in the batch report rather than changing the rule.
 
-Add a "Brand theme" demo to `/components` (`src/app/components/page.tsx`): the band with 4 sample brands (dark, light, serif, default).
+### 2. The logo
 
-### 5. Check
+Every themed page shows the maker's logo big in the header, and small at the top of the score card. One field, `theme.logo`, says how:
 
-- `node scripts/shoot.mjs` for these product pages at 1440 and 390: a Rule product (dark teal), Kanberra (light, serif), Abyss (tech font), BOOYAH Clean (bright blue, yellow), Le Tonkinois (light, serif), and a Rocna product (no theme, default look). No overflow and no console errors.
-- Check the band text with a contrast checker, or let the content checker do it.
-- Look at the ⚠ brands to make sure the accent is never used for text.
-- Update `REPO-INDEX.md` (Status, session log, docs table) and note the theme field in `content/README.md`.
+| `theme.logo` | When | What the page does |
+| --- | --- | --- |
+| `"as-is"` | The logo reads on the band as it is (about 35 makers; Abyss) | The logo file with a soft accent glow, no tile |
+| `"white"` | The logo only reads when made all white (about 24 makers, e.g. Perko, Cobra, Scanstrut, Titan, Recmar, Thetford) | Use the maker's own white or reversed logo if its site or press kit has one (save as `public/brands/<slug>-white.svg` or `.png`). If not, the shared code makes the logo file white with CSS (`brightness(0) invert(1)`). |
+| `"own-white"` | The logo file is a solid block, so CSS white turns it into a blank rectangle (14 makers: Martyr, Polyform, Dock Edge+, Dutton-Lainson, South Wind, Dometic, Extreme Max, FLEX, Makita, Gtechniq, BOSS, Hubbell, RUPES, Taylor Made) | Needs the maker's own white or transparent logo file (`public/brands/<slug>-white.*`). Until one is found, see **Questions for the owner**. |
+| `"wordmark"` | No logo file at all (Fusion, Attwood, JL Audio, Le Tonkinois) | The maker's name, large, in the theme font and case, with the accent glow. This is the only case where the name is written out in the header. |
+
+Rules for logos:
+- Take logo files only from the maker's own site or press kit, as `content/README.md` already says. No logo sites, no Wikimedia.
+- Never recolour a logo to anything but plain white, and never stretch, crop, outline or redraw it. The soft glow behind it is allowed (approved on Abyss).
+- On light bands, never make a logo white. Use `"as-is"`.
+- Check sheets made from the current logo files are in project files: `best-for-boats-docs/plans/brand-themes-logos-on-band.png` (as-is) and `brand-themes-logos-white.png` (made white). The modes in the batch tables below come from those sheets; confirm each one in the page screenshot.
+
+### 3. The motif (our own background lines)
+
+Each maker gets one faint line pattern behind the page, like the contour lines on Abyss. It is what makes the page feel designed rather than pasted together. It must be ours, never the maker's.
+
+**Making it original:**
+- Every motif comes out of our generator, `scripts/make-motif.mjs` (built in phase 0), from a **family**, a **seed** and a few settings. Because it is generated from our own code and a recorded seed, it is ours and can be re-made.
+- **Families**, picked from the product type and the maker's mood, never from the maker's artwork:
+
+| Family | Fits | Looks like |
+| --- | --- | --- |
+| `contours` | water, depth, marine-care, batteries for boats | topographic lines (Abyss) |
+| `grid` | tools, electrical, wire, switches, plumbing parts | a fine blueprint grid with a few heavier lines |
+| `speed` | propellers, performance, watersports, trim | long diagonal lines that thin out |
+| `sonar` | electronics, audio, steering, autopilots | rings spreading from one corner |
+| `waves` | pumps, toilets, washdown, cleaners | soft stacked wave lines |
+| `weave` | anchors, docking, fenders, rope, safety gear | an open crossing-line lattice |
+
+- **Settings per maker:** seed, density (line spacing), angle, stroke width and where the pattern is strongest. Two makers never share the same seed and settings, even when their colours match (Rule and Jabsco).
+- **Never:** trace or copy a maker's background, pattern, texture, photo, mascot (the Abyss manta) or logo shape; draw letters or the maker's name (the giant "ABYSS" word was rejected); copy a signature graphic from the maker's site, such as a stripe set or badge. A motif may only echo the maker's mood through the family and settings.
+- **Limits:** one colour (the shared code tints it with the accent), at most 30 KB per SVG, opacity 0.10 to 0.20, never behind text strong enough to lower its contrast below 4.5:1.
+
+### 4. Type
+
+The six stand-in fonts from `brand-fonts.ts` stay (`sans`, `condensed`, `geometric`, `grotesk`, `serif`, `tech`). They apply to the product name and the wordmark only. Body text, the score card and buttons stay ours. Never load or copy a maker's own font.
+
+### 5. Makers with no theme
+
+Bombora Gear, Kenwood, Ritchie and Rocna have no theme (their sites blocked our visit and their logos give no colour). Their pages, and any product with no brand record, stay exactly as today until someone reads their sites in a normal browser and adds a theme.
+
+### 6. Every themed page must pass this check
+
+Take screenshots at 1440 px and 390 px (header, score card, photo, one section below) and check:
+
+1. The page is the maker's colour top to bottom; there is no white or light tile anywhere on a dark band.
+2. The logo (or wordmark) is the biggest thing in the header. There is no big rank number, and the maker's name isn't repeated.
+3. Glows, the motif and accent lines are visible but faint, and all text still reads.
+4. Our orange appears only on the main button and the "best" fill, and stands out.
+5. The independence line is there.
+6. No sideways scroll at 390 px, no console errors, and `npm run check` and `npm run build` pass.
+
+## How the work splits
+
+### Phase 0: shared code (one thread, before any batch)
+
+All code changes happen here, once, so the batch threads only add data, a motif and a logo file per maker and never touch the same files.
+
+1. **One theme file per maker:** move `theme` out of `content/brands.json` into `content/themes/<slug>.json`. `src/lib/content.ts` merges it into the brand, and `scripts/check-content.mjs` validates it (existing rules, plus the new fields). Move Abyss's theme across. This stops five threads from editing `brands.json` at once.
+2. **New theme fields:** `logo` (`as-is`, `white`, `own-white`, `wordmark`; replaces `logoOnBand`), optional `glow` (hex), and `motif` (`{ "family", "seed", "density", "angle", "stroke", "opacity" }`, with the file at `public/themes/<slug>.svg`). Update `types.ts`, the checker and `content/README.md`. The checker warns when the accent is grey, white or black and there's no `glow`.
+3. **Motif generator:** `scripts/make-motif.mjs <slug>` reads the theme file and writes `public/themes/<slug>.svg` for the six families. The CSS reads the motif from a CSS variable set by `brand-theme.ts`, not from the hard-coded `contours-v1.svg`. Re-make Abyss's contours with it, under 30 KB (the current file is 66 KB).
+4. **Logo modes** in the header and the score card's small logo, including the CSS white fallback and `<slug>-white.*` files.
+5. **Light-band mode,** worked out from the band's brightness (no field needed), and the **2 px ink ring** on our orange when it is under 3:1.
+6. **`scripts/shoot-brand.mjs <slug>...`**: builds the screenshot set from check 6 for given makers, saved into project files under `best-for-boats-docs/previews/brand-themes/<batch>/`.
+7. **Samples for the owner:** themes for five hard cases, one per rule: Gtechniq (solid-block logo; the owner's own pick for ceramic coatings), Kanberra (light band, serif), Recmar (bright red band, white accent, logo made white), Perko (blue band, coral accent, logo made white), Fusion (no logo, wordmark). Plus an Abyss screenshot to show nothing changed. Send them to the owner; batches start only after the owner's OK.
+8. Docs: `CLAUDE.md`, `REPO-INDEX.md`, this plan, and an audit-log entry.
+
+### Batches (five threads in parallel, after phase 0 and the owner's OK)
+
+A batch thread may touch only these, for its own makers:
+- `content/themes/<slug>.json`
+- `public/themes/<slug>.svg`
+- `public/brands/<slug>-white.*`
+- screenshots in project files
+- one new row at the top of the `REPO-INDEX.md` session log, which is newest first (if two threads add rows at once, keep both when merging)
+
+It may not touch `src/`, `globals.css`, `content/brands.json` or another batch's makers. If shared code needs a change, it stops and asks the phase 0 owner instead of patching it. Before every push: pull, `npm run check`, `npm run build`, small commits, never force-push.
+
+Each batch starts from the colour data in **Theme data** below, adds `logo`, `glow` where needed and `motif`, generates the motif, runs check 6 for every maker, and sends the owner one contact sheet of its makers at 1440 and 390 before pushing. The motif families in the tables are suggestions; the batch can change them within the rules.
+
+**Batch A: dark bands, logo as it is (18 makers).** The easiest batch; start here if there's only one thread.
+
+| Maker | Logo | Glow | Motif |
+| --- | --- | --- | --- |
+| Onyx | as-is | | weave |
+| Epifanes | as-is | | waves |
+| Turning Point | as-is | | speed |
+| Modus | as-is | | speed |
+| Superior Life-Saving | as-is | | weave |
+| Wera | as-is | | grid |
+| Full Throttle | as-is | | weave |
+| Zipwake | as-is | | speed |
+| Astel | as-is | | sonar |
+| Better Boat | as-is | | waves |
+| Bluestorm | as-is | | waves |
+| Dakota Lithium | as-is | | contours |
+| KICKER | as-is | | sonar |
+| Flitz | as-is | | waves |
+| Pettit | as-is | | contours |
+| Star brite | as-is | | waves |
+| Sea Shield Marine | as-is | | contours |
+| ZipStiks | as-is | | grid |
+
+**Batch B: dark bands, logo made white (14 makers).** Look for each maker's own white logo first.
+
+| Maker | Logo | Glow | Motif |
+| --- | --- | --- | --- |
+| Lenco Marine | white | | speed |
+| Raritan | white | | waves |
+| Shurflo | white | | waves |
+| Ceramic Pro | white | | waves |
+| Gyeon | white | | waves |
+| Dr. Beasley's | white | | waves |
+| LiTime | white | | contours |
+| Mustang Survival | white | | weave |
+| Titan Marine Products | white | | speed |
+| EZ-Steer | as-is (check) | needed (white accent) | sonar |
+| Intellisteer | white | needed | sonar |
+| HMG | as-is | needed (silver accent) | grid |
+| Performance Metals | check: partly a solid block | | grid |
+| Octopus | white | needed | sonar |
+
+**Batch C: logo is a solid block (14 makers).** Needs each maker's own white or transparent logo from its site or press kit. Can find and save the logo files straight away; the page styling waits for the owner's answer on the fallback (question 2).
+
+| Maker | Logo | Glow | Motif |
+| --- | --- | --- | --- |
+| Martyr | own-white | needed | contours |
+| Polyform | own-white | needed | weave |
+| Dock Edge+ | own-white | | weave |
+| Dutton-Lainson | own-white | needed | weave |
+| South Wind Designs | own-white | | speed |
+| Dometic | own-white | needed | waves |
+| Extreme Max | own-white | | weave |
+| FLEX | own-white | | grid |
+| Makita | own-white | needed | grid |
+| Gtechniq | own-white (done in phase 0) | | waves |
+| BOSS Audio | own-white | | sonar |
+| Hubbell | own-white | | grid |
+| RUPES | own-white | | waves |
+| Taylor Made | own-white | | weave |
+
+**Batch D: blue and navy bands (12 makers).** Several need the orange ring and a `glow`.
+
+| Maker | Logo | Glow | Motif |
+| --- | --- | --- | --- |
+| Rule | as-is | | waves |
+| Jabsco | as-is | | waves (different seed from Rule) |
+| SmartPlug | as-is | | grid |
+| Perko | white (done in phase 0) | | weave |
+| Cobra Wire & Cable | white | | grid |
+| Johnson Pump | as-is | | waves |
+| Yamaha | as-is | needed (white accent) | speed |
+| Battle Born | white | needed | contours |
+| Thetford | white | needed | waves |
+| Spinlock | white | | weave |
+| Michigan Wheel | white | needed | speed |
+| Trollmaster | white | | sonar |
+
+**Batch E: bright and light bands, makers with no logo (14 makers).** The hardest batch for colour; uses light-band mode and the orange ring most.
+
+| Maker | Logo | Glow | Motif |
+| --- | --- | --- | --- |
+| Kanberra | as-is (light band; done in phase 0) | | waves |
+| Interactive Technologies | as-is (light band) | | sonar |
+| Le Tonkinois | wordmark (light band, serif) | | contours |
+| Fusion | wordmark (done in phase 0) | | sonar |
+| JL Audio | wordmark | needed (white accent) | sonar |
+| Attwood | wordmark | | weave |
+| BOOYAH Clean | as-is | | waves |
+| Bennett | as-is | needed | speed |
+| Kent | as-is | needed (black accent) | weave |
+| SEAFLO | white | | waves |
+| Cameron Connect | white | needed | grid |
+| EDURA Marine | white | | grid |
+| Recmar | white (done in phase 0) | needed | waves |
+| Scanstrut | white | needed | sonar |
+
+The five phase-0 samples (Gtechniq, Kanberra, Recmar, Perko, Fusion) are done before the batches; their batch skips them except for a final check.
+
+**After all batches:** one thread runs the full screenshot set for all 73 themed makers, fixes nothing in shared code without asking, and reports to the owner. Deploy only when the owner asks.
+
+## Questions for the owner
+
+1. **Should the nav, the footer and the phone score bar stay Best for Boats' own,** or take the maker's colours too? Recommendation: keep all three ours. The white nav with our logo and orange, and our footer, frame every maker page as a Best for Boats page, which keeps the "independent, no paid rankings" message believable. The phone score bar is part of "the score", which you asked to keep ours.
+2. **When a maker's logo only exists as a solid block and we can't find its own white logo** (up to 14 makers), what should the header show? Options:
+   - (a) The maker's name as a big wordmark in the theme font, with no logo in the header (recommended: no boxes);
+   - (b) The logo on a soft glass panel tinted with the band colour, not white;
+   - (c) A small white tile, like the rejected v3.
+3. **Makers with no theme** (Bombora Gear, Kenwood, Ritchie, Rocna): keep today's page, or give them the new logo-led header on our own navy? Recommendation: keep today's page until their colours are found.
+
+## Rules carried over from the first plan
+
+- Colours and a free font style only. Never download or copy a maker's fonts, images, backgrounds or page layouts. Fonts marked "(own)" in the table are the maker's licensed type; use the stand-in.
+- Nothing may suggest the page is the maker's or that the maker sponsors it.
+- Phones first: 390 px with no sideways scroll, tap targets of at least 44 px, no new images above the product photo except the logo and one small motif SVG.
+- `generateMetadata` and JSON-LD stay unchanged.
+- Follow `CLAUDE.md`: fetch and merge `origin/claude/best-for-boats` first, read `REPO-INDEX.md`, update `CLAUDE.md` and `REPO-INDEX.md` with every change, and add an audit-log entry.
+
+# Reference data (from the first plan, still the source for colours)
 
 ## How the themes were found
 
@@ -188,7 +350,7 @@ Contrast is shown against the band. "stripe only" means the accent is under 3:1 
 | Trollmaster | 1 | `#004090` | `#ffffff` (9.8:1) | `#40c0f0` (4.7:1) | sans | none | unknown (blocked) | From logo: blue and sky blue | logo only |
 | ZipStiks | 1 | `#000d1a` | `#ffffff` (19.6:1) | `#138fbd` (5.3:1) | grotesk | none | Inter 500 | Very dark navy, cyan, modern builder | site |
 
-## Theme data (ready to merge into `content/brands.json`)
+## Theme data (copy into `content/themes/<slug>.json` once phase 0 lands)
 
 Keyed by brand slug. Add `"checkedOn": "2026-12-17"` and `"source": "site"` (or `"logo"` for Dock Edge+, EZ-Steer, HMG, Intellisteer, Martyr, Octopus, Titan Marine Products and Trollmaster). Bombora Gear, Kenwood, Ritchie and Rocna have no entry.
 
