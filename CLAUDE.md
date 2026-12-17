@@ -64,6 +64,7 @@ Every search (home and Rankings) goes to `/rankings?q=` and gets an AI summary o
 - 4px orange boot stripe under every navy header band and on top of every footer. The nav label is "Field Studies".
 - **Phones first:** people use it at the dock. Every page works at 390px, with no sideways scroll and tap targets of at least 44px.
 - Logo: `design/brand/README.md`. The dot is always `#FF7F4D`. `src/components/site/logo-paths.ts` is generated; don't hand-edit it.
+- **Brand themes:** a brand with a `theme` in `content/brands.json` gets its product page header on a band in the maker's colours with a free stand-in font (`src/components/product/brand-fonts.ts`). Only the band changes: nav, score card, rank orange, sections and footer stay ours, and the page always says Best for Boats is independent. Rules and theme data: `docs/brand-themes-plan.md`. Owner approval before adding themes for more makers.
 - Inline SVG icons, not icon fonts. Images go through `Photo` / `PhotoPlaceholder`; maker logos through `BrandLogo` (from `content/brands.json`).
 - Six pages have no Stitch design yet: category ranking, product, find a pro, pro profile, how we rank and list your shop. They are built in the same visual language until the designs arrive (milestone 7 in `docs/build-plan.md`).
 

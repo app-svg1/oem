@@ -251,6 +251,39 @@ for (const b of brands) {
   if (hasFacts && !(Array.isArray(b.sources) && b.sources.length > 0)) err(`${where}: about, founded, headquarters and parent need sources`);
   for (const src of b.sources ?? []) if (!/^https?:\/\//.test(src.url ?? "")) err(`${where}: every source needs a URL`);
   if (b.checkedOn !== undefined && !ISO.test(b.checkedOn)) err(`${where}: checkedOn must be YYYY-MM-DD`);
+  if (b.theme !== undefined) checkTheme(b.theme, where);
+}
+
+// Brand themes (docs/brand-themes-plan.md): the product page band in the maker's colours.
+// Text on the band must reach 4.5:1; an accent under 3:1 may only be used for stripes, never text.
+function checkTheme(t, where) {
+  const HEX = /^#[0-9a-f]{6}$/;
+  if (!t || typeof t !== "object") return err(`${where}: theme must be an object`);
+  for (const k of ["band", "accent"]) if (!HEX.test(t[k] ?? "")) err(`${where}: theme.${k} must be a lowercase #rrggbb colour`);
+  if (t.ink !== "#ffffff" && t.ink !== "#0c1e24") err(`${where}: theme.ink must be "#ffffff" or "#0c1e24"`);
+  if (!["sans", "condensed", "geometric", "grotesk", "serif", "tech"].includes(t.type)) err(`${where}: theme.type "${t.type}" is not one of sans, condensed, geometric, grotesk, serif, tech`);
+  if (t.case !== "upper" && t.case !== "none") err(`${where}: theme.case must be "upper" or "none"`);
+  if (!ISO.test(t.checkedOn ?? "")) err(`${where}: theme.checkedOn must be YYYY-MM-DD`);
+  if (t.source !== "site" && t.source !== "logo") err(`${where}: theme.source must be "site" or "logo"`);
+  const known = new Set(["band", "ink", "accent", "type", "case", "checkedOn", "source"]);
+  for (const k of Object.keys(t)) if (!known.has(k)) err(`${where}: theme has an unknown field "${k}"`);
+  if (HEX.test(t.band ?? "") && (t.ink === "#ffffff" || t.ink === "#0c1e24")) {
+    const ratio = contrast(t.ink, t.band);
+    if (ratio < 4.5) err(`${where}: theme.ink on theme.band is ${ratio.toFixed(2)}:1; it needs at least 4.5:1`);
+  }
+}
+
+/** WCAG 2 contrast ratio of two #rrggbb colours. */
+function contrast(a, b) {
+  const lum = (hex) => {
+    const [r, g, b2] = [1, 3, 5].map((i) => {
+      const c = parseInt(hex.slice(i, i + 2), 16) / 255;
+      return c <= 0.03928 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4;
+    });
+    return 0.2126 * r + 0.7152 * g + 0.0722 * b2;
+  };
+  const [hi, lo] = [lum(a), lum(b)].sort((x, y) => y - x);
+  return (hi + 0.05) / (lo + 0.05);
 }
 for (const { file, data: p } of products)
   if (p.brand && brands.length > 0 && !brandNames.has(p.brand)) warn(`${file}: brand "${p.brand}" has no entry in brands.json`);

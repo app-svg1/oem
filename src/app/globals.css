@@ -426,3 +426,22 @@
     background: linear-gradient(to bottom, #081519 0px, #091519 25px, #0c191d 50px, #142024 75px, #202c30 100px, #323e41 125px, #495356 150px, #636b6e 175px, #7e8688 200px, #99a0a2 225px, #b3b8ba 250px, #cacdcf 275px, #dcdfe0 300px, #e8ebec 325px, #f0f2f3 350px, #f3f6f7 375px, #f4f6f7 400px) top / 100% 400px no-repeat, var(--color-fog);
   }
 }
+
+/*
+ * Maker band on themed product pages (docs/brand-themes-plan.md). The header column carries it; the
+ * ::before runs it full width behind the column (the section clips the overflow) and adds the maker's
+ * accent as a 4px stripe on its bottom edge. The page sets --brand-band, --brand-accent and --brand-ink.
+ */
+.bfb-brand-band {
+  position: relative;
+  isolation: isolate;
+  color: var(--brand-ink);
+}
+.bfb-brand-band::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0 -100vw;
+  background: linear-gradient(to bottom, var(--brand-band), color-mix(in srgb, var(--brand-band) 92%, black));
+  border-bottom: 4px solid var(--brand-accent);
+}

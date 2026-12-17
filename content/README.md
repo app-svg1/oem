@@ -48,6 +48,8 @@ To add a category: add its record to `categories.json`, add its slug to its depa
 
 `brands.json` has one entry per maker. A product links to it through `brand`, spelled exactly as the brand's `name`; the checker warns when a product's brand has no entry. Each entry holds the maker's own logo (`logo`, a file in `public/brands/`; set `logoOn: "dark"` for a white logo so it sits on navy), a short factual `about` (what they make, for whom), and `founded`, `headquarters`, `parent` only where a listed source says so. Every fact needs a URL in `sources`. No opinions or marketing words, and no logos from logo sites or Wikimedia: take them from the maker's own site or press kit. Leave `logo` or `about` null rather than guess; the page shows a plain name tile and a pointer to the maker's site.
 
+An optional `theme` styles the top of that maker's product pages in its colours: `band` (background, `#rrggbb`), `ink` (`"#ffffff"` or `"#0c1e24"`, text on the band), `accent` (stripes; text only if it reaches 3:1 on the band), `type` (`sans`, `condensed`, `geometric`, `grotesk`, `serif` or `tech`: which free font stands in for the maker's heading type), `case` (`upper` or `none`), `checkedOn` (date the maker's site was looked at) and `source` (`site` or `logo`). The checker requires 4.5:1 contrast for `ink` on `band`. Values come from the maker's own site; see `docs/brand-themes-plan.md`. No theme: the page keeps the default look. Never copy a maker's fonts, images or layout.
+
 ## Photos
 
 Put photos in `public/photos/` (for example `public/photos/products/`, `public/photos/pros/`, `public/photos/field-studies/`) and point to them as `/photos/...`. Until a photo exists, the site shows a grey placeholder that names the planned shot.

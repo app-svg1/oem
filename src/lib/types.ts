@@ -76,6 +76,29 @@ export type Brand = {
   sources?: ProductSource[];
   /** ISO date the facts were last checked. */
   checkedOn?: string;
+  /**
+   * Colours and a free stand-in type style for the product page's top band, taken from the maker's
+   * own site (docs/brand-themes-plan.md). No theme: the product page keeps our default look.
+   */
+  theme?: BrandTheme;
+};
+
+/** A maker's look for the product page band. The content checker enforces formats and contrast. */
+export type BrandTheme = {
+  /** Band background, #rrggbb. */
+  band: string;
+  /** Text on the band: white or our navy, whichever reaches 4.5:1. */
+  ink: "#ffffff" | "#0c1e24";
+  /** The maker's accent. Stripes and rules only, unless it reaches 3:1 on the band. */
+  accent: string;
+  /** Which free font stands in for the maker's heading type (src/components/product/brand-fonts.ts). */
+  type: "sans" | "condensed" | "geometric" | "grotesk" | "serif" | "tech";
+  /** Heading case on the maker's site. */
+  case: "upper" | "none";
+  /** ISO date the maker's site was looked at. */
+  checkedOn: string;
+  /** Where the colours came from: the maker's site, or only its logo (site blocked). */
+  source: "site" | "logo";
 };
 
 export type Product = {

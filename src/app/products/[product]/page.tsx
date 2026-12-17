@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { BrandLogo } from "@/components/category-product/BrandLogo";
 import { inSentence } from "@/components/category-product/text";
 import { AboutCompany } from "@/components/product/AboutCompany";
+import { brandFont } from "@/components/product/brand-fonts";
 import { PhoneScoreBar } from "@/components/product/PhoneScoreBar";
 import { ProsStrip } from "@/components/product/ProsStrip";
 import { ScoreAddsUp, type ScoreAddsUpRow } from "@/components/product/ScoreAddsUp";
@@ -11,6 +12,7 @@ import { ScoreCard } from "@/components/product/ScoreCard";
 import { SpecRows } from "@/components/product/SpecRows";
 import { WhereItRanks, type RankNeighbour } from "@/components/product/WhereItRanks";
 import { Arrow, Badge, Breadcrumbs, JsonLd, Photo, testedScore } from "@/components/ui";
+import { cx } from "@/components/ui/cx";
 import {
   categoryHref,
   getBrand,
@@ -25,6 +27,7 @@ import {
 } from "@/lib/content";
 import { formatScore, pad2 } from "@/lib/format";
 import { site } from "@/lib/site";
+import type { CSSProperties } from "react";
 import type { Category, Product, ProductSource, Spec } from "@/lib/types";
 
 type Params = { product: string };
@@ -111,6 +114,38 @@ export default async function ProductPage({ params }: Props) {
   const neighbours = rankNeighbours(rankedInCategory, ranks, rankIndex);
   const rankText = rank !== null ? `#${rank} of ${rankedInCategory.length}` : "";
 
+  // Maker theme (docs/brand-themes-plan.md): the header sits on a band in the maker's colours and a
+  // free stand-in for its heading type. Everything else stays ours. No theme: the page as it was.
+  const theme = brand?.theme;
+  const font = theme ? brandFont(theme.type) : null;
+  const onDark = theme?.ink === "#ffffff";
+  const bandStyle = theme
+    ? ({
+        "--brand-band": theme.band,
+        "--brand-ink": theme.ink,
+        "--brand-ink-muted": `color-mix(in srgb, ${theme.ink} 75%, transparent)`,
+        "--brand-accent": theme.accent,
+        "--brand-font": font?.family,
+      } as CSSProperties)
+    : undefined;
+  const brandType: CSSProperties | undefined = theme ? { fontFamily: "var(--brand-font)" } : undefined;
+  const upper = theme?.case === "upper" ? "uppercase tracking-[0.01em]" : "";
+  const inkText = theme ? "text-(--brand-ink)" : "text-ink";
+  const mutedText = theme ? "text-(--brand-ink-muted)" : "text-ink-muted";
+  // Our orange stays on the rank: it is our scoring, not the maker's. The light shade reads on dark bands.
+  const rankOrange = theme && onDark ? "text-accent" : "text-accent-ink";
+  const breadcrumbs = (
+    <Breadcrumbs
+      tone={theme && onDark ? "dark" : "light"}
+      items={[
+        { label: "Rankings", href: "/rankings" },
+        { label: `${pad2(department.number)} ${department.name}`, href: deptHref },
+        { label: category.name, href: catHref },
+        { label: product.name },
+      ]}
+    />
+  );
+
   const productLd: Record<string, unknown> = {
     "@context": "https://schema.org",
     "@type": "Product",
@@ -150,26 +185,27 @@ export default async function ProductPage({ params }: Props) {
       <JsonLd data={productLd} />
       <JsonLd data={breadcrumbLd} />
 
-      <section className="bg-paper pt-lg pb-2xl lg:pb-3xl">
+      <section
+        className={cx("bg-paper pb-2xl lg:pb-3xl", theme ? cx("overflow-x-clip", font?.variableClass) : "pt-lg")}
+        style={bandStyle}
+      >
         <div className="page-container flex flex-col gap-xl lg:gap-2xl">
-          <Breadcrumbs
-            tone="light"
-            items={[
-              { label: "Rankings", href: "/rankings" },
-              { label: `${pad2(department.number)} ${department.name}`, href: deptHref },
-              { label: category.name, href: catHref },
-              { label: product.name },
-            ]}
-          />
+          {!theme && breadcrumbs}
 
           {/* Prototype 6 layout: header, photo and sections on the left; the score card sticky on the right
               (straight under the header on phones). */}
           <div className="grid grid-cols-1 items-start gap-y-lg lg:grid-cols-[minmax(0,1fr)_400px] lg:gap-x-14 lg:gap-y-7">
             {/* Header: unchanged from the live page (rank, category link, maker, name, description, made for). */}
-            <div className="flex min-w-0 flex-col gap-lg lg:col-start-1 lg:row-start-1 lg:max-w-[504px]">
+            <div
+              className={cx(
+                "flex min-w-0 flex-col gap-lg lg:col-start-1 lg:row-start-1 lg:max-w-[504px]",
+                theme && "bfb-brand-band pt-lg pb-xl lg:pb-2xl",
+              )}
+            >
+              {theme && <div className="mb-sm lg:mb-md">{breadcrumbs}</div>}
               <div className="flex items-end justify-between gap-md">
                 {rank !== null ? (
-                  <span className="font-display text-[96px] leading-none font-bold tabular-nums text-accent-ink lg:text-[128px]">
+                  <span className={cx("font-display text-[96px] leading-none font-bold tabular-nums lg:text-[128px]", rankOrange)}>
                     <span className="sr-only">Ranked </span>
                     {pad2(rank)}
                     <span className="sr-only"> in {category.name}</span>
@@ -179,42 +215,67 @@ export default async function ProductPage({ params }: Props) {
                 )}
                 <Link
                   href={catHref}
-                  className="group inline-flex min-h-11 items-center gap-xs text-right font-label text-label-caps uppercase text-ink-muted transition-colors duration-150 ease-out hover:text-ink"
+                  className={cx(
+                    "group inline-flex min-h-11 items-center gap-xs text-right font-label text-label-caps uppercase transition-colors duration-150 ease-out",
+                    mutedText,
+                    theme ? "hover:text-(--brand-ink)" : "hover:text-ink",
+                  )}
                 >
                   {category.name}
-                  <Arrow className="text-accent-ink" />
+                  <Arrow className={rankOrange} />
                 </Link>
               </div>
 
               <div className="flex flex-col gap-xs">
                 <div className="flex items-center gap-sm">
                   {brand?.logo && <BrandLogo brand={brand} size="sm" />}
-                  <p className="font-label text-label-caps uppercase text-ink-muted">{product.brand}</p>
+                  <p className={cx("font-label text-label-caps uppercase", mutedText)} style={brandType}>
+                    {product.brand}
+                  </p>
                 </div>
                 <h1
-                  className={
-                    longName
-                      ? "font-headline text-headline-lg text-balance break-words text-ink max-sm:text-[36px]"
-                      : "font-display text-display-lg text-balance break-words text-ink max-sm:text-[48px]"
-                  }
+                  className={cx(
+                    // Wide maker faces (tech) take the smaller size, so long names stay on a few lines.
+                    theme?.type === "tech"
+                      ? "font-headline text-headline-lg text-balance break-words max-sm:text-[28px]"
+                      : longName
+                        ? "font-headline text-headline-lg text-balance break-words max-sm:text-[36px]"
+                        : "font-display text-display-lg text-balance break-words max-sm:text-[48px]",
+                    inkText,
+                    upper,
+                  )}
+                  style={brandType}
                 >
                   {product.name}
                 </h1>
               </div>
 
               {product.description && (
-                <p className="font-body text-body-lg text-pretty text-ink">{product.description}</p>
+                <p className={cx("font-body text-body-lg text-pretty", inkText)}>{product.description}</p>
               )}
               {product.suitedTo && (
-                <p className="font-body text-body-md text-pretty text-ink">
-                  <span className="font-label text-label-caps uppercase text-ink-muted">Made for </span>
+                <p className={cx("font-body text-body-md text-pretty", inkText)}>
+                  <span className={cx("font-label text-label-caps uppercase", mutedText)}>Made for </span>
                   {product.suitedTo}
                 </p>
               )}
-              {tested && product.verdict && <p className="font-body text-body-lg text-pretty text-ink">{product.verdict}</p>}
+              {tested && product.verdict && (
+                <p className={cx("font-body text-body-lg text-pretty", inkText)}>{product.verdict}</p>
+              )}
+              {theme && (
+                <p className={cx("font-body text-body-md text-pretty", mutedText)}>
+                  Styled after {product.brand}&rsquo;s colors. Best for Boats is independent, with no paid rankings.
+                </p>
+              )}
             </div>
 
-            <div className="lg:sticky lg:top-24 lg:col-start-2 lg:row-span-3 lg:row-start-1 lg:self-start">
+            <div
+              className={cx(
+                "lg:sticky lg:top-24 lg:col-start-2 lg:row-span-3 lg:row-start-1 lg:self-start",
+                // On a maker band, our white card starts a little below the band's top and overlaps its edge.
+                theme && "relative z-10 lg:mt-2xl",
+              )}
+            >
               <ScoreCard
                 id="score-card"
                 productName={product.name}
@@ -237,7 +298,7 @@ export default async function ProductPage({ params }: Props) {
               />
             </div>
 
-            <div className="mt-xs lg:col-start-1 lg:mt-0">
+            <div className={cx("mt-xs lg:col-start-1 lg:mt-0", theme && "border-t-2 border-(--brand-accent)")}>
               <Photo
                 src={product.photo}
                 alt={product.photoAlt ?? `${product.name} on a studio background`}

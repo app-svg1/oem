@@ -44,6 +44,7 @@ Who is changing what right now. Check this before you edit a shared file, add yo
 | `CLAUDE.md` | Working rules for AI sessions: commands, branch etiquette, data rules, deploy | Read first |
 | `REPO-INDEX.md` | This map, status and session log | Read second |
 | `docs/2026-12-15-redesign-port.md` | What the Dec 15 redesign changed on each page, the owner's decisions, and open items | Read before editing the rankings, department, category or product pages |
+| `docs/brand-themes-plan.md` | Brand-themed product pages: rules, build steps and theme data for every maker; reference screenshots in `docs/brand-themes/` (never put them on the site) | Read before adding or changing a brand `theme` |
 | `docs/build-plan.md` | The product plan (Dec 9, 2026): pages, routes, data model, milestones, fixes to carry from design reviews, open decisions | Source of the requirements |
 | `docs/DESIGN-SYSTEM.md` | How to translate the Stitch exports, the fixes not to copy, data rules | Design spec for the build |
 | `content/README.md` | How to add or edit every content record, and the data rules | Content editing guide |
@@ -82,7 +83,7 @@ design/                  Stitch exports (the visual spec, reference only; nothin
   index.html, rankings.html, batteries-and-power.html, featured-list.html,
   field-studies.html, field-study-ceramic-coatings.html, coming-soon.html
   brand/                   Logo SVG/PNG files and build-logo.py
-docs/                    build-plan.md, DESIGN-SYSTEM.md, placeholder-photos.md, 2026-12-15-redesign-port.md
+docs/                    build-plan.md, DESIGN-SYSTEM.md, placeholder-photos.md, 2026-12-15-redesign-port.md, brand-themes-plan.md (+ brand-themes/ reference screenshots)
   seo-geo/                 SEO and GEO research report, site keyword review, research-notes/ (apply at end of production)
 public/brands/           Makers' own logos (SVG or PNG), one per brand in content/brands.json
 public/video/home/       Hero video: MP4 (1920, 1280), AV1 WebM copies, poster JPEG. Browsers cache /photos and /video 30 days (next.config.ts)
@@ -194,6 +195,7 @@ Newest first. One or two lines per piece of work: what changed, where, and what'
 
 | Date (UTC) | Session | Work |
 | --- | --- | --- |
+| 2026-12-17 | Brand themes test run | Product pages can take on a maker's look: optional `theme` on a brand in `content/brands.json` (checker enforces hex, ink, type, case and 4.5:1 contrast). The product header sits on a full-width band in the maker's colours with a 4px accent stripe, a free stand-in heading font (`src/components/product/brand-fonts.ts`, `preload: false`), and the line "Styled after {brand}'s colors. Best for Boats is independent". Score card, rank orange and everything below stay ours. **Only Abyss Battery has a theme** (owner review first); every other product page is unchanged. Next: themes for the other makers from `docs/brand-themes-plan.md` once approved. |
 | 2026-12-17 | Product library data extraction | SEO and GEO research (for the Duet session): research report `docs/seo-geo/marine-seo-geo-strategy.md`, independent site keyword review `docs/seo-geo/site-keyword-review.md`, and 7 research notes in `docs/seo-geo/research-notes/`. No site code changed. Owner: apply it all at the end of production; checklist in `docs/seo-geo/README.md`. |
 | 2026-12-15 | Home page notes (IDE) | Home: hero fades into the boat section (`.bfb-fade-from-hero`); boat part cards show each ranking’s #1 with photo and score chip; "Top rankings" is now a showroom (`TopShowroom.tsx`: big studio stage + category index). Details: `docs/2026-12-15-redesign-port.md`. Not deployed. |
 | 2026-12-15 | Dec 15 redesign port (IDE) | Ported the owner-approved parts of the Dec 15 prototypes: new footer on every page; `/rankings` 2-column Departments list and featured block renamed "#1 in every category"; `/rankings/featured` now lists the #1 of all 47 categories by department (rail 01–47); department rows with #1 product and score chip; category page ranking rows with score bars, median, sort-by-criterion chips, folded criteria, Field Studies cover and installer strip; product page score card with maker logo, "How the score adds up", spec rows, "Where it ranks", About the company with logo, sticky phone bar. New shared `ScoreChip`. Headers unchanged. Full write-up: `docs/2026-12-15-redesign-port.md`. Not deployed. |
