@@ -61,6 +61,8 @@ Every themed page shows the maker's logo big in the header, small at the top of 
 
 **The 14 solid-block logos are already cleaned** (owner's answer: "clean up the logo and make it as high quality as abyss"). Files `public/brands/<slug>-band.*` for Martyr, Polyform, Dock Edge+, Dutton-Lainson, South Wind Designs, Dometic, Extreme Max, FLEX, Makita, Gtechniq, BOSS Audio, Hubbell, RUPES, Taylor Made and Performance Metals. Sources are listed in **Logo sources** below. Martyr, Dock Edge+, South Wind Designs and Extreme Max only had small files (under 600 px) and are still soft on retina screens; the batch building them should try again for larger files from the maker (Martyr's and Dock Edge+'s sites blocked our visit).
 
+Logo size: the header logo is up to 560 px wide and 160 px tall. Logos wider than 6 to 1 (long one-line wordmarks such as Johnson Pump and Battle Born) get up to 800 px on desktop instead, worked out from the file's own shape (`src/lib/logo-ratio.ts`), while the text under them keeps its 504 px measure. Phones stay within the screen.
+
 Rules for logos:
 - Take logo files only from the maker's own site or press kit, as `content/README.md` already says. No logo sites, no Wikimedia.
 - Removing a solid background and making a logo plain white are fine. Never recolour it to any other colour, never stretch, outline or redraw it, and never remove a shape that is part of the mark (the RUPES red square, the Taylor Made red disc, the Dutton-Lainson tile stay). The soft glow behind it is allowed (approved on Abyss).

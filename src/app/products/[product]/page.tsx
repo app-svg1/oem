@@ -29,6 +29,7 @@ import {
 import { formatScore, pad2 } from "@/lib/format";
 import { site } from "@/lib/site";
 import type { CSSProperties } from "react";
+import { logoRatio } from "@/lib/logo-ratio";
 import { accentNearOrange, brandThemeStyle, isLightBand, needsOrangeRing } from "@/lib/brand-theme";
 import type { Category, Product, ProductSource, Spec } from "@/lib/types";
 
@@ -123,6 +124,10 @@ export default async function ProductPage({ params }: Props) {
   const bandStyle = theme && font && brand ? brandThemeStyle(theme, brand.slug, font.family) : undefined;
   // On a maker page the logo never sits on a tile; a cleaned band version replaces the file where one exists.
   const pageBrand = brand && theme ? { ...brand, logo: theme.logoFile ?? brand.logo, logoOn: undefined } : brand;
+  // Very wide logos (wider than 6:1, e.g. a long one-line wordmark) get up to 800 px on desktop instead of
+  // 560 px, so the logo still leads the header; the text below keeps its 504 px measure.
+  const heroLogoRatio = theme ? logoRatio(pageBrand?.logo) : null;
+  const wideLogo = heroLogoRatio !== null && heroLogoRatio > 6;
   const brandType: CSSProperties | undefined = theme ? { fontFamily: "var(--brand-font)" } : undefined;
   const upper = theme?.case === "upper" ? "uppercase tracking-[0.01em]" : "";
   const inkText = theme ? "text-(--brand-ink)" : "text-ink";
@@ -200,7 +205,8 @@ export default async function ProductPage({ params }: Props) {
             {/* Header: unchanged from the live page (rank, category link, maker, name, description, made for). */}
             <div
               className={cx(
-                "flex min-w-0 flex-col gap-lg lg:col-start-1 lg:row-start-1 lg:max-w-[504px]",
+                "flex min-w-0 flex-col gap-lg lg:col-start-1 lg:row-start-1",
+                wideLogo ? "lg:*:max-w-[504px]" : "lg:max-w-[504px]",
                 theme && "bfb-brand-band pt-lg pb-xl lg:pb-2xl",
               )}
             >
@@ -208,7 +214,7 @@ export default async function ProductPage({ params }: Props) {
               {theme && (
                 // Owner's call: on a maker page the maker's logo leads the header, large, in place of the big
                 // rank number and the repeated maker name (the rank is in the score card).
-                <div className="flex flex-col gap-md">
+                <div className={cx("flex flex-col gap-md", wideLogo && "lg:max-w-[800px]!")}>
                   <Link
                     href={catHref}
                     className="group inline-flex min-h-11 w-fit items-center gap-xs font-label text-label-caps uppercase text-(--brand-ink-muted) transition-colors duration-150 ease-out hover:text-(--brand-ink)"
@@ -217,7 +223,13 @@ export default async function ProductPage({ params }: Props) {
                     <Arrow className="text-accent-ink" />
                   </Link>
                   {pageBrand?.logo ? (
-                    <div className="bfb-hero-logo relative h-24 w-full max-w-[560px] sm:h-32 lg:h-40">
+                    <div
+                      className={cx(
+                        "bfb-hero-logo relative w-full",
+                        wideLogo ? "max-w-[800px]" : "h-24 max-w-[560px] sm:h-32 lg:h-40",
+                      )}
+                      style={wideLogo && heroLogoRatio ? { aspectRatio: String(heroLogoRatio) } : undefined}
+                    >
                       <Image
                         src={pageBrand.logo}
                         alt={`${product.brand} logo`}
