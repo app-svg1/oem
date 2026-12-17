@@ -41,7 +41,7 @@
       "y": 48,
       "strength": 48
     },
-    "edge": "glow-line",
+    "edge": "angle",
     "rule": "double",
     "panel": "top-edge",
     "radius": 0,

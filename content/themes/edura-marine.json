@@ -40,7 +40,7 @@
       "y": 42,
       "strength": 46
     },
-    "edge": "wave",
+    "edge": "angle",
     "rule": "dots",
     "panel": "glass",
     "radius": 10,
