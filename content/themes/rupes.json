@@ -1,0 +1,55 @@
+{
+  "band": "#04090d",
+  "ink": "#ffffff",
+  "accent": "#e30613",
+  "type": "sans",
+  "case": "upper",
+  "checkedOn": "2026-12-17",
+  "source": "site",
+  "logo": "as-is",
+  "logoFile": "/brands/rupes-band.png",
+  "motif": {
+    "family": "custom",
+    "seed": 12601,
+    "density": 1,
+    "opacity": 0.14
+  },
+  "design": {
+    "glows": [
+      {
+        "x": 50,
+        "y": 0,
+        "size": 60,
+        "strength": 30
+      },
+      {
+        "x": 0,
+        "y": 35,
+        "size": 30,
+        "strength": 22
+      },
+      {
+        "x": 100,
+        "y": 60,
+        "size": 30,
+        "strength": 22
+      },
+      {
+        "x": 50,
+        "y": 100,
+        "size": 50,
+        "strength": 24
+      }
+    ],
+    "headerGlow": {
+      "x": 18,
+      "y": 50,
+      "strength": 46
+    },
+    "edge": "angle",
+    "rule": "bar",
+    "panel": "glass",
+    "radius": 16,
+    "motifPlace": "full"
+  }
+}
