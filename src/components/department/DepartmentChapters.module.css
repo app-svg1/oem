@@ -64,3 +64,61 @@
   .pool { transition: none; }
   .chapter:hover .pool { transform: none; }
 }
+
+/* ---- Picker scroll (prototype): every screen locks onto one category, like a date picker wheel. ---- */
+:global(html):has(.snapRoot) {
+  scroll-snap-type: y mandatory;
+  scroll-padding-top: 64px; /* the sticky nav */
+}
+@media (min-width: 1024px) {
+  :global(html):has(.snapRoot) { scroll-padding-top: 72px; }
+}
+:global(html):has(.snapRoot) :global(footer) { scroll-snap-align: end; }
+.screen {
+  min-height: calc(100svh - 64px);
+  display: grid;
+  align-content: center;
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
+  perspective: 1200px;
+}
+@media (min-width: 1024px) {
+  .screen { min-height: calc(100svh - 72px); }
+}
+.installers { scroll-snap-align: start; }
+
+/* The content turns like a picker wheel as its screen passes: tilts in from below, flat in the middle, tilts away on top. */
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .flip {
+      animation: wheel linear both;
+      animation-timeline: view();
+      transform-origin: 50% 50%;
+    }
+  }
+}
+@keyframes wheel {
+  0% { transform: rotateX(-38deg) translateY(12%); opacity: 0; }
+  38%, 62% { transform: none; opacity: 1; }
+  100% { transform: rotateX(38deg) translateY(-12%); opacity: 0; }
+}
+.hint { animation: nudge 1.8s ease-in-out infinite; }
+@keyframes nudge { 50% { transform: translateY(6px); } }
+@media (prefers-reduced-motion: reduce) { .hint { animation: none; } }
+
+/* A cut-out product (no background) stands on the band with a soft glow under it instead of a pool. */
+.cut {
+  position: relative;
+  aspect-ratio: 1;
+  transition: transform 0.35s ease;
+}
+.dark .cut {
+  background: radial-gradient(closest-side, rgb(255 127 77 / 0.22), rgb(127 196 201 / 0.10) 60%, transparent 100%);
+}
+.dark .cut img { filter: drop-shadow(0 16px 24px rgb(0 0 0 / 0.55)); }
+.light .cut img { filter: drop-shadow(0 16px 22px rgb(12 30 36 / 0.22)); }
+.chapter:hover .cut { transform: translateY(-6px) scale(1.03); }
+@media (prefers-reduced-motion: reduce) {
+  .cut { transition: none; }
+  .chapter:hover .cut { transform: none; }
+}

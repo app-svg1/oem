@@ -4,6 +4,12 @@ import { Breadcrumbs, Button, PhotoPlaceholder, ScoreChip, testedScore } from "@
 import { formatDate, plural } from "@/lib/format";
 import type { Product } from "@/lib/types";
 import s from "./DepartmentChapters.module.css";
+import cutoutList from "./cutouts.json";
+import { PickerScroll } from "./PickerScroll";
+
+/** Photos with a cut-out version (white background removed by scripts/make-cutouts.py). */
+const cutouts = new Set<string>(cutoutList);
+const cutoutOf = (src: string) => src.replace("/photos/products/", "/photos/cutouts/");
 
 /** One category in a department, with the real data its chapter shows. */
 export type DepartmentChapterItem = {
@@ -57,18 +63,25 @@ export function DepartmentChapters({ name, slug, description, categories, proLin
 
   return (
     <>
-      {/* Opening */}
-      <section className={`${s.light} relative overflow-hidden`}>
+      <PickerScroll />
+      {/* Opening: a full screen of its own; scrolling then locks onto one category at a time. */}
+      <section className={`${s.light} ${s.snapRoot} ${s.screen} relative grid-rows-[auto_1fr] overflow-hidden`} data-screen>
         <div aria-hidden="true" className={`${s.wavesInk} pointer-events-none absolute inset-0`} />
-        <div className="page-container relative pt-lg">
+        <div className="page-container relative self-start pt-lg">
           <Breadcrumbs items={[{ label: "Rankings", href: "/rankings" }, { label: name }]} tone="light" />
         </div>
-        <div className="page-container relative grid gap-md pt-xl pb-2xl lg:pt-2xl lg:pb-3xl">
+        <div className="page-container relative grid gap-md self-center pt-xl pb-2xl lg:pt-2xl lg:pb-3xl">
           <span aria-hidden="true" className="h-1 w-16 bg-accent" />
           <h1 className="max-w-[16ch] font-display text-[52px] leading-[0.92] font-bold tracking-[-1px] text-balance text-ink lg:text-[96px] lg:tracking-[-2px]">
             {name}
           </h1>
           {description && <p className="max-w-[44ch] font-body text-body-lg text-pretty text-ink-muted">{description}</p>}
+          {categories.length > 0 && (
+            <p className="flex items-center gap-2 pt-lg font-label text-label-caps tracking-[1.6px] text-accent-ink uppercase tabular-nums">
+              Scroll to flip through {plural(categories.length, "ranking")}
+              <span aria-hidden="true" className={`${s.hint} inline-block text-[18px]`}>↓</span>
+            </p>
+          )}
         </div>
       </section>
 
@@ -89,11 +102,11 @@ export function DepartmentChapters({ name, slug, description, categories, proLin
             const spec = specLine(c, Boolean(pick));
             const count = c.rankedCount || c.productCount;
             return (
-              <li key={c.href} className={`${s.chapter} ${dark ? s.dark : s.light}`}>
+              <li key={c.href} data-screen className={`${s.chapter} ${s.screen} ${dark ? s.dark : s.light}`}>
                 <div aria-hidden="true" className={`${dark ? s.waves : s.wavesInk} pointer-events-none absolute inset-0`} />
                 <Link
                   href={c.href}
-                  className={`page-container group relative grid items-center gap-lg py-xl lg:min-h-[340px] lg:grid-cols-12 lg:gap-xl lg:py-2xl ${dark ? "text-paper" : "text-ink"}`}
+                  className={`${s.flip} page-container group relative grid w-full items-center gap-lg py-xl lg:min-h-[340px] lg:grid-cols-12 lg:gap-xl lg:py-2xl ${dark ? "text-paper" : "text-ink"}`}
                 >
                   <div className={`grid gap-3 lg:col-span-6 ${dark ? "" : "lg:order-2 lg:col-start-7"}`}>
                     {spec && (
@@ -118,8 +131,10 @@ export function DepartmentChapters({ name, slug, description, categories, proLin
                     <div
                       className={`grid grid-cols-[minmax(0,1fr)_auto] items-center gap-4 lg:col-span-5 lg:grid-cols-[220px_minmax(0,1fr)] ${dark ? "lg:col-start-8" : "lg:order-1 lg:col-start-1"}`}
                     >
-                      <div className={`${s.pool} order-2 w-[132px] lg:order-1 lg:w-[220px]`}>
-                        {pick.photo ? (
+                      <div className={`${pick.photo && cutouts.has(pick.photo) ? s.cut : s.pool} order-2 w-[132px] lg:order-1 lg:w-[220px]`}>
+                        {pick.photo && cutouts.has(pick.photo) ? (
+                          <Image src={cutoutOf(pick.photo)} alt="" fill sizes="(min-width: 1024px) 220px, 132px" className="object-contain p-[6%]" />
+                        ) : pick.photo ? (
                           <Image src={pick.photo} alt="" fill sizes="(min-width: 1024px) 220px, 132px" className="object-contain p-[10%]" />
                         ) : (
                           <PhotoPlaceholder shot={`${pick.name}, studio shot`} aspect="1/1" compact decorative />
@@ -147,7 +162,7 @@ export function DepartmentChapters({ name, slug, description, categories, proLin
       </section>
 
       {/* Need it installed? Takes the colour the chapters would have taken next. */}
-      <section aria-labelledby="installers-title" className={`${endsDark ? s.light : s.dark} relative py-2xl`}>
+      <section aria-labelledby="installers-title" className={`${endsDark ? s.light : s.dark} ${s.installers} relative py-2xl`}>
         <div className="page-container flex flex-col gap-lg lg:flex-row lg:items-center lg:justify-between">
           <div className="grid gap-2">
             <h2 id="installers-title" className={`font-headline text-[36px] leading-none font-bold lg:text-[44px] ${endsDark ? "text-ink" : "text-paper"}`}>
