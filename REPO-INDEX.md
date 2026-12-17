@@ -49,6 +49,7 @@ Who is changing what right now. Check this before you edit a shared file, add yo
 | `content/README.md` | How to add or edit every content record, and the data rules | Content editing guide |
 | `README.md` | Stack, run commands, Vercel environment variables, layout | Overview |
 | `docs/placeholder-photos.md` | Which photos are stand-ins and where they came from | Must be cleared before going public |
+| `docs/seo-geo/README.md` | SEO and GEO research report, site keyword review and research notes (2026-12-16), with the end-of-production checklist | **Apply at the end of production, not before** (owner, 2026-12-17) |
 | `design/brand/README.md` | Logo files, colours, spacing, how to rebuild the logo | Brand rules |
 | `design/README.md` | Says the Stitch exports were not yet in the project. **Out of date:** they are now in `/design`. | Stale |
 | `AGENTS.md` | Next.js 16 notes, written by `next dev` | Keep as is |
@@ -81,7 +82,8 @@ design/                  Stitch exports (the visual spec, reference only; nothin
   index.html, rankings.html, batteries-and-power.html, featured-list.html,
   field-studies.html, field-study-ceramic-coatings.html, coming-soon.html
   brand/                   Logo SVG/PNG files and build-logo.py
-docs/                    build-plan.md, DESIGN-SYSTEM.md, placeholder-photos.md
+docs/                    build-plan.md, DESIGN-SYSTEM.md, placeholder-photos.md, 2026-12-15-redesign-port.md
+  seo-geo/                 SEO and GEO research report, site keyword review, research-notes/ (apply at end of production)
 public/brands/           Makers' own logos (SVG or PNG), one per brand in content/brands.json
 public/video/home/       Hero video: MP4 (1920, 1280), AV1 WebM copies, poster JPEG. Browsers cache /photos and /video 30 days (next.config.ts)
 public/photos/           Photos served by the site (home/, categories/; products/, pros/, field-studies/ when they exist)
@@ -171,6 +173,10 @@ Waiting on the user:
 - Edits to the two draft Field Studies.
 - Whether to move the site into its own repo connected to Vercel, so pushes deploy.
 
+Before launch (end of production):
+
+- **Apply the SEO and GEO plan in `docs/seo-geo/`** as one pass at the very end of production (owner's call, 2026-12-17). It starts with the domain and testing-claim decisions above, then fixes found on 2026-12-16: canonicals and sitemap point at `https://bestfor.boats` (404 there) because `NEXT_PUBLIC_SITE_URL` is unset; titles, descriptions and Review markup say "tested"/"review" while every score is from maker specs; the 77 problem guides are only visible through the search box. Checklist in `docs/seo-geo/README.md`. Don't change pages for it before then.
+
 Other gaps:
 
 - The Jabsco 35440 blower file may list the wrong size (a scoring pass found Jabsco listing it as 250 CFM, 4 in); not yet verified. In every category, criteria no maker publishes are 5 for everyone until test results replace them; the owner says every product has been tested, and their results can be added as `scoreBasis: "tests"`.
@@ -188,6 +194,7 @@ Newest first. One or two lines per piece of work: what changed, where, and what'
 
 | Date (UTC) | Session | Work |
 | --- | --- | --- |
+| 2026-12-17 | Product library data extraction | SEO and GEO research (for the Duet session): research report `docs/seo-geo/marine-seo-geo-strategy.md`, independent site keyword review `docs/seo-geo/site-keyword-review.md`, and 7 research notes in `docs/seo-geo/research-notes/`. No site code changed. Owner: apply it all at the end of production; checklist in `docs/seo-geo/README.md`. |
 | 2026-12-15 | Home page notes (IDE) | Home: hero fades into the boat section (`.bfb-fade-from-hero`); boat part cards show each ranking’s #1 with photo and score chip; "Top rankings" is now a showroom (`TopShowroom.tsx`: big studio stage + category index). Details: `docs/2026-12-15-redesign-port.md`. Not deployed. |
 | 2026-12-15 | Dec 15 redesign port (IDE) | Ported the owner-approved parts of the Dec 15 prototypes: new footer on every page; `/rankings` 2-column Departments list and featured block renamed "#1 in every category"; `/rankings/featured` now lists the #1 of all 47 categories by department (rail 01–47); department rows with #1 product and score chip; category page ranking rows with score bars, median, sort-by-criterion chips, folded criteria, Field Studies cover and installer strip; product page score card with maker logo, "How the score adds up", spec rows, "Where it ranks", About the company with logo, sticky phone bar. New shared `ScoreChip`. Headers unchanged. Full write-up: `docs/2026-12-15-redesign-port.md`. Not deployed. |
 | 2026-12-15 | Make site search smarter | Search bar is bigger and centred in the home hero; the typeahead dropdown and the ZIP field are gone (`SearchField` is now a plain form). Every search, home or Rankings, goes to `/rankings?q=` and gets the AI summary on top (not only questions). Prompt rule 2 added for product, brand and category lookups. Cost: every new search is now one Haiku 5.5 call, about $0.001 to $0.006; repeats are served from the CDN cache. |
