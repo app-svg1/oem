@@ -1,0 +1,49 @@
+{
+  "band": "#00546e",
+  "ink": "#ffffff",
+  "accent": "#0085ad",
+  "type": "sans",
+  "case": "none",
+  "checkedOn": "2026-12-17",
+  "source": "site",
+  "logo": "as-is",
+  "logoFile": "/brands/rule-band.png",
+  "motif": {
+    "family": "custom",
+    "seed": 1965,
+    "density": 1,
+    "opacity": 0.15
+  },
+  "design": {
+    "glows": [
+      {
+        "x": 20,
+        "y": 100,
+        "size": 60,
+        "strength": 34
+      },
+      {
+        "x": 85,
+        "y": 55,
+        "size": 44,
+        "strength": 20
+      },
+      {
+        "x": 50,
+        "y": 8,
+        "size": 40,
+        "strength": 18
+      }
+    ],
+    "headerGlow": {
+      "x": 25,
+      "y": 80,
+      "strength": 38
+    },
+    "edge": "wave",
+    "rule": "bar",
+    "panel": "glass",
+    "radius": 16,
+    "motifPlace": "full"
+  }
+}

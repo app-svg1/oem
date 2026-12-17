@@ -1,0 +1,56 @@
+{
+  "band": "#0a4f90",
+  "ink": "#ffffff",
+  "accent": "#ffffff",
+  "type": "geometric",
+  "case": "upper",
+  "checkedOn": "2026-12-17",
+  "source": "site",
+  "logo": "as-is",
+  "logoFile": "/brands/michigan-wheel-band.svg",
+  "glow": "#608db7",
+  "motif": {
+    "family": "custom",
+    "seed": 1903,
+    "density": 1,
+    "opacity": 0.14
+  },
+  "design": {
+    "glows": [
+      {
+        "x": 30,
+        "y": 0,
+        "size": 44,
+        "strength": 40
+      },
+      {
+        "x": 100,
+        "y": 30,
+        "size": 36,
+        "strength": 28
+      },
+      {
+        "x": 0,
+        "y": 75,
+        "size": 40,
+        "strength": 30
+      },
+      {
+        "x": 80,
+        "y": 100,
+        "size": 36,
+        "strength": 22
+      }
+    ],
+    "headerGlow": {
+      "x": 35,
+      "y": 35,
+      "strength": 45
+    },
+    "edge": "glow-line",
+    "rule": "slash",
+    "panel": "glass",
+    "radius": 14,
+    "motifPlace": "side"
+  }
+}

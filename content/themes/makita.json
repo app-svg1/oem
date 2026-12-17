@@ -1,0 +1,50 @@
+{
+  "band": "#008290",
+  "ink": "#ffffff",
+  "accent": "#ffffff",
+  "type": "condensed",
+  "case": "upper",
+  "checkedOn": "2026-12-17",
+  "source": "site",
+  "logo": "as-is",
+  "logoFile": "/brands/makita-band.svg",
+  "glow": "#59aeb7",
+  "motif": {
+    "family": "custom",
+    "seed": 9311,
+    "density": 1,
+    "opacity": 0.14
+  },
+  "design": {
+    "glows": [
+      {
+        "x": 90,
+        "y": 0,
+        "size": 40,
+        "strength": 30
+      },
+      {
+        "x": 10,
+        "y": 40,
+        "size": 36,
+        "strength": 20
+      },
+      {
+        "x": 90,
+        "y": 85,
+        "size": 36,
+        "strength": 22
+      }
+    ],
+    "headerGlow": {
+      "x": 25,
+      "y": 40,
+      "strength": 38
+    },
+    "edge": "glow-line",
+    "rule": "double",
+    "panel": "top-edge",
+    "radius": 6,
+    "motifPlace": "full"
+  }
+}
