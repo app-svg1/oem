@@ -8,6 +8,7 @@ The repo `app-svg1/oem` holds two separate projects on two branches. They share 
 
 | Branch | Project | What's in it |
 | --- | --- | --- |
+| 2026-12-17 | Replace ranking sort with smart search | Home hero search redone smaller and quieter (owner: "too AI vibe-coded, less big and wide"): 560px wide, 52/56px tall, plain frosted glass with a hairline rim, search glyph, small white round arrow button; removed the sparkle, sheen, colour ring and orange "Find the best" button. Deployed to production. |
 | 2026-12-17 | Replace ranking sort with smart search | Home hero search bar restyled in liquid glass (owner's ask): frosted clear pill with bright rim and sheen, white type, sparkle, orange glass orb button, colour ring on focus (`.bfb-hero-glass` in `globals.css`, `SearchField` home variant). Phones get a short placeholder ("Search gear or a problem") instead of a cut-off one. Same form to `/rankings?q=`. Deployed to production. |
 | `claude/best-for-boats` | **Best for Boats**, the consumer site | Next.js site in the repo root. Everything below is about this branch. |
 | `claude/loving-newton-nrezkl` | Modus OEM audio research | `data/exports/modus-oem/` (builder doc .docx, results CSV/MD) and `data/runs/` (batch JSON). Not related to the site. |
