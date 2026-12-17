@@ -1,0 +1,55 @@
+{
+  "band": "#002147",
+  "ink": "#ffffff",
+  "accent": "#00a44e",
+  "type": "sans",
+  "case": "none",
+  "checkedOn": "2026-12-17",
+  "source": "site",
+  "logo": "as-is",
+  "logoFile": "/brands/astel-band.png",
+  "motif": {
+    "family": "custom",
+    "seed": 9020,
+    "density": 1,
+    "opacity": 0.15
+  },
+  "design": {
+    "glows": [
+      {
+        "x": 15,
+        "y": 0,
+        "size": 34,
+        "strength": 34
+      },
+      {
+        "x": 55,
+        "y": 0,
+        "size": 30,
+        "strength": 26
+      },
+      {
+        "x": 90,
+        "y": 0,
+        "size": 34,
+        "strength": 30
+      },
+      {
+        "x": 50,
+        "y": 100,
+        "size": 50,
+        "strength": 16
+      }
+    ],
+    "headerGlow": {
+      "x": 22,
+      "y": 30,
+      "strength": 40
+    },
+    "edge": "wave",
+    "rule": "dots",
+    "panel": "glass",
+    "radius": 18,
+    "motifPlace": "full"
+  }
+}
