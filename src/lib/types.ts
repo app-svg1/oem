@@ -99,6 +99,8 @@ export type BrandTheme = {
   checkedOn: string;
   /** Where the colours came from: the maker's site, or only its logo (site blocked). */
   source: "site" | "logo";
+  /** True when the maker's logo reads on the band as it is, so it drops its white tile. Default false. */
+  logoOnBand?: boolean;
 };
 
 export type Product = {

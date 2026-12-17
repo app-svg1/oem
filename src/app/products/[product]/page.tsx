@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { BrandLogo } from "@/components/category-product/BrandLogo";
@@ -124,9 +125,6 @@ export default async function ProductPage({ params }: Props) {
   const upper = theme?.case === "upper" ? "uppercase tracking-[0.01em]" : "";
   const inkText = theme ? "text-(--brand-ink)" : "text-ink";
   const mutedText = theme ? "text-(--brand-ink-muted)" : "text-ink-muted";
-  // The rank takes the maker's accent on themed pages (--color-accent-ink is remapped to a readable
-  // shade of it); only the score and the main button keep our orange.
-  const rankOrange = "text-accent-ink";
   const breadcrumbs = (
     <Breadcrumbs
       // On themed pages "light" reads our remapped ink tokens, so it works on dark and light bands.
@@ -182,6 +180,7 @@ export default async function ProductPage({ params }: Props) {
       <section
         className={cx("bg-paper pb-2xl lg:pb-3xl", theme ? cx("bfb-brand-page overflow-x-clip", font?.variableClass) : "pt-lg")}
         style={bandStyle}
+        data-logo-on-band={theme?.logoOnBand ? "" : undefined}
       >
         <div className="page-container flex flex-col gap-xl lg:gap-2xl">
           {!theme && breadcrumbs}
@@ -197,36 +196,72 @@ export default async function ProductPage({ params }: Props) {
               )}
             >
               {theme && <div className="mb-sm lg:mb-md">{breadcrumbs}</div>}
-              <div className="flex items-end justify-between gap-md">
-                {rank !== null ? (
-                  <span className={cx("font-display text-[96px] leading-none font-bold tabular-nums lg:text-[128px]", rankOrange)}>
-                    <span className="sr-only">Ranked </span>
-                    {pad2(rank)}
-                    <span className="sr-only"> in {category.name}</span>
-                  </span>
-                ) : (
-                  <Badge tone="pending" />
-                )}
-                <Link
-                  href={catHref}
-                  className={cx(
-                    "group inline-flex min-h-11 items-center gap-xs text-right font-label text-label-caps uppercase transition-colors duration-150 ease-out",
-                    mutedText,
-                    theme ? "hover:text-(--brand-ink)" : "hover:text-ink",
+              {theme && (
+                // Owner's call: on a maker page the maker's logo leads the header, large, in place of the big
+                // rank number and the repeated maker name (the rank is in the score card).
+                <div className="flex flex-col gap-md">
+                  <Link
+                    href={catHref}
+                    className="group inline-flex min-h-11 w-fit items-center gap-xs font-label text-label-caps uppercase text-(--brand-ink-muted) transition-colors duration-150 ease-out hover:text-(--brand-ink)"
+                  >
+                    {category.name}
+                    <Arrow className="text-accent-ink" />
+                  </Link>
+                  {brand?.logo ? (
+                    <div
+                      className={cx(
+                        "bfb-hero-logo relative h-24 w-full max-w-[560px] sm:h-32 lg:h-40",
+                        !theme.logoOnBand && "bfb-brand-keep rounded-md bg-paper p-md",
+                      )}
+                    >
+                      <Image
+                        src={brand.logo}
+                        alt={`${product.brand} logo`}
+                        fill
+                        unoptimized
+                        sizes="560px"
+                        className="object-contain object-left"
+                      />
+                    </div>
+                  ) : (
+                    <p className="font-headline text-headline-lg uppercase text-(--brand-ink)" style={brandType}>
+                      {product.brand}
+                    </p>
                   )}
-                >
-                  {category.name}
-                  <Arrow className={rankOrange} />
-                </Link>
-              </div>
+                </div>
+              )}
+              {!theme && (
+                <div className="flex items-end justify-between gap-md">
+                  {rank !== null ? (
+                    <span className="font-display text-[96px] leading-none font-bold tabular-nums text-accent-ink lg:text-[128px]">
+                      <span className="sr-only">Ranked </span>
+                      {pad2(rank)}
+                      <span className="sr-only"> in {category.name}</span>
+                    </span>
+                  ) : (
+                    <Badge tone="pending" />
+                  )}
+                  <Link
+                    href={catHref}
+                    className={cx(
+                      "group inline-flex min-h-11 items-center gap-xs text-right font-label text-label-caps uppercase transition-colors duration-150 ease-out",
+                      mutedText,
+                      theme ? "hover:text-(--brand-ink)" : "hover:text-ink",
+                    )}
+                  >
+                    {category.name}
+                    <Arrow className="text-accent-ink" />
+                  </Link>
+                </div>
+              )}
 
               <div className="flex flex-col gap-xs">
-                <div className="flex items-center gap-sm">
-                  {brand?.logo && <BrandLogo brand={brand} size="sm" />}
-                  <p className={cx("font-label text-label-caps uppercase", mutedText)} style={brandType}>
-                    {product.brand}
-                  </p>
-                </div>
+                {!theme && (
+                  <div className="flex items-center gap-sm">
+                    {brand?.logo && <BrandLogo brand={brand} size="sm" />}
+                    <p className="font-label text-label-caps uppercase text-ink-muted">{product.brand}</p>
+                  </div>
+                )}
                 <h1
                   className={cx(
                     // Wide maker faces (tech) take the smaller size, so long names stay on a few lines.
@@ -292,7 +327,7 @@ export default async function ProductPage({ params }: Props) {
               />
             </div>
 
-            <div className={cx("mt-xs lg:col-start-1 lg:mt-0", theme && "border-t-2 border-(--brand-accent)")}>
+            <div className="mt-xs lg:col-start-1 lg:mt-0">
               <Photo
                 src={product.photo}
                 alt={product.photoAlt ?? `${product.name} on a studio background`}

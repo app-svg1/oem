@@ -14,7 +14,7 @@ export function BrandLogo({ brand, size }: { brand: Brand; size: "sm" | "md" | "
     <div
       className={cx(
         // The logo tile keeps our white or navy on maker-themed product pages (globals.css).
-        "bfb-brand-keep relative shrink-0 overflow-hidden",
+        "bfb-brand-keep bfb-logo-tile relative shrink-0 overflow-hidden",
         dark ? "bg-navy" : "bg-paper",
         size === "sm"
           ? "h-10 w-32 rounded-sm"

@@ -428,29 +428,11 @@
 }
 
 /*
- * Maker band on themed product pages (docs/brand-themes-plan.md). The header column carries it; the
- * ::before runs it full width behind the column (the section clips the overflow) and adds the maker's
- * accent as a 4px stripe on its bottom edge. The page sets --brand-band, --brand-accent and --brand-ink.
- */
-.bfb-brand-band {
-  position: relative;
-  isolation: isolate;
-  color: var(--brand-ink);
-}
-.bfb-brand-band::before {
-  content: "";
-  position: absolute;
-  z-index: -1;
-  inset: 0 -100vw;
-  background: linear-gradient(to bottom, var(--brand-band), color-mix(in srgb, var(--brand-band) 92%, black));
-  border-bottom: 4px solid var(--brand-accent);
-}
-
-/*
- * Whole-page maker theme (owner's call 2026-12-17). The product page sets our colour tokens to the
- * maker's colours on .bfb-brand-page (src/lib/brand-theme.ts). .bfb-brand-keep puts ours back for the
- * parts that stay Best for Boats: score chips (on a white tile) and maker logo tiles. --bfb-* hold the
- * site defaults, resolved at the root before any remap.
+ * Maker-themed product pages (docs/brand-themes-plan.md; owner's calls 2026-12-17: the whole page in
+ * the maker's colours, immersive, with accent designs, other than the score and the main button).
+ * src/lib/brand-theme.ts sets --brand-* and remaps our colour tokens on .bfb-brand-page.
+ * Everything here is CSS gradients plus one small original SVG (contour lines), so no extra image
+ * requests compete with the product photo. --bfb-* hold our defaults, resolved before any remap.
  */
 :root {
   --bfb-paper: var(--color-paper);
@@ -460,6 +442,57 @@
   --bfb-hairline: var(--color-hairline);
   --bfb-studio: var(--color-studio);
 }
+.bfb-brand-page {
+  position: relative;
+  /* Soft glows of the maker's accent down the page. */
+  background-image:
+    radial-gradient(48rem 36rem at 100% 0%, color-mix(in srgb, var(--brand-accent) 38%, transparent), transparent 70%),
+    radial-gradient(40rem 40rem at -10% 38%, color-mix(in srgb, var(--brand-accent) 24%, transparent), transparent 70%),
+    radial-gradient(44rem 40rem at 110% 62%, color-mix(in srgb, var(--brand-strong) 16%, transparent), transparent 70%),
+    radial-gradient(40rem 36rem at 0% 96%, color-mix(in srgb, var(--brand-accent) 26%, transparent), transparent 70%);
+}
+/* Faint contour lines (our own drawing), fading out towards the middle of the page. */
+.bfb-brand-page::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: var(--brand-strong);
+  opacity: 0.16;
+  mask:
+    url("/themes/contours-v1.svg") 0 0 / 900px repeat,
+    linear-gradient(to bottom, #000 0, rgb(0 0 0 / 0.5) 1200px, rgb(0 0 0 / 0.25) 60%, #000 100%);
+  mask-composite: intersect;
+}
+.bfb-brand-page > * {
+  position: relative;
+  z-index: 1;
+}
+
+/* Header band: deeper at the top, a glow behind the title, a glowing accent line at the bottom. */
+.bfb-brand-band {
+  position: relative;
+  isolation: isolate;
+  color: var(--brand-ink);
+}
+.bfb-brand-band::before {
+  content: "";
+  position: absolute;
+  z-index: -2;
+  inset: 0 -100vw;
+  background:
+    radial-gradient(36rem 22rem at calc(50% + 10rem) 30%, color-mix(in srgb, var(--brand-accent) 45%, transparent), transparent 70%),
+    linear-gradient(to bottom, color-mix(in srgb, var(--brand-band) 70%, black), color-mix(in srgb, var(--brand-band) 85%, transparent));
+  border-bottom: 2px solid transparent;
+  border-image: linear-gradient(90deg, transparent, var(--brand-accent) 20%, var(--brand-strong) 50%, var(--brand-accent) 80%, transparent) 1;
+  box-shadow: 0 10px 40px -12px color-mix(in srgb, var(--brand-accent) 70%, transparent);
+}
+/* The maker's logo leading the header: a soft glow in its accent. */
+.bfb-hero-logo img {
+  filter: drop-shadow(0 0 28px color-mix(in srgb, var(--brand-accent) 70%, transparent));
+}
+
+/* Our parts that keep their own colours on a themed page: maker logo tiles. */
 .bfb-brand-page .bfb-brand-keep {
   --color-paper: var(--bfb-paper);
   --color-ink: var(--bfb-ink);
@@ -468,11 +501,57 @@
   --color-hairline: var(--bfb-hairline);
   --color-studio: var(--bfb-studio);
 }
-.bfb-brand-page .bfb-score-tile {
-  background: var(--bfb-paper);
+.bfb-brand-page .bfb-logo-tile {
+  border-radius: 8px;
+  border: none;
+}
+/* Logos that read on the band as they are drop the tile. */
+.bfb-brand-page[data-logo-on-band] .bfb-logo-tile {
+  background: transparent;
+}
+.bfb-brand-page[data-logo-on-band] .bfb-logo-tile img {
+  padding-left: 0;
+  padding-right: 0;
+}
+/* Scores read in the page's ink; the orange "best" fill is unchanged. */
+.bfb-brand-page .bfb-score {
+  color: var(--brand-ink);
+}
+
+/* Surfaces: glassy panels edged and lit in the maker's accent. */
+.bfb-brand-page #score-card,
+.bfb-brand-page .bg-sand,
+.bfb-brand-page .bg-studio {
+  border-radius: 12px;
+  border: 1px solid color-mix(in srgb, var(--brand-accent) 55%, var(--color-hairline));
+  box-shadow:
+    0 0 0 1px color-mix(in srgb, var(--brand-ink) 4%, transparent) inset,
+    0 24px 60px -24px color-mix(in srgb, var(--brand-accent) 75%, transparent);
+}
+.bfb-brand-page #score-card,
+.bfb-brand-page .bg-sand {
+  background: linear-gradient(160deg, color-mix(in srgb, var(--brand-surface) 80%, var(--brand-accent)), color-mix(in srgb, var(--brand-surface) 85%, transparent) 55%);
+  backdrop-filter: blur(6px);
 }
 .bfb-brand-page #score-card {
-  background: var(--brand-surface);
-  border-color: var(--color-hairline);
-  border-top-color: var(--brand-accent);
+  border-top: 3px solid var(--brand-strong);
+}
+/* Product photo: a spotlight so dark products stand out. */
+.bfb-brand-page .bg-studio {
+  background: radial-gradient(70% 70% at 50% 45%, color-mix(in srgb, var(--brand-ink) 30%, var(--brand-band)), color-mix(in srgb, var(--brand-ink) 6%, var(--brand-band)) 75%);
+}
+/* Score bars glow in the accent; the orange "best" bars stay ours. */
+.bfb-brand-page .bg-navy {
+  background: linear-gradient(90deg, var(--brand-accent), var(--brand-strong));
+  box-shadow: 0 0 12px color-mix(in srgb, var(--brand-strong) 60%, transparent);
+}
+/* Section headings get a short glowing accent rule. */
+.bfb-brand-page h2::after {
+  content: "";
+  display: block;
+  width: 56px;
+  height: 3px;
+  margin-top: 12px;
+  background: linear-gradient(90deg, var(--brand-strong), var(--brand-accent));
+  box-shadow: 0 0 12px var(--brand-accent);
 }

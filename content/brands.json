@@ -24,7 +24,8 @@
       "type": "tech",
       "case": "upper",
       "checkedOn": "2026-12-17",
-      "source": "site"
+      "source": "site",
+      "logoOnBand": true
     }
   },
   {

@@ -265,7 +265,8 @@ function checkTheme(t, where) {
   if (t.case !== "upper" && t.case !== "none") err(`${where}: theme.case must be "upper" or "none"`);
   if (!ISO.test(t.checkedOn ?? "")) err(`${where}: theme.checkedOn must be YYYY-MM-DD`);
   if (t.source !== "site" && t.source !== "logo") err(`${where}: theme.source must be "site" or "logo"`);
-  const known = new Set(["band", "ink", "accent", "type", "case", "checkedOn", "source"]);
+  if (t.logoOnBand !== undefined && typeof t.logoOnBand !== "boolean") err(`${where}: theme.logoOnBand must be true or false`);
+  const known = new Set(["band", "ink", "accent", "type", "case", "checkedOn", "source", "logoOnBand"]);
   for (const k of Object.keys(t)) if (!known.has(k)) err(`${where}: theme has an unknown field "${k}"`);
   if (HEX.test(t.band ?? "") && (t.ink === "#ffffff" || t.ink === "#0c1e24")) {
     const ratio = contrast(t.ink, t.band);
