@@ -173,6 +173,8 @@ export default async function CategoryRankingPage({ params }: Props) {
             criteria={category.criteria.map((c) => ({ name: c.name, weight: c.weight }))}
             items={ranked}
             label={`${category.name}, ranked`}
+            category={category.slug}
+            categoryName={category.name}
           />
         )}
 
