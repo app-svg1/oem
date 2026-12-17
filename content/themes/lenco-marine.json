@@ -1,0 +1,49 @@
+{
+  "band": "#101010",
+  "ink": "#ffffff",
+  "accent": "#54cfc7",
+  "type": "sans",
+  "case": "none",
+  "checkedOn": "2026-12-17",
+  "source": "site",
+  "logo": "as-is",
+  "logoFile": "/brands/lenco-marine-band.svg",
+  "motif": {
+    "family": "custom",
+    "seed": 2207,
+    "density": 1,
+    "opacity": 0.15
+  },
+  "design": {
+    "glows": [
+      {
+        "x": 0,
+        "y": 20,
+        "size": 42,
+        "strength": 38
+      },
+      {
+        "x": 100,
+        "y": 55,
+        "size": 30,
+        "strength": 18
+      },
+      {
+        "x": 40,
+        "y": 100,
+        "size": 46,
+        "strength": 26
+      }
+    ],
+    "headerGlow": {
+      "x": 12,
+      "y": 70,
+      "strength": 48
+    },
+    "edge": "angle",
+    "rule": "bar",
+    "panel": "glass",
+    "radius": 6,
+    "motifPlace": "header"
+  }
+}

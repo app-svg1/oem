@@ -1,0 +1,56 @@
+{
+  "band": "#301050",
+  "ink": "#ffffff",
+  "accent": "#ffffff",
+  "type": "sans",
+  "case": "none",
+  "checkedOn": "2026-12-17",
+  "source": "site",
+  "logo": "as-is",
+  "logoFile": "/brands/octopus-band.png",
+  "glow": "#7d6a91",
+  "motif": {
+    "family": "custom",
+    "seed": 8808,
+    "density": 1,
+    "opacity": 0.15
+  },
+  "design": {
+    "glows": [
+      {
+        "x": 100,
+        "y": 0,
+        "size": 44,
+        "strength": 44
+      },
+      {
+        "x": 0,
+        "y": 30,
+        "size": 40,
+        "strength": 34
+      },
+      {
+        "x": 100,
+        "y": 65,
+        "size": 36,
+        "strength": 30
+      },
+      {
+        "x": 0,
+        "y": 100,
+        "size": 44,
+        "strength": 32
+      }
+    ],
+    "headerGlow": {
+      "x": 40,
+      "y": 30,
+      "strength": 44
+    },
+    "edge": "wave",
+    "rule": "double",
+    "panel": "glass",
+    "radius": 18,
+    "motifPlace": "full"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "band": "#0d0d0d",
+  "ink": "#ffffff",
+  "accent": "#e91d8f",
+  "type": "geometric",
+  "case": "upper",
+  "checkedOn": "2026-12-17",
+  "source": "site",
+  "logo": "as-is",
+  "logoFile": "/brands/ceramic-pro-band.png",
+  "motif": {
+    "family": "custom",
+    "seed": 818,
+    "density": 1,
+    "opacity": 0.17
+  },
+  "design": {
+    "glows": [
+      {
+        "x": 100,
+        "y": 5,
+        "size": 48,
+        "strength": 40
+      },
+      {
+        "x": 0,
+        "y": 50,
+        "size": 26,
+        "strength": 18
+      },
+      {
+        "x": 100,
+        "y": 85,
+        "size": 40,
+        "strength": 30
+      },
+      {
+        "x": 30,
+        "y": 100,
+        "size": 30,
+        "strength": 16
+      }
+    ],
+    "headerGlow": {
+      "x": 80,
+      "y": 40,
+      "strength": 42
+    },
+    "edge": "glow-line",
+    "rule": "slash",
+    "panel": "glass",
+    "radius": 0,
+    "motifPlace": "fade"
+  }
+}

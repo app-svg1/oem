@@ -1,0 +1,50 @@
+{
+  "band": "#303030",
+  "ink": "#ffffff",
+  "accent": "#ffffff",
+  "type": "sans",
+  "case": "none",
+  "checkedOn": "2026-12-17",
+  "source": "site",
+  "logo": "as-is",
+  "logoFile": "/brands/ez-steer-band.png",
+  "glow": "#0068b3",
+  "motif": {
+    "family": "custom",
+    "seed": 4321,
+    "density": 1,
+    "opacity": 0.14
+  },
+  "design": {
+    "glows": [
+      {
+        "x": 20,
+        "y": 0,
+        "size": 40,
+        "strength": 40
+      },
+      {
+        "x": 100,
+        "y": 35,
+        "size": 34,
+        "strength": 28
+      },
+      {
+        "x": 10,
+        "y": 80,
+        "size": 36,
+        "strength": 24
+      }
+    ],
+    "headerGlow": {
+      "x": 12,
+      "y": 50,
+      "strength": 46
+    },
+    "edge": "glow-line",
+    "rule": "dots",
+    "panel": "glass",
+    "radius": 20,
+    "motifPlace": "header"
+  }
+}

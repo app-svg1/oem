@@ -1,0 +1,49 @@
+{
+  "band": "#121841",
+  "ink": "#ffffff",
+  "accent": "#de3f7d",
+  "type": "condensed",
+  "case": "upper",
+  "checkedOn": "2026-12-17",
+  "source": "site",
+  "logo": "as-is",
+  "logoFile": "/brands/gyeon-band.svg",
+  "motif": {
+    "family": "custom",
+    "seed": 5150,
+    "density": 1,
+    "opacity": 0.15
+  },
+  "design": {
+    "glows": [
+      {
+        "x": 50,
+        "y": 0,
+        "size": 56,
+        "strength": 30
+      },
+      {
+        "x": 0,
+        "y": 70,
+        "size": 30,
+        "strength": 20
+      },
+      {
+        "x": 100,
+        "y": 70,
+        "size": 30,
+        "strength": 20
+      }
+    ],
+    "headerGlow": {
+      "x": 50,
+      "y": 0,
+      "strength": 36
+    },
+    "edge": "glow-line",
+    "rule": "bar",
+    "panel": "top-edge",
+    "radius": 0,
+    "motifPlace": "side"
+  }
+}

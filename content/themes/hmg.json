@@ -1,0 +1,56 @@
+{
+  "band": "#102030",
+  "ink": "#ffffff",
+  "accent": "#d0d0d0",
+  "type": "sans",
+  "case": "none",
+  "checkedOn": "2026-12-17",
+  "source": "site",
+  "logo": "as-is",
+  "logoFile": "/brands/hmg-band.png",
+  "glow": "#1fc1e3",
+  "motif": {
+    "family": "custom",
+    "seed": 1776,
+    "density": 1,
+    "opacity": 0.13
+  },
+  "design": {
+    "glows": [
+      {
+        "x": 60,
+        "y": 0,
+        "size": 50,
+        "strength": 28
+      },
+      {
+        "x": 0,
+        "y": 40,
+        "size": 30,
+        "strength": 22
+      },
+      {
+        "x": 100,
+        "y": 75,
+        "size": 36,
+        "strength": 24
+      },
+      {
+        "x": 20,
+        "y": 100,
+        "size": 34,
+        "strength": 18
+      }
+    ],
+    "headerGlow": {
+      "x": 25,
+      "y": 45,
+      "strength": 38
+    },
+    "edge": "double",
+    "rule": "slash",
+    "panel": "glass",
+    "radius": 8,
+    "motifPlace": "fade"
+  }
+}
