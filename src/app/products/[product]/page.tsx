@@ -112,7 +112,10 @@ export default async function ProductPage({ params }: Props) {
   for (const s of specs) {
     if (s.source && !sources.some((src) => src.url === s.source)) sources.push({ title: s.source, url: s.source });
   }
-  const longName = product.name.length > 40;
+  // Long names, or names with a long single word, take the smaller heading size so big type never has to
+  // split a word; hyphens-auto breaks a word properly (with a hyphen) only if it still can't fit.
+  const longName =
+    product.name.length > 40 || (!!brand?.theme && product.name.split(/\s+/).some((w) => w.length >= 12));
   const breakdownRows = tested ? scoreRows(product, category, rankedInCategory) : null;
   const neighbours = rankNeighbours(rankedInCategory, ranks, rankIndex);
   const rankText = rank !== null ? `#${rank} of ${rankedInCategory.length}` : "";
@@ -128,6 +131,9 @@ export default async function ProductPage({ params }: Props) {
   // 560 px, so the logo still leads the header; the text below keeps its 504 px measure.
   const heroLogoRatio = theme ? logoRatio(pageBrand?.logo) : null;
   const wideLogo = heroLogoRatio !== null && heroLogoRatio > 6;
+  // Square, round and tall logos (narrower than 2:1, e.g. a badge or a tile mark) would hit the height cap at
+  // about 160 px wide, so they get up to 240 px tall on desktop and 144 px on phones, and the name drops a size.
+  const compactLogo = heroLogoRatio !== null && heroLogoRatio < 2;
   const brandType: CSSProperties | undefined = theme ? { fontFamily: "var(--brand-font)" } : undefined;
   const upper = theme?.case === "upper" ? "uppercase tracking-[0.01em]" : "";
   const inkText = theme ? "text-(--brand-ink)" : "text-ink";
@@ -207,7 +213,9 @@ export default async function ProductPage({ params }: Props) {
               className={cx(
                 "flex min-w-0 flex-col gap-lg lg:col-start-1 lg:row-start-1",
                 wideLogo ? "lg:*:max-w-[504px]" : "lg:max-w-[504px]",
-                theme && "bfb-brand-band pt-lg pb-xl lg:pb-2xl",
+                theme && "bfb-brand-band pt-lg",
+                // The "angle" edge cuts the bottom 72 px of the band on a slant: keep the text clear of it.
+                theme && (theme.design?.edge === "angle" ? "pb-[112px] lg:pb-[136px]" : "pb-xl lg:pb-2xl"),
               )}
             >
               {theme && <div className="mb-sm lg:mb-md">{breadcrumbs}</div>}
@@ -226,7 +234,11 @@ export default async function ProductPage({ params }: Props) {
                     <div
                       className={cx(
                         "bfb-hero-logo relative w-full",
-                        wideLogo ? "max-w-[800px]" : "h-24 max-w-[560px] sm:h-32 lg:h-40",
+                        wideLogo
+                          ? "max-w-[800px]"
+                          : compactLogo
+                            ? "h-36 max-w-[560px] sm:h-48 lg:h-60"
+                            : "h-24 max-w-[560px] sm:h-32 lg:h-40",
                       )}
                       style={wideLogo && heroLogoRatio ? { aspectRatio: String(heroLogoRatio) } : undefined}
                     >
@@ -287,12 +299,13 @@ export default async function ProductPage({ params }: Props) {
                 )}
                 <h1
                   className={cx(
-                    // Wide maker faces (tech) take the smaller size, so long names stay on a few lines.
+                    // Wide maker faces (tech) take the smaller size, so long names stay on a few lines; next to a compact
+                    // (square or round) logo the name drops a size so the logo stays the biggest thing.
                     theme?.type === "tech"
-                      ? "font-headline text-headline-lg text-balance break-words max-sm:text-[28px]"
-                      : longName
-                        ? "font-headline text-headline-lg text-balance break-words max-sm:text-[36px]"
-                        : "font-display text-display-lg text-balance break-words max-sm:text-[48px]",
+                      ? "font-headline text-headline-lg text-balance break-words hyphens-auto max-sm:text-[28px]"
+                      : longName || compactLogo
+                        ? "font-headline text-headline-lg text-balance break-words hyphens-auto max-sm:text-[36px]"
+                        : "font-display text-display-lg text-balance break-words hyphens-auto max-sm:text-[48px]",
                     inkText,
                     upper,
                   )}
