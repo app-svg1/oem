@@ -1,0 +1,166 @@
+{
+ "slug": "zipstiks",
+ "name": "ZipStiks",
+ "url": "https://zipstiks.com/",
+ "status": 200,
+ "title": "ZipStiks Marine Wire Management",
+ "finalUrl": "https://zipstiks.com/",
+ "themeColor": null,
+ "bodyBg": "rgb(7, 29, 47)",
+ "htmlBg": "rgba(0, 0, 0, 0)",
+ "headerBg": "rgba(5, 23, 39, 0.97)",
+ "bg": [
+  [
+   "rgb(0, 13, 26)",
+   2592
+  ],
+  [
+   "rgb(255, 255, 255)",
+   1376
+  ],
+  [
+   "rgb(7, 30, 48)",
+   918
+  ],
+  [
+   "rgb(239, 246, 250)",
+   461
+  ],
+  [
+   "rgba(17, 57, 81, 0.92)",
+   190
+  ],
+  [
+   "rgba(14, 51, 74, 0.7)",
+   189
+  ],
+  [
+   "rgba(5, 23, 39, 0.97)",
+   95
+  ],
+  [
+   "rgb(245, 252, 255)",
+   28
+  ]
+ ],
+ "fg": [
+  [
+   "rgb(194, 217, 229)",
+   274
+  ],
+  [
+   "rgb(191, 214, 227)",
+   213
+  ],
+  [
+   "rgb(211, 230, 242)",
+   183
+  ],
+  [
+   "rgb(82, 110, 127)",
+   160
+  ],
+  [
+   "rgb(255, 255, 255)",
+   98
+  ],
+  [
+   "rgb(231, 247, 252)",
+   74
+  ]
+ ],
+ "fonts": [
+  [
+   "Inter, \"Helvetica Neue\", Arial, sans-serif",
+   1287
+  ]
+ ],
+ "heads": [
+  {
+   "tag": "H1",
+   "text": "Boat Wiring, Finally Organized.",
+   "font": "Inter, \"Helvetica Neue\", Arial, sans-serif",
+   "weight": "500",
+   "transform": "none",
+   "size": "96px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "-5.76px"
+  },
+  {
+   "tag": "H2",
+   "text": "Messy wiring slows you down.",
+   "font": "Inter, \"Helvetica Neue\", Arial, sans-serif",
+   "weight": "500",
+   "transform": "none",
+   "size": "57.6px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "-2.4192px"
+  },
+  {
+   "tag": "H3",
+   "text": "Time Consuming",
+   "font": "Inter, \"Helvetica Neue\", Arial, sans-serif",
+   "weight": "500",
+   "transform": "none",
+   "size": "17.28px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H3",
+   "text": "Hard to Service",
+   "font": "Inter, \"Helvetica Neue\", Arial, sans-serif",
+   "weight": "500",
+   "transform": "none",
+   "size": "17.28px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H3",
+   "text": "Poor Finish",
+   "font": "Inter, \"Helvetica Neue\", Arial, sans-serif",
+   "weight": "500",
+   "transform": "none",
+   "size": "17.28px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H2",
+   "text": "Organized. Secure. Built Better.",
+   "font": "Inter, \"Helvetica Neue\", Arial, sans-serif",
+   "weight": "500",
+   "transform": "none",
+   "size": "57.6px",
+   "color": "rgb(18, 53, 73)",
+   "spacing": "-2.4192px"
+  }
+ ],
+ "buttons": [
+  {
+   "text": "Buy 50-Pack \u00b7 Free Shipping \u2192",
+   "bg": "rgb(245, 252, 255)",
+   "color": "rgb(7, 35, 55)",
+   "radius": "7px",
+   "font": "Inter, \"Helvetica Neue\", Arial, sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "\u25b6 See It In Action",
+   "bg": "rgb(19, 143, 189)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "7px",
+   "font": "Inter, \"Helvetica Neue\", Arial, sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "Buy 50-Pack Sample Kit \u00b7 Free ",
+   "bg": "rgb(245, 252, 255)",
+   "color": "rgb(7, 35, 55)",
+   "radius": "7px",
+   "font": "Inter, \"Helvetica Neue\", Arial, sans-serif",
+   "transform": "none"
+  }
+ ]
+}

@@ -1,0 +1,170 @@
+{
+ "slug": "johnson-pump",
+ "name": "Johnson Pump",
+ "url": "https://www.ittflowtechnologies.com/johnson-pump-marine/",
+ "status": 200,
+ "title": "Johnson Pump Marine Solutions for Recreational and Commercial Vessels | ITT Flow Technologies",
+ "finalUrl": "https://www.ittflowtechnologies.com/johnson-pump-marine/",
+ "themeColor": null,
+ "bodyBg": "rgb(255, 255, 255)",
+ "htmlBg": "rgba(0, 0, 0, 0)",
+ "headerBg": "rgba(0, 0, 0, 0)",
+ "bg": [
+  [
+   "rgb(255, 255, 255)",
+   491
+  ],
+  [
+   "rgb(0, 90, 151)",
+   49
+  ],
+  [
+   "rgb(64, 124, 202)",
+   19
+  ],
+  [
+   "rgb(20, 20, 20)",
+   6
+  ],
+  [
+   "rgb(71, 179, 114)",
+   6
+  ],
+  [
+   "rgb(140, 176, 223)",
+   2
+  ]
+ ],
+ "fg": [
+  [
+   "rgb(33, 37, 41)",
+   2830
+  ],
+  [
+   "rgb(20, 20, 20)",
+   469
+  ],
+  [
+   "rgb(29, 79, 72)",
+   92
+  ],
+  [
+   "rgb(0, 0, 0)",
+   88
+  ],
+  [
+   "rgb(255, 255, 255)",
+   17
+  ],
+  [
+   "rgb(64, 124, 202)",
+   12
+  ]
+ ],
+ "fonts": [
+  [
+   "Roboto, Arial, sans-serif",
+   2918
+  ],
+  [
+   "sans-serif",
+   498
+  ],
+  [
+   "\"Barlow Semi Condensed\", sans-serif",
+   52
+  ],
+  [
+   "\"Open Sans\", sans-serif",
+   40
+  ]
+ ],
+ "heads": [
+  {
+   "tag": "H2",
+   "text": "About",
+   "font": "\"Barlow Semi Condensed\", sans-serif",
+   "weight": "700",
+   "transform": "none",
+   "size": "24px",
+   "color": "rgb(29, 79, 72)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H2",
+   "text": "Brand Overview",
+   "font": "\"Barlow Semi Condensed\", sans-serif",
+   "weight": "700",
+   "transform": "none",
+   "size": "24px",
+   "color": "rgb(29, 79, 72)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H2",
+   "text": "Brand Legacy & Heritage",
+   "font": "\"Barlow Semi Condensed\", sans-serif",
+   "weight": "700",
+   "transform": "none",
+   "size": "24px",
+   "color": "rgb(29, 79, 72)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H2",
+   "text": "Industries",
+   "font": "\"Barlow Semi Condensed\", sans-serif",
+   "weight": "700",
+   "transform": "none",
+   "size": "24px",
+   "color": "rgb(29, 79, 72)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H2",
+   "text": "Applications",
+   "font": "\"Barlow Semi Condensed\", sans-serif",
+   "weight": "700",
+   "transform": "none",
+   "size": "24px",
+   "color": "rgb(29, 79, 72)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H2",
+   "text": "Key Product Offerings from Johnson Pump Marine",
+   "font": "\"Barlow Semi Condensed\", sans-serif",
+   "weight": "700",
+   "transform": "none",
+   "size": "24px",
+   "color": "rgb(29, 79, 72)",
+   "spacing": "normal"
+  }
+ ],
+ "buttons": [
+  {
+   "text": "Allow all cookies",
+   "bg": "rgb(64, 124, 202)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "3.75px",
+   "font": "sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "Allow selection",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(20, 20, 20)",
+   "radius": "3.75px",
+   "font": "sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "Use necessary cookies only",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(20, 20, 20)",
+   "radius": "3.75px",
+   "font": "sans-serif",
+   "transform": "none"
+  }
+ ]
+}

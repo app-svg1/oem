@@ -1,0 +1,166 @@
+{
+ "slug": "zipwake",
+ "name": "Zipwake",
+ "url": "https://zipwake.com/",
+ "status": 200,
+ "title": "Zipwake - Trim Control Made Easy",
+ "finalUrl": "https://zipwake.com/",
+ "themeColor": "#ffffff",
+ "bodyBg": "rgba(0, 0, 0, 0)",
+ "htmlBg": "rgba(0, 0, 0, 0)",
+ "headerBg": "rgba(0, 0, 0, 0)",
+ "bg": [
+  [
+   "rgb(255, 255, 255)",
+   1941
+  ],
+  [
+   "rgba(0, 0, 0, 0.7)",
+   1296
+  ],
+  [
+   "rgb(246, 246, 246)",
+   505
+  ],
+  [
+   "rgb(44, 98, 44)",
+   16
+  ],
+  [
+   "rgb(136, 136, 136)",
+   9
+  ],
+  [
+   "rgb(30, 159, 223)",
+   8
+  ]
+ ],
+ "fg": [
+  [
+   "rgb(34, 34, 34)",
+   675
+  ],
+  [
+   "rgb(24, 23, 22)",
+   474
+  ],
+  [
+   "rgb(255, 255, 255)",
+   141
+  ],
+  [
+   "rgb(35, 73, 35)",
+   62
+  ],
+  [
+   "rgb(0, 0, 0)",
+   11
+  ],
+  [
+   "rgb(68, 68, 68)",
+   11
+  ]
+ ],
+ "fonts": [
+  [
+   "Montserrat, sans-serif",
+   1374
+  ]
+ ],
+ "heads": [
+  {
+   "tag": "H2",
+   "text": "You control your data",
+   "font": "Montserrat, sans-serif",
+   "weight": "500",
+   "transform": "none",
+   "size": "27px",
+   "color": "rgb(34, 34, 34)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H2",
+   "text": "BOATING ISN'T ALWAYS EASY",
+   "font": "Montserrat, sans-serif",
+   "weight": "600",
+   "transform": "uppercase",
+   "size": "120px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "4px"
+  },
+  {
+   "tag": "H2",
+   "text": "HOW IT WORKS",
+   "font": "Montserrat, sans-serif",
+   "weight": "600",
+   "transform": "uppercase",
+   "size": "120px",
+   "color": "rgb(24, 23, 22)",
+   "spacing": "4px"
+  },
+  {
+   "tag": "H2",
+   "text": "THREE FUNCTIONS FOR A SMOOTH RIDE",
+   "font": "Montserrat, sans-serif",
+   "weight": "600",
+   "transform": "uppercase",
+   "size": "30px",
+   "color": "rgb(24, 23, 22)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H2",
+   "text": "UPGRADE TO PRO",
+   "font": "Montserrat, sans-serif",
+   "weight": "600",
+   "transform": "uppercase",
+   "size": "120px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "4px"
+  },
+  {
+   "tag": "H2",
+   "text": "REFERENCES",
+   "font": "Montserrat, sans-serif",
+   "weight": "600",
+   "transform": "uppercase",
+   "size": "50px",
+   "color": "rgb(24, 23, 22)",
+   "spacing": "normal"
+  }
+ ],
+ "buttons": [
+  {
+   "text": "Decline all",
+   "bg": "rgb(246, 246, 246)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "3px",
+   "font": "Montserrat, sans-serif",
+   "transform": "uppercase"
+  },
+  {
+   "text": "Accept all",
+   "bg": "rgb(44, 98, 44)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "3px",
+   "font": "Montserrat, sans-serif",
+   "transform": "uppercase"
+  },
+  {
+   "text": "Contact us",
+   "bg": "rgb(30, 159, 223)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "4px",
+   "font": "Montserrat, sans-serif",
+   "transform": "uppercase"
+  },
+  {
+   "text": "Love boating and creating cont",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 0, 238)",
+   "radius": "5px",
+   "font": "Montserrat, sans-serif",
+   "transform": "none"
+  }
+ ]
+}

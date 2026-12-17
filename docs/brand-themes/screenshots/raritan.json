@@ -1,0 +1,190 @@
+{
+ "slug": "raritan",
+ "name": "Raritan",
+ "url": "https://www.raritaneng.com",
+ "status": 200,
+ "title": "Raritan Engineering",
+ "finalUrl": "https://www.raritaneng.com/en_US/",
+ "themeColor": null,
+ "bodyBg": "rgb(255, 255, 255)",
+ "htmlBg": "rgba(0, 0, 0, 0)",
+ "headerBg": "rgba(0, 0, 0, 0)",
+ "bg": [
+  [
+   "rgb(248, 249, 250)",
+   117
+  ],
+  [
+   "rgb(50, 50, 50)",
+   106
+  ],
+  [
+   "rgb(0, 0, 0)",
+   103
+  ],
+  [
+   "rgb(52, 58, 64)",
+   78
+  ],
+  [
+   "rgb(255, 255, 255)",
+   8
+  ],
+  [
+   "rgb(42, 122, 176)",
+   4
+  ],
+  [
+   "rgb(241, 214, 0)",
+   3
+  ]
+ ],
+ "fg": [
+  [
+   "rgb(51, 51, 51)",
+   3151
+  ],
+  [
+   "rgb(42, 122, 176)",
+   195
+  ],
+  [
+   "rgb(205, 205, 205)",
+   190
+  ],
+  [
+   "rgb(255, 255, 255)",
+   103
+  ],
+  [
+   "rgb(32, 93, 134)",
+   60
+  ],
+  [
+   "rgb(33, 37, 41)",
+   53
+  ]
+ ],
+ "fonts": [
+  [
+   "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+   3473
+  ],
+  [
+   "\"Open Sans\"",
+   213
+  ],
+  [
+   "Helvetica, Calibri, Arial, sans-serif",
+   96
+  ]
+ ],
+ "heads": [
+  {
+   "tag": "H1",
+   "text": "Raritan Marine Products",
+   "font": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+   "weight": "500",
+   "transform": "none",
+   "size": "28.16px",
+   "color": "rgb(33, 37, 41)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H2",
+   "text": "Marine Sanitation Systems",
+   "font": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+   "weight": "500",
+   "transform": "none",
+   "size": "25.344px",
+   "color": "rgb(33, 37, 41)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H1",
+   "text": "Raritan's Marine Sanitation Products Legacy",
+   "font": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+   "weight": "500",
+   "transform": "none",
+   "size": "28.16px",
+   "color": "rgb(33, 37, 41)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H2",
+   "text": "Newsletter Signup",
+   "font": "\"Helvetica Neue\", Arial, sans-serif",
+   "weight": "700",
+   "transform": "none",
+   "size": "28px",
+   "color": "rgb(50, 50, 50)",
+   "spacing": "normal"
+  }
+ ],
+ "buttons": [
+  {
+   "text": "Got it!",
+   "bg": "rgb(241, 214, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "font": "Helvetica, Calibri, Arial, sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "$0.00 0",
+   "bg": "rgb(248, 249, 250)",
+   "color": "rgb(33, 37, 41)",
+   "radius": "4px",
+   "font": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+   "transform": "none"
+  },
+  {
+   "text": "Learn more...",
+   "bg": "rgb(42, 122, 176)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "4px",
+   "font": "\"Open Sans\"",
+   "transform": "none"
+  },
+  {
+   "text": "Learn more...",
+   "bg": "rgb(42, 122, 176)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "4px",
+   "font": "\"Open Sans\"",
+   "transform": "none"
+  },
+  {
+   "text": "Learn more...",
+   "bg": "rgb(42, 122, 176)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "4px",
+   "font": "\"Open Sans\"",
+   "transform": "none"
+  },
+  {
+   "text": "Learn more...",
+   "bg": "rgb(42, 122, 176)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "4px",
+   "font": "\"Open Sans\"",
+   "transform": "none"
+  },
+  {
+   "text": "Learn more...",
+   "bg": "rgb(42, 122, 176)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "4px",
+   "font": "\"Open Sans\"",
+   "transform": "none"
+  },
+  {
+   "text": "Learn more...",
+   "bg": "rgb(42, 122, 176)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "4px",
+   "font": "\"Open Sans\"",
+   "transform": "none"
+  }
+ ]
+}

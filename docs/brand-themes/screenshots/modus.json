@@ -1,0 +1,182 @@
+{
+ "slug": "modus",
+ "name": "Modus",
+ "url": "https://modusglobal.com/",
+ "status": 200,
+ "title": "Premium Innovative Audio Solutions for Adventure \u2013 MODUS",
+ "finalUrl": "https://modusglobal.com/",
+ "themeColor": "",
+ "bodyBg": "rgb(0, 0, 0)",
+ "htmlBg": "rgba(0, 0, 0, 0)",
+ "headerBg": "rgba(0, 0, 0, 0)",
+ "bg": [
+  [
+   "rgb(0, 0, 0)",
+   2010
+  ],
+  [
+   "rgb(255, 255, 255)",
+   224
+  ],
+  [
+   "rgb(255, 215, 0)",
+   75
+  ],
+  [
+   "rgb(255, 209, 0)",
+   10
+  ],
+  [
+   "rgb(2, 10, 24)",
+   7
+  ]
+ ],
+ "fg": [
+  [
+   "rgb(245, 245, 245)",
+   701
+  ],
+  [
+   "rgb(31, 31, 31)",
+   282
+  ],
+  [
+   "rgb(2, 10, 24)",
+   113
+  ],
+  [
+   "rgb(255, 255, 255)",
+   58
+  ],
+  [
+   "rgb(51, 51, 51)",
+   31
+  ],
+  [
+   "rgb(0, 0, 0)",
+   12
+  ]
+ ],
+ "fonts": [
+  [
+   "\"Helvetica Neue\", sans-serif",
+   1207
+  ],
+  [
+   "Arial",
+   8
+  ]
+ ],
+ "heads": [
+  {
+   "tag": "H2",
+   "text": "Cookie consent",
+   "font": "\"Helvetica Neue\", sans-serif",
+   "weight": "700",
+   "transform": "none",
+   "size": "19.2px",
+   "color": "rgb(31, 31, 31)",
+   "spacing": "-1.12px"
+  },
+  {
+   "tag": "H2",
+   "text": "Item added to your cart",
+   "font": "\"Helvetica Neue\", sans-serif",
+   "weight": "400",
+   "transform": "none",
+   "size": "16px",
+   "color": "rgb(2, 10, 24)",
+   "spacing": "-0.32px"
+  },
+  {
+   "tag": "H1",
+   "text": "Artistry In Motion",
+   "font": "\"Helvetica Neue\", sans-serif",
+   "weight": "500",
+   "transform": "none",
+   "size": "48px",
+   "color": "rgb(245, 245, 245)",
+   "spacing": "0.6px"
+  },
+  {
+   "tag": "H2",
+   "text": "Real People,",
+   "font": "\"Helvetica Neue\", sans-serif",
+   "weight": "500",
+   "transform": "none",
+   "size": "42px",
+   "color": "rgba(245, 245, 245, 0.5)",
+   "spacing": "-1.12px"
+  },
+  {
+   "tag": "H2",
+   "text": "Real Experiences",
+   "font": "\"Helvetica Neue\", sans-serif",
+   "weight": "500",
+   "transform": "none",
+   "size": "42px",
+   "color": "rgb(245, 245, 245)",
+   "spacing": "-1.12px"
+  },
+  {
+   "tag": "H2",
+   "text": "Explore the Ultimate in Audio Advancement",
+   "font": "\"Helvetica Neue\", sans-serif",
+   "weight": "500",
+   "transform": "none",
+   "size": "42px",
+   "color": "rgb(245, 245, 245)",
+   "spacing": "-1.12px"
+  }
+ ],
+ "buttons": [
+  {
+   "text": "Accept",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(51, 51, 51)",
+   "radius": "2px",
+   "font": "\"Helvetica Neue\", sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "Decline",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(51, 51, 51)",
+   "radius": "2px",
+   "font": "\"Helvetica Neue\", sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "Skip to content",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(2, 10, 24)",
+   "radius": "41px",
+   "font": "\"Helvetica Neue\", sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "Sign up",
+   "bg": "rgb(2, 10, 24)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "4px",
+   "font": "Arial",
+   "transform": "none"
+  },
+  {
+   "text": "Check out",
+   "bg": "rgb(2, 10, 24)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "41px",
+   "font": "\"Helvetica Neue\", sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "Explore More",
+   "bg": "rgb(255, 209, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "40px",
+   "font": "\"Helvetica Neue\", sans-serif",
+   "transform": "none"
+  }
+ ]
+}

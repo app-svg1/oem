@@ -1,0 +1,214 @@
+{
+ "slug": "perko",
+ "name": "Perko",
+ "url": "https://www.perko.com/",
+ "status": 200,
+ "title": "PERKO Inc.",
+ "finalUrl": "https://www.perko.com/",
+ "themeColor": null,
+ "bodyBg": "rgba(0, 0, 0, 0)",
+ "htmlBg": "rgba(0, 0, 0, 0)",
+ "headerBg": "rgba(0, 0, 0, 0)",
+ "bg": [
+  [
+   "rgb(255, 255, 255)",
+   2945
+  ],
+  [
+   "rgb(176, 213, 238)",
+   302
+  ],
+  [
+   "rgba(25, 25, 25, 0.9)",
+   116
+  ],
+  [
+   "rgb(248, 249, 250)",
+   98
+  ],
+  [
+   "rgb(46, 81, 147)",
+   84
+  ],
+  [
+   "rgb(0, 123, 255)",
+   46
+  ],
+  [
+   "rgba(0, 0, 0, 0.2)",
+   37
+  ],
+  [
+   "rgba(0, 0, 0, 0.5)",
+   30
+  ]
+ ],
+ "fg": [
+  [
+   "rgb(0, 0, 0)",
+   1516
+  ],
+  [
+   "rgb(255, 255, 255)",
+   641
+  ],
+  [
+   "rgb(56, 56, 56)",
+   155
+  ],
+  [
+   "rgb(162, 162, 162)",
+   152
+  ],
+  [
+   "rgb(108, 117, 125)",
+   43
+  ],
+  [
+   "rgb(204, 204, 204)",
+   42
+  ]
+ ],
+ "fonts": [
+  [
+   "\"PT Sans\", Arial, Helvetica, sans-serif",
+   2371
+  ],
+  [
+   "Arial",
+   219
+  ],
+  [
+   "helvetica, arial, verdana, sans-serif",
+   1
+  ]
+ ],
+ "heads": [
+  {
+   "tag": "H1",
+   "text": "New Perko FogMaster\u2122",
+   "font": "\"PT Sans\", Arial, Helvetica, sans-serif",
+   "weight": "300",
+   "transform": "none",
+   "size": "24px",
+   "color": "rgb(0, 0, 0)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H1",
+   "text": "New Perko EZ Fold\u2122",
+   "font": "\"PT Sans\", Arial, Helvetica, sans-serif",
+   "weight": "300",
+   "transform": "none",
+   "size": "24px",
+   "color": "rgb(0, 0, 0)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H1",
+   "text": "New The Odor Eater\u2122",
+   "font": "\"PT Sans\", Arial, Helvetica, sans-serif",
+   "weight": "300",
+   "transform": "none",
+   "size": "24px",
+   "color": "rgb(0, 0, 0)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H1",
+   "text": "New The Perko Lightship\u2122 Series - High Performance LED Flood",
+   "font": "\"PT Sans\", Arial, Helvetica, sans-serif",
+   "weight": "300",
+   "transform": "none",
+   "size": "24px",
+   "color": "rgb(0, 0, 0)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H1",
+   "text": "New White All-Round LED Lights available in Midnight Black",
+   "font": "\"PT Sans\", Arial, Helvetica, sans-serif",
+   "weight": "300",
+   "transform": "none",
+   "size": "24px",
+   "color": "rgb(0, 0, 0)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H1",
+   "text": "New New 1265 and 1266 LED Stern Lights",
+   "font": "\"PT Sans\", Arial, Helvetica, sans-serif",
+   "weight": "300",
+   "transform": "none",
+   "size": "24px",
+   "color": "rgb(0, 0, 0)",
+   "spacing": "normal"
+  }
+ ],
+ "buttons": [
+  {
+   "text": "Learn More",
+   "bg": "rgb(251, 89, 63)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "4.8px",
+   "font": "Arial",
+   "transform": "none"
+  },
+  {
+   "text": "Learn More",
+   "bg": "rgb(251, 89, 63)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "4.8px",
+   "font": "Arial",
+   "transform": "none"
+  },
+  {
+   "text": "Learn More",
+   "bg": "rgb(251, 89, 63)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "4.8px",
+   "font": "Arial",
+   "transform": "none"
+  },
+  {
+   "text": "Learn More",
+   "bg": "rgb(251, 89, 63)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "4.8px",
+   "font": "Arial",
+   "transform": "none"
+  },
+  {
+   "text": "Learn More",
+   "bg": "rgb(251, 89, 63)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "4.8px",
+   "font": "Arial",
+   "transform": "none"
+  },
+  {
+   "text": "Learn More",
+   "bg": "rgb(251, 89, 63)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "4.8px",
+   "font": "Arial",
+   "transform": "none"
+  },
+  {
+   "text": "Learn More",
+   "bg": "rgb(251, 89, 63)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "4.8px",
+   "font": "Arial",
+   "transform": "none"
+  },
+  {
+   "text": "Learn More",
+   "bg": "rgb(251, 89, 63)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "4.8px",
+   "font": "Arial",
+   "transform": "none"
+  }
+ ]
+}

@@ -1,0 +1,158 @@
+{
+ "slug": "edura-marine",
+ "name": "EDURA Marine",
+ "url": "https://www.edurabuildingsystem.com/marine",
+ "status": 200,
+ "title": "EDURA Marine | Greener Boatbuilding",
+ "finalUrl": "https://www.edurabuildingsystem.com/marine",
+ "themeColor": null,
+ "bodyBg": "rgba(0, 0, 0, 0)",
+ "htmlBg": "rgba(0, 0, 0, 0)",
+ "headerBg": "rgba(0, 0, 0, 0)",
+ "bg": [
+  [
+   "rgb(255, 255, 255)",
+   3964
+  ],
+  [
+   "rgba(214, 230, 229, 0.7)",
+   540
+  ],
+  [
+   "rgb(0, 115, 101)",
+   405
+  ],
+  [
+   "rgba(214, 230, 229, 0.75)",
+   243
+  ],
+  [
+   "rgb(0, 0, 0)",
+   18
+  ],
+  [
+   "rgb(255, 229, 139)",
+   15
+  ],
+  [
+   "rgb(214, 220, 220)",
+   10
+  ],
+  [
+   "rgb(122, 100, 255)",
+   8
+  ]
+ ],
+ "fg": [
+  [
+   "rgb(0, 115, 101)",
+   463
+  ],
+  [
+   "rgb(96, 96, 96)",
+   84
+  ],
+  [
+   "rgb(0, 0, 0)",
+   21
+  ],
+  [
+   "rgb(255, 255, 255)",
+   21
+  ],
+  [
+   "rgb(214, 230, 229)",
+   12
+  ]
+ ],
+ "fonts": [
+  [
+   "madefor-text, helveticaneuew01-45ligh, helveticaneuew02-45ligh, helveticaneuew10-45ligh, sans-serif",
+   316
+  ],
+  [
+   "worksans-semibold, \"work sans\", sans-serif",
+   171
+  ],
+  [
+   "madefor-display-bold, helveticaneuew01-65medi, helveticaneuew02-65medi, helveticaneuew10-65medi, sans-serif",
+   114
+  ]
+ ],
+ "heads": [
+  {
+   "tag": "H2",
+   "text": "Greener boatbuilding. Versatile and faster.",
+   "font": "worksans-semibold, \"work sans\", sans-serif",
+   "weight": "400",
+   "transform": "none",
+   "size": "49.5px",
+   "color": "rgb(0, 115, 101)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H2",
+   "text": "Standard Marine Plywood vs. EDURA Marine",
+   "font": "worksans-semibold, \"work sans\", sans-serif",
+   "weight": "400",
+   "transform": "none",
+   "size": "49.5px",
+   "color": "rgb(0, 115, 101)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H2",
+   "text": "Where to Buy",
+   "font": "worksans-semibold, \"work sans\", sans-serif",
+   "weight": "400",
+   "transform": "none",
+   "size": "60.75px",
+   "color": "rgb(0, 115, 101)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H2",
+   "text": "Request EDURA Marine Product Information",
+   "font": "worksans-semibold, \"work sans\", sans-serif",
+   "weight": "400",
+   "transform": "none",
+   "size": "60.75px",
+   "color": "rgb(214, 220, 220)",
+   "spacing": "normal"
+  }
+ ],
+ "buttons": [
+  {
+   "text": "EDURA Tape Click Here",
+   "bg": "rgb(255, 229, 139)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "300px",
+   "font": "Arial, Helvetica, sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "Get EDURA Marine Info",
+   "bg": "rgb(0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "300px",
+   "font": "Arial, Helvetica, sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "Purchase Panels",
+   "bg": "rgb(214, 220, 220)",
+   "color": "rgb(0, 0, 238)",
+   "radius": "12px",
+   "font": "Arial, Helvetica, sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "Chat with AI",
+   "bg": "rgb(122, 100, 255)",
+   "color": "rgb(214, 230, 229)",
+   "radius": "40px",
+   "font": "madefor-text, helveticaneuew01-45ligh, helveticaneuew02-45ligh, helveticaneuew10-45ligh, sans-serif",
+   "transform": "none"
+  }
+ ]
+}

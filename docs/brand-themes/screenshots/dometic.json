@@ -1,0 +1,182 @@
+{
+ "slug": "dometic",
+ "name": "Dometic",
+ "url": "https://www.dometic.com/en-us",
+ "status": 200,
+ "title": "Dometic \u2013 Outdoor Gear, Coolers & RV Accessories",
+ "finalUrl": "https://www.dometic.com/en-us",
+ "themeColor": "#0d0d0d",
+ "bodyBg": "lab(100 0 0)",
+ "htmlBg": "rgba(0, 0, 0, 0)",
+ "headerBg": "lab(100 0 0)",
+ "bg": [
+  [
+   "lab(96.1596 -0.0823438 -1.13575)",
+   644
+  ],
+  [
+   "rgb(246, 246, 243)",
+   362
+  ],
+  [
+   "lab(100 0 0)",
+   111
+  ],
+  [
+   "rgb(13, 13, 13)",
+   75
+  ],
+  [
+   "rgb(0, 0, 0)",
+   17
+  ],
+  [
+   "rgb(29, 29, 29)",
+   17
+  ],
+  [
+   "rgb(210, 67, 62)",
+   12
+  ],
+  [
+   "rgb(255, 255, 255)",
+   7
+  ]
+ ],
+ "fg": [
+  [
+   "rgb(255, 255, 255)",
+   1226
+  ],
+  [
+   "rgb(13, 13, 13)",
+   1090
+  ],
+  [
+   "rgb(0, 0, 0)",
+   403
+  ],
+  [
+   "rgb(107, 107, 107)",
+   36
+  ],
+  [
+   "lab(98.2596 -0.247031 -0.706708)",
+   24
+  ],
+  [
+   "rgb(210, 67, 62)",
+   16
+  ]
+ ],
+ "fonts": [
+  [
+   "dometicGibson, \"dometicGibson Fallback\", Arial, sans-serif, gibson-fallback, sans-serif",
+   1489
+  ],
+  [
+   "teka, teka-fallback, monospace",
+   894
+  ],
+  [
+   "sans-serif",
+   422
+  ]
+ ],
+ "heads": [
+  {
+   "tag": "H1",
+   "text": "Last Chance Sale",
+   "font": "dometicGibson, \"dometicGibson Fallback\", Arial, sans-serif, gibson-fallback, sans-serif",
+   "weight": "700",
+   "transform": "uppercase",
+   "size": "48px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H2",
+   "text": "Shop By Category",
+   "font": "teka, teka-fallback, monospace",
+   "weight": "400",
+   "transform": "uppercase",
+   "size": "13px",
+   "color": "rgb(13, 13, 13)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H2",
+   "text": "POPULAR CATEGORIES",
+   "font": "teka, teka-fallback, monospace",
+   "weight": "400",
+   "transform": "uppercase",
+   "size": "11px",
+   "color": "rgb(13, 13, 13)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H3",
+   "text": "No Ice. No Compromises.",
+   "font": "dometicGibson, \"dometicGibson Fallback\", Arial, sans-serif, gibson-fallback, sans-serif",
+   "weight": "700",
+   "transform": "uppercase",
+   "size": "24px",
+   "color": "rgb(13, 13, 13)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H3",
+   "text": "Back In Stock",
+   "font": "dometicGibson, \"dometicGibson Fallback\", Arial, sans-serif, gibson-fallback, sans-serif",
+   "weight": "700",
+   "transform": "uppercase",
+   "size": "24px",
+   "color": "rgb(13, 13, 13)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H2",
+   "text": "Electric Coolers [9]",
+   "font": "teka, teka-fallback, monospace",
+   "weight": "400",
+   "transform": "uppercase",
+   "size": "13px",
+   "color": "rgb(13, 13, 13)",
+   "spacing": "normal"
+  }
+ ],
+ "buttons": [
+  {
+   "text": "Allow all",
+   "bg": "rgb(0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "3.75px",
+   "font": "sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "Manage preferences",
+   "bg": "rgb(246, 246, 243)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "3.75px",
+   "font": "sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "Reject all",
+   "bg": "rgb(29, 29, 29)",
+   "color": "rgb(241, 241, 241)",
+   "radius": "3.75px",
+   "font": "sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "Shop Sale",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(13, 13, 13)",
+   "radius": "4px",
+   "font": "dometicGibson, \"dometicGibson Fallback\", Arial, sans-serif, gibson-fallback, sans-serif",
+   "transform": "uppercase"
+  }
+ ]
+}

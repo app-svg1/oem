@@ -1,0 +1,174 @@
+{
+ "slug": "attwood",
+ "name": "Attwood",
+ "url": "https://www.attwoodmarine.com/",
+ "status": 200,
+ "title": "",
+ "finalUrl": "https://new.attwoodmarine.com/",
+ "themeColor": null,
+ "bodyBg": "rgb(255, 255, 255)",
+ "htmlBg": "rgba(0, 0, 0, 0)",
+ "headerBg": null,
+ "bg": [
+  [
+   "rgb(238, 238, 238)",
+   2592
+  ],
+  [
+   "rgb(255, 255, 255)",
+   1023
+  ],
+  [
+   "rgb(20, 17, 29)",
+   161
+  ],
+  [
+   "rgb(21, 40, 67)",
+   124
+  ],
+  [
+   "rgb(119, 164, 220)",
+   17
+  ],
+  [
+   "rgb(2, 106, 254)",
+   14
+  ]
+ ],
+ "fg": [
+  [
+   "rgb(255, 255, 255)",
+   679
+  ],
+  [
+   "rgb(0, 0, 0)",
+   562
+  ],
+  [
+   "rgb(21, 40, 67)",
+   146
+  ]
+ ],
+ "fonts": [
+  [
+   "\"Open Sans\"",
+   562
+  ],
+  [
+   "Arial, sans-serif",
+   547
+  ],
+  [
+   "\"Roboto Condensed\"",
+   278
+  ]
+ ],
+ "heads": [
+  {
+   "tag": "H2",
+   "text": "Attwood Resources",
+   "font": "Arial, sans-serif",
+   "weight": "700",
+   "transform": "none",
+   "size": "21px",
+   "color": "rgb(0, 0, 0)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H2",
+   "text": "NEW!",
+   "font": "Arial, sans-serif",
+   "weight": "700",
+   "transform": "none",
+   "size": "21px",
+   "color": "rgb(0, 0, 0)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H2",
+   "text": "Keep your bait and fish alive with the new Tsunami Aerator M",
+   "font": "Arial, sans-serif",
+   "weight": "700",
+   "transform": "none",
+   "size": "21px",
+   "color": "rgb(0, 0, 0)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H2",
+   "text": "Quick Links",
+   "font": "Arial, sans-serif",
+   "weight": "700",
+   "transform": "none",
+   "size": "21px",
+   "color": "rgb(0, 0, 0)",
+   "spacing": "normal"
+  }
+ ],
+ "buttons": [
+  {
+   "text": "ATTWOOD CATALOG",
+   "bg": "rgb(21, 40, 67)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "5px",
+   "font": "\"Roboto Condensed\"",
+   "transform": "none"
+  },
+  {
+   "text": "Sahara Mk2",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(21, 40, 67)",
+   "radius": "5px",
+   "font": "\"Roboto Condensed\"",
+   "transform": "none"
+  },
+  {
+   "text": "PowerGuard PRO",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(21, 40, 67)",
+   "radius": "5px",
+   "font": "\"Roboto Condensed\"",
+   "transform": "none"
+  },
+  {
+   "text": "Latitude Series",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(21, 40, 67)",
+   "radius": "5px",
+   "font": "\"Roboto Condensed\"",
+   "transform": "none"
+  },
+  {
+   "text": "Tsunami Aerator Mk2",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(21, 40, 67)",
+   "radius": "5px",
+   "font": "\"Roboto Condensed\"",
+   "transform": "none"
+  },
+  {
+   "text": "Learn More",
+   "bg": "rgb(21, 40, 67)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "5px",
+   "font": "\"Roboto Condensed\"",
+   "transform": "none"
+  },
+  {
+   "text": "Tsunami Bilge Mk2",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(21, 40, 67)",
+   "radius": "5px",
+   "font": "\"Roboto Condensed\"",
+   "transform": "none"
+  },
+  {
+   "text": "Powerbase Series",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(21, 40, 67)",
+   "radius": "5px",
+   "font": "\"Roboto Condensed\"",
+   "transform": "none"
+  }
+ ]
+}

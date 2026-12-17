@@ -1,0 +1,114 @@
+{
+ "slug": "michigan-wheel",
+ "name": "Michigan Wheel",
+ "url": "https://www.miwheel.com",
+ "status": 200,
+ "title": "Michigan Wheel Propellers | High Performance Boat Props Michigan Wheel",
+ "finalUrl": "https://www.miwheel.com/",
+ "themeColor": null,
+ "bodyBg": "rgba(0, 0, 0, 0)",
+ "htmlBg": "rgba(0, 0, 0, 0)",
+ "headerBg": "rgba(0, 0, 0, 0)",
+ "bg": [
+  [
+   "rgba(0, 0, 0, 0.5)",
+   314
+  ],
+  [
+   "rgb(10, 79, 144)",
+   7
+  ]
+ ],
+ "fg": [
+  [
+   "rgb(0, 0, 0)",
+   2508
+  ],
+  [
+   "rgb(255, 255, 255)",
+   2073
+  ],
+  [
+   "rgba(0, 0, 0, 0)",
+   3
+  ]
+ ],
+ "fonts": [
+  [
+   "\"Museo Sans Cyrl\", sans-serif",
+   4584
+  ]
+ ],
+ "heads": [
+  {
+   "tag": "H1",
+   "text": "Government Propellers",
+   "font": "\"Museo Sans Cyrl\", sans-serif",
+   "weight": "700",
+   "transform": "uppercase",
+   "size": "48px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H1",
+   "text": "Recreational Propellers",
+   "font": "\"Museo Sans Cyrl\", sans-serif",
+   "weight": "700",
+   "transform": "uppercase",
+   "size": "48px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H1",
+   "text": "Commercial Propellers",
+   "font": "\"Museo Sans Cyrl\", sans-serif",
+   "weight": "700",
+   "transform": "uppercase",
+   "size": "48px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H1",
+   "text": "Government Propellers",
+   "font": "\"Museo Sans Cyrl\", sans-serif",
+   "weight": "700",
+   "transform": "uppercase",
+   "size": "48px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H1",
+   "text": "Recreational Propellers",
+   "font": "\"Museo Sans Cyrl\", sans-serif",
+   "weight": "700",
+   "transform": "uppercase",
+   "size": "48px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H1",
+   "text": "Commercial Propellers",
+   "font": "\"Museo Sans Cyrl\", sans-serif",
+   "weight": "700",
+   "transform": "uppercase",
+   "size": "48px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "normal"
+  }
+ ],
+ "buttons": [
+  {
+   "text": "Learn More",
+   "bg": "rgb(10, 79, 144)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "23px",
+   "font": "\"Museo Sans Cyrl\", sans-serif",
+   "transform": "none"
+  }
+ ]
+}

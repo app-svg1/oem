@@ -1,0 +1,218 @@
+{
+ "slug": "spinlock",
+ "name": "Spinlock",
+ "url": "https://www.spinlock.co.uk",
+ "status": 200,
+ "title": "Spinlock",
+ "finalUrl": "https://www.spinlock.co.uk/en-GB/uk/",
+ "themeColor": null,
+ "bodyBg": "rgba(0, 0, 0, 0)",
+ "htmlBg": "rgba(0, 0, 0, 0)",
+ "headerBg": "rgb(255, 215, 0)",
+ "bg": [
+  [
+   "rgb(255, 255, 255)",
+   4034
+  ],
+  [
+   "rgba(243, 243, 243, 0.8)",
+   1296
+  ],
+  [
+   "rgb(238, 241, 246)",
+   916
+  ],
+  [
+   "rgb(232, 238, 242)",
+   84
+  ],
+  [
+   "rgb(0, 112, 204)",
+   40
+  ],
+  [
+   "rgba(0, 112, 204, 0.15)",
+   17
+  ],
+  [
+   "rgb(29, 64, 94)",
+   12
+  ],
+  [
+   "rgba(238, 241, 246, 0.6)",
+   11
+  ]
+ ],
+ "fg": [
+  [
+   "rgb(29, 64, 94)",
+   617
+  ],
+  [
+   "rgba(255, 255, 255, 0.75)",
+   443
+  ],
+  [
+   "rgb(255, 255, 255)",
+   182
+  ],
+  [
+   "rgb(176, 186, 201)",
+   153
+  ],
+  [
+   "rgba(17, 17, 17, 0.5)",
+   120
+  ],
+  [
+   "rgb(51, 51, 51)",
+   113
+  ]
+ ],
+ "fonts": [
+  [
+   "\"Barlow Condensed\", \"Arial Narrow\", sans-serif",
+   850
+  ],
+  [
+   "helvetica-neue-lt-pro, \"helvetica neue\", helvetica, arial, sans-serif",
+   751
+  ],
+  [
+   "\"helvetica neue\", helvetica, arial, sans-serif",
+   147
+  ],
+  [
+   "HC, sans-serif",
+   25
+  ]
+ ],
+ "heads": [
+  {
+   "tag": "H3",
+   "text": "Welcome!",
+   "font": "\"helvetica neue\", helvetica, arial, sans-serif",
+   "weight": "700",
+   "transform": "none",
+   "size": "21px",
+   "color": "rgba(17, 17, 17, 0.5)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H1",
+   "text": "Deckvest VITO AFS",
+   "font": "\"Barlow Condensed\", \"Arial Narrow\", sans-serif",
+   "weight": "700",
+   "transform": "uppercase",
+   "size": "84px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "1.68px"
+  },
+  {
+   "tag": "H1",
+   "text": "Rigsense Pro",
+   "font": "\"Barlow Condensed\", \"Arial Narrow\", sans-serif",
+   "weight": "700",
+   "transform": "uppercase",
+   "size": "84px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "1.68px"
+  },
+  {
+   "tag": "H1",
+   "text": "Mast Floats",
+   "font": "\"Barlow Condensed\", \"Arial Narrow\", sans-serif",
+   "weight": "700",
+   "transform": "uppercase",
+   "size": "84px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "1.68px"
+  },
+  {
+   "tag": "H1",
+   "text": "Deckvest VITO AFS",
+   "font": "\"Barlow Condensed\", \"Arial Narrow\", sans-serif",
+   "weight": "700",
+   "transform": "uppercase",
+   "size": "84px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "1.68px"
+  },
+  {
+   "tag": "H2",
+   "text": "Featured Products & New Arrivals",
+   "font": "\"Barlow Condensed\", \"Arial Narrow\", sans-serif",
+   "weight": "700",
+   "transform": "uppercase",
+   "size": "36.4px",
+   "color": "rgb(29, 64, 94)",
+   "spacing": "1.456px"
+  }
+ ],
+ "buttons": [
+  {
+   "text": "English",
+   "bg": "rgba(0, 0, 0, 0.7)",
+   "color": "rgb(255, 215, 0)",
+   "radius": "3.5px",
+   "font": "\"helvetica neue\", helvetica, arial, sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "UK",
+   "bg": "rgba(0, 0, 0, 0.7)",
+   "color": "rgb(255, 215, 0)",
+   "radius": "3.5px",
+   "font": "\"helvetica neue\", helvetica, arial, sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "OK",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgba(0, 0, 0, 0.8)",
+   "radius": "0px",
+   "font": "\"helvetica neue\", helvetica, arial, sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "Dinghy",
+   "bg": "rgb(29, 64, 94)",
+   "color": "rgb(58, 69, 86)",
+   "radius": "10px",
+   "font": "helvetica-neue-lt-pro, \"helvetica neue\", helvetica, arial, sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "Fishing",
+   "bg": "rgb(29, 64, 94)",
+   "color": "rgb(58, 69, 86)",
+   "radius": "10px",
+   "font": "helvetica-neue-lt-pro, \"helvetica neue\", helvetica, arial, sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "Offshore",
+   "bg": "rgb(29, 64, 94)",
+   "color": "rgb(58, 69, 86)",
+   "radius": "10px",
+   "font": "helvetica-neue-lt-pro, \"helvetica neue\", helvetica, arial, sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "Paddleboarding",
+   "bg": "rgb(29, 64, 94)",
+   "color": "rgb(58, 69, 86)",
+   "radius": "10px",
+   "font": "helvetica-neue-lt-pro, \"helvetica neue\", helvetica, arial, sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "Sailing",
+   "bg": "rgb(29, 64, 94)",
+   "color": "rgb(58, 69, 86)",
+   "radius": "10px",
+   "font": "helvetica-neue-lt-pro, \"helvetica neue\", helvetica, arial, sans-serif",
+   "transform": "none"
+  }
+ ]
+}

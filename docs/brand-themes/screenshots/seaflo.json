@@ -1,0 +1,94 @@
+{
+ "slug": "seaflo",
+ "name": "SEAFLO",
+ "url": "https://www.seaflo.com",
+ "status": 200,
+ "title": "seaflomarinerv-SEAFLO",
+ "finalUrl": "https://www.seaflo.com/",
+ "themeColor": null,
+ "bodyBg": "rgb(255, 255, 255)",
+ "htmlBg": "rgba(0, 0, 0, 0)",
+ "headerBg": "rgba(0, 0, 0, 0)",
+ "bg": [
+  [
+   "rgb(255, 255, 255)",
+   1354
+  ],
+  [
+   "rgb(210, 210, 210)",
+   104
+  ],
+  [
+   "rgba(242, 232, 231, 0.5)",
+   9
+  ],
+  [
+   "rgb(241, 241, 241)",
+   8
+  ]
+ ],
+ "fg": [
+  [
+   "rgb(119, 119, 119)",
+   516
+  ],
+  [
+   "rgb(255, 255, 255)",
+   399
+  ],
+  [
+   "rgb(0, 0, 0)",
+   164
+  ],
+  [
+   "rgb(36, 38, 43)",
+   13
+  ]
+ ],
+ "fonts": [
+  [
+   "\"Open Sans\", sans-serif",
+   1092
+  ]
+ ],
+ "heads": [
+  {
+   "tag": "H3",
+   "text": "Main products",
+   "font": "\"Open Sans\", sans-serif",
+   "weight": "500",
+   "transform": "none",
+   "size": "24.5px",
+   "color": "rgb(36, 38, 43)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H3",
+   "text": "Recommended products",
+   "font": "\"Open Sans\", sans-serif",
+   "weight": "500",
+   "transform": "none",
+   "size": "24.5px",
+   "color": "rgb(36, 38, 43)",
+   "spacing": "normal"
+  }
+ ],
+ "buttons": [
+  {
+   "text": "Search",
+   "bg": "rgb(255, 54, 93)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "4.8px",
+   "font": "\"Open Sans\", sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "Read More",
+   "bg": "rgb(241, 241, 241)",
+   "color": "rgb(119, 119, 119)",
+   "radius": "0px",
+   "font": "\"Open Sans\", sans-serif",
+   "transform": "none"
+  }
+ ]
+}

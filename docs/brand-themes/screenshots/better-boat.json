@@ -1,0 +1,206 @@
+{
+ "slug": "better-boat",
+ "name": "Better Boat",
+ "url": "https://betterboat.com",
+ "status": 200,
+ "title": "Better Boat\u00ae - The Gold Standard in Boat Care",
+ "finalUrl": "https://betterboat.com/",
+ "themeColor": "#0b192f",
+ "bodyBg": "rgb(255, 255, 255)",
+ "htmlBg": "rgb(255, 255, 255)",
+ "headerBg": "rgb(255, 255, 255)",
+ "bg": [
+  [
+   "rgb(255, 255, 255)",
+   1267
+  ],
+  [
+   "rgb(17, 55, 130)",
+   798
+  ],
+  [
+   "rgba(17, 17, 17, 0.8)",
+   126
+  ],
+  [
+   "rgb(11, 25, 47)",
+   40
+  ],
+  [
+   "rgb(196, 30, 42)",
+   3
+  ],
+  [
+   "rgb(194, 52, 78)",
+   2
+  ]
+ ],
+ "fg": [
+  [
+   "rgb(11, 25, 47)",
+   808
+  ],
+  [
+   "rgb(255, 255, 255)",
+   518
+  ],
+  [
+   "rgb(0, 0, 0)",
+   323
+  ],
+  [
+   "rgb(89, 95, 107)",
+   12
+  ]
+ ],
+ "fonts": [
+  [
+   "Karla, sans-serif",
+   648
+  ],
+  [
+   "Rosarivo, cursive",
+   537
+  ],
+  [
+   "Oswald",
+   332
+  ],
+  [
+   "Oswald, sans-serif",
+   138
+  ],
+  [
+   "Arial",
+   6
+  ]
+ ],
+ "heads": [
+  {
+   "tag": "H2",
+   "text": "Cookie consent",
+   "font": "Karla, sans-serif",
+   "weight": "700",
+   "transform": "uppercase",
+   "size": "21.6px",
+   "color": "rgb(0, 0, 0)",
+   "spacing": "2.16px"
+  },
+  {
+   "tag": "H1",
+   "text": "Better Boat",
+   "font": "Oswald, sans-serif",
+   "weight": "600",
+   "transform": "uppercase",
+   "size": "30px",
+   "color": "rgb(11, 25, 47)",
+   "spacing": "3px"
+  },
+  {
+   "tag": "H2",
+   "text": "THE GOLD STANDARD IN BOAT CARE",
+   "font": "Oswald, sans-serif",
+   "weight": "600",
+   "transform": "uppercase",
+   "size": "48px",
+   "color": "rgb(11, 25, 47)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H3",
+   "text": "Exterior Cleaning Kit",
+   "font": "Oswald, sans-serif",
+   "weight": "600",
+   "transform": "uppercase",
+   "size": "24px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "2.4px"
+  },
+  {
+   "tag": "H2",
+   "text": "GEAR FOR DOCKING, TRAILERING & MORE",
+   "font": "Oswald, sans-serif",
+   "weight": "600",
+   "transform": "uppercase",
+   "size": "48px",
+   "color": "rgb(11, 25, 47)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H3",
+   "text": "Winterizing Kit",
+   "font": "Oswald, sans-serif",
+   "weight": "600",
+   "transform": "uppercase",
+   "size": "24px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "2.4px"
+  }
+ ],
+ "buttons": [
+  {
+   "text": "Accept",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "2px",
+   "font": "Karla, sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "Decline",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "2px",
+   "font": "Karla, sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "Shop All Cleaning",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(11, 25, 47)",
+   "radius": "8px",
+   "font": "Oswald",
+   "transform": "uppercase"
+  },
+  {
+   "text": "Hull & Exterior Cleaners",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(11, 25, 47)",
+   "radius": "0px",
+   "font": "Karla, sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "Stain, Mildew & Odor",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(11, 25, 47)",
+   "radius": "0px",
+   "font": "Karla, sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "Salt & Hard Water Removal",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(11, 25, 47)",
+   "radius": "0px",
+   "font": "Karla, sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "Polish & Protection",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(11, 25, 47)",
+   "radius": "0px",
+   "font": "Karla, sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "Brushes & Handles",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(11, 25, 47)",
+   "radius": "0px",
+   "font": "Karla, sans-serif",
+   "transform": "none"
+  }
+ ]
+}

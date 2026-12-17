@@ -1,0 +1,138 @@
+{
+ "slug": "wera",
+ "name": "Wera",
+ "url": "https://www.wera.de/en/",
+ "status": 200,
+ "title": "Wera Tools | Wera",
+ "finalUrl": "https://www.wera.de/en",
+ "themeColor": null,
+ "bodyBg": "rgb(20, 20, 20)",
+ "htmlBg": "rgba(0, 0, 0, 0)",
+ "headerBg": "rgb(20, 20, 20)",
+ "bg": [
+  [
+   "rgba(0, 0, 0, 0.8)",
+   421
+  ],
+  [
+   "rgb(20, 20, 20)",
+   151
+  ],
+  [
+   "rgb(0, 165, 127)",
+   9
+  ],
+  [
+   "rgb(0, 0, 0)",
+   4
+  ]
+ ],
+ "fg": [
+  [
+   "rgb(239, 239, 239)",
+   583
+  ],
+  [
+   "rgb(20, 20, 20)",
+   52
+  ],
+  [
+   "rgb(0, 165, 127)",
+   6
+  ]
+ ],
+ "fonts": [
+  [
+   "\"Open Sans\", sans-serif, system-ui",
+   421
+  ],
+  [
+   "\"Wera Regular\", serif",
+   205
+  ],
+  [
+   "\"Colors Of Autumn\"",
+   15
+  ]
+ ],
+ "heads": [
+  {
+   "tag": "H1",
+   "text": "Wera Tools",
+   "font": "\"Wera Regular\", serif",
+   "weight": "700",
+   "transform": "none",
+   "size": "32px",
+   "color": "rgb(239, 239, 239)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H2",
+   "text": "Advent calendar 2026",
+   "font": "\"Wera Regular\", serif",
+   "weight": "700",
+   "transform": "none",
+   "size": "32px",
+   "color": "rgb(239, 239, 239)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H2",
+   "text": "Click-Torque Lock car wheel change set",
+   "font": "\"Wera Regular\", serif",
+   "weight": "700",
+   "transform": "none",
+   "size": "32px",
+   "color": "rgb(239, 239, 239)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H2",
+   "text": "The Wera Innovations - highlights that inspire",
+   "font": "\"Wera Regular\", serif",
+   "weight": "700",
+   "transform": "none",
+   "size": "40px",
+   "color": "rgb(239, 239, 239)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H2",
+   "text": "Torque made easy",
+   "font": "\"Wera Regular\", serif",
+   "weight": "700",
+   "transform": "none",
+   "size": "40px",
+   "color": "rgb(239, 239, 239)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H2",
+   "text": "Highlights - Great Tools",
+   "font": "\"Wera Regular\", serif",
+   "weight": "700",
+   "transform": "none",
+   "size": "40px",
+   "color": "rgb(239, 239, 239)",
+   "spacing": "normal"
+  }
+ ],
+ "buttons": [
+  {
+   "text": "View Advent Calendar",
+   "bg": "rgb(0, 165, 127)",
+   "color": "rgb(20, 20, 20)",
+   "radius": "24px",
+   "font": "\"Open Sans\", sans-serif, system-ui",
+   "transform": "none"
+  },
+  {
+   "text": "View Product",
+   "bg": "rgb(0, 165, 127)",
+   "color": "rgb(20, 20, 20)",
+   "radius": "24px",
+   "font": "\"Open Sans\", sans-serif, system-ui",
+   "transform": "none"
+  }
+ ]
+}

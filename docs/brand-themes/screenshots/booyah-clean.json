@@ -1,0 +1,182 @@
+{
+ "slug": "booyah-clean",
+ "name": "BOOYAH Clean",
+ "url": "https://www.booyahclean.com",
+ "status": 200,
+ "title": "BOOYAH CLEAN\u00ae - Award-Winning & Patented Cleaning Products \u2013 Booyah Clean\u00ae",
+ "finalUrl": "https://www.booyahclean.com/",
+ "themeColor": null,
+ "bodyBg": "rgb(255, 255, 255)",
+ "htmlBg": "rgba(0, 0, 0, 0)",
+ "headerBg": "rgba(0, 0, 0, 0)",
+ "bg": [
+  [
+   "rgb(255, 255, 255)",
+   275
+  ],
+  [
+   "rgb(26, 102, 210)",
+   259
+  ],
+  [
+   "rgb(255, 215, 55)",
+   93
+  ],
+  [
+   "rgb(254, 191, 57)",
+   48
+  ],
+  [
+   "rgb(49, 117, 215)",
+   35
+  ],
+  [
+   "rgb(230, 230, 230)",
+   12
+  ],
+  [
+   "rgb(219, 187, 60)",
+   1
+  ]
+ ],
+ "fg": [
+  [
+   "rgb(0, 0, 0)",
+   1919
+  ],
+  [
+   "rgb(255, 255, 255)",
+   148
+  ]
+ ],
+ "fonts": [
+  [
+   "Figtree, sans-serif",
+   1179
+  ],
+  [
+   "Barlow, sans-serif",
+   888
+  ]
+ ],
+ "heads": [
+  {
+   "tag": "H1",
+   "text": "",
+   "font": "Figtree, sans-serif",
+   "weight": "800",
+   "transform": "uppercase",
+   "size": "53.3024px",
+   "color": "rgb(0, 0, 0)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H2",
+   "text": "AWARD-WINNING",
+   "font": "Figtree, sans-serif",
+   "weight": "800",
+   "transform": "uppercase",
+   "size": "53.3024px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H2",
+   "text": "COLLECTIONS",
+   "font": "Figtree, sans-serif",
+   "weight": "800",
+   "transform": "uppercase",
+   "size": "45px",
+   "color": "rgb(0, 0, 0)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H3",
+   "text": "250th Anniversary Commemorative Bucket",
+   "font": "Figtree, sans-serif",
+   "weight": "800",
+   "transform": "uppercase",
+   "size": "37.3234px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H2",
+   "text": "Award winning, patented products",
+   "font": "Figtree, sans-serif",
+   "weight": "800",
+   "transform": "uppercase",
+   "size": "37.3234px",
+   "color": "rgb(0, 0, 0)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H2",
+   "text": "Sustainable cleaning experts",
+   "font": "Figtree, sans-serif",
+   "weight": "800",
+   "transform": "uppercase",
+   "size": "31.2632px",
+   "color": "rgb(0, 0, 0)",
+   "spacing": "normal"
+  }
+ ],
+ "buttons": [
+  {
+   "text": "Skip to content",
+   "bg": "rgb(219, 187, 60)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "font": "Barlow, sans-serif",
+   "transform": "uppercase"
+  },
+  {
+   "text": "NON-ACID INSTANT HULL CLEANER",
+   "bg": "rgb(230, 230, 230)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "font": "Barlow, sans-serif",
+   "transform": "uppercase"
+  },
+  {
+   "text": "<img src=\"//www.booyahclean.co",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "50%",
+   "font": "Barlow, sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "<img src=\"//www.booyahclean.co",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "50%",
+   "font": "Barlow, sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "<img src=\"//www.booyahclean.co",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "50%",
+   "font": "Barlow, sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "<img src=\"//www.booyahclean.co",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "50%",
+   "font": "Barlow, sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "<img src=\"//www.booyahclean.co",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "50%",
+   "font": "Barlow, sans-serif",
+   "transform": "none"
+  }
+ ]
+}

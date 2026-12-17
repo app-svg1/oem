@@ -1,0 +1,202 @@
+{
+ "slug": "flitz",
+ "name": "Flitz",
+ "url": "https://www.flitz.com/",
+ "status": 200,
+ "title": "Flitz Metal Polish | Car Detailing & Cleaning Supplies",
+ "finalUrl": "https://www.flitz.com/",
+ "themeColor": null,
+ "bodyBg": "rgb(255, 255, 255)",
+ "htmlBg": "rgba(0, 0, 0, 0)",
+ "headerBg": "rgb(0, 0, 0)",
+ "bg": [
+  [
+   "rgb(0, 0, 0)",
+   1735
+  ],
+  [
+   "rgb(255, 255, 255)",
+   650
+  ],
+  [
+   "rgb(69, 69, 69)",
+   139
+  ],
+  [
+   "rgb(211, 175, 126)",
+   39
+  ],
+  [
+   "rgba(255, 255, 255, 0.9)",
+   6
+  ],
+  [
+   "rgba(203, 203, 203, 0.9)",
+   3
+  ]
+ ],
+ "fg": [
+  [
+   "rgb(0, 0, 0)",
+   2484
+  ],
+  [
+   "rgb(255, 255, 255)",
+   401
+  ],
+  [
+   "rgb(252, 252, 252)",
+   124
+  ],
+  [
+   "rgb(69, 69, 69)",
+   28
+  ],
+  [
+   "rgba(0, 0, 0, 0)",
+   12
+  ]
+ ],
+ "fonts": [
+  [
+   "Inter, Arial, Helvetica, sans-serif",
+   2810
+  ],
+  [
+   "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\"",
+   229
+  ],
+  [
+   "Audiowide, Arial, Helvetica, sans-serif",
+   10
+  ]
+ ],
+ "heads": [
+  {
+   "tag": "H2",
+   "text": "Clean. Polish. Protect.",
+   "font": "Inter, Arial, Helvetica, sans-serif",
+   "weight": "500",
+   "transform": "none",
+   "size": "56px",
+   "color": "rgb(252, 252, 252)",
+   "spacing": "0.25px"
+  },
+  {
+   "tag": "H2",
+   "text": "BuffBall with Paste Metal Polish",
+   "font": "Inter, Arial, Helvetica, sans-serif",
+   "weight": "400",
+   "transform": "none",
+   "size": "19.2px",
+   "color": "rgb(0, 0, 0)",
+   "spacing": "0.25px"
+  },
+  {
+   "tag": "H2",
+   "text": "Flitz Ceramic Sealant",
+   "font": "Inter, Arial, Helvetica, sans-serif",
+   "weight": "400",
+   "transform": "none",
+   "size": "19.2px",
+   "color": "rgb(0, 0, 0)",
+   "spacing": "0.25px"
+  },
+  {
+   "tag": "H2",
+   "text": "Flat Matte Finish Cleaner",
+   "font": "Inter, Arial, Helvetica, sans-serif",
+   "weight": "400",
+   "transform": "none",
+   "size": "19.2px",
+   "color": "rgb(0, 0, 0)",
+   "spacing": "0.25px"
+  },
+  {
+   "tag": "H2",
+   "text": "Speedi Seal Ceramic Detailer",
+   "font": "Inter, Arial, Helvetica, sans-serif",
+   "weight": "400",
+   "transform": "none",
+   "size": "19.2px",
+   "color": "rgb(0, 0, 0)",
+   "spacing": "0.25px"
+  },
+  {
+   "tag": "H2",
+   "text": "Flitz Professional Detailers Kit",
+   "font": "Inter, Arial, Helvetica, sans-serif",
+   "weight": "400",
+   "transform": "none",
+   "size": "19.2px",
+   "color": "rgb(0, 0, 0)",
+   "spacing": "0.25px"
+  }
+ ],
+ "buttons": [
+  {
+   "text": "Skip to main content",
+   "bg": "rgb(0, 0, 0)",
+   "color": "rgb(51, 51, 51)",
+   "radius": "0px",
+   "font": "Inter, Arial, Helvetica, sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "MY ACCOUNT",
+   "bg": "rgb(211, 175, 126)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px 0px 25px 25px",
+   "font": "Audiowide, Arial, Helvetica, sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "Shop Products",
+   "bg": "rgb(211, 175, 126)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "30px",
+   "font": "Inter, Arial, Helvetica, sans-serif",
+   "transform": "uppercase"
+  },
+  {
+   "text": "Buy Now",
+   "bg": "rgb(211, 175, 126)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "50px",
+   "font": "Inter, Arial, Helvetica, sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "Automotive",
+   "bg": "rgb(211, 175, 126)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "100px",
+   "font": "Inter, Arial, Helvetica, sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "Household",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "100px",
+   "font": "Inter, Arial, Helvetica, sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "Sporting",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "100px",
+   "font": "Inter, Arial, Helvetica, sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "Marine",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "100px",
+   "font": "Inter, Arial, Helvetica, sans-serif",
+   "transform": "none"
+  }
+ ]
+}

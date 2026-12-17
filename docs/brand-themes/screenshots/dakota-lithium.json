@@ -1,0 +1,182 @@
+{
+ "slug": "dakota-lithium",
+ "name": "Dakota Lithium",
+ "url": "https://dakotalithium.com",
+ "status": 200,
+ "title": "Dakota Lithium | Power for Wherever You Go",
+ "finalUrl": "https://dakotalithium.com/",
+ "themeColor": "rgb(163 17 38)",
+ "bodyBg": "rgb(9, 14, 20)",
+ "htmlBg": "rgba(0, 0, 0, 0)",
+ "headerBg": "rgba(0, 0, 0, 0)",
+ "bg": [
+  [
+   "rgb(9, 14, 20)",
+   3707
+  ],
+  [
+   "rgb(255, 255, 255)",
+   1299
+  ],
+  [
+   "rgb(242, 242, 242)",
+   927
+  ],
+  [
+   "rgba(9, 14, 20, 0.2)",
+   573
+  ],
+  [
+   "rgb(15, 28, 60)",
+   57
+  ],
+  [
+   "rgb(163, 17, 38)",
+   32
+  ],
+  [
+   "rgba(255, 255, 255, 0.06)",
+   21
+  ],
+  [
+   "rgba(0, 0, 0, 0.3)",
+   7
+  ]
+ ],
+ "fg": [
+  [
+   "rgb(255, 255, 255)",
+   1552
+  ],
+  [
+   "rgb(0, 0, 0)",
+   67
+  ]
+ ],
+ "fonts": [
+  [
+   "\"Work Sans\", sans-serif, Arial",
+   1204
+  ],
+  [
+   "Inter, sans-serif",
+   324
+  ],
+  [
+   "\"Work Sans\", sans-serif",
+   91
+  ]
+ ],
+ "heads": [
+  {
+   "tag": "H1",
+   "text": "Dakota Lithium",
+   "font": "\"Work Sans\", sans-serif, Arial",
+   "weight": "400",
+   "transform": "uppercase",
+   "size": "16px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H1",
+   "text": "Relentless Power. Zero Compromise.",
+   "font": "\"Work Sans\", sans-serif, Arial",
+   "weight": "800",
+   "transform": "uppercase",
+   "size": "48.96px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "-0.4896px"
+  },
+  {
+   "tag": "H2",
+   "text": "Deep Cycle. Starting Power. One Battery.",
+   "font": "\"Work Sans\", sans-serif, Arial",
+   "weight": "800",
+   "transform": "uppercase",
+   "size": "48.96px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "-0.4896px"
+  },
+  {
+   "tag": "H2",
+   "text": "Small Battery. Big Upgrade.",
+   "font": "\"Work Sans\", sans-serif, Arial",
+   "weight": "800",
+   "transform": "uppercase",
+   "size": "48.96px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "-0.4896px"
+  },
+  {
+   "tag": "H2",
+   "text": "BUILT FOR HOW YOU USE IT",
+   "font": "\"Work Sans\", sans-serif, Arial",
+   "weight": "700",
+   "transform": "uppercase",
+   "size": "40px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H2",
+   "text": "Best Sellers",
+   "font": "\"Work Sans\", sans-serif, Arial",
+   "weight": "600",
+   "transform": "uppercase",
+   "size": "40px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "-0.8px"
+  }
+ ],
+ "buttons": [
+  {
+   "text": "Shop Best Sellers",
+   "bg": "rgb(163, 17, 38)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "4px",
+   "font": "\"Work Sans\", sans-serif, Arial",
+   "transform": "none"
+  },
+  {
+   "text": "Find Your Battery",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "4px",
+   "font": "\"Work Sans\", sans-serif, Arial",
+   "transform": "none"
+  },
+  {
+   "text": "Shop Dual Purpose",
+   "bg": "rgb(163, 17, 38)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "4px",
+   "font": "\"Work Sans\", sans-serif, Arial",
+   "transform": "none"
+  },
+  {
+   "text": "Shop Marine + Fishing",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "4px",
+   "font": "\"Work Sans\", sans-serif, Arial",
+   "transform": "none"
+  },
+  {
+   "text": "Shop SLA Replacement",
+   "bg": "rgb(163, 17, 38)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "4px",
+   "font": "\"Work Sans\", sans-serif, Arial",
+   "transform": "none"
+  },
+  {
+   "text": "Shop Automotive + Powersports",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "4px",
+   "font": "\"Work Sans\", sans-serif, Arial",
+   "transform": "none"
+  }
+ ]
+}

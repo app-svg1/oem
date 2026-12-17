@@ -1,0 +1,194 @@
+{
+ "slug": "hubbell",
+ "name": "Hubbell",
+ "url": "https://www.hubbell.com/wiringdevice-kellems/en",
+ "status": 200,
+ "title": "Wiring Device - Kellems | Hubbell Wiring Device-Kellems",
+ "finalUrl": "https://www.hubbell.com/wiringdevice-kellems/en",
+ "themeColor": null,
+ "bodyBg": "rgba(0, 0, 0, 0)",
+ "htmlBg": "rgba(0, 0, 0, 0)",
+ "headerBg": "rgba(0, 0, 0, 0)",
+ "bg": [
+  [
+   "rgb(255, 255, 255)",
+   1525
+  ],
+  [
+   "rgb(247, 247, 246)",
+   566
+  ],
+  [
+   "rgb(239, 238, 237)",
+   115
+  ],
+  [
+   "rgb(32, 38, 33)",
+   69
+  ],
+  [
+   "rgb(253, 219, 50)",
+   16
+  ]
+ ],
+ "fg": [
+  [
+   "rgba(255, 255, 255, 0.9)",
+   1140
+  ],
+  [
+   "rgb(100, 102, 96)",
+   737
+  ],
+  [
+   "rgb(32, 38, 33)",
+   683
+  ],
+  [
+   "rgb(255, 255, 255)",
+   304
+  ],
+  [
+   "rgb(247, 247, 246)",
+   61
+  ],
+  [
+   "rgb(45, 140, 158)",
+   16
+  ]
+ ],
+ "fonts": [
+  [
+   "\"Gotham Book\", sans-serif",
+   2941
+  ]
+ ],
+ "heads": [
+  {
+   "tag": "H2",
+   "text": "Faster Terminations on Every GFCI Installation",
+   "font": "\"Gotham Book\", sans-serif",
+   "weight": "700",
+   "transform": "none",
+   "size": "48px",
+   "color": "rgb(32, 38, 33)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H2",
+   "text": "Powerful Connections for Modern Data Centers",
+   "font": "\"Gotham Book\", sans-serif",
+   "weight": "700",
+   "transform": "none",
+   "size": "48px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H2",
+   "text": "Transforming the power delivery experience",
+   "font": "\"Gotham Book\", sans-serif",
+   "weight": "700",
+   "transform": "none",
+   "size": "48px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H2",
+   "text": "Lighting Made Easy",
+   "font": "\"Gotham Book\", sans-serif",
+   "weight": "700",
+   "transform": "none",
+   "size": "48px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H2",
+   "text": "Sign up for Conduit Connections",
+   "font": "\"Gotham Book\", sans-serif",
+   "weight": "700",
+   "transform": "none",
+   "size": "48px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H2",
+   "text": "Safe power where you need it",
+   "font": "\"Gotham Book\", sans-serif",
+   "weight": "700",
+   "transform": "none",
+   "size": "48px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "normal"
+  }
+ ],
+ "buttons": [
+  {
+   "text": "Learn More",
+   "bg": "rgb(253, 219, 50)",
+   "color": "rgb(32, 38, 33)",
+   "radius": "4px",
+   "font": "\"Gotham Book\", sans-serif",
+   "transform": "uppercase"
+  },
+  {
+   "text": "Learn more",
+   "bg": "rgb(253, 219, 50)",
+   "color": "rgb(32, 38, 33)",
+   "radius": "4px",
+   "font": "\"Gotham Book\", sans-serif",
+   "transform": "uppercase"
+  },
+  {
+   "text": "Learn More",
+   "bg": "rgb(253, 219, 50)",
+   "color": "rgb(32, 38, 33)",
+   "radius": "4px",
+   "font": "\"Gotham Book\", sans-serif",
+   "transform": "uppercase"
+  },
+  {
+   "text": "Find out more",
+   "bg": "rgb(253, 219, 50)",
+   "color": "rgb(32, 38, 33)",
+   "radius": "4px",
+   "font": "\"Gotham Book\", sans-serif",
+   "transform": "uppercase"
+  },
+  {
+   "text": "SUBSCRIBE NOW",
+   "bg": "rgb(253, 219, 50)",
+   "color": "rgb(32, 38, 33)",
+   "radius": "4px",
+   "font": "\"Gotham Book\", sans-serif",
+   "transform": "uppercase"
+  },
+  {
+   "text": "Learn More",
+   "bg": "rgb(253, 219, 50)",
+   "color": "rgb(32, 38, 33)",
+   "radius": "4px",
+   "font": "\"Gotham Book\", sans-serif",
+   "transform": "uppercase"
+  },
+  {
+   "text": "Learn More",
+   "bg": "rgb(253, 219, 50)",
+   "color": "rgb(32, 38, 33)",
+   "radius": "4px",
+   "font": "\"Gotham Book\", sans-serif",
+   "transform": "uppercase"
+  },
+  {
+   "text": "Learn More",
+   "bg": "rgb(253, 219, 50)",
+   "color": "rgb(32, 38, 33)",
+   "radius": "4px",
+   "font": "\"Gotham Book\", sans-serif",
+   "transform": "uppercase"
+  }
+ ]
+}

@@ -1,0 +1,170 @@
+{
+ "slug": "gyeon",
+ "name": "Gyeon",
+ "url": "https://gyeon.co/",
+ "status": 200,
+ "title": "GYEON\u00ae Ceramic Coatings, PPF & Car Care Products",
+ "finalUrl": "https://gyeon.co/",
+ "themeColor": null,
+ "bodyBg": "rgb(255, 255, 255)",
+ "htmlBg": "rgb(255, 255, 255)",
+ "headerBg": "rgba(0, 0, 0, 0)",
+ "bg": [
+  [
+   "rgb(0, 0, 0)",
+   2592
+  ],
+  [
+   "rgb(237, 240, 248)",
+   1296
+  ],
+  [
+   "rgb(255, 255, 255)",
+   276
+  ],
+  [
+   "rgb(248, 250, 252)",
+   19
+  ],
+  [
+   "rgb(54, 146, 192)",
+   14
+  ],
+  [
+   "rgb(229, 230, 232)",
+   14
+  ],
+  [
+   "rgba(255, 255, 255, 0.2)",
+   1
+  ],
+  [
+   "rgb(28, 53, 94)",
+   1
+  ]
+ ],
+ "fg": [
+  [
+   "rgb(255, 255, 255)",
+   164
+  ],
+  [
+   "rgb(50, 56, 87)",
+   93
+  ],
+  [
+   "rgb(50, 50, 50)",
+   80
+  ],
+  [
+   "rgb(107, 114, 128)",
+   79
+  ],
+  [
+   "rgb(50, 44, 71)",
+   33
+  ],
+  [
+   "rgba(0, 0, 0, 0)",
+   13
+  ]
+ ],
+ "fonts": [
+  [
+   "\"GT America Compressed\", \"GT America Compressed\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+   181
+  ],
+  [
+   "\"Open Sans\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+   173
+  ],
+  [
+   "\"GT America Compressed\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+   98
+  ],
+  [
+   "\"GT America Expanded\", \"GT America Compressed\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+   13
+  ]
+ ],
+ "heads": [
+  {
+   "tag": "H3",
+   "text": "PRODUCTS CATEGORIES",
+   "font": "\"GT America Compressed\", \"GT America Compressed\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+   "weight": "700",
+   "transform": "uppercase",
+   "size": "25px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H1",
+   "text": "WE STRIVE TO CREATE EXCEPTIONAL CAR CARE PRODUCTS, IN TERMS ",
+   "font": "\"GT America Compressed\", \"GT America Compressed\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+   "weight": "700",
+   "transform": "uppercase",
+   "size": "79.2px",
+   "color": "rgb(50, 56, 87)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H2",
+   "text": "Exceptional Car Care",
+   "font": "\"GT America Compressed\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+   "weight": "300",
+   "transform": "uppercase",
+   "size": "18px",
+   "color": "rgb(50, 44, 71)",
+   "spacing": "8.1px"
+  },
+  {
+   "tag": "H2",
+   "text": "Ceramic Coatings",
+   "font": "\"GT America Compressed\", \"GT America Compressed\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+   "weight": "700",
+   "transform": "uppercase",
+   "size": "43.2px",
+   "color": "rgb(33, 49, 77)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H2",
+   "text": "INNOVATIVE MAINTENANCE",
+   "font": "\"GT America Compressed\", \"GT America Compressed\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+   "weight": "700",
+   "transform": "uppercase",
+   "size": "43.2px",
+   "color": "rgb(33, 49, 77)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H2",
+   "text": "ULTIMATE ACCESSORIES",
+   "font": "\"GT America Compressed\", \"GT America Compressed\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+   "weight": "700",
+   "transform": "uppercase",
+   "size": "43.2px",
+   "color": "rgb(33, 49, 77)",
+   "spacing": "normal"
+  }
+ ],
+ "buttons": [
+  {
+   "text": "AI Chat",
+   "bg": "rgb(54, 146, 192)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "8px",
+   "font": "\"Open Sans\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+   "transform": "none"
+  },
+  {
+   "text": "FAQ",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(54, 146, 192)",
+   "radius": "8px",
+   "font": "\"Open Sans\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+   "transform": "none"
+  }
+ ]
+}

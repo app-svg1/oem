@@ -1,0 +1,174 @@
+{
+ "slug": "taylor-made",
+ "name": "Taylor Made",
+ "url": "https://www.taylormadeproducts.com/",
+ "status": 200,
+ "title": "Taylor Made Boat Parts & Accessories | Home",
+ "finalUrl": "https://www.taylormadeproducts.com/",
+ "themeColor": "#ffffff",
+ "bodyBg": "rgb(255, 255, 255)",
+ "htmlBg": "rgba(0, 0, 0, 0)",
+ "headerBg": "rgba(0, 0, 0, 0)",
+ "bg": [
+  [
+   "rgb(242, 242, 242)",
+   1008
+  ],
+  [
+   "rgb(52, 58, 64)",
+   604
+  ],
+  [
+   "rgba(83, 5, 0, 0.7)",
+   216
+  ],
+  [
+   "rgba(59, 80, 117, 0.7)",
+   216
+  ],
+  [
+   "rgb(248, 249, 250)",
+   168
+  ],
+  [
+   "rgb(218, 30, 61)",
+   152
+  ],
+  [
+   "rgb(0, 0, 0)",
+   28
+  ]
+ ],
+ "fg": [
+  [
+   "rgb(255, 255, 255)",
+   952
+  ],
+  [
+   "rgb(33, 37, 41)",
+   226
+  ],
+  [
+   "rgb(0, 0, 0)",
+   169
+  ],
+  [
+   "rgb(218, 30, 61)",
+   34
+  ],
+  [
+   "rgb(235, 235, 235)",
+   14
+  ]
+ ],
+ "fonts": [
+  [
+   "chalet-londonnineteensixty",
+   551
+  ],
+  [
+   "Helvetica, Arial, \"Hiragino Sans GB\", STXihei, \"Microsoft YaHei\", \"WenQuanYi Micro Hei\", Hind, \"MS Gothic\", \"Apple SD Gothic Neo\", NanumBarunGothic, sans-serif",
+   543
+  ],
+  [
+   "\"roboto flex\"",
+   193
+  ],
+  [
+   "gotham",
+   100
+  ],
+  [
+   "Gotham",
+   8
+  ]
+ ],
+ "heads": [
+  {
+   "tag": "H1",
+   "text": "Legacy Crafted,Adventure Inspired.",
+   "font": "\"roboto flex\"",
+   "weight": "600",
+   "transform": "uppercase",
+   "size": "40px",
+   "color": "rgb(33, 37, 41)",
+   "spacing": "3.2px"
+  },
+  {
+   "tag": "H2",
+   "text": "Providing generations with trusted quality and adventure-rea",
+   "font": "\"roboto flex\"",
+   "weight": "500",
+   "transform": "uppercase",
+   "size": "30.4px",
+   "color": "rgb(0, 0, 0)",
+   "spacing": "3.2px"
+  },
+  {
+   "tag": "H3",
+   "text": "Boating Accessories",
+   "font": "\"roboto flex\"",
+   "weight": "600",
+   "transform": "uppercase",
+   "size": "28px",
+   "color": "rgb(33, 37, 41)",
+   "spacing": "1.6px"
+  },
+  {
+   "tag": "H3",
+   "text": "Fenders & Buoys",
+   "font": "\"roboto flex\"",
+   "weight": "600",
+   "transform": "uppercase",
+   "size": "28px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "1.6px"
+  },
+  {
+   "tag": "H3",
+   "text": "Boat Covers",
+   "font": "\"roboto flex\"",
+   "weight": "600",
+   "transform": "uppercase",
+   "size": "28px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "1.6px"
+  },
+  {
+   "tag": "H3",
+   "text": "Welcome to Taylor Made.",
+   "font": "\"roboto flex\"",
+   "weight": "600",
+   "transform": "uppercase",
+   "size": "28px",
+   "color": "rgb(33, 37, 41)",
+   "spacing": "1.6px"
+  }
+ ],
+ "buttons": [
+  {
+   "text": "Manage Preferences",
+   "bg": "rgb(218, 30, 61)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "4px",
+   "font": "Helvetica, Arial, \"Hiragino Sans GB\", STXihei, \"Microsoft YaHei\", \"WenQuanYi Micro Hei\", Hind, \"MS Gothic\", \"Apple SD Gothic Neo\", NanumBarunGothic, sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "Discover Fenders & Buoys",
+   "bg": "rgb(0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "8px",
+   "font": "\"roboto flex\"",
+   "transform": "uppercase"
+  },
+  {
+   "text": "Find Your Perfect Fit",
+   "bg": "rgb(0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "8px",
+   "font": "\"roboto flex\"",
+   "transform": "uppercase"
+  }
+ ]
+}

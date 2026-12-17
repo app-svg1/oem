@@ -1,0 +1,130 @@
+{
+ "slug": "mustang-survival",
+ "name": "Mustang Survival",
+ "url": "https://mustangsurvival.com/",
+ "status": 200,
+ "title": "PFDs, Life Jackets, Dry Suits & Marine Gear | Mustang Survival",
+ "finalUrl": "https://mustangsurvival.com/",
+ "themeColor": null,
+ "bodyBg": "rgba(0, 0, 0, 0)",
+ "htmlBg": "rgba(0, 0, 0, 0)",
+ "headerBg": "rgba(0, 0, 0, 0)",
+ "bg": [
+  [
+   "rgb(27, 27, 28)",
+   901
+  ],
+  [
+   "rgb(255, 255, 255)",
+   140
+  ],
+  [
+   "rgb(251, 251, 251)",
+   5
+  ]
+ ],
+ "fg": [
+  [
+   "rgb(255, 255, 255)",
+   547
+  ],
+  [
+   "rgb(27, 27, 28)",
+   425
+  ],
+  [
+   "rgb(251, 251, 251)",
+   27
+  ]
+ ],
+ "fonts": [
+  [
+   "Rubik, sans-serif",
+   917
+  ],
+  [
+   "Antonio, sans-serif",
+   82
+  ]
+ ],
+ "heads": [
+  {
+   "tag": "H2",
+   "text": "Flotation",
+   "font": "Antonio, sans-serif",
+   "weight": "650",
+   "transform": "uppercase",
+   "size": "20px",
+   "color": "rgb(27, 27, 28)",
+   "spacing": "1px"
+  },
+  {
+   "tag": "H2",
+   "text": "Apparel",
+   "font": "Antonio, sans-serif",
+   "weight": "650",
+   "transform": "uppercase",
+   "size": "20px",
+   "color": "rgb(27, 27, 28)",
+   "spacing": "1px"
+  },
+  {
+   "tag": "H2",
+   "text": "Featured",
+   "font": "Antonio, sans-serif",
+   "weight": "650",
+   "transform": "uppercase",
+   "size": "20px",
+   "color": "rgb(27, 27, 28)",
+   "spacing": "1px"
+  },
+  {
+   "tag": "H2",
+   "text": "Explore",
+   "font": "Antonio, sans-serif",
+   "weight": "650",
+   "transform": "uppercase",
+   "size": "20px",
+   "color": "rgb(27, 27, 28)",
+   "spacing": "1px"
+  },
+  {
+   "tag": "H1",
+   "text": "GIVE THE GIFT OF SAFETY",
+   "font": "Antonio, sans-serif",
+   "weight": "650",
+   "transform": "uppercase",
+   "size": "52px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H2",
+   "text": "Shop By Category",
+   "font": "Antonio, sans-serif",
+   "weight": "650",
+   "transform": "uppercase",
+   "size": "52px",
+   "color": "rgb(27, 27, 28)",
+   "spacing": "normal"
+  }
+ ],
+ "buttons": [
+  {
+   "text": "SHOP THE GIFT GUIDE",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(27, 27, 28)",
+   "radius": "0px",
+   "font": "Rubik, sans-serif",
+   "transform": "uppercase"
+  },
+  {
+   "text": "Accept all",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(27, 27, 28)",
+   "radius": "0px",
+   "font": "Rubik, sans-serif",
+   "transform": "uppercase"
+  }
+ ]
+}

@@ -1,0 +1,222 @@
+{
+ "slug": "yamaha",
+ "name": "Yamaha",
+ "url": "https://yamahaoutboards.com/",
+ "status": 200,
+ "title": "Home - Yamaha Outboards",
+ "finalUrl": "https://yamahaoutboards.com/",
+ "themeColor": "#165c7d",
+ "bodyBg": "rgb(255, 255, 255)",
+ "htmlBg": "rgba(0, 0, 0, 0)",
+ "headerBg": "rgb(255, 255, 255)",
+ "bg": [
+  [
+   "rgba(0, 0, 0, 0.65)",
+   1296
+  ],
+  [
+   "rgb(0, 0, 0)",
+   1152
+  ],
+  [
+   "rgb(52, 58, 64)",
+   360
+  ],
+  [
+   "rgb(255, 255, 255)",
+   355
+  ],
+  [
+   "rgb(10, 45, 130)",
+   95
+  ],
+  [
+   "rgb(235, 235, 235)",
+   70
+  ],
+  [
+   "rgb(0, 92, 151)",
+   38
+  ],
+  [
+   "rgb(1, 95, 149)",
+   1
+  ]
+ ],
+ "fg": [
+  [
+   "rgb(255, 255, 255)",
+   1100
+  ],
+  [
+   "rgb(105, 105, 105)",
+   223
+  ],
+  [
+   "rgb(10, 45, 130)",
+   145
+  ],
+  [
+   "rgb(0, 0, 0)",
+   67
+  ],
+  [
+   "rgb(0, 92, 151)",
+   17
+  ],
+  [
+   "rgb(56, 96, 190)",
+   14
+  ]
+ ],
+ "fonts": [
+  [
+   "Montserrat, Helvetica, Arial, sans-serif",
+   1282
+  ],
+  [
+   "\"Open Sans\"",
+   237
+  ],
+  [
+   "\"Open Sans\", Helvetica, Arial, sans-serif",
+   46
+  ],
+  [
+   "a",
+   10
+  ],
+  [
+   "Impact, \"Arial Black\", sans-serif",
+   1
+  ]
+ ],
+ "heads": [
+  {
+   "tag": "H2",
+   "text": "NEW & NOTEWORTHY",
+   "font": "Montserrat, Helvetica, Arial, sans-serif",
+   "weight": "800",
+   "transform": "uppercase",
+   "size": "48px",
+   "color": "rgb(0, 0, 0)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H3",
+   "text": "HELM MASTER\u00ae EX + SIREN 3 PRO",
+   "font": "Montserrat, Helvetica, Arial, sans-serif",
+   "weight": "800",
+   "transform": "uppercase",
+   "size": "57.6px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H3",
+   "text": "SIREN 3",
+   "font": "Montserrat, Helvetica, Arial, sans-serif",
+   "weight": "800",
+   "transform": "uppercase",
+   "size": "57.6px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H3",
+   "text": "TELL US YOUR INTERESTS",
+   "font": "Montserrat, Helvetica, Arial, sans-serif",
+   "weight": "800",
+   "transform": "uppercase",
+   "size": "57.6px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H3",
+   "text": "Helm Master\u00ae EX Wireless Controller",
+   "font": "Montserrat, Helvetica, Arial, sans-serif",
+   "weight": "800",
+   "transform": "uppercase",
+   "size": "57.6px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H3",
+   "text": "STAY CONNECTED WHEREVER YOU ARE",
+   "font": "Montserrat, Helvetica, Arial, sans-serif",
+   "weight": "800",
+   "transform": "uppercase",
+   "size": "57.6px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "normal"
+  }
+ ],
+ "buttons": [
+  {
+   "text": "Explore",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(10, 45, 130)",
+   "radius": "25px",
+   "font": "Montserrat, Helvetica, Arial, sans-serif",
+   "transform": "uppercase"
+  },
+  {
+   "text": "Explore",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(10, 45, 130)",
+   "radius": "25px",
+   "font": "Montserrat, Helvetica, Arial, sans-serif",
+   "transform": "uppercase"
+  },
+  {
+   "text": "COMPLETE MY PROFILE",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(10, 45, 130)",
+   "radius": "25px",
+   "font": "Montserrat, Helvetica, Arial, sans-serif",
+   "transform": "uppercase"
+  },
+  {
+   "text": "EXPLORE",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(10, 45, 130)",
+   "radius": "25px",
+   "font": "Montserrat, Helvetica, Arial, sans-serif",
+   "transform": "uppercase"
+  },
+  {
+   "text": "EXPLORE",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(10, 45, 130)",
+   "radius": "25px",
+   "font": "Montserrat, Helvetica, Arial, sans-serif",
+   "transform": "uppercase"
+  },
+  {
+   "text": "Explore",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(10, 45, 130)",
+   "radius": "25px",
+   "font": "Montserrat, Helvetica, Arial, sans-serif",
+   "transform": "uppercase"
+  },
+  {
+   "text": "Explore",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(10, 45, 130)",
+   "radius": "25px",
+   "font": "Montserrat, Helvetica, Arial, sans-serif",
+   "transform": "uppercase"
+  },
+  {
+   "text": "Explore",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(10, 45, 130)",
+   "radius": "25px",
+   "font": "Montserrat, Helvetica, Arial, sans-serif",
+   "transform": "uppercase"
+  }
+ ]
+}

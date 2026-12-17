@@ -1,0 +1,210 @@
+{
+ "slug": "battle-born",
+ "name": "Battle Born",
+ "url": "https://battlebornbatteries.com/",
+ "status": 200,
+ "title": "Battle Born Batteries | Safe & Reliable Lithium Power",
+ "finalUrl": "https://battlebornbatteries.com/",
+ "themeColor": "rgb(255 255 255)",
+ "bodyBg": "rgb(255, 255, 255)",
+ "htmlBg": "rgba(0, 0, 0, 0)",
+ "headerBg": "rgba(0, 0, 0, 0)",
+ "bg": [
+  [
+   "rgb(255, 255, 255)",
+   2040
+  ],
+  [
+   "rgb(2, 38, 126)",
+   1669
+  ],
+  [
+   "rgb(242, 242, 242)",
+   994
+  ],
+  [
+   "rgba(26, 26, 26, 0.07)",
+   806
+  ],
+  [
+   "rgb(237, 237, 243)",
+   11
+  ],
+  [
+   "rgb(0, 86, 149)",
+   9
+  ],
+  [
+   "rgba(0, 0, 0, 0.3)",
+   7
+  ],
+  [
+   "rgb(220, 228, 240)",
+   6
+  ]
+ ],
+ "fg": [
+  [
+   "rgb(255, 255, 255)",
+   621
+  ],
+  [
+   "rgb(21, 21, 21)",
+   542
+  ],
+  [
+   "rgb(79, 80, 85)",
+   384
+  ],
+  [
+   "rgba(21, 21, 21, 0.7)",
+   90
+  ],
+  [
+   "rgb(0, 86, 149)",
+   33
+  ],
+  [
+   "rgb(0, 0, 0)",
+   28
+  ]
+ ],
+ "fonts": [
+  [
+   "Poppins, sans-serif, Arial",
+   1670
+  ],
+  [
+   "sans-serif",
+   28
+  ]
+ ],
+ "heads": [
+  {
+   "tag": "H1",
+   "text": "Battle Born Batteries",
+   "font": "Poppins, sans-serif, Arial",
+   "weight": "400",
+   "transform": "none",
+   "size": "16px",
+   "color": "rgb(21, 21, 21)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H3",
+   "text": "Know How Much Power Your Adventure Needs",
+   "font": "Poppins, sans-serif, Arial",
+   "weight": "600",
+   "transform": "none",
+   "size": "20px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H3",
+   "text": "Learn the Fundamentals of Lithium Power & System Design",
+   "font": "Poppins, sans-serif, Arial",
+   "weight": "600",
+   "transform": "none",
+   "size": "20px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H3",
+   "text": "Access Product Manuals, Guides & Technical Documentation",
+   "font": "Poppins, sans-serif, Arial",
+   "weight": "600",
+   "transform": "none",
+   "size": "20px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H3",
+   "text": "Locate Trusted Partners for Expert System Design & Installat",
+   "font": "Poppins, sans-serif, Arial",
+   "weight": "600",
+   "transform": "none",
+   "size": "20px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H1",
+   "text": "More Than a Battery.",
+   "font": "Poppins, sans-serif, Arial",
+   "weight": "600",
+   "transform": "none",
+   "size": "48px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "-0.96px"
+  }
+ ],
+ "buttons": [
+  {
+   "text": "Battle Born",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(21, 21, 21)",
+   "radius": "4px",
+   "font": "Poppins, sans-serif, Arial",
+   "transform": "uppercase"
+  },
+  {
+   "text": "Wakespeed",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(21, 21, 21)",
+   "radius": "4px",
+   "font": "Poppins, sans-serif, Arial",
+   "transform": "uppercase"
+  },
+  {
+   "text": "Victron Energy",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(21, 21, 21)",
+   "radius": "4px",
+   "font": "Poppins, sans-serif, Arial",
+   "transform": "uppercase"
+  },
+  {
+   "text": "Rich Solar",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(21, 21, 21)",
+   "radius": "4px",
+   "font": "Poppins, sans-serif, Arial",
+   "transform": "uppercase"
+  },
+  {
+   "text": "Progressive Dynamics",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(21, 21, 21)",
+   "radius": "4px",
+   "font": "Poppins, sans-serif, Arial",
+   "transform": "uppercase"
+  },
+  {
+   "text": "855.292.2831",
+   "bg": "rgb(242, 242, 242)",
+   "color": "rgb(21, 21, 21)",
+   "radius": "50px",
+   "font": "Poppins, sans-serif, Arial",
+   "transform": "none"
+  },
+  {
+   "text": "Shop Best Sellers",
+   "bg": "rgb(0, 86, 149)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "4px",
+   "font": "Poppins, sans-serif, Arial",
+   "transform": "none"
+  },
+  {
+   "text": "Explore Power Solutions",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(21, 21, 21)",
+   "radius": "4px",
+   "font": "Poppins, sans-serif, Arial",
+   "transform": "none"
+  }
+ ]
+}

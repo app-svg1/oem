@@ -1,0 +1,134 @@
+{
+ "slug": "jl-audio",
+ "name": "JL Audio",
+ "url": "https://www.garmin.com/en-US/c/jlaudio/",
+ "status": 200,
+ "title": "JL Audio | Engineered for World Class Sound",
+ "finalUrl": "https://www.garmin.com/en-US/c/jlaudio/",
+ "themeColor": "#ffffff",
+ "bodyBg": "rgba(0, 0, 0, 0)",
+ "htmlBg": "rgba(0, 0, 0, 0)",
+ "headerBg": "rgb(255, 255, 255)",
+ "bg": [
+  [
+   "rgb(255, 255, 255)",
+   1399
+  ],
+  [
+   "rgb(0, 0, 0)",
+   58
+  ]
+ ],
+ "fg": [
+  [
+   "rgb(0, 0, 0)",
+   525
+  ],
+  [
+   "rgb(255, 255, 255)",
+   155
+  ],
+  [
+   "rgb(102, 102, 102)",
+   8
+  ]
+ ],
+ "fonts": [
+  [
+   "Superscripts-Roboto, Roboto, \"Noto Sans TC\", \"Noto Sans SC\", \"Noto Sans JP\", \"Noto Sans KR\", Prompt, sans-serif",
+   569
+  ],
+  [
+   "Superscripts-Oswald, Oswald, \"Roboto Condensed\", Roboto, \"Noto Sans TC\", \"Noto Sans SC\", \"Noto Sans JP\", \"Noto Sans KR\", Prompt, sans-serif",
+   119
+  ]
+ ],
+ "heads": [
+  {
+   "tag": "H3",
+   "text": "HOLIDAY SALE",
+   "font": "Superscripts-Oswald, Oswald, \"Roboto Condensed\", Roboto, \"Noto Sans TC\", \"Noto Sans SC\", \"Noto Sans JP\", \"Noto Sans KR\", Prompt, sans-serif",
+   "weight": "400",
+   "transform": "none",
+   "size": "20px",
+   "color": "rgb(0, 0, 0)",
+   "spacing": "0.8px"
+  },
+  {
+   "tag": "H3",
+   "text": "F\u0112NIX\u00ae 9",
+   "font": "Superscripts-Oswald, Oswald, \"Roboto Condensed\", Roboto, \"Noto Sans TC\", \"Noto Sans SC\", \"Noto Sans JP\", \"Noto Sans KR\", Prompt, sans-serif",
+   "weight": "400",
+   "transform": "none",
+   "size": "20px",
+   "color": "rgb(0, 0, 0)",
+   "spacing": "0.8px"
+  },
+  {
+   "tag": "H3",
+   "text": "HOLIDAY SALE",
+   "font": "Superscripts-Oswald, Oswald, \"Roboto Condensed\", Roboto, \"Noto Sans TC\", \"Noto Sans SC\", \"Noto Sans JP\", \"Noto Sans KR\", Prompt, sans-serif",
+   "weight": "400",
+   "transform": "none",
+   "size": "20px",
+   "color": "rgb(0, 0, 0)",
+   "spacing": "0.8px"
+  },
+  {
+   "tag": "H3",
+   "text": "EDGE\u00ae 1060",
+   "font": "Superscripts-Oswald, Oswald, \"Roboto Condensed\", Roboto, \"Noto Sans TC\", \"Noto Sans SC\", \"Noto Sans JP\", \"Noto Sans KR\", Prompt, sans-serif",
+   "weight": "400",
+   "transform": "none",
+   "size": "20px",
+   "color": "rgb(0, 0, 0)",
+   "spacing": "0.8px"
+  },
+  {
+   "tag": "H3",
+   "text": "HOLIDAY SALE",
+   "font": "Superscripts-Oswald, Oswald, \"Roboto Condensed\", Roboto, \"Noto Sans TC\", \"Noto Sans SC\", \"Noto Sans JP\", \"Noto Sans KR\", Prompt, sans-serif",
+   "weight": "400",
+   "transform": "none",
+   "size": "20px",
+   "color": "rgb(0, 0, 0)",
+   "spacing": "0.8px"
+  },
+  {
+   "tag": "H3",
+   "text": "F\u0112NIX\u00ae 9",
+   "font": "Superscripts-Oswald, Oswald, \"Roboto Condensed\", Roboto, \"Noto Sans TC\", \"Noto Sans SC\", \"Noto Sans JP\", \"Noto Sans KR\", Prompt, sans-serif",
+   "weight": "400",
+   "transform": "none",
+   "size": "20px",
+   "color": "rgb(0, 0, 0)",
+   "spacing": "0.8px"
+  }
+ ],
+ "buttons": [
+  {
+   "text": "Skip navigation links",
+   "bg": "rgb(0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "font": "Superscripts-Roboto, Roboto, \"Noto Sans TC\", \"Noto Sans SC\", \"Noto Sans JP\", \"Noto Sans KR\", Prompt, sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "Sign In",
+   "bg": "rgb(0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "font": "Superscripts-Roboto, Roboto, \"Noto Sans TC\", \"Noto Sans SC\", \"Noto Sans JP\", \"Noto Sans KR\", Prompt, sans-serif",
+   "transform": "uppercase"
+  },
+  {
+   "text": "COMPARE",
+   "bg": "rgb(0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "font": "Superscripts-Roboto, Roboto, \"Noto Sans TC\", \"Noto Sans SC\", \"Noto Sans JP\", \"Noto Sans KR\", Prompt, sans-serif",
+   "transform": "uppercase"
+  }
+ ]
+}

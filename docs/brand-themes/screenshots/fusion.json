@@ -1,0 +1,154 @@
+{
+ "slug": "fusion",
+ "name": "Fusion",
+ "url": "https://www.garmin.com/en-US/c/marine/audio/",
+ "status": 200,
+ "title": "Marine Audio | Stereos, Speakers, Amplifiers | Garmin",
+ "finalUrl": "https://www.garmin.com/en-US/c/marine/audio/",
+ "themeColor": "#ffffff",
+ "bodyBg": "rgba(0, 0, 0, 0)",
+ "htmlBg": "rgba(0, 0, 0, 0)",
+ "headerBg": "rgb(255, 255, 255)",
+ "bg": [
+  [
+   "rgb(255, 255, 255)",
+   755
+  ],
+  [
+   "rgb(238, 238, 238)",
+   711
+  ],
+  [
+   "rgb(0, 0, 0)",
+   58
+  ],
+  [
+   "rgb(109, 207, 246)",
+   4
+  ]
+ ],
+ "fg": [
+  [
+   "rgb(0, 0, 0)",
+   1024
+  ],
+  [
+   "rgb(26, 26, 26)",
+   92
+  ],
+  [
+   "rgb(255, 255, 255)",
+   67
+  ],
+  [
+   "rgb(102, 102, 102)",
+   11
+  ]
+ ],
+ "fonts": [
+  [
+   "Superscripts-Roboto, Roboto, \"Noto Sans TC\", \"Noto Sans SC\", \"Noto Sans JP\", \"Noto Sans KR\", Prompt, sans-serif",
+   981
+  ],
+  [
+   "Superscripts-Oswald, Oswald, \"Roboto Condensed\", Roboto, \"Noto Sans TC\", \"Noto Sans SC\", \"Noto Sans JP\", \"Noto Sans KR\", Prompt, sans-serif",
+   213
+  ]
+ ],
+ "heads": [
+  {
+   "tag": "H3",
+   "text": "HOLIDAY SALE",
+   "font": "Superscripts-Oswald, Oswald, \"Roboto Condensed\", Roboto, \"Noto Sans TC\", \"Noto Sans SC\", \"Noto Sans JP\", \"Noto Sans KR\", Prompt, sans-serif",
+   "weight": "400",
+   "transform": "none",
+   "size": "20px",
+   "color": "rgb(0, 0, 0)",
+   "spacing": "0.8px"
+  },
+  {
+   "tag": "H3",
+   "text": "F\u0112NIX\u00ae 9",
+   "font": "Superscripts-Oswald, Oswald, \"Roboto Condensed\", Roboto, \"Noto Sans TC\", \"Noto Sans SC\", \"Noto Sans JP\", \"Noto Sans KR\", Prompt, sans-serif",
+   "weight": "400",
+   "transform": "none",
+   "size": "20px",
+   "color": "rgb(0, 0, 0)",
+   "spacing": "0.8px"
+  },
+  {
+   "tag": "H3",
+   "text": "HOLIDAY SALE",
+   "font": "Superscripts-Oswald, Oswald, \"Roboto Condensed\", Roboto, \"Noto Sans TC\", \"Noto Sans SC\", \"Noto Sans JP\", \"Noto Sans KR\", Prompt, sans-serif",
+   "weight": "400",
+   "transform": "none",
+   "size": "20px",
+   "color": "rgb(0, 0, 0)",
+   "spacing": "0.8px"
+  },
+  {
+   "tag": "H3",
+   "text": "EDGE\u00ae 1060",
+   "font": "Superscripts-Oswald, Oswald, \"Roboto Condensed\", Roboto, \"Noto Sans TC\", \"Noto Sans SC\", \"Noto Sans JP\", \"Noto Sans KR\", Prompt, sans-serif",
+   "weight": "400",
+   "transform": "none",
+   "size": "20px",
+   "color": "rgb(0, 0, 0)",
+   "spacing": "0.8px"
+  },
+  {
+   "tag": "H3",
+   "text": "HOLIDAY SALE",
+   "font": "Superscripts-Oswald, Oswald, \"Roboto Condensed\", Roboto, \"Noto Sans TC\", \"Noto Sans SC\", \"Noto Sans JP\", \"Noto Sans KR\", Prompt, sans-serif",
+   "weight": "400",
+   "transform": "none",
+   "size": "20px",
+   "color": "rgb(0, 0, 0)",
+   "spacing": "0.8px"
+  },
+  {
+   "tag": "H3",
+   "text": "F\u0112NIX\u00ae 9",
+   "font": "Superscripts-Oswald, Oswald, \"Roboto Condensed\", Roboto, \"Noto Sans TC\", \"Noto Sans SC\", \"Noto Sans JP\", \"Noto Sans KR\", Prompt, sans-serif",
+   "weight": "400",
+   "transform": "none",
+   "size": "20px",
+   "color": "rgb(0, 0, 0)",
+   "spacing": "0.8px"
+  }
+ ],
+ "buttons": [
+  {
+   "text": "Skip navigation links",
+   "bg": "rgb(0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "font": "Superscripts-Roboto, Roboto, \"Noto Sans TC\", \"Noto Sans SC\", \"Noto Sans JP\", \"Noto Sans KR\", Prompt, sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "Sign In",
+   "bg": "rgb(0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "font": "Superscripts-Roboto, Roboto, \"Noto Sans TC\", \"Noto Sans SC\", \"Noto Sans JP\", \"Noto Sans KR\", Prompt, sans-serif",
+   "transform": "uppercase"
+  },
+  {
+   "text": "Next Slide",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "50%",
+   "font": "Superscripts-Roboto, Roboto, \"Noto Sans TC\", \"Noto Sans SC\", \"Noto Sans JP\", \"Noto Sans KR\", Prompt, sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "COMPARE",
+   "bg": "rgb(0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "font": "Superscripts-Roboto, Roboto, \"Noto Sans TC\", \"Noto Sans SC\", \"Noto Sans JP\", \"Noto Sans KR\", Prompt, sans-serif",
+   "transform": "uppercase"
+  }
+ ]
+}

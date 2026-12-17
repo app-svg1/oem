@@ -1,0 +1,88 @@
+{
+ "slug": "kicker",
+ "name": "KICKER",
+ "url": "https://www.kicker.com/",
+ "status": 200,
+ "title": "Car Audio, Home & Personal Audio | KICKER\u00ae",
+ "finalUrl": "https://www.kicker.com/",
+ "themeColor": null,
+ "bodyBg": "rgb(0, 0, 0)",
+ "htmlBg": "rgba(0, 0, 0, 0)",
+ "headerBg": "rgb(34, 34, 34)",
+ "bg": [
+  [
+   "rgb(255, 255, 255)",
+   1993
+  ],
+  [
+   "rgba(0, 0, 0, 0.3)",
+   1296
+  ],
+  [
+   "rgb(0, 0, 0)",
+   738
+  ],
+  [
+   "rgb(51, 51, 51)",
+   346
+  ],
+  [
+   "rgb(34, 34, 34)",
+   140
+  ],
+  [
+   "rgb(64, 64, 64)",
+   115
+  ],
+  [
+   "rgb(255, 209, 27)",
+   6
+  ]
+ ],
+ "fg": [
+  [
+   "rgb(255, 255, 255)",
+   574
+  ],
+  [
+   "rgb(255, 222, 0)",
+   97
+  ],
+  [
+   "rgb(51, 51, 51)",
+   23
+  ],
+  [
+   "rgb(255, 209, 27)",
+   14
+  ]
+ ],
+ "fonts": [
+  [
+   "\"Helvetica Neue\", Helvetica, Arial, sans-serif",
+   708
+  ]
+ ],
+ "heads": [
+  {
+   "tag": "H1",
+   "text": "KICKER Home Page",
+   "font": "\"Helvetica Neue\", Helvetica, Arial, sans-serif",
+   "weight": "500",
+   "transform": "none",
+   "size": "36px",
+   "color": "rgb(51, 51, 51)",
+   "spacing": "normal"
+  }
+ ],
+ "buttons": [
+  {
+   "text": "Got It!",
+   "bg": "rgb(255, 209, 27)",
+   "color": "rgb(51, 51, 51)",
+   "radius": "4px",
+   "font": "\"Helvetica Neue\", Helvetica, Arial, sans-serif",
+   "transform": "none"
+  }
+ ]
+}

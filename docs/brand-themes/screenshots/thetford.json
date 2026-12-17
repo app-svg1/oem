@@ -1,0 +1,198 @@
+{
+ "slug": "thetford",
+ "name": "Thetford",
+ "url": "https://www.thetfordmarine.com/us/",
+ "status": 200,
+ "title": "Thetford Marine",
+ "finalUrl": "https://www.thetfordmarine.com/us/",
+ "themeColor": null,
+ "bodyBg": "rgb(255, 255, 255)",
+ "htmlBg": "rgba(0, 0, 0, 0)",
+ "headerBg": "rgb(255, 255, 255)",
+ "bg": [
+  [
+   "rgb(255, 255, 255)",
+   1852
+  ],
+  [
+   "rgba(17, 17, 17, 0.5)",
+   1296
+  ],
+  [
+   "rgb(231, 233, 239)",
+   388
+  ],
+  [
+   "rgb(18, 41, 99)",
+   105
+  ]
+ ],
+ "fg": [
+  [
+   "rgb(0, 0, 0)",
+   1769
+  ],
+  [
+   "rgb(45, 45, 45)",
+   202
+  ],
+  [
+   "rgb(18, 41, 99)",
+   198
+  ],
+  [
+   "rgb(255, 255, 255)",
+   139
+  ],
+  [
+   "rgb(0, 134, 206)",
+   50
+  ],
+  [
+   "rgb(85, 85, 85)",
+   48
+  ]
+ ],
+ "fonts": [
+  [
+   "Graphik, sans-serif",
+   2200
+  ],
+  [
+   "\"Open Sans\", Arial, \"Trebuchet MS\", \"Segoe UI\", Helvetica, sans-serif",
+   220
+  ],
+  [
+   "\"Trebuchet MS\", Arial, sans-serif",
+   1
+  ]
+ ],
+ "heads": [
+  {
+   "tag": "H2",
+   "text": "Our product portfolio",
+   "font": "Graphik, sans-serif",
+   "weight": "700",
+   "transform": "none",
+   "size": "30px",
+   "color": "rgb(18, 41, 99)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H2",
+   "text": "Macerator Toilets",
+   "font": "Graphik, sans-serif",
+   "weight": "600",
+   "transform": "none",
+   "size": "16px",
+   "color": "rgb(18, 41, 99)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H2",
+   "text": "Portable Sanitation",
+   "font": "Graphik, sans-serif",
+   "weight": "600",
+   "transform": "none",
+   "size": "16px",
+   "color": "rgb(18, 41, 99)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H2",
+   "text": "Holding Tank Care",
+   "font": "Graphik, sans-serif",
+   "weight": "600",
+   "transform": "none",
+   "size": "16px",
+   "color": "rgb(18, 41, 99)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H2",
+   "text": "Refrigeration",
+   "font": "Graphik, sans-serif",
+   "weight": "600",
+   "transform": "none",
+   "size": "16px",
+   "color": "rgb(18, 41, 99)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H2",
+   "text": "Latest news",
+   "font": "Graphik, sans-serif",
+   "weight": "700",
+   "transform": "none",
+   "size": "22px",
+   "color": "rgb(18, 41, 99)",
+   "spacing": "normal"
+  }
+ ],
+ "buttons": [
+  {
+   "text": "Distributors & Service Locatio",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "font": "Graphik, sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "Service Information",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "font": "Graphik, sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "Warranty",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "font": "Graphik, sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "Legislation",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "font": "Graphik, sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "FAQ",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "font": "Graphik, sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "Tips",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "font": "Graphik, sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "Corporate Facts",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "font": "Graphik, sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "Our offices",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "font": "Graphik, sans-serif",
+   "transform": "none"
+  }
+ ]
+}

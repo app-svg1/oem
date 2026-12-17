@@ -1,0 +1,150 @@
+{
+ "slug": "star-brite",
+ "name": "Star brite",
+ "url": "https://www.starbrite.com/",
+ "status": 200,
+ "title": "Star brite: Clean + Protect \u2013 Star brite Distributing, LLC",
+ "finalUrl": "https://www.starbrite.com/",
+ "themeColor": "#0057BF",
+ "bodyBg": "rgba(0, 0, 0, 0)",
+ "htmlBg": "rgba(0, 0, 0, 0)",
+ "headerBg": "rgba(0, 0, 0, 0)",
+ "bg": [
+  [
+   "rgb(14, 30, 61)",
+   1297
+  ],
+  [
+   "rgb(255, 255, 255)",
+   1268
+  ],
+  [
+   "rgb(200, 200, 200)",
+   369
+  ],
+  [
+   "rgb(244, 231, 38)",
+   14
+  ],
+  [
+   "color(srgb 1 1 1 / 0.1)",
+   8
+  ]
+ ],
+ "fg": [
+  [
+   "rgb(29, 29, 31)",
+   469
+  ],
+  [
+   "color(srgb 1 1 1 / 0.85)",
+   201
+  ],
+  [
+   "rgb(255, 255, 255)",
+   34
+  ],
+  [
+   "rgb(10, 34, 64)",
+   15
+  ],
+  [
+   "rgb(244, 231, 38)",
+   10
+  ],
+  [
+   "rgba(0, 0, 0, 0)",
+   8
+  ]
+ ],
+ "fonts": [
+  [
+   "tuna, system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+   688
+  ],
+  [
+   "Rubik, sans-serif",
+   49
+  ]
+ ],
+ "heads": [
+  {
+   "tag": "H1",
+   "text": "Clean + Protect",
+   "font": "Rubik, sans-serif",
+   "weight": "400",
+   "transform": "none",
+   "size": "56px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "-0.56px"
+  },
+  {
+   "tag": "H2",
+   "text": "Featured",
+   "font": "tuna, system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+   "weight": "700",
+   "transform": "uppercase",
+   "size": "72px",
+   "color": "rgba(0, 0, 0, 0)",
+   "spacing": "7.2px"
+  },
+  {
+   "tag": "H3",
+   "text": "Metal Protect",
+   "font": "tuna, system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+   "weight": "700",
+   "transform": "uppercase",
+   "size": "34.56px",
+   "color": "rgb(29, 29, 31)",
+   "spacing": "3.1104px"
+  },
+  {
+   "tag": "H3",
+   "text": "Speed Detailer",
+   "font": "tuna, system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+   "weight": "700",
+   "transform": "uppercase",
+   "size": "34.56px",
+   "color": "rgb(29, 29, 31)",
+   "spacing": "3.1104px"
+  },
+  {
+   "tag": "H3",
+   "text": "Vinyl Protect",
+   "font": "tuna, system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+   "weight": "700",
+   "transform": "uppercase",
+   "size": "34.56px",
+   "color": "rgb(29, 29, 31)",
+   "spacing": "3.1104px"
+  },
+  {
+   "tag": "H3",
+   "text": "Wash & Wax",
+   "font": "tuna, system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+   "weight": "700",
+   "transform": "uppercase",
+   "size": "34.56px",
+   "color": "rgb(29, 29, 31)",
+   "spacing": "3.1104px"
+  }
+ ],
+ "buttons": [
+  {
+   "text": "Skip to content",
+   "bg": "rgb(10, 34, 64)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px 0px 4px",
+   "font": "tuna, system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "Browse Products",
+   "bg": "rgb(244, 231, 38)",
+   "color": "rgb(10, 34, 64)",
+   "radius": "6px",
+   "font": "Rubik, sans-serif",
+   "transform": "uppercase"
+  }
+ ]
+}

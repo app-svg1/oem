@@ -1,0 +1,194 @@
+{
+ "slug": "bluestorm",
+ "name": "Bluestorm",
+ "url": "https://bluestormusa.com/",
+ "status": 200,
+ "title": "USCG-Approved Life Jackets from Bluestorm",
+ "finalUrl": "https://bluestormusa.com/",
+ "themeColor": "#00b3f0",
+ "bodyBg": "rgb(255, 255, 255)",
+ "htmlBg": "rgb(255, 255, 255)",
+ "headerBg": "rgb(0, 179, 240)",
+ "bg": [
+  [
+   "rgb(255, 255, 255)",
+   2414
+  ],
+  [
+   "rgba(0, 0, 0, 0.95)",
+   1296
+  ],
+  [
+   "rgb(221, 221, 221)",
+   1080
+  ],
+  [
+   "rgb(0, 0, 0)",
+   610
+  ],
+  [
+   "rgb(237, 237, 237)",
+   438
+  ],
+  [
+   "rgb(0, 179, 240)",
+   75
+  ]
+ ],
+ "fg": [
+  [
+   "rgb(255, 255, 255)",
+   1843
+  ],
+  [
+   "rgb(0, 0, 0)",
+   380
+  ],
+  [
+   "rgba(255, 255, 255, 0.9)",
+   195
+  ],
+  [
+   "rgb(0, 179, 240)",
+   96
+  ]
+ ],
+ "fonts": [
+  [
+   "Roboto, sans-serif",
+   1954
+  ],
+  [
+   "Oswald, sans-serif",
+   560
+  ]
+ ],
+ "heads": [
+  {
+   "tag": "H2",
+   "text": "Utility Menu",
+   "font": "Oswald, sans-serif",
+   "weight": "500",
+   "transform": "uppercase",
+   "size": "22px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "0.176px"
+  },
+  {
+   "tag": "H2",
+   "text": "Site Search",
+   "font": "Oswald, sans-serif",
+   "weight": "500",
+   "transform": "uppercase",
+   "size": "20px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H1",
+   "text": "Bluestorm",
+   "font": "Oswald, sans-serif",
+   "weight": "500",
+   "transform": "none",
+   "size": "38.5px",
+   "color": "rgba(255, 255, 255, 0.9)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H2",
+   "text": "Main Menu",
+   "font": "Oswald, sans-serif",
+   "weight": "500",
+   "transform": "uppercase",
+   "size": "22px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "0.176px"
+  },
+  {
+   "tag": "H2",
+   "text": "Float On",
+   "font": "Oswald, sans-serif",
+   "weight": "500",
+   "transform": "uppercase",
+   "size": "20px",
+   "color": "rgb(0, 0, 0)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H2",
+   "text": "Float On 2",
+   "font": "Oswald, sans-serif",
+   "weight": "500",
+   "transform": "uppercase",
+   "size": "20px",
+   "color": "rgb(0, 0, 0)",
+   "spacing": "normal"
+  }
+ ],
+ "buttons": [
+  {
+   "text": "Life Jacket Fit Finder",
+   "bg": "rgb(0, 179, 240)",
+   "color": "rgba(255, 255, 255, 0.9)",
+   "radius": "0px",
+   "font": "Oswald, sans-serif",
+   "transform": "uppercase"
+  },
+  {
+   "text": "SHOP KINETIC",
+   "bg": "rgb(237, 237, 237)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "font": "Oswald, sans-serif",
+   "transform": "uppercase"
+  },
+  {
+   "text": "Shop Now",
+   "bg": "rgb(237, 237, 237)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "font": "Oswald, sans-serif",
+   "transform": "uppercase"
+  },
+  {
+   "text": "SHOP SAILING",
+   "bg": "rgb(237, 237, 237)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "font": "Oswald, sans-serif",
+   "transform": "uppercase"
+  },
+  {
+   "text": "SHOP CIRRUS 26",
+   "bg": "rgb(237, 237, 237)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "font": "Oswald, sans-serif",
+   "transform": "uppercase"
+  },
+  {
+   "text": "SHOP KINETIC",
+   "bg": "rgb(237, 237, 237)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "font": "Oswald, sans-serif",
+   "transform": "uppercase"
+  },
+  {
+   "text": "Shop Now",
+   "bg": "rgb(237, 237, 237)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "font": "Oswald, sans-serif",
+   "transform": "uppercase"
+  },
+  {
+   "text": "Close",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "50%",
+   "font": "Roboto, sans-serif",
+   "transform": "none"
+  }
+ ]
+}

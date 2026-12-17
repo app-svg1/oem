@@ -1,0 +1,190 @@
+{
+ "slug": "performance-metals",
+ "name": "Performance Metals",
+ "url": "https://performancemetals.com",
+ "status": 200,
+ "title": "Performance Metals",
+ "finalUrl": "https://performancemetals.com/",
+ "themeColor": "",
+ "bodyBg": "rgb(244, 244, 244)",
+ "htmlBg": "rgba(0, 0, 0, 0)",
+ "headerBg": "rgba(0, 0, 0, 0)",
+ "bg": [
+  [
+   "rgb(255, 255, 255)",
+   1048
+  ],
+  [
+   "rgb(244, 244, 244)",
+   994
+  ],
+  [
+   "rgb(28, 34, 40)",
+   712
+  ],
+  [
+   "rgba(43, 44, 45, 0.1)",
+   605
+  ],
+  [
+   "rgb(231, 233, 56)",
+   139
+  ],
+  [
+   "rgb(50, 56, 65)",
+   56
+  ],
+  [
+   "rgb(183, 172, 162)",
+   12
+  ],
+  [
+   "rgb(192, 52, 52)",
+   9
+  ]
+ ],
+ "fg": [
+  [
+   "rgb(38, 38, 38)",
+   1002
+  ],
+  [
+   "rgb(48, 48, 48)",
+   655
+  ],
+  [
+   "rgb(255, 255, 255)",
+   122
+  ],
+  [
+   "rgba(255, 255, 255, 0.75)",
+   79
+  ],
+  [
+   "rgba(23, 2, 2, 0.75)",
+   75
+  ],
+  [
+   "rgb(117, 117, 117)",
+   55
+  ]
+ ],
+ "fonts": [
+  [
+   "Jost, sans-serif",
+   1131
+  ],
+  [
+   "\"DM Sans\", sans-serif",
+   528
+  ],
+  [
+   "Arial",
+   350
+  ]
+ ],
+ "heads": [
+  {
+   "tag": "H1",
+   "text": "",
+   "font": "\"DM Sans\", sans-serif",
+   "weight": "500",
+   "transform": "none",
+   "size": "42px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "0.63px"
+  },
+  {
+   "tag": "H2",
+   "text": "Item added to your cart",
+   "font": "Jost, sans-serif",
+   "weight": "400",
+   "transform": "none",
+   "size": "13px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "0.4px"
+  },
+  {
+   "tag": "H2",
+   "text": "Protect the Parts You Can't Afford to Replace.",
+   "font": "\"DM Sans\", sans-serif",
+   "weight": "500",
+   "transform": "none",
+   "size": "42px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "0.63px"
+  },
+  {
+   "tag": "H2",
+   "text": "Bestsellers",
+   "font": "\"DM Sans\", sans-serif",
+   "weight": "500",
+   "transform": "none",
+   "size": "25.2px",
+   "color": "rgb(43, 44, 45)",
+   "spacing": "0.63px"
+  },
+  {
+   "tag": "H3",
+   "text": "00044A for Trim Tab Anode \u2014 Replaces Mercury 31640Q4 & Honda",
+   "font": "\"DM Sans\", sans-serif",
+   "weight": "500",
+   "transform": "none",
+   "size": "13.65px",
+   "color": "rgb(38, 38, 38)",
+   "spacing": "0.63px"
+  },
+  {
+   "tag": "H3",
+   "text": "HYAA Boater's Dream Hull Anode \u2013 Heavy-Duty Aluminum Sacrifi",
+   "font": "\"DM Sans\", sans-serif",
+   "weight": "500",
+   "transform": "none",
+   "size": "13.65px",
+   "color": "rgb(38, 38, 38)",
+   "spacing": "0.63px"
+  }
+ ],
+ "buttons": [
+  {
+   "text": "Skip to content",
+   "bg": "rgb(183, 172, 162)",
+   "color": "rgb(38, 38, 38)",
+   "radius": "7px",
+   "font": "Jost, sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "View cart",
+   "bg": "rgb(28, 34, 40)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "7px",
+   "font": "Jost, sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "Check out",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 17, 40)",
+   "radius": "7px",
+   "font": "Jost, sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "Find Your Anode",
+   "bg": "rgb(192, 52, 52)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "7px",
+   "font": "Jost, sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "View all",
+   "bg": "rgb(183, 172, 162)",
+   "color": "rgb(38, 38, 38)",
+   "radius": "7px",
+   "font": "Jost, sans-serif",
+   "transform": "none"
+  }
+ ]
+}

@@ -1,0 +1,141 @@
+{
+ "slug": "le-tonkinois",
+ "name": "Le Tonkinois",
+ "url": "https://www.le-tonkinois.com/",
+ "status": 200,
+ "title": "Traditional natural oil varnishes - Le Tonkinois - Official website",
+ "finalUrl": "https://www.le-tonkinois.com/home-en.html",
+ "themeColor": null,
+ "bodyBg": "rgba(0, 0, 0, 0)",
+ "htmlBg": "rgba(0, 0, 0, 0)",
+ "headerBg": "rgba(0, 0, 0, 0)",
+ "bg": [
+  [
+   "rgb(255, 255, 255)",
+   3254
+  ],
+  [
+   "rgba(0, 0, 0, 0.6)",
+   1296
+  ],
+  [
+   "rgb(248, 248, 248)",
+   196
+  ],
+  [
+   "rgb(181, 6, 6)",
+   21
+  ],
+  [
+   "rgb(221, 221, 221)",
+   21
+  ],
+  [
+   "rgba(255, 255, 255, 0.9)",
+   2
+  ]
+ ],
+ "fg": [
+  [
+   "rgb(85, 85, 85)",
+   452
+  ],
+  [
+   "rgba(0, 0, 0, 0.6)",
+   189
+  ],
+  [
+   "rgba(255, 255, 255, 0.8)",
+   176
+  ],
+  [
+   "rgb(255, 255, 255)",
+   166
+  ],
+  [
+   "rgb(0, 0, 0)",
+   52
+  ]
+ ],
+ "fonts": [
+  [
+   "Quicksand",
+   588
+  ],
+  [
+   "Arial, Verdana, sans-serif",
+   283
+  ],
+  [
+   "Georgia, Times, serif",
+   91
+  ],
+  [
+   "Raleway",
+   73
+  ]
+ ],
+ "heads": [
+  {
+   "tag": "H1",
+   "text": "",
+   "font": "Raleway",
+   "weight": "700",
+   "transform": "none",
+   "size": "45px",
+   "color": "rgb(0, 0, 0)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H3",
+   "text": "Made since 1906 following provenFrench tradition.",
+   "font": "Raleway",
+   "weight": "700",
+   "transform": "none",
+   "size": "28.005px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H1",
+   "text": "THE FEATURES OF LE TONKINOIS",
+   "font": "Raleway",
+   "weight": "700",
+   "transform": "none",
+   "size": "45px",
+   "color": "rgb(0, 0, 0)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H3",
+   "text": "TRADITIONAL PROTECTION",
+   "font": "Raleway",
+   "weight": "700",
+   "transform": "none",
+   "size": "18px",
+   "color": "rgb(0, 0, 0)",
+   "spacing": "1px"
+  },
+  {
+   "tag": "H3",
+   "text": "Le Tonkinois is a time-tested traditional protection for all",
+   "font": "Raleway",
+   "weight": "700",
+   "transform": "none",
+   "size": "18px",
+   "color": "rgb(0, 0, 0)",
+   "spacing": "1px"
+  },
+  {
+   "tag": "H3",
+   "text": "EXCEPTIONAL DURABILITY",
+   "font": "Raleway",
+   "weight": "700",
+   "transform": "none",
+   "size": "18px",
+   "color": "rgb(0, 0, 0)",
+   "spacing": "1px"
+  }
+ ],
+ "buttons": []
+}

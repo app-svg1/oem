@@ -1,0 +1,134 @@
+{
+ "slug": "smartplug",
+ "name": "SmartPlug",
+ "url": "https://smartplug.com/",
+ "status": 200,
+ "title": "SmartPlug | Marine & RV Shore Power Connections",
+ "finalUrl": "https://smartplug.com/",
+ "themeColor": null,
+ "bodyBg": "rgb(255, 255, 255)",
+ "htmlBg": "rgba(0, 0, 0, 0)",
+ "headerBg": "rgba(0, 0, 0, 0)",
+ "bg": [
+  [
+   "rgb(40, 82, 161)",
+   133
+  ],
+  [
+   "rgba(255, 255, 255, 0.35)",
+   42
+  ],
+  [
+   "rgb(233, 111, 49)",
+   15
+  ],
+  [
+   "rgb(255, 255, 255)",
+   12
+  ]
+ ],
+ "fg": [
+  [
+   "rgb(255, 255, 255)",
+   121
+  ],
+  [
+   "rgb(252, 149, 97)",
+   4
+  ]
+ ],
+ "fonts": [
+  [
+   "\"Bebas Neue\", sans-serif",
+   59
+  ],
+  [
+   "Poppins, sans-serif",
+   37
+  ],
+  [
+   "Montserrat, sans-serif",
+   29
+  ]
+ ],
+ "heads": [
+  {
+   "tag": "H2",
+   "text": "Power Without Compromise.",
+   "font": "\"Bebas Neue\", sans-serif",
+   "weight": "600",
+   "transform": "none",
+   "size": "45px",
+   "color": "rgb(0, 0, 0)",
+   "spacing": "4px"
+  },
+  {
+   "tag": "H3",
+   "text": "BOAT",
+   "font": "\"Bebas Neue\", sans-serif",
+   "weight": "700",
+   "transform": "none",
+   "size": "30px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "1.4px"
+  },
+  {
+   "tag": "H3",
+   "text": "RV",
+   "font": "\"Bebas Neue\", sans-serif",
+   "weight": "700",
+   "transform": "none",
+   "size": "30px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "1.4px"
+  },
+  {
+   "tag": "H3",
+   "text": "DOCKSIDE",
+   "font": "\"Bebas Neue\", sans-serif",
+   "weight": "700",
+   "transform": "none",
+   "size": "30px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "1.4px"
+  },
+  {
+   "tag": "H3",
+   "text": "COMMERCIAL",
+   "font": "\"Bebas Neue\", sans-serif",
+   "weight": "700",
+   "transform": "none",
+   "size": "30px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "1.4px"
+  },
+  {
+   "tag": "H2",
+   "text": "\u2190 our loyal partners",
+   "font": "\"Bebas Neue\", sans-serif",
+   "weight": "600",
+   "transform": "none",
+   "size": "40px",
+   "color": "rgb(233, 111, 49)",
+   "spacing": "normal"
+  }
+ ],
+ "buttons": [
+  {
+   "text": "Where to buy",
+   "bg": "rgb(233, 111, 49)",
+   "color": "rgb(96, 91, 229)",
+   "radius": "6px",
+   "font": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+   "transform": "none"
+  },
+  {
+   "text": "View Our Products",
+   "bg": "rgb(233, 111, 49)",
+   "color": "rgb(96, 91, 229)",
+   "radius": "4px",
+   "font": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+   "transform": "none"
+  }
+ ]
+}

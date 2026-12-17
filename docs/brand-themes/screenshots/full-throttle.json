@@ -1,0 +1,198 @@
+{
+ "slug": "full-throttle",
+ "name": "Full Throttle",
+ "url": "https://www.fullthrottlewatersports.com",
+ "status": 200,
+ "title": "Full Throttle Watersports | Life Jackets & Towables",
+ "finalUrl": "https://www.fullthrottlewatersports.com/",
+ "themeColor": "#008fad",
+ "bodyBg": "rgb(255, 255, 255)",
+ "htmlBg": "rgb(255, 255, 255)",
+ "headerBg": "rgb(0, 0, 0)",
+ "bg": [
+  [
+   "rgb(15, 15, 15)",
+   1080
+  ],
+  [
+   "rgb(255, 255, 255)",
+   623
+  ],
+  [
+   "rgb(0, 0, 0)",
+   241
+  ],
+  [
+   "rgb(0, 143, 173)",
+   67
+  ]
+ ],
+ "fg": [
+  [
+   "rgb(0, 0, 0)",
+   2616
+  ],
+  [
+   "rgb(105, 105, 105)",
+   515
+  ],
+  [
+   "rgb(255, 255, 255)",
+   478
+  ],
+  [
+   "rgb(26, 26, 26)",
+   26
+  ],
+  [
+   "rgb(56, 96, 190)",
+   14
+  ]
+ ],
+ "fonts": [
+  [
+   "\"Archivo Narrow\", sans-serif",
+   3040
+  ],
+  [
+   "\"Helvetica Now\", Helvetica, Arial, sans-serif",
+   577
+  ],
+  [
+   "system-ui, -apple-system, \"Segoe UI\", sans-serif",
+   26
+  ],
+  [
+   "Arial",
+   6
+  ]
+ ],
+ "heads": [
+  {
+   "tag": "H1",
+   "text": "Full Throttle Watersports",
+   "font": "\"Archivo Narrow\", sans-serif",
+   "weight": "600",
+   "transform": "uppercase",
+   "size": "30px",
+   "color": "rgb(0, 0, 0)",
+   "spacing": "0.75px"
+  },
+  {
+   "tag": "H2",
+   "text": "Jump In",
+   "font": "\"Archivo Narrow\", sans-serif",
+   "weight": "600",
+   "transform": "uppercase",
+   "size": "80px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "2px"
+  },
+  {
+   "tag": "H2",
+   "text": "Ready for the water",
+   "font": "\"Archivo Narrow\", sans-serif",
+   "weight": "600",
+   "transform": "uppercase",
+   "size": "80px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "2px"
+  },
+  {
+   "tag": "H2",
+   "text": "Fuel Your Fun",
+   "font": "\"Archivo Narrow\", sans-serif",
+   "weight": "600",
+   "transform": "uppercase",
+   "size": "32px",
+   "color": "rgb(0, 0, 0)",
+   "spacing": "0.8px"
+  },
+  {
+   "tag": "H2",
+   "text": "Shop by category",
+   "font": "\"Archivo Narrow\", sans-serif",
+   "weight": "600",
+   "transform": "uppercase",
+   "size": "32px",
+   "color": "rgb(0, 0, 0)",
+   "spacing": "0.8px"
+  },
+  {
+   "tag": "H2",
+   "text": "WOMEN'S RAPID-DRY FLEX-BACK VEST",
+   "font": "\"Archivo Narrow\", sans-serif",
+   "weight": "600",
+   "transform": "uppercase",
+   "size": "32px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "0.8px"
+  }
+ ],
+ "buttons": [
+  {
+   "text": "Infant and Child Vests",
+   "bg": "rgb(0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "font": "\"Archivo Narrow\", sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "Youth and Teen Vests",
+   "bg": "rgb(0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "font": "\"Archivo Narrow\", sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "Adult Vests",
+   "bg": "rgb(0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "font": "\"Archivo Narrow\", sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "All Life Jackets",
+   "bg": "rgb(0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "font": "\"Archivo Narrow\", sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "Life Jackets",
+   "bg": "rgb(0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "font": "\"Archivo Narrow\", sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "Towable Tubes",
+   "bg": "rgb(0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "font": "\"Archivo Narrow\", sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "Boards",
+   "bg": "rgb(0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "font": "\"Archivo Narrow\", sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "Skis",
+   "bg": "rgb(0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "font": "\"Archivo Narrow\", sans-serif",
+   "transform": "none"
+  }
+ ]
+}

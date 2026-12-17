@@ -1,0 +1,214 @@
+{
+ "slug": "litime",
+ "name": "LiTime",
+ "url": "https://www.litime.com",
+ "status": 200,
+ "title": "LiTime LiFePO4 Battery | Lithium Battery | RV & Marine Battery",
+ "finalUrl": "https://www.litime.com/",
+ "themeColor": "",
+ "bodyBg": "rgba(0, 0, 0, 0)",
+ "htmlBg": "rgba(0, 0, 0, 0)",
+ "headerBg": "rgba(0, 0, 0, 0)",
+ "bg": [
+  [
+   "rgb(247, 247, 247)",
+   1926
+  ],
+  [
+   "rgb(255, 255, 255)",
+   1403
+  ],
+  [
+   "rgba(20, 20, 20, 0.6)",
+   1296
+  ],
+  [
+   "rgb(24, 24, 24)",
+   69
+  ],
+  [
+   "rgb(234, 85, 4)",
+   69
+  ],
+  [
+   "rgb(13, 61, 130)",
+   3
+  ],
+  [
+   "rgb(255, 219, 219)",
+   2
+  ],
+  [
+   "rgba(0, 0, 0, 0.4)",
+   2
+  ]
+ ],
+ "fg": [
+  [
+   "rgb(255, 255, 255)",
+   871
+  ],
+  [
+   "rgb(24, 24, 24)",
+   611
+  ],
+  [
+   "rgb(107, 114, 128)",
+   412
+  ],
+  [
+   "rgb(0, 0, 0)",
+   259
+  ],
+  [
+   "rgb(155, 155, 159)",
+   69
+  ],
+  [
+   "rgb(25, 25, 25)",
+   47
+  ]
+ ],
+ "fonts": [
+  [
+   "Inter, \"Inter Fallback\", sans-serif",
+   2007
+  ],
+  [
+   "Gantari, Arial, \"Helvetica Neue\", Helvetica, sans-serif",
+   280
+  ],
+  [
+   "system-ui, sans-serif",
+   42
+  ]
+ ],
+ "heads": [
+  {
+   "tag": "H2",
+   "text": "LiTime Christmas Sale",
+   "font": "Inter, \"Inter Fallback\", sans-serif",
+   "weight": "600",
+   "transform": "none",
+   "size": "40px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H2",
+   "text": "Longer Runtime. Beyond Fridge.",
+   "font": "Inter, \"Inter Fallback\", sans-serif",
+   "weight": "600",
+   "transform": "none",
+   "size": "40px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H2",
+   "text": "LiTime Argoseeker Electric Outboard Motor",
+   "font": "Inter, \"Inter Fallback\", sans-serif",
+   "weight": "600",
+   "transform": "none",
+   "size": "40px",
+   "color": "rgb(24, 24, 24)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H2",
+   "text": "Power That Holds Steady.",
+   "font": "Inter, \"Inter Fallback\", sans-serif",
+   "weight": "600",
+   "transform": "none",
+   "size": "40px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H2",
+   "text": "12V 320Ah ComFlex Battery",
+   "font": "Inter, \"Inter Fallback\", sans-serif",
+   "weight": "600",
+   "transform": "none",
+   "size": "40px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H2",
+   "text": "Beat the Cold Before it Hits",
+   "font": "Inter, \"Inter Fallback\", sans-serif",
+   "weight": "600",
+   "transform": "none",
+   "size": "40px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "normal"
+  }
+ ],
+ "buttons": [
+  {
+   "text": "United States",
+   "bg": "rgb(245, 245, 245)",
+   "color": "rgb(234, 85, 4)",
+   "radius": "2px",
+   "font": "Inter, \"Inter Fallback\", sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "Continue Shopping",
+   "bg": "rgb(24, 24, 24)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "2px",
+   "font": "Inter, \"Inter Fallback\", sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "Shop Now",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(24, 24, 24)",
+   "radius": "2px",
+   "font": "Inter, \"Inter Fallback\", sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "Shop Gift Cards",
+   "bg": "rgb(234, 85, 4)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "2px",
+   "font": "Inter, \"Inter Fallback\", sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "Learn More",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(24, 24, 24)",
+   "radius": "2px",
+   "font": "Inter, \"Inter Fallback\", sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "Shop Now",
+   "bg": "rgb(24, 24, 24)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "2px",
+   "font": "Inter, \"Inter Fallback\", sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "Shop Now",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(24, 24, 24)",
+   "radius": "2px",
+   "font": "Inter, \"Inter Fallback\", sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "Learn More",
+   "bg": "rgb(24, 24, 24)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "2px",
+   "font": "Inter, \"Inter Fallback\", sans-serif",
+   "transform": "none"
+  }
+ ]
+}

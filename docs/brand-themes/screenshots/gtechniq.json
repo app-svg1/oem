@@ -1,0 +1,190 @@
+{
+ "slug": "gtechniq",
+ "name": "Gtechniq",
+ "url": "https://www.gtechniq.co.uk/marine/",
+ "status": 200,
+ "title": "Marine Ceramic Coatings & Boat Care | Gtechniq",
+ "finalUrl": "https://www.gtechniq.co.uk/marine/",
+ "themeColor": "#000000",
+ "bodyBg": "rgb(0, 0, 0)",
+ "htmlBg": "rgba(0, 0, 0, 0)",
+ "headerBg": "rgb(255, 255, 255)",
+ "bg": [
+  [
+   "rgb(255, 255, 255)",
+   7641
+  ],
+  [
+   "rgb(0, 0, 0)",
+   1872
+  ],
+  [
+   "rgba(0, 0, 0, 0.1)",
+   1052
+  ],
+  [
+   "rgba(255, 255, 255, 0.1)",
+   14
+  ],
+  [
+   "rgb(255, 0, 0)",
+   6
+  ],
+  [
+   "rgb(254, 2, 0)",
+   4
+  ],
+  [
+   "rgb(0, 171, 176)",
+   1
+  ],
+  [
+   "rgba(0, 0, 0, 0.25)",
+   1
+  ]
+ ],
+ "fg": [
+  [
+   "rgb(255, 255, 255)",
+   415
+  ],
+  [
+   "rgb(0, 0, 0)",
+   78
+  ],
+  [
+   "rgb(1, 170, 176)",
+   50
+  ],
+  [
+   "rgb(10, 10, 10)",
+   26
+  ],
+  [
+   "rgb(0, 171, 176)",
+   17
+  ],
+  [
+   "rgb(255, 0, 0)",
+   15
+  ]
+ ],
+ "fonts": [
+  [
+   "\"Bai Jamjuree\"",
+   601
+  ]
+ ],
+ "heads": [
+  {
+   "tag": "H1",
+   "text": "Total Marine Protection",
+   "font": "\"Bai Jamjuree\"",
+   "weight": "700",
+   "transform": "capitalize",
+   "size": "40.5px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "-1.0125px"
+  },
+  {
+   "tag": "H2",
+   "text": "Shop By Category",
+   "font": "\"Bai Jamjuree\"",
+   "weight": "700",
+   "transform": "capitalize",
+   "size": "38px",
+   "color": "rgb(0, 0, 0)",
+   "spacing": "-0.95px"
+  },
+  {
+   "tag": "H3",
+   "text": "Ceramic Coatings",
+   "font": "\"Bai Jamjuree\"",
+   "weight": "700",
+   "transform": "capitalize",
+   "size": "25px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "-0.625px"
+  },
+  {
+   "tag": "H3",
+   "text": "Ceramic Sealants",
+   "font": "\"Bai Jamjuree\"",
+   "weight": "700",
+   "transform": "capitalize",
+   "size": "25px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "-0.625px"
+  },
+  {
+   "tag": "H3",
+   "text": "Glass, Plexiglass & Metal",
+   "font": "\"Bai Jamjuree\"",
+   "weight": "700",
+   "transform": "capitalize",
+   "size": "25px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "-0.625px"
+  },
+  {
+   "tag": "H3",
+   "text": "Interior & Fabric",
+   "font": "\"Bai Jamjuree\"",
+   "weight": "700",
+   "transform": "capitalize",
+   "size": "25px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "-0.625px"
+  }
+ ],
+ "buttons": [
+  {
+   "text": "Find A Detailer",
+   "bg": "rgb(255, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "font": "\"Bai Jamjuree\"",
+   "transform": "none"
+  },
+  {
+   "text": "Estimators",
+   "bg": "rgb(255, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "font": "\"Bai Jamjuree\"",
+   "transform": "none"
+  },
+  {
+   "text": "Find A Detailer",
+   "bg": "rgb(0, 171, 176)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "font": "\"Bai Jamjuree\"",
+   "transform": "none"
+  },
+  {
+   "text": "Estimators",
+   "bg": "rgb(0, 171, 176)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "font": "\"Bai Jamjuree\"",
+   "transform": "none"
+  },
+  {
+   "text": "All Products",
+   "bg": "rgb(255, 205, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "font": "\"Bai Jamjuree\"",
+   "transform": "none"
+  },
+  {
+   "text": "Checkout",
+   "bg": "rgb(255, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "font": "\"Bai Jamjuree\"",
+   "transform": "capitalize"
+  }
+ ]
+}

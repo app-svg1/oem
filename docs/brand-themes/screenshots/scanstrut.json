@@ -1,0 +1,105 @@
+{
+ "slug": "scanstrut",
+ "name": "Scanstrut",
+ "url": "https://www.scanstrut.com/",
+ "status": 200,
+ "title": "Mounts, Waterproof Wireless Chargers, Cable Seals | Marine and Outdoor Technology | Scanstrut",
+ "finalUrl": "https://www.scanstrut.com/",
+ "themeColor": "#ffffff",
+ "bodyBg": "rgb(255, 255, 255)",
+ "htmlBg": "rgba(0, 0, 0, 0)",
+ "headerBg": "rgba(0, 0, 0, 0)",
+ "bg": [
+  [
+   "rgb(241, 245, 242)",
+   2548
+  ],
+  [
+   "rgb(71, 85, 97)",
+   2486
+  ],
+  [
+   "rgba(0, 0, 0, 0.2)",
+   2443
+  ]
+ ],
+ "fg": [
+  [
+   "rgb(71, 85, 97)",
+   690
+  ],
+  [
+   "rgb(255, 255, 255)",
+   198
+  ]
+ ],
+ "fonts": [
+  [
+   "\"Neue Haas Grotesk Text Pro\", sans-serif",
+   888
+  ]
+ ],
+ "heads": [
+  {
+   "tag": "H3",
+   "text": "\u2726 New Roam Series - Utility Sockets - Shipping Now \u2726",
+   "font": "\"Neue Haas Grotesk Text Pro\", sans-serif",
+   "weight": "400",
+   "transform": "none",
+   "size": "13.3333px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H1",
+   "text": "Wireless Powered Navlight",
+   "font": "\"Neue Haas Grotesk Text Pro\", sans-serif",
+   "weight": "400",
+   "transform": "none",
+   "size": "48px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H2",
+   "text": "Cable Seals",
+   "font": "\"Neue Haas Grotesk Text Pro\", sans-serif",
+   "weight": "400",
+   "transform": "none",
+   "size": "27.2px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H2",
+   "text": "Award Winning Design",
+   "font": "\"Neue Haas Grotesk Text Pro\", sans-serif",
+   "weight": "400",
+   "transform": "none",
+   "size": "27.2px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H2",
+   "text": "Safe \u2022 Certified \u2022 Approved",
+   "font": "\"Neue Haas Grotesk Text Pro\", sans-serif",
+   "weight": "400",
+   "transform": "none",
+   "size": "27.2px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H3",
+   "text": "Sign Up",
+   "font": "\"Neue Haas Grotesk Text Pro\", sans-serif",
+   "weight": "400",
+   "transform": "none",
+   "size": "20.8px",
+   "color": "rgb(241, 245, 242)",
+   "spacing": "normal"
+  }
+ ],
+ "buttons": []
+}

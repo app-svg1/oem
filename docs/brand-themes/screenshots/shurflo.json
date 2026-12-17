@@ -1,0 +1,129 @@
+{
+ "slug": "shurflo",
+ "name": "Shurflo",
+ "url": "https://www.pentair.com/en-us/flow/shurflo.html",
+ "status": 200,
+ "title": "Shurflo",
+ "finalUrl": "https://www.pentair.com/en-us/flow/shurflo.html",
+ "themeColor": null,
+ "bodyBg": "rgb(255, 255, 255)",
+ "htmlBg": "rgba(0, 0, 0, 0)",
+ "headerBg": "rgba(0, 0, 0, 0)",
+ "bg": [
+  [
+   "rgb(70, 71, 71)",
+   576
+  ],
+  [
+   "rgb(255, 255, 255)",
+   565
+  ],
+  [
+   "rgb(249, 248, 248)",
+   448
+  ]
+ ],
+ "fg": [
+  [
+   "rgb(9, 36, 79)",
+   879
+  ],
+  [
+   "rgb(70, 71, 71)",
+   757
+  ],
+  [
+   "rgb(0, 110, 150)",
+   94
+  ],
+  [
+   "rgb(168, 168, 169)",
+   73
+  ],
+  [
+   "rgb(51, 122, 183)",
+   20
+  ],
+  [
+   "rgb(102, 102, 102)",
+   16
+  ]
+ ],
+ "fonts": [
+  [
+   "Barlow, sans-serif",
+   1635
+  ],
+  [
+   "\"Barlow Condensed\", sans-serif",
+   205
+  ],
+  [
+   "icomoon",
+   6
+  ]
+ ],
+ "heads": [
+  {
+   "tag": "H2",
+   "text": "Shurflo",
+   "font": "\"Barlow Condensed\", sans-serif",
+   "weight": "300",
+   "transform": "uppercase",
+   "size": "60px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H2",
+   "text": "Over 50 years of history",
+   "font": "\"Barlow Condensed\", sans-serif",
+   "weight": "300",
+   "transform": "uppercase",
+   "size": "60px",
+   "color": "rgb(9, 36, 79)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H2",
+   "text": "Shurflo Products",
+   "font": "\"Barlow Condensed\", sans-serif",
+   "weight": "300",
+   "transform": "uppercase",
+   "size": "60px",
+   "color": "rgb(9, 36, 79)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H3",
+   "text": "RV Applications",
+   "font": "\"Barlow Condensed\", sans-serif",
+   "weight": "300",
+   "transform": "uppercase",
+   "size": "50px",
+   "color": "rgb(9, 36, 79)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H3",
+   "text": "Marine Applications",
+   "font": "\"Barlow Condensed\", sans-serif",
+   "weight": "300",
+   "transform": "uppercase",
+   "size": "50px",
+   "color": "rgb(9, 36, 79)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H3",
+   "text": "Agricultural & Industrial Applications",
+   "font": "\"Barlow Condensed\", sans-serif",
+   "weight": "300",
+   "transform": "uppercase",
+   "size": "50px",
+   "color": "rgb(9, 36, 79)",
+   "spacing": "normal"
+  }
+ ],
+ "buttons": []
+}

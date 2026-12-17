@@ -1,0 +1,202 @@
+{
+ "slug": "dutton-lainson",
+ "name": "Dutton-Lainson",
+ "url": "https://www.dutton-lainson.com",
+ "status": 200,
+ "title": "Home | Dutton-Lainson Company",
+ "finalUrl": "https://www.dutton-lainson.com/",
+ "themeColor": null,
+ "bodyBg": "rgba(0, 0, 0, 0)",
+ "htmlBg": "rgba(0, 0, 0, 0)",
+ "headerBg": null,
+ "bg": [
+  [
+   "rgb(255, 255, 255)",
+   2310
+  ],
+  [
+   "rgb(0, 106, 186)",
+   2299
+  ],
+  [
+   "rgba(0, 0, 0, 0.6)",
+   1296
+  ],
+  [
+   "rgb(242, 242, 244)",
+   312
+  ],
+  [
+   "rgb(238, 238, 238)",
+   2
+  ],
+  [
+   "rgb(0, 0, 0)",
+   1
+  ]
+ ],
+ "fg": [
+  [
+   "rgb(0, 0, 0)",
+   712
+  ],
+  [
+   "rgb(0, 106, 186)",
+   143
+  ],
+  [
+   "rgb(255, 255, 255)",
+   111
+  ],
+  [
+   "rgba(0, 0, 0, 0.8)",
+   12
+  ]
+ ],
+ "fonts": [
+  [
+   "Arial, Helvetica, sans-serif",
+   914
+  ],
+  [
+   "Roboto, sans-serif",
+   41
+  ],
+  [
+   "\"Times New Roman\", Times, serif",
+   22
+  ],
+  [
+   "Arial",
+   1
+  ]
+ ],
+ "heads": [
+  {
+   "tag": "H1",
+   "text": "Dutton-Lainson Company",
+   "font": "\"Times New Roman\", Times, serif",
+   "weight": "400",
+   "transform": "uppercase",
+   "size": "23.625px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "1px"
+  },
+  {
+   "tag": "H2",
+   "text": "Shop by Category",
+   "font": "Roboto, sans-serif",
+   "weight": "600",
+   "transform": "none",
+   "size": "29px",
+   "color": "rgb(0, 0, 0)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H2",
+   "text": "The Dutton-Lainson Family",
+   "font": "Roboto, sans-serif",
+   "weight": "600",
+   "transform": "none",
+   "size": "29px",
+   "color": "rgb(0, 0, 0)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H2",
+   "text": "GET TO KNOW US",
+   "font": "Arial, Helvetica, sans-serif",
+   "weight": "700",
+   "transform": "none",
+   "size": "13px",
+   "color": "rgb(0, 0, 0)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H2",
+   "text": "OUR PRODUCTS",
+   "font": "Arial, Helvetica, sans-serif",
+   "weight": "700",
+   "transform": "none",
+   "size": "13px",
+   "color": "rgb(0, 0, 0)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H2",
+   "text": "CONNECT WITH US",
+   "font": "Arial, Helvetica, sans-serif",
+   "weight": "700",
+   "transform": "none",
+   "size": "13px",
+   "color": "rgb(0, 0, 0)",
+   "spacing": "normal"
+  }
+ ],
+ "buttons": [
+  {
+   "text": "NEW!",
+   "bg": "rgba(0, 84, 147, 0.95)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "font": "Arial, Helvetica, sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "Couplers",
+   "bg": "rgba(0, 84, 147, 0.95)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "font": "Arial, Helvetica, sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "Couplers & Accessories",
+   "bg": "rgba(0, 84, 147, 0.95)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "font": "Arial, Helvetica, sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "Coupler Balls",
+   "bg": "rgba(0, 84, 147, 0.95)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "font": "Arial, Helvetica, sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "Fencing Tools",
+   "bg": "rgba(0, 84, 147, 0.95)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "font": "Arial, Helvetica, sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "Fuel Tank Filters",
+   "bg": "rgba(0, 84, 147, 0.95)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "font": "Arial, Helvetica, sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "Oilers",
+   "bg": "rgba(0, 84, 147, 0.95)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "font": "Arial, Helvetica, sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "Heavy Duty Pump Oilers",
+   "bg": "rgba(0, 84, 147, 0.95)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "font": "Arial, Helvetica, sans-serif",
+   "transform": "none"
+  }
+ ]
+}

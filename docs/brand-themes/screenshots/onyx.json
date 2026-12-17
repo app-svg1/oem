@@ -1,0 +1,202 @@
+{
+ "slug": "onyx",
+ "name": "Onyx",
+ "url": "https://www.onyxoutdoor.com",
+ "status": 200,
+ "title": "Onyx Outdoor | Life Jackets & Water Safety Gear",
+ "finalUrl": "https://www.onyxoutdoor.com/",
+ "themeColor": "#82bc00",
+ "bodyBg": "rgb(255, 255, 255)",
+ "htmlBg": "rgb(255, 255, 255)",
+ "headerBg": "rgb(63, 63, 63)",
+ "bg": [
+  [
+   "rgb(15, 15, 15)",
+   1136
+  ],
+  [
+   "rgb(255, 255, 255)",
+   579
+  ],
+  [
+   "rgb(63, 63, 63)",
+   228
+  ],
+  [
+   "rgb(130, 188, 0)",
+   58
+  ]
+ ],
+ "fg": [
+  [
+   "rgb(58, 114, 138)",
+   2741
+  ],
+  [
+   "rgb(255, 255, 255)",
+   616
+  ],
+  [
+   "rgb(105, 105, 105)",
+   515
+  ],
+  [
+   "rgb(26, 26, 26)",
+   26
+  ],
+  [
+   "rgb(0, 0, 0)",
+   20
+  ],
+  [
+   "rgb(56, 96, 190)",
+   14
+  ]
+ ],
+ "fonts": [
+  [
+   "Rajdhani, sans-serif",
+   3323
+  ],
+  [
+   "\"Helvetica Now\", Helvetica, Arial, sans-serif",
+   577
+  ],
+  [
+   "system-ui, -apple-system, \"Segoe UI\", sans-serif",
+   26
+  ],
+  [
+   "Arial",
+   6
+  ]
+ ],
+ "heads": [
+  {
+   "tag": "H1",
+   "text": "Onyx Outdoor",
+   "font": "Rajdhani, sans-serif",
+   "weight": "600",
+   "transform": "uppercase",
+   "size": "30px",
+   "color": "rgb(58, 114, 138)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H2",
+   "text": "Keeping you there",
+   "font": "Rajdhani, sans-serif",
+   "weight": "600",
+   "transform": "uppercase",
+   "size": "80px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H2",
+   "text": "Make paddling a breeze",
+   "font": "Rajdhani, sans-serif",
+   "weight": "600",
+   "transform": "uppercase",
+   "size": "80px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H2",
+   "text": "Find confidence in us",
+   "font": "Rajdhani, sans-serif",
+   "weight": "600",
+   "transform": "uppercase",
+   "size": "80px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H2",
+   "text": "Shop by Activity",
+   "font": "Rajdhani, sans-serif",
+   "weight": "600",
+   "transform": "uppercase",
+   "size": "32px",
+   "color": "rgb(58, 114, 138)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H2",
+   "text": "GET MORE OUT OF EVERY MOMENT ON THE WATER.",
+   "font": "Rajdhani, sans-serif",
+   "weight": "600",
+   "transform": "uppercase",
+   "size": "32px",
+   "color": "rgb(58, 114, 138)",
+   "spacing": "normal"
+  }
+ ],
+ "buttons": [
+  {
+   "text": "Inflatable Life Jackets",
+   "bg": "rgb(63, 63, 63)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "font": "Rajdhani, sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "Rearming Kits",
+   "bg": "rgb(63, 63, 63)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "font": "Rajdhani, sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "Infant and Child Vests",
+   "bg": "rgb(63, 63, 63)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "font": "Rajdhani, sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "Youth Vests",
+   "bg": "rgb(63, 63, 63)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "font": "Rajdhani, sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "Adult Vests",
+   "bg": "rgb(63, 63, 63)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "font": "Rajdhani, sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "Pet Vests",
+   "bg": "rgb(63, 63, 63)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "font": "Rajdhani, sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "All Life Jackets",
+   "bg": "rgb(63, 63, 63)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "font": "Rajdhani, sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "Flotation",
+   "bg": "rgb(63, 63, 63)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "font": "Rajdhani, sans-serif",
+   "transform": "none"
+  }
+ ]
+}

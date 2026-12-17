@@ -1,0 +1,222 @@
+{
+ "slug": "dr-beasleys",
+ "name": "Dr. Beasley's",
+ "url": "https://www.drbeasleys.com",
+ "status": 200,
+ "title": "Car Detailing Products | Dr. Beasley\u2019s",
+ "finalUrl": "https://www.drbeasleys.com/",
+ "themeColor": null,
+ "bodyBg": "rgba(0, 0, 0, 0)",
+ "htmlBg": "rgb(77, 77, 77)",
+ "headerBg": "rgba(0, 0, 0, 0)",
+ "bg": [
+  [
+   "rgb(255, 255, 255)",
+   6394
+  ],
+  [
+   "rgb(237, 32, 36)",
+   885
+  ],
+  [
+   "rgba(0, 0, 0, 0.506)",
+   408
+  ],
+  [
+   "rgba(0, 0, 0, 0.5)",
+   381
+  ],
+  [
+   "rgba(0, 0, 0, 0.9)",
+   187
+  ],
+  [
+   "rgb(18, 18, 18)",
+   171
+  ],
+  [
+   "rgba(255, 255, 255, 0.2)",
+   14
+  ],
+  [
+   "rgb(0, 0, 0)",
+   14
+  ]
+ ],
+ "fg": [
+  [
+   "rgb(255, 255, 255)",
+   225
+  ],
+  [
+   "rgb(208, 208, 208)",
+   212
+  ],
+  [
+   "rgb(241, 241, 241)",
+   182
+  ],
+  [
+   "rgb(128, 128, 128)",
+   159
+  ],
+  [
+   "rgb(17, 17, 17)",
+   143
+  ],
+  [
+   "rgba(255, 255, 255, 0.8)",
+   92
+  ]
+ ],
+ "fonts": [
+  [
+   "Roboto, Arial, sans-serif",
+   542
+  ],
+  [
+   "Barlow, sans-serif",
+   500
+  ],
+  [
+   "\"Book Antiqua\", Palatino, \"Palatino Linotype\", \"Palatino LT STD\", Georgia, serif",
+   18
+  ],
+  [
+   "barlow, sans-serif",
+   14
+  ],
+  [
+   "Helvetica, Arial, sans-serif",
+   1
+  ]
+ ],
+ "heads": [
+  {
+   "tag": "H3",
+   "text": "Free Ground Shipping Orders $50+",
+   "font": "Barlow, sans-serif",
+   "weight": "700",
+   "transform": "uppercase",
+   "size": "13.6px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "0.68px"
+  },
+  {
+   "tag": "H2",
+   "text": "The Detail Lab",
+   "font": "Barlow, sans-serif",
+   "weight": "700",
+   "transform": "uppercase",
+   "size": "28.8px",
+   "color": "rgb(88, 89, 91)",
+   "spacing": "1.44px"
+  },
+  {
+   "tag": "H3",
+   "text": "Detailing Guides",
+   "font": "Barlow, sans-serif",
+   "weight": "700",
+   "transform": "uppercase",
+   "size": "20px",
+   "color": "rgb(88, 89, 91)",
+   "spacing": "1px"
+  },
+  {
+   "tag": "H3",
+   "text": "Matte Finish Care",
+   "font": "Barlow, sans-serif",
+   "weight": "700",
+   "transform": "uppercase",
+   "size": "20px",
+   "color": "rgb(88, 89, 91)",
+   "spacing": "1px"
+  },
+  {
+   "tag": "H2",
+   "text": "A Gift From Us.",
+   "font": "Barlow, sans-serif",
+   "weight": "700",
+   "transform": "uppercase",
+   "size": "46.4px",
+   "color": "rgb(88, 89, 91)",
+   "spacing": "2.32px"
+  },
+  {
+   "tag": "H3",
+   "text": "Paintwork Correction",
+   "font": "Barlow, sans-serif",
+   "weight": "300",
+   "transform": "uppercase",
+   "size": "24px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "normal"
+  }
+ ],
+ "buttons": [
+  {
+   "text": "Reject All",
+   "bg": "rgb(208, 208, 208)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "2px",
+   "font": "Roboto, Arial, sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "Accept All",
+   "bg": "rgb(237, 32, 36)",
+   "color": "rgb(208, 208, 208)",
+   "radius": "2px",
+   "font": "Roboto, Arial, sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "Reject All",
+   "bg": "rgb(208, 208, 208)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "2px",
+   "font": "Roboto, Arial, sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "Save My Preferences",
+   "bg": "rgb(237, 32, 36)",
+   "color": "rgb(208, 208, 208)",
+   "radius": "2px",
+   "font": "Roboto, Arial, sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "Accept All",
+   "bg": "rgb(237, 32, 36)",
+   "color": "rgb(208, 208, 208)",
+   "radius": "2px",
+   "font": "Roboto, Arial, sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "Lab Archive",
+   "bg": "rgb(0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "font": "Barlow, sans-serif",
+   "transform": "uppercase"
+  },
+  {
+   "text": "Gift Guide",
+   "bg": "rgb(26, 153, 75)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "font": "Barlow, sans-serif",
+   "transform": "uppercase"
+  },
+  {
+   "text": "SHOP NOW",
+   "bg": "rgb(237, 32, 36)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "font": "Barlow, sans-serif",
+   "transform": "uppercase"
+  }
+ ]
+}

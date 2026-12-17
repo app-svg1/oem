@@ -1,0 +1,154 @@
+{
+ "slug": "superior-life-saving",
+ "name": "Superior Life-Saving",
+ "url": "https://superiorlifesaving.com/",
+ "status": 200,
+ "title": "Superior Life-Saving Equipment",
+ "finalUrl": "https://superiorlifesaving.com/",
+ "themeColor": "#acf23d",
+ "bodyBg": "rgb(255, 255, 255)",
+ "htmlBg": "rgb(172, 242, 61)",
+ "headerBg": "rgba(0, 0, 0, 0)",
+ "bg": [
+  [
+   "rgb(255, 255, 255)",
+   3398
+  ],
+  [
+   "rgb(217, 217, 217)",
+   1246
+  ],
+  [
+   "rgb(172, 242, 61)",
+   617
+  ]
+ ],
+ "fg": [
+  [
+   "rgb(0, 0, 0)",
+   682
+  ],
+  [
+   "rgb(255, 255, 255)",
+   189
+  ],
+  [
+   "rgb(0, 0, 238)",
+   32
+  ],
+  [
+   "rgb(172, 242, 61)",
+   8
+  ]
+ ],
+ "fonts": [
+  [
+   "\"Source Sans Pro\", sans-serif",
+   911
+  ]
+ ],
+ "heads": [
+  {
+   "tag": "H1",
+   "text": ".site-header__logo-image { height: 100px; }",
+   "font": "\"Source Sans Pro\", sans-serif",
+   "weight": "900",
+   "transform": "none",
+   "size": "24px",
+   "color": "rgb(0, 0, 0)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H2",
+   "text": "WE'RE ALL IN THIS TOGETHER",
+   "font": "\"Source Sans Pro\", sans-serif",
+   "weight": "900",
+   "transform": "none",
+   "size": "60px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H2",
+   "text": "60 YEARS IN THE MAKING",
+   "font": "\"Source Sans Pro\", sans-serif",
+   "weight": "900",
+   "transform": "none",
+   "size": "60px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H2",
+   "text": "COMMITED TO CRAFTSMANSHIP",
+   "font": "\"Source Sans Pro\", sans-serif",
+   "weight": "900",
+   "transform": "none",
+   "size": "60px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H2",
+   "text": "INTRODUCING THE NEW HALO",
+   "font": "\"Source Sans Pro\", sans-serif",
+   "weight": "900",
+   "transform": "none",
+   "size": "32px",
+   "color": "rgb(0, 0, 0)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H2",
+   "text": "TESTED AND COMPLETED IN RALEIGH, NC",
+   "font": "\"Source Sans Pro\", sans-serif",
+   "weight": "900",
+   "transform": "none",
+   "size": "40px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "normal"
+  }
+ ],
+ "buttons": [
+  {
+   "text": "LEARN MORE",
+   "bg": "rgb(172, 242, 61)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "font": "\"Source Sans Pro\", sans-serif",
+   "transform": "uppercase"
+  },
+  {
+   "text": "LEARN MORE",
+   "bg": "rgb(172, 242, 61)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "font": "\"Source Sans Pro\", sans-serif",
+   "transform": "uppercase"
+  },
+  {
+   "text": "LEARN MORE",
+   "bg": "rgb(172, 242, 61)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "font": "\"Source Sans Pro\", sans-serif",
+   "transform": "uppercase"
+  },
+  {
+   "text": "LEARN MORE",
+   "bg": "rgb(172, 242, 61)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "font": "\"Source Sans Pro\", sans-serif",
+   "transform": "uppercase"
+  },
+  {
+   "text": "Checkout",
+   "bg": "rgb(172, 242, 61)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "font": "\"Source Sans Pro\", sans-serif",
+   "transform": "uppercase"
+  }
+ ]
+}

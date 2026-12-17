@@ -1,0 +1,101 @@
+{
+ "slug": "turning-point",
+ "name": "Turning Point",
+ "url": "https://www.turningpointpropellers.com",
+ "status": 200,
+ "title": "Turning Point Propellers",
+ "finalUrl": "https://turningpointpropellers.com/",
+ "themeColor": null,
+ "bodyBg": "rgb(21, 131, 228)",
+ "htmlBg": "rgba(0, 0, 0, 0)",
+ "headerBg": null,
+ "bg": [
+  [
+   "rgb(0, 0, 0)",
+   157
+  ]
+ ],
+ "fg": [
+  [
+   "rgb(255, 255, 255)",
+   1286
+  ],
+  [
+   "rgb(225, 225, 225)",
+   45
+  ],
+  [
+   "rgb(170, 170, 170)",
+   33
+  ]
+ ],
+ "fonts": [
+  [
+   "jaf-bernino-sans-condensed",
+   1364
+  ]
+ ],
+ "heads": [
+  {
+   "tag": "H1",
+   "text": "Making GreatBoats Better",
+   "font": "jaf-bernino-sans-condensed",
+   "weight": "100",
+   "transform": "none",
+   "size": "57.6px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H3",
+   "text": "Overview:",
+   "font": "jaf-bernino-sans-condensed",
+   "weight": "400",
+   "transform": "none",
+   "size": "27.6px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H3",
+   "text": "Mission Statement:",
+   "font": "jaf-bernino-sans-condensed",
+   "weight": "400",
+   "transform": "none",
+   "size": "27.6px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H3",
+   "text": "Core Values:",
+   "font": "jaf-bernino-sans-condensed",
+   "weight": "400",
+   "transform": "none",
+   "size": "27.6px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H3",
+   "text": "Product Range:",
+   "font": "jaf-bernino-sans-condensed",
+   "weight": "400",
+   "transform": "none",
+   "size": "27.6px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H3",
+   "text": "Technology and Innovation:",
+   "font": "jaf-bernino-sans-condensed",
+   "weight": "400",
+   "transform": "none",
+   "size": "27.6px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "normal"
+  }
+ ],
+ "buttons": []
+}

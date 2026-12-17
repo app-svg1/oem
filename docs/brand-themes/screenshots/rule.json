@@ -1,0 +1,150 @@
+{
+ "slug": "rule",
+ "name": "Rule",
+ "url": "https://www.xylem.com/rule",
+ "status": 200,
+ "title": "Rule | Xylem US",
+ "finalUrl": "https://www.xylem.com/en-us/brand/rule/",
+ "themeColor": null,
+ "bodyBg": "rgb(255, 255, 255)",
+ "htmlBg": "rgba(0, 0, 0, 0)",
+ "headerBg": "oklch(0.5508 0.107553 228.165)",
+ "bg": [
+  [
+   "rgb(255, 255, 255)",
+   2094
+  ],
+  [
+   "oklch(0.3388 0.0647311 225.896)",
+   838
+  ],
+  [
+   "oklch(0.5508 0.107553 228.165)",
+   345
+  ],
+  [
+   "rgb(0, 133, 173)",
+   44
+  ]
+ ],
+ "fg": [
+  [
+   "oklch(0.3388 0.0647311 225.896)",
+   1950
+  ],
+  [
+   "rgb(255, 255, 255)",
+   563
+  ],
+  [
+   "rgb(115, 119, 124)",
+   505
+  ],
+  [
+   "rgb(105, 105, 105)",
+   365
+  ],
+  [
+   "rgb(0, 133, 173)",
+   172
+  ],
+  [
+   "oklch(0.5508 0.107553 228.165)",
+   17
+  ]
+ ],
+ "fonts": [
+  [
+   "\"Roboto Flex\", Inter, \"Helvetica Neue\", Arial, \"Nimbus Sans\", Arial, sans-serif",
+   3572
+  ]
+ ],
+ "heads": [
+  {
+   "tag": "H1",
+   "text": "Engineered to help you relax",
+   "font": "\"Roboto Flex\", Inter, \"Helvetica Neue\", Arial, \"Nimbus Sans\", Arial, sans-serif",
+   "weight": "400",
+   "transform": "none",
+   "size": "56px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H2",
+   "text": "Get the last of the water out",
+   "font": "\"Roboto Flex\", Inter, \"Helvetica Neue\", Arial, \"Nimbus Sans\", Arial, sans-serif",
+   "weight": "500",
+   "transform": "none",
+   "size": "24px",
+   "color": "rgb(0, 133, 173)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H2",
+   "text": "Keep cruising with peace of mind",
+   "font": "\"Roboto Flex\", Inter, \"Helvetica Neue\", Arial, \"Nimbus Sans\", Arial, sans-serif",
+   "weight": "500",
+   "transform": "none",
+   "size": "24px",
+   "color": "rgb(0, 133, 173)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H2",
+   "text": "Delivering ultimate pumping performance",
+   "font": "\"Roboto Flex\", Inter, \"Helvetica Neue\", Arial, \"Nimbus Sans\", Arial, sans-serif",
+   "weight": "500",
+   "transform": "none",
+   "size": "24px",
+   "color": "rgb(0, 133, 173)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H2",
+   "text": "Small but vital",
+   "font": "\"Roboto Flex\", Inter, \"Helvetica Neue\", Arial, \"Nimbus Sans\", Arial, sans-serif",
+   "weight": "500",
+   "transform": "none",
+   "size": "24px",
+   "color": "rgb(0, 133, 173)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H2",
+   "text": "Find your nearest dealer",
+   "font": "\"Roboto Flex\", Inter, \"Helvetica Neue\", Arial, \"Nimbus Sans\", Arial, sans-serif",
+   "weight": "400",
+   "transform": "none",
+   "size": "48px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "normal"
+  }
+ ],
+ "buttons": [
+  {
+   "text": "Do Not Sell or Share My Person",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 133, 173)",
+   "radius": "2px",
+   "font": "\"Roboto Flex\", Inter, \"Helvetica Neue\", Arial, \"Nimbus Sans\", Arial, sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "Reject All",
+   "bg": "rgb(0, 133, 173)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "2px",
+   "font": "\"Roboto Flex\", Inter, \"Helvetica Neue\", Arial, \"Nimbus Sans\", Arial, sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "Accept Cookies",
+   "bg": "rgb(0, 133, 173)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "2px",
+   "font": "\"Roboto Flex\", Inter, \"Helvetica Neue\", Arial, \"Nimbus Sans\", Arial, sans-serif",
+   "transform": "none"
+  }
+ ]
+}

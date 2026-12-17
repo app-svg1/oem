@@ -1,0 +1,186 @@
+{
+ "slug": "cobra-wire-and-cable",
+ "name": "Cobra Wire & Cable",
+ "url": "https://www.awcwire.com/about-us/legacy-brands/cobra",
+ "status": 200,
+ "title": "Cobra Wire and Cable, a GCG company",
+ "finalUrl": "https://www.awcwire.com/about-us/legacy-brands/cobra",
+ "themeColor": null,
+ "bodyBg": "rgb(255, 255, 255)",
+ "htmlBg": "rgba(0, 0, 0, 0)",
+ "headerBg": "rgb(255, 255, 255)",
+ "bg": [
+  [
+   "rgb(255, 255, 255)",
+   2731
+  ],
+  [
+   "rgb(0, 33, 105)",
+   121
+  ],
+  [
+   "rgb(238, 238, 238)",
+   53
+  ],
+  [
+   "rgb(242, 242, 242)",
+   25
+  ],
+  [
+   "rgb(229, 99, 37)",
+   5
+  ]
+ ],
+ "fg": [
+  [
+   "rgb(37, 37, 37)",
+   1119
+  ],
+  [
+   "rgb(105, 105, 105)",
+   365
+  ],
+  [
+   "rgb(255, 255, 255)",
+   316
+  ],
+  [
+   "rgb(0, 33, 105)",
+   286
+  ]
+ ],
+ "fonts": [
+  [
+   "Roboto, Lato, Ariel, sans-serif",
+   2086
+  ]
+ ],
+ "heads": [
+  {
+   "tag": "H1",
+   "text": "Cobra Wire & Cable, a GCG Company",
+   "font": "Roboto, Lato, Ariel, sans-serif",
+   "weight": "700",
+   "transform": "none",
+   "size": "40px",
+   "color": "rgb(0, 33, 105)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H2",
+   "text": "Shop by Markets Served",
+   "font": "Roboto, Lato, Ariel, sans-serif",
+   "weight": "700",
+   "transform": "none",
+   "size": "24px",
+   "color": "rgb(0, 33, 105)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H2",
+   "text": "Shop by Category",
+   "font": "Roboto, Lato, Ariel, sans-serif",
+   "weight": "700",
+   "transform": "none",
+   "size": "24px",
+   "color": "rgb(0, 33, 105)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H3",
+   "text": "Cobra X-Flex\u00ae",
+   "font": "Roboto, Lato, Ariel, sans-serif",
+   "weight": "700",
+   "transform": "none",
+   "size": "19px",
+   "color": "rgb(0, 33, 105)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H3",
+   "text": "UL3311 Battery Cable",
+   "font": "Roboto, Lato, Ariel, sans-serif",
+   "weight": "700",
+   "transform": "none",
+   "size": "19px",
+   "color": "rgb(0, 33, 105)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H3",
+   "text": "DLO - Diesel Locomotive Cable",
+   "font": "Roboto, Lato, Ariel, sans-serif",
+   "weight": "700",
+   "transform": "none",
+   "size": "19px",
+   "color": "rgb(0, 33, 105)",
+   "spacing": "normal"
+  }
+ ],
+ "buttons": [
+  {
+   "text": "Skip to main content",
+   "bg": "rgb(0, 33, 105)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "8px",
+   "font": "Roboto, Lato, Ariel, sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "UPS / Battery Systems",
+   "bg": "rgb(0, 33, 105)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "8px",
+   "font": "Roboto, Lato, Ariel, sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "Marine OEM & Aftermarket",
+   "bg": "rgb(0, 33, 105)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "8px",
+   "font": "Roboto, Lato, Ariel, sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "Power Storage / Power Conversi",
+   "bg": "rgb(0, 33, 105)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "8px",
+   "font": "Roboto, Lato, Ariel, sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "Data Centers Product",
+   "bg": "rgb(0, 33, 105)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "8px",
+   "font": "Roboto, Lato, Ariel, sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "Central Office / DC Power",
+   "bg": "rgb(0, 33, 105)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "8px",
+   "font": "Roboto, Lato, Ariel, sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "See All Cobra Products",
+   "bg": "rgb(0, 33, 105)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "8px",
+   "font": "Roboto, Lato, Ariel, sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "Do Not Sell or Share My Person",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 33, 105)",
+   "radius": "2px",
+   "font": "Roboto, Lato, Ariel, sans-serif",
+   "transform": "none"
+  }
+ ]
+}

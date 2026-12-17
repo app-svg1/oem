@@ -1,0 +1,202 @@
+{
+ "slug": "polyform",
+ "name": "Polyform",
+ "url": "https://polyformus.com/",
+ "status": 200,
+ "title": "Boat Fenders and Buoys | Polyform US",
+ "finalUrl": "https://polyformus.com/",
+ "themeColor": null,
+ "bodyBg": "rgb(255, 255, 255)",
+ "htmlBg": "rgba(0, 0, 0, 0)",
+ "headerBg": "rgba(0, 0, 0, 0)",
+ "bg": [
+  [
+   "rgb(249, 249, 249)",
+   228
+  ],
+  [
+   "rgb(41, 52, 98)",
+   48
+  ],
+  [
+   "rgba(255, 255, 255, 0.5)",
+   37
+  ],
+  [
+   "rgba(0, 0, 0, 0.55)",
+   26
+  ],
+  [
+   "rgb(74, 87, 119)",
+   4
+  ],
+  [
+   "rgba(61, 66, 70, 0.3)",
+   3
+  ],
+  [
+   "rgba(255, 255, 255, 0.9)",
+   2
+  ],
+  [
+   "rgb(61, 66, 70)",
+   2
+  ]
+ ],
+ "fg": [
+  [
+   "rgb(255, 255, 255)",
+   1005
+  ],
+  [
+   "rgb(35, 49, 84)",
+   221
+  ],
+  [
+   "rgba(255, 255, 255, 0.2)",
+   136
+  ],
+  [
+   "rgb(7, 7, 7)",
+   24
+  ],
+  [
+   "rgb(42, 43, 42)",
+   12
+  ]
+ ],
+ "fonts": [
+  [
+   "Roboto, sans-serif",
+   1398
+  ]
+ ],
+ "heads": [
+  {
+   "tag": "H1",
+   "text": "",
+   "font": "Roboto, sans-serif",
+   "weight": "700",
+   "transform": "uppercase",
+   "size": "28px",
+   "color": "rgb(35, 49, 84)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H2",
+   "text": "TRUSTED WORLDWIDE",
+   "font": "Roboto, sans-serif",
+   "weight": "700",
+   "transform": "none",
+   "size": "33.9304px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H2",
+   "text": "THE GLOBAL STANDARD",
+   "font": "Roboto, sans-serif",
+   "weight": "700",
+   "transform": "none",
+   "size": "33.9304px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H2",
+   "text": "BOAT FENDERS",
+   "font": "Roboto, sans-serif",
+   "weight": "700",
+   "transform": "none",
+   "size": "33.9304px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H2",
+   "text": "BOATING FENDERS",
+   "font": "Roboto, sans-serif",
+   "weight": "700",
+   "transform": "none",
+   "size": "33.9304px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H2",
+   "text": "RAFT SAFELY",
+   "font": "Roboto, sans-serif",
+   "weight": "700",
+   "transform": "none",
+   "size": "33.9304px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "normal"
+  }
+ ],
+ "buttons": [
+  {
+   "text": "Skip to content",
+   "bg": "rgb(82, 83, 82)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "font": "Roboto, sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "Gift Ideas",
+   "bg": "rgb(74, 87, 119)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "28px",
+   "font": "Roboto, sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "POLYFORM BUOYS",
+   "bg": "rgba(0, 0, 0, 0.55)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "font": "Roboto, sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "HTM-SERIES BOAT FENDERS",
+   "bg": "rgba(0, 0, 0, 0.55)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "font": "Roboto, sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "POLYFORM FENDERS",
+   "bg": "rgba(0, 0, 0, 0.55)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "font": "Roboto, sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "POLYFORM LD BUOYS",
+   "bg": "rgba(0, 0, 0, 0.55)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "font": "Roboto, sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "A-SERIES BUOYS",
+   "bg": "rgba(0, 0, 0, 0.55)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "font": "Roboto, sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "BOAT FENDERS",
+   "bg": "rgba(0, 0, 0, 0.55)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "font": "Roboto, sans-serif",
+   "transform": "none"
+  }
+ ]
+}

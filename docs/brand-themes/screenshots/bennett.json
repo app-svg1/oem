@@ -1,0 +1,190 @@
+{
+ "slug": "bennett",
+ "name": "Bennett",
+ "url": "https://bennetttrimtabs.com",
+ "status": 200,
+ "title": "Bennett Trim Tabs | Reliable Tab Systems for Boats of all Sizes",
+ "finalUrl": "https://bennetttrimtabs.com/",
+ "themeColor": null,
+ "bodyBg": "rgb(255, 255, 255)",
+ "htmlBg": "rgba(0, 0, 0, 0)",
+ "headerBg": "rgba(0, 0, 0, 0)",
+ "bg": [
+  [
+   "rgb(255, 255, 255)",
+   1120
+  ],
+  [
+   "rgb(34, 34, 34)",
+   428
+  ],
+  [
+   "rgb(0, 0, 0)",
+   213
+  ],
+  [
+   "rgb(0, 92, 151)",
+   38
+  ],
+  [
+   "rgb(105, 114, 125)",
+   12
+  ]
+ ],
+ "fg": [
+  [
+   "rgb(51, 51, 51)",
+   3591
+  ],
+  [
+   "rgb(105, 105, 105)",
+   223
+  ],
+  [
+   "rgb(238, 238, 238)",
+   130
+  ],
+  [
+   "rgb(217, 217, 217)",
+   57
+  ],
+  [
+   "rgb(255, 255, 255)",
+   53
+  ],
+  [
+   "rgb(0, 92, 151)",
+   17
+  ]
+ ],
+ "fonts": [
+  [
+   "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+   3721
+  ],
+  [
+   "\"Open Sans\"",
+   237
+  ],
+  [
+   "Raleway, sans-serif",
+   81
+  ],
+  [
+   "\"Open Sans\", Helvetica, Arial, sans-serif",
+   46
+  ]
+ ],
+ "heads": [
+  {
+   "tag": "H2",
+   "text": "The World Leader In Trim Tab Innovation, Quality And Service",
+   "font": "Raleway, sans-serif",
+   "weight": "700",
+   "transform": "none",
+   "size": "14px",
+   "color": "rgb(51, 51, 51)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H2",
+   "text": "Get Bennett On Board",
+   "font": "Raleway, sans-serif",
+   "weight": "700",
+   "transform": "none",
+   "size": "14px",
+   "color": "rgb(51, 51, 51)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H3",
+   "text": "BENNETT MARINE INC.",
+   "font": "Raleway, sans-serif",
+   "weight": "300",
+   "transform": "none",
+   "size": "12px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H3",
+   "text": "EXCEPTIONAL PRODUCTS",
+   "font": "Raleway, sans-serif",
+   "weight": "300",
+   "transform": "none",
+   "size": "12px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H3",
+   "text": "TECH HELP & SUPPORT",
+   "font": "Raleway, sans-serif",
+   "weight": "300",
+   "transform": "none",
+   "size": "12px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H3",
+   "text": "CONTACT INFO",
+   "font": "Raleway, sans-serif",
+   "weight": "300",
+   "transform": "none",
+   "size": "12px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "normal"
+  }
+ ],
+ "buttons": [
+  {
+   "text": "More videos",
+   "bg": "rgb(105, 114, 125)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "3px",
+   "font": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+   "transform": "none"
+  },
+  {
+   "text": "FIND A DEALER",
+   "bg": "rgb(105, 114, 125)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "3px",
+   "font": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+   "transform": "none"
+  },
+  {
+   "text": "Cookie Preference",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 92, 151)",
+   "radius": "25px",
+   "font": "\"Open Sans\", Helvetica, Arial, sans-serif",
+   "transform": "uppercase"
+  },
+  {
+   "text": "Reject All",
+   "bg": "rgb(0, 92, 151)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "25px",
+   "font": "\"Open Sans\", Helvetica, Arial, sans-serif",
+   "transform": "uppercase"
+  },
+  {
+   "text": "Accept All Cookies",
+   "bg": "rgb(0, 92, 151)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "25px",
+   "font": "\"Open Sans\", Helvetica, Arial, sans-serif",
+   "transform": "uppercase"
+  },
+  {
+   "text": "Home",
+   "bg": "rgb(52, 173, 255)",
+   "color": "rgb(238, 238, 238)",
+   "radius": "0px",
+   "font": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+   "transform": "capitalize"
+  }
+ ]
+}

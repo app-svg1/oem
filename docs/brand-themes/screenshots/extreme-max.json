@@ -1,0 +1,48 @@
+{
+ "slug": "extreme-max",
+ "name": "Extreme Max",
+ "url": "https://www.extrememax.com",
+ "status": 200,
+ "title": "Extreme Max\u00ae | Marine, Powersports & RV Accessories",
+ "finalUrl": "https://www.extrememax.com/",
+ "themeColor": null,
+ "bodyBg": "rgb(0, 0, 0)",
+ "htmlBg": "rgba(0, 0, 0, 0)",
+ "headerBg": "rgba(0, 0, 0, 0)",
+ "bg": [
+  [
+   "rgb(255, 255, 255)",
+   1607
+  ],
+  [
+   "rgb(238, 48, 48)",
+   142
+  ],
+  [
+   "rgb(18, 38, 53)",
+   30
+  ]
+ ],
+ "fg": [
+  [
+   "rgb(255, 255, 255)",
+   146
+  ],
+  [
+   "rgb(0, 0, 0)",
+   31
+  ]
+ ],
+ "fonts": [
+  [
+   "Oswald, sans-serif",
+   132
+  ],
+  [
+   "Arial, Helvetica, sans-serif",
+   45
+  ]
+ ],
+ "heads": [],
+ "buttons": []
+}

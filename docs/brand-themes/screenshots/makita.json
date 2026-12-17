@@ -1,0 +1,218 @@
+{
+ "slug": "makita",
+ "name": "Makita",
+ "url": "https://makitatools.com/",
+ "status": 200,
+ "title": "Makita U.S.A | Cordless and Corded Power Tools, Power Equipment, Pneumatics, Accessories",
+ "finalUrl": "https://makitatools.com/",
+ "themeColor": null,
+ "bodyBg": "rgb(255, 255, 255)",
+ "htmlBg": "rgba(0, 0, 0, 0)",
+ "headerBg": "rgb(0, 130, 144)",
+ "bg": [
+  [
+   "rgb(255, 255, 255)",
+   7350
+  ],
+  [
+   "rgba(0, 0, 0, 0.8)",
+   1843
+  ],
+  [
+   "rgba(0, 0, 0, 0.72)",
+   793
+  ],
+  [
+   "rgb(0, 130, 144)",
+   340
+  ],
+  [
+   "rgb(0, 0, 0)",
+   115
+  ],
+  [
+   "rgb(245, 245, 245)",
+   65
+  ],
+  [
+   "rgba(250, 250, 250, 0.95)",
+   59
+  ],
+  [
+   "rgb(239, 239, 239)",
+   1
+  ]
+ ],
+ "fg": [
+  [
+   "rgb(255, 255, 255)",
+   1446
+  ],
+  [
+   "rgb(0, 0, 0)",
+   327
+  ],
+  [
+   "rgb(0, 130, 144)",
+   49
+  ],
+  [
+   "rgb(42, 45, 47)",
+   22
+  ],
+  [
+   "rgba(0, 0, 0, 0)",
+   19
+  ]
+ ],
+ "fonts": [
+  [
+   "MakitaSans_SemiBold",
+   890
+  ],
+  [
+   "Arial, sans-serif",
+   323
+  ],
+  [
+   "MakitaSansCondensed_ExtraBold",
+   294
+  ],
+  [
+   "MakitaSans_Regular",
+   260
+  ],
+  [
+   "MakitaSans_ExtraBold",
+   76
+  ]
+ ],
+ "heads": [
+  {
+   "tag": "H1",
+   "text": "HOLIDAY DEALS SAVINGS ARE HERE",
+   "font": "MakitaSans_ExtraBold",
+   "weight": "400",
+   "transform": "uppercase",
+   "size": "20.5714px",
+   "color": "rgb(42, 45, 47)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H1",
+   "text": "MORE WAYS TO BUILD YOUR MAKTRAK\u00ae SYSTEM",
+   "font": "MakitaSansCondensed_ExtraBold",
+   "weight": "400",
+   "transform": "uppercase",
+   "size": "37.6px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "2px"
+  },
+  {
+   "tag": "H1",
+   "text": "UP TO 580 IN LBS. MAX TORQUE",
+   "font": "MakitaSansCondensed_ExtraBold",
+   "weight": "400",
+   "transform": "uppercase",
+   "size": "46px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "2px"
+  },
+  {
+   "tag": "H1",
+   "text": "UP TO 300 FT. LBS. NUT-BUSTING TORQUE",
+   "font": "MakitaSansCondensed_ExtraBold",
+   "weight": "400",
+   "transform": "uppercase",
+   "size": "46px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "2px"
+  },
+  {
+   "tag": "H1",
+   "text": "LASTS UP TO 100X LONGER THAN STANDARD IMPACT BITS",
+   "font": "MakitaSansCondensed_ExtraBold",
+   "weight": "400",
+   "transform": "uppercase",
+   "size": "37.6px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "2px"
+  },
+  {
+   "tag": "H1",
+   "text": "ENGINEERED TO WITHSTAND THE HARDEST HITTING IMPACT DRIVERS",
+   "font": "MakitaSansCondensed_ExtraBold",
+   "weight": "400",
+   "transform": "uppercase",
+   "size": "37.6px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "2px"
+  }
+ ],
+ "buttons": [
+  {
+   "text": "Previous",
+   "bg": "rgb(0, 130, 144)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "0px",
+   "font": "\"Font Awesome 6 Free\"",
+   "transform": "none"
+  },
+  {
+   "text": "Learn More About Introducing t",
+   "bg": "rgb(0, 130, 144)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "font": "MakitaSans_SemiBold",
+   "transform": "uppercase"
+  },
+  {
+   "text": "Learn More About XPH17Z: 18V L",
+   "bg": "rgb(0, 130, 144)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "font": "MakitaSans_SemiBold",
+   "transform": "uppercase"
+  },
+  {
+   "text": "Learn More About XWT20Z: 18V L",
+   "bg": "rgb(0, 130, 144)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "font": "MakitaSans_SemiBold",
+   "transform": "uppercase"
+  },
+  {
+   "text": "Learn More About",
+   "bg": "rgb(0, 130, 144)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "font": "MakitaSans_SemiBold",
+   "transform": "uppercase"
+  },
+  {
+   "text": "Learn More About",
+   "bg": "rgb(0, 130, 144)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "font": "MakitaSans_SemiBold",
+   "transform": "uppercase"
+  },
+  {
+   "text": "Right",
+   "bg": "rgb(0, 130, 144)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "0px",
+   "font": "\"Font Awesome 6 Free\"",
+   "transform": "none"
+  },
+  {
+   "text": "T-90227 MAKTRAK\u00ae Rolling Tool ",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "font": "Arial, sans-serif",
+   "transform": "none"
+  }
+ ]
+}

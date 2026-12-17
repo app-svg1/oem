@@ -1,0 +1,144 @@
+{
+ "slug": "south-wind-designs",
+ "name": "South Wind Designs",
+ "url": "https://sowinddesigns.com/",
+ "status": 200,
+ "title": "Welcome to South Wind Designs - Keeping Your Boat \"Ship Shape\"",
+ "finalUrl": "https://sowinddesigns.com/",
+ "themeColor": null,
+ "bodyBg": "rgb(255, 255, 255)",
+ "htmlBg": "rgba(0, 0, 0, 0)",
+ "headerBg": "rgb(255, 255, 255)",
+ "bg": [
+  [
+   "rgb(90, 90, 90)",
+   1545
+  ],
+  [
+   "rgb(255, 255, 255)",
+   822
+  ],
+  [
+   "rgb(140, 198, 63)",
+   192
+  ],
+  [
+   "rgb(51, 51, 51)",
+   32
+  ],
+  [
+   "rgb(203, 8, 38)",
+   5
+  ]
+ ],
+ "fg": [
+  [
+   "rgb(255, 255, 255)",
+   798
+  ],
+  [
+   "rgb(140, 198, 63)",
+   82
+  ],
+  [
+   "rgb(65, 65, 65)",
+   27
+  ],
+  [
+   "rgb(51, 122, 183)",
+   24
+  ],
+  [
+   "rgb(90, 90, 90)",
+   17
+  ],
+  [
+   "rgb(254, 254, 254)",
+   7
+  ]
+ ],
+ "fonts": [
+  [
+   "\"Open Sans\", sans-serif",
+   955
+  ]
+ ],
+ "heads": [
+  {
+   "tag": "H2",
+   "text": "Featured Products",
+   "font": "\"Open Sans\", sans-serif",
+   "weight": "700",
+   "transform": "uppercase",
+   "size": "30px",
+   "color": "rgb(90, 90, 90)",
+   "spacing": "normal"
+  }
+ ],
+ "buttons": [
+  {
+   "text": "Quick View",
+   "bg": "rgb(51, 51, 51)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "25px",
+   "font": "\"Open Sans\", sans-serif",
+   "transform": "uppercase"
+  },
+  {
+   "text": "Select Options",
+   "bg": "rgb(90, 90, 90)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "font": "\"Open Sans\", sans-serif",
+   "transform": "uppercase"
+  },
+  {
+   "text": "Quick View",
+   "bg": "rgb(51, 51, 51)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "25px",
+   "font": "\"Open Sans\", sans-serif",
+   "transform": "uppercase"
+  },
+  {
+   "text": "Select Options",
+   "bg": "rgb(90, 90, 90)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "font": "\"Open Sans\", sans-serif",
+   "transform": "uppercase"
+  },
+  {
+   "text": "Quick View",
+   "bg": "rgb(51, 51, 51)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "25px",
+   "font": "\"Open Sans\", sans-serif",
+   "transform": "uppercase"
+  },
+  {
+   "text": "Select Options",
+   "bg": "rgb(90, 90, 90)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "font": "\"Open Sans\", sans-serif",
+   "transform": "uppercase"
+  },
+  {
+   "text": "Quick View",
+   "bg": "rgb(51, 51, 51)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "25px",
+   "font": "\"Open Sans\", sans-serif",
+   "transform": "uppercase"
+  },
+  {
+   "text": "Select Options",
+   "bg": "rgb(90, 90, 90)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "font": "\"Open Sans\", sans-serif",
+   "transform": "uppercase"
+  }
+ ]
+}

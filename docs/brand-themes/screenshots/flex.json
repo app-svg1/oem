@@ -1,0 +1,138 @@
+{
+ "slug": "flex",
+ "name": "FLEX",
+ "url": "https://www.flex-tools.com/en-gb/",
+ "status": 200,
+ "title": "Power tools for professional craftsmen | FLEX - FLEX Power Tools",
+ "finalUrl": "https://www.flex-tools.com/en-gb",
+ "themeColor": "#ffffff",
+ "bodyBg": "rgb(255, 255, 255)",
+ "htmlBg": "rgba(0, 0, 0, 0)",
+ "headerBg": "rgb(255, 255, 255)",
+ "bg": [
+  [
+   "rgb(255, 255, 255)",
+   1141
+  ],
+  [
+   "rgb(0, 0, 0)",
+   1115
+  ],
+  [
+   "rgb(227, 6, 19)",
+   961
+  ]
+ ],
+ "fg": [
+  [
+   "rgb(0, 0, 0)",
+   494
+  ],
+  [
+   "rgb(255, 255, 255)",
+   88
+  ]
+ ],
+ "fonts": [
+  [
+   "\"Avenir Next\", -apple-system, system-ui, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\"",
+   582
+  ]
+ ],
+ "heads": [
+  {
+   "tag": "H2",
+   "text": "FLEX power tools",
+   "font": "\"Avenir Next\", -apple-system, system-ui, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\"",
+   "weight": "700",
+   "transform": "none",
+   "size": "30.6939px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H1",
+   "text": "this is proformance",
+   "font": "\"Avenir Next\", -apple-system, system-ui, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\"",
+   "weight": "700",
+   "transform": "none",
+   "size": "74.5143px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H2",
+   "text": "No matter what the job is \u2013 we are there to help you!",
+   "font": "\"Avenir Next\", -apple-system, system-ui, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\"",
+   "weight": "700",
+   "transform": "none",
+   "size": "36.4326px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H3",
+   "text": "Building & renovation",
+   "font": "\"Avenir Next\", -apple-system, system-ui, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\"",
+   "weight": "700",
+   "transform": "none",
+   "size": "17.4775px",
+   "color": "rgb(0, 0, 0)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H3",
+   "text": "Metalworking",
+   "font": "\"Avenir Next\", -apple-system, system-ui, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\"",
+   "weight": "700",
+   "transform": "none",
+   "size": "17.4775px",
+   "color": "rgb(0, 0, 0)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H3",
+   "text": "Automotive",
+   "font": "\"Avenir Next\", -apple-system, system-ui, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\"",
+   "weight": "700",
+   "transform": "none",
+   "size": "17.4775px",
+   "color": "rgb(0, 0, 0)",
+   "spacing": "normal"
+  }
+ ],
+ "buttons": [
+  {
+   "text": "Building & renovation",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "font": "\"Avenir Next\", -apple-system, system-ui, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\"",
+   "transform": "none"
+  },
+  {
+   "text": "Metalworking",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "font": "\"Avenir Next\", -apple-system, system-ui, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\"",
+   "transform": "none"
+  },
+  {
+   "text": "Automotive",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "font": "\"Avenir Next\", -apple-system, system-ui, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\"",
+   "transform": "none"
+  },
+  {
+   "text": "Stone finishing",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "font": "\"Avenir Next\", -apple-system, system-ui, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\"",
+   "transform": "none"
+  }
+ ]
+}

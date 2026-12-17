@@ -1,0 +1,198 @@
+{
+ "slug": "kent",
+ "name": "Kent",
+ "url": "https://www.kentsafetyproducts.com",
+ "status": 200,
+ "title": "Kent Safety Products | Industry Leading USCG Approved PFDs",
+ "finalUrl": "https://www.kentsafetyproducts.com/",
+ "themeColor": "#0065bd",
+ "bodyBg": "rgb(255, 255, 255)",
+ "htmlBg": "rgb(255, 255, 255)",
+ "headerBg": "rgb(0, 101, 189)",
+ "bg": [
+  [
+   "rgb(15, 15, 15)",
+   992
+  ],
+  [
+   "rgb(229, 229, 229)",
+   325
+  ],
+  [
+   "rgb(0, 101, 189)",
+   184
+  ],
+  [
+   "rgb(255, 255, 255)",
+   159
+  ]
+ ],
+ "fg": [
+  [
+   "rgb(0, 0, 0)",
+   2276
+  ],
+  [
+   "rgb(255, 255, 255)",
+   746
+  ],
+  [
+   "rgb(105, 105, 105)",
+   515
+  ],
+  [
+   "rgb(26, 26, 26)",
+   26
+  ],
+  [
+   "rgb(56, 96, 190)",
+   14
+  ]
+ ],
+ "fonts": [
+  [
+   "\"Archivo Narrow\", sans-serif",
+   2968
+  ],
+  [
+   "\"Helvetica Now\", Helvetica, Arial, sans-serif",
+   577
+  ],
+  [
+   "system-ui, -apple-system, \"Segoe UI\", sans-serif",
+   26
+  ],
+  [
+   "Arial",
+   6
+  ]
+ ],
+ "heads": [
+  {
+   "tag": "H1",
+   "text": "Kent Safety Products",
+   "font": "\"Archivo Narrow\", sans-serif",
+   "weight": "600",
+   "transform": "uppercase",
+   "size": "30px",
+   "color": "rgb(0, 0, 0)",
+   "spacing": "0.75px"
+  },
+  {
+   "tag": "H2",
+   "text": "When Work Matters",
+   "font": "\"Archivo Narrow\", sans-serif",
+   "weight": "600",
+   "transform": "uppercase",
+   "size": "80px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "2px"
+  },
+  {
+   "tag": "H2",
+   "text": "Inflatable Life Jackets",
+   "font": "\"Archivo Narrow\", sans-serif",
+   "weight": "600",
+   "transform": "uppercase",
+   "size": "80px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "2px"
+  },
+  {
+   "tag": "H2",
+   "text": "Shop by Industry",
+   "font": "\"Archivo Narrow\", sans-serif",
+   "weight": "600",
+   "transform": "uppercase",
+   "size": "32px",
+   "color": "rgb(0, 0, 0)",
+   "spacing": "0.8px"
+  },
+  {
+   "tag": "H2",
+   "text": "Mesh Deluxe Vest",
+   "font": "\"Archivo Narrow\", sans-serif",
+   "weight": "600",
+   "transform": "uppercase",
+   "size": "32px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "0.8px"
+  },
+  {
+   "tag": "H2",
+   "text": "A-33 All Clear Work Vest",
+   "font": "\"Archivo Narrow\", sans-serif",
+   "weight": "600",
+   "transform": "uppercase",
+   "size": "32px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "0.8px"
+  }
+ ],
+ "buttons": [
+  {
+   "text": "Inflatable Life Jackets",
+   "bg": "rgb(0, 101, 189)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "font": "\"Archivo Narrow\", sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "Life Jackets",
+   "bg": "rgb(0, 101, 189)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "font": "\"Archivo Narrow\", sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "Work Vests",
+   "bg": "rgb(0, 101, 189)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "font": "\"Archivo Narrow\", sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "Type I Vests",
+   "bg": "rgb(0, 101, 189)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "font": "\"Archivo Narrow\", sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "Flotation Jackets",
+   "bg": "rgb(0, 101, 189)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "font": "\"Archivo Narrow\", sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "Immersion Suits",
+   "bg": "rgb(0, 101, 189)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "font": "\"Archivo Narrow\", sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "Accessories",
+   "bg": "rgb(0, 101, 189)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "font": "\"Archivo Narrow\", sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "Commercial Fishing",
+   "bg": "rgb(0, 101, 189)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "font": "\"Archivo Narrow\", sans-serif",
+   "transform": "none"
+  }
+ ]
+}

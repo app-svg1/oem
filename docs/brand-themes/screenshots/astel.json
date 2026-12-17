@@ -1,0 +1,166 @@
+{
+ "slug": "astel",
+ "name": "Astel",
+ "url": "https://www.astel-usa.com",
+ "status": 200,
+ "title": "Astel USA - Underwater Pool & Marine LED Lights",
+ "finalUrl": "https://www.astel-usa.com/",
+ "themeColor": "",
+ "bodyBg": "rgb(255, 255, 255)",
+ "htmlBg": "rgba(0, 0, 0, 0)",
+ "headerBg": "rgba(0, 0, 0, 0)",
+ "bg": [
+  [
+   "rgb(255, 255, 255)",
+   1848
+  ],
+  [
+   "rgb(0, 0, 0)",
+   1279
+  ],
+  [
+   "rgba(0, 0, 0, 0.1)",
+   604
+  ],
+  [
+   "rgb(1, 1, 1)",
+   6
+  ]
+ ],
+ "fg": [
+  [
+   "rgb(255, 255, 255)",
+   544
+  ],
+  [
+   "rgb(0, 164, 78)",
+   133
+  ],
+  [
+   "rgb(32, 32, 32)",
+   104
+  ],
+  [
+   "rgb(0, 0, 0)",
+   82
+  ],
+  [
+   "rgba(0, 0, 0, 0.75)",
+   63
+  ],
+  [
+   "rgba(255, 255, 255, 0.75)",
+   48
+  ]
+ ],
+ "fonts": [
+  [
+   "Assistant, sans-serif",
+   1025
+  ]
+ ],
+ "heads": [
+  {
+   "tag": "H1",
+   "text": "",
+   "font": "Assistant, sans-serif",
+   "weight": "400",
+   "transform": "none",
+   "size": "40px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "0.6px"
+  },
+  {
+   "tag": "H2",
+   "text": "Underwater LED Lighting",
+   "font": "Assistant, sans-serif",
+   "weight": "400",
+   "transform": "none",
+   "size": "24px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "0.6px"
+  },
+  {
+   "tag": "H2",
+   "text": "Two shows. A brighter view underwater.",
+   "font": "Assistant, sans-serif",
+   "weight": "400",
+   "transform": "none",
+   "size": "42px",
+   "color": "rgb(0, 0, 0)",
+   "spacing": "0.6px"
+  },
+  {
+   "tag": "H3",
+   "text": "IBEX 2026",
+   "font": "Assistant, sans-serif",
+   "weight": "400",
+   "transform": "none",
+   "size": "30px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "0.6px"
+  },
+  {
+   "tag": "H3",
+   "text": "WWA Show 2026",
+   "font": "Assistant, sans-serif",
+   "weight": "400",
+   "transform": "none",
+   "size": "30px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "0.6px"
+  },
+  {
+   "tag": "H2",
+   "text": "Latest Products",
+   "font": "Assistant, sans-serif",
+   "weight": "400",
+   "transform": "none",
+   "size": "40px",
+   "color": "rgb(0, 0, 0)",
+   "spacing": "0.6px"
+  }
+ ],
+ "buttons": [
+  {
+   "text": "Skip to content",
+   "bg": "rgb(1, 1, 1)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "font": "Assistant, sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "Shop",
+   "bg": "rgb(0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "font": "Assistant, sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "Contact Us",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(18, 18, 18)",
+   "radius": "0px",
+   "font": "Assistant, sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "Find us at IBEX \u2192",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(34, 34, 34)",
+   "radius": "4px",
+   "font": "Assistant, sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "Schedule a WWA meeting \u2192",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(34, 34, 34)",
+   "radius": "4px",
+   "font": "Assistant, sans-serif",
+   "transform": "none"
+  }
+ ]
+}

@@ -1,0 +1,166 @@
+{
+ "slug": "abyss-battery",
+ "name": "Abyss Battery",
+ "url": "https://www.abyssbattery.com",
+ "status": 200,
+ "title": "Lithium Marine Batteries, Chargers & Power Systems | ABYSS BATTERY\u00ae",
+ "finalUrl": "https://www.abyssbattery.com/",
+ "themeColor": "#0D1AAA",
+ "bodyBg": "rgba(0, 0, 0, 0)",
+ "htmlBg": "rgb(238, 241, 252)",
+ "headerBg": "rgb(255, 255, 255)",
+ "bg": [
+  [
+   "rgb(7, 11, 24)",
+   2390
+  ],
+  [
+   "rgba(20, 20, 20, 0.6)",
+   1296
+  ],
+  [
+   "rgb(28, 34, 53)",
+   1037
+  ],
+  [
+   "rgb(0, 0, 0)",
+   437
+  ],
+  [
+   "rgb(255, 255, 255)",
+   352
+  ],
+  [
+   "rgb(231, 229, 229)",
+   44
+  ],
+  [
+   "rgb(16, 30, 190)",
+   27
+  ]
+ ],
+ "fg": [
+  [
+   "rgb(255, 255, 255)",
+   1037
+  ],
+  [
+   "rgb(7, 11, 24)",
+   153
+  ],
+  [
+   "rgb(28, 34, 53)",
+   95
+  ],
+  [
+   "rgb(0, 0, 0)",
+   15
+  ]
+ ],
+ "fonts": [
+  [
+   "Inter",
+   744
+  ],
+  [
+   "Roboto, Arial, \"Helvetica Neue\", Helvetica, sans-serif",
+   289
+  ],
+  [
+   "Ethnocentric",
+   216
+  ],
+  [
+   "ethnocentric, Helvetica, Arial, sans-serif",
+   51
+  ]
+ ],
+ "heads": [
+  {
+   "tag": "H1",
+   "text": "For Serious Marine Power",
+   "font": "Ethnocentric",
+   "weight": "700",
+   "transform": "none",
+   "size": "95.84px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H2",
+   "text": "Shop Collections",
+   "font": "Ethnocentric",
+   "weight": "700",
+   "transform": "uppercase",
+   "size": "32px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H2",
+   "text": "POWER YOUR PURSUIT\u2122",
+   "font": "Ethnocentric",
+   "weight": "700",
+   "transform": "none",
+   "size": "32px",
+   "color": "rgb(28, 34, 53)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H3",
+   "text": "ABYSS (\u0112-bis) comes from the Greek word ABYSSOS",
+   "font": "Inter",
+   "weight": "400",
+   "transform": "none",
+   "size": "16px",
+   "color": "rgb(28, 34, 53)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H3",
+   "text": "ABYSS\u00ae Deep-Drop Electric Fishing Reel Battery",
+   "font": "Inter",
+   "weight": "800",
+   "transform": "none",
+   "size": "18px",
+   "color": "rgb(28, 34, 53)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H3",
+   "text": "SEAL\u2122 36V 105Ah Trolling Motor Battery",
+   "font": "Inter",
+   "weight": "800",
+   "transform": "none",
+   "size": "18px",
+   "color": "rgb(28, 34, 53)",
+   "spacing": "normal"
+  }
+ ],
+ "buttons": [
+  {
+   "text": "Skip Navigation",
+   "bg": "rgb(7, 11, 24)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "font": "Inter",
+   "transform": "uppercase"
+  },
+  {
+   "text": "Shop Batteries",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(7, 11, 24)",
+   "radius": "0px",
+   "font": "Inter",
+   "transform": "uppercase"
+  },
+  {
+   "text": "SEND THE GUIDE",
+   "bg": "rgb(16, 30, 190)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "24px",
+   "font": "ethnocentric, Helvetica, Arial, sans-serif",
+   "transform": "none"
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "slug": "epifanes",
+ "name": "Epifanes",
+ "url": "https://www.epifanes.com/",
+ "status": 200,
+ "title": "Welcome to Epifanes",
+ "finalUrl": "https://www.epifanes.com/introduction",
+ "themeColor": null,
+ "bodyBg": "rgb(0, 0, 0)",
+ "htmlBg": "rgba(0, 0, 0, 0)",
+ "headerBg": null,
+ "bg": [
+  [
+   "rgb(0, 0, 0)",
+   553
+  ],
+  [
+   "rgb(17, 17, 17)",
+   357
+  ]
+ ],
+ "fg": [
+  [
+   "rgb(255, 255, 255)",
+   697
+  ],
+  [
+   "rgb(2, 117, 216)",
+   9
+  ],
+  [
+   "rgb(102, 102, 102)",
+   5
+  ],
+  [
+   "rgb(51, 51, 51)",
+   4
+  ]
+ ],
+ "fonts": [
+  [
+   "Roboto, sans-serif",
+   715
+  ]
+ ],
+ "heads": [],
+ "buttons": []
+}

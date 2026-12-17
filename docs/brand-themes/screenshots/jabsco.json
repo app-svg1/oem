@@ -1,0 +1,150 @@
+{
+ "slug": "jabsco",
+ "name": "Jabsco",
+ "url": "https://www.xylem.com/en-us/brand/jabsco/",
+ "status": 200,
+ "title": "Jabsco | Xylem US",
+ "finalUrl": "https://www.xylem.com/en-us/brand/jabsco/",
+ "themeColor": null,
+ "bodyBg": "rgb(255, 255, 255)",
+ "htmlBg": "rgba(0, 0, 0, 0)",
+ "headerBg": "oklch(0.5508 0.107553 228.165)",
+ "bg": [
+  [
+   "rgb(255, 255, 255)",
+   2147
+  ],
+  [
+   "oklch(0.3388 0.0647311 225.896)",
+   838
+  ],
+  [
+   "oklch(0.5508 0.107553 228.165)",
+   345
+  ],
+  [
+   "rgb(0, 133, 173)",
+   44
+  ]
+ ],
+ "fg": [
+  [
+   "oklch(0.3388 0.0647311 225.896)",
+   1991
+  ],
+  [
+   "rgb(255, 255, 255)",
+   779
+  ],
+  [
+   "rgb(105, 105, 105)",
+   365
+  ],
+  [
+   "rgb(0, 133, 173)",
+   193
+  ],
+  [
+   "oklch(0.5508 0.107553 228.165)",
+   39
+  ],
+  [
+   "rgb(115, 119, 124)",
+   30
+  ]
+ ],
+ "fonts": [
+  [
+   "\"Roboto Flex\", Inter, \"Helvetica Neue\", Arial, \"Nimbus Sans\", Arial, sans-serif",
+   3397
+  ]
+ ],
+ "heads": [
+  {
+   "tag": "H1",
+   "text": "Reliability. When you need it most.",
+   "font": "\"Roboto Flex\", Inter, \"Helvetica Neue\", Arial, \"Nimbus Sans\", Arial, sans-serif",
+   "weight": "400",
+   "transform": "none",
+   "size": "56px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H3",
+   "text": "Featured Products",
+   "font": "\"Roboto Flex\", Inter, \"Helvetica Neue\", Arial, \"Nimbus Sans\", Arial, sans-serif",
+   "weight": "400",
+   "transform": "none",
+   "size": "32px",
+   "color": "oklch(0.5508 0.107553 228.165)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H2",
+   "text": "PureFlo 21 Single Use",
+   "font": "\"Roboto Flex\", Inter, \"Helvetica Neue\", Arial, \"Nimbus Sans\", Arial, sans-serif",
+   "weight": "500",
+   "transform": "none",
+   "size": "24px",
+   "color": "rgb(0, 133, 173)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H2",
+   "text": "Quiet Flush E2 marine toilet",
+   "font": "\"Roboto Flex\", Inter, \"Helvetica Neue\", Arial, \"Nimbus Sans\", Arial, sans-serif",
+   "weight": "500",
+   "transform": "none",
+   "size": "24px",
+   "color": "rgb(0, 133, 173)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H2",
+   "text": "22890 Bronze Pump Head Kit",
+   "font": "\"Roboto Flex\", Inter, \"Helvetica Neue\", Arial, \"Nimbus Sans\", Arial, sans-serif",
+   "weight": "500",
+   "transform": "none",
+   "size": "24px",
+   "color": "rgb(0, 133, 173)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H3",
+   "text": "Markets & Applications",
+   "font": "\"Roboto Flex\", Inter, \"Helvetica Neue\", Arial, \"Nimbus Sans\", Arial, sans-serif",
+   "weight": "400",
+   "transform": "none",
+   "size": "32px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "normal"
+  }
+ ],
+ "buttons": [
+  {
+   "text": "Do Not Sell or Share My Person",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 133, 173)",
+   "radius": "2px",
+   "font": "\"Roboto Flex\", Inter, \"Helvetica Neue\", Arial, \"Nimbus Sans\", Arial, sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "Reject All",
+   "bg": "rgb(0, 133, 173)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "2px",
+   "font": "\"Roboto Flex\", Inter, \"Helvetica Neue\", Arial, \"Nimbus Sans\", Arial, sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "Accept Cookies",
+   "bg": "rgb(0, 133, 173)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "2px",
+   "font": "\"Roboto Flex\", Inter, \"Helvetica Neue\", Arial, \"Nimbus Sans\", Arial, sans-serif",
+   "transform": "none"
+  }
+ ]
+}

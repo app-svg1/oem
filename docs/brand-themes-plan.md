@@ -86,7 +86,13 @@ On 2026-12-17 each brand's `website` from `content/brands.json` was opened in he
 - **65 sites were read.** Pumps from Rule and Jabsco show Xylem's site, and Fusion and JL Audio show Garmin's pages, because those are the brands' listed websites.
 - **12 sites blocked the automated visit** (HTTP 403, 502 or 520): Bombora Gear, Dock Edge+, EZ-Steer, HMG, Intellisteer, Kenwood, Martyr, Octopus, Ritchie, Rocna, Titan Marine Products and Trollmaster. For 8 of them the colours come from the logo file already in `public/brands/`. For Bombora Gear, Kenwood, Ritchie and Rocna (white logo or none) there is no theme; they keep the default look until someone opens their site in a normal browser and fills it in.
 - "approx." means the colour was read from the screenshot, not from the page's styles (Lenco's teal, Mustang's red, Turning Point's blue).
-- Screenshots were not committed: they are the makers' pages and the repo is public. To re-check a brand, run the script in **Appendix** and look at its screenshots.
+- **Screenshots are in `docs/brand-themes/`:**
+  - `contact-sheet-1.jpg` to `contact-sheet-8.jpg` show all 65 sites at a glance, labelled by slug.
+  - `screenshots/<slug>.jpg` is each site's first screen at 1440×900, and `<slug>-2.jpg` is one screen further down.
+  - `screenshots/<slug>.json` holds the style readings: colours by area, text colours, fonts, headings and buttons.
+  - Blocked sites have none.
+  - They are for reference only: never put them on the site.
+- To re-check a brand, run the script in **Appendix**.
 
 ## Theme table (all 77 makers, most products first)
 

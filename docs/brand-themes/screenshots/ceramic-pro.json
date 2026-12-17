@@ -1,0 +1,186 @@
+{
+ "slug": "ceramic-pro",
+ "name": "Ceramic Pro",
+ "url": "https://ceramicpro.com/",
+ "status": 200,
+ "title": "Ceramic Pro - The Global Leader in Nanoceramic Surface Protection",
+ "finalUrl": "https://ceramicpro.com/",
+ "themeColor": null,
+ "bodyBg": "rgb(255, 255, 255)",
+ "htmlBg": "rgb(255, 255, 255)",
+ "headerBg": "rgba(0, 0, 0, 0)",
+ "bg": [
+  [
+   "rgb(248, 248, 248)",
+   1033
+  ],
+  [
+   "rgb(255, 255, 255)",
+   86
+  ],
+  [
+   "rgb(233, 29, 143)",
+   38
+  ]
+ ],
+ "fg": [
+  [
+   "rgb(255, 255, 255)",
+   229
+  ],
+  [
+   "rgb(84, 89, 95)",
+   82
+  ],
+  [
+   "rgb(0, 0, 0)",
+   46
+  ],
+  [
+   "rgb(251, 251, 251)",
+   21
+  ],
+  [
+   "rgb(233, 29, 143)",
+   8
+  ]
+ ],
+ "fonts": [
+  [
+   "Montserrat, sans-serif",
+   365
+  ],
+  [
+   "Archivo, sans-serif",
+   21
+  ]
+ ],
+ "heads": [
+  {
+   "tag": "H2",
+   "text": "COMPLETE",
+   "font": "Montserrat, sans-serif",
+   "weight": "900",
+   "transform": "none",
+   "size": "46px",
+   "color": "rgb(233, 29, 143)",
+   "spacing": "-0.75px"
+  },
+  {
+   "tag": "H1",
+   "text": "Automotive Protection",
+   "font": "Archivo, sans-serif",
+   "weight": "900",
+   "transform": "uppercase",
+   "size": "57px",
+   "color": "rgb(251, 251, 251)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H3",
+   "text": "Try the Elite Dealer Visualizer",
+   "font": "Montserrat, sans-serif",
+   "weight": "700",
+   "transform": "none",
+   "size": "40px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H3",
+   "text": "SHIFT Color PPF",
+   "font": "Montserrat, sans-serif",
+   "weight": "700",
+   "transform": "none",
+   "size": "40px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H3",
+   "text": "Take Our Quiz",
+   "font": "Montserrat, sans-serif",
+   "weight": "700",
+   "transform": "none",
+   "size": "40px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H3",
+   "text": "Ceramic X Window Tint",
+   "font": "Montserrat, sans-serif",
+   "weight": "700",
+   "transform": "none",
+   "size": "40px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "normal"
+  }
+ ],
+ "buttons": [
+  {
+   "text": "Get a free quote",
+   "bg": "rgb(233, 29, 143)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "font": "Montserrat, sans-serif",
+   "transform": "uppercase"
+  },
+  {
+   "text": "Find an Elite Dealer",
+   "bg": "rgb(233, 29, 143)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "font": "Montserrat, sans-serif",
+   "transform": "uppercase"
+  },
+  {
+   "text": "Learn More",
+   "bg": "rgb(233, 29, 143)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "font": "Montserrat, sans-serif",
+   "transform": "uppercase"
+  },
+  {
+   "text": "Learn More",
+   "bg": "rgb(233, 29, 143)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "font": "Montserrat, sans-serif",
+   "transform": "uppercase"
+  },
+  {
+   "text": "Take Our Quiz",
+   "bg": "rgb(233, 29, 143)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "font": "Montserrat, sans-serif",
+   "transform": "uppercase"
+  },
+  {
+   "text": "Learn More",
+   "bg": "rgb(233, 29, 143)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "font": "Montserrat, sans-serif",
+   "transform": "uppercase"
+  },
+  {
+   "text": "Learn More",
+   "bg": "rgb(233, 29, 143)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "font": "Montserrat, sans-serif",
+   "transform": "uppercase"
+  },
+  {
+   "text": "Learn More",
+   "bg": "rgb(233, 29, 143)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "font": "Montserrat, sans-serif",
+   "transform": "uppercase"
+  }
+ ]
+}

@@ -1,0 +1,178 @@
+{
+ "slug": "lenco-marine",
+ "name": "Lenco Marine",
+ "url": "https://lencomarine.navico.com/",
+ "status": 200,
+ "title": "Lenco Marine: Market-leading Controls for Powerboating",
+ "finalUrl": "https://lencomarine.navico.com/",
+ "themeColor": null,
+ "bodyBg": "rgba(0, 0, 0, 0)",
+ "htmlBg": "rgba(0, 0, 0, 0)",
+ "headerBg": "rgba(0, 0, 0, 0)",
+ "bg": [
+  [
+   "rgba(0, 0, 0, 0.6)",
+   1296
+  ],
+  [
+   "rgb(16, 16, 16)",
+   1210
+  ],
+  [
+   "rgb(20, 17, 29)",
+   189
+  ],
+  [
+   "rgb(0, 0, 0)",
+   87
+  ],
+  [
+   "rgb(255, 255, 255)",
+   52
+  ],
+  [
+   "rgb(2, 106, 254)",
+   16
+  ]
+ ],
+ "fg": [
+  [
+   "rgb(255, 255, 255)",
+   764
+  ],
+  [
+   "rgb(0, 0, 5)",
+   178
+  ],
+  [
+   "rgb(248, 248, 248)",
+   115
+  ],
+  [
+   "rgb(3, 27, 32)",
+   19
+  ],
+  [
+   "rgb(84, 207, 199)",
+   13
+  ],
+  [
+   "rgb(0, 0, 0)",
+   10
+  ]
+ ],
+ "fonts": [
+  [
+   "Montserrat, sans-serif",
+   635
+  ],
+  [
+   "\"PT Sans\", sans-serif",
+   464
+  ]
+ ],
+ "heads": [
+  {
+   "tag": "H1",
+   "text": "It's time to take control.",
+   "font": "\"PT Sans\", sans-serif",
+   "weight": "700",
+   "transform": "none",
+   "size": "58px",
+   "color": "rgb(0, 0, 5)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H2",
+   "text": "Nothing Comes Close.",
+   "font": "\"PT Sans\", sans-serif",
+   "weight": "700",
+   "transform": "none",
+   "size": "38px",
+   "color": "rgb(0, 0, 5)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H2",
+   "text": "What we do",
+   "font": "\"PT Sans\", sans-serif",
+   "weight": "700",
+   "transform": "none",
+   "size": "38px",
+   "color": "rgb(0, 0, 5)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H2",
+   "text": "Trim",
+   "font": "\"PT Sans\", sans-serif",
+   "weight": "700",
+   "transform": "none",
+   "size": "28px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H2",
+   "text": "Surf",
+   "font": "\"PT Sans\", sans-serif",
+   "weight": "700",
+   "transform": "none",
+   "size": "28px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H2",
+   "text": "Controls & Switches",
+   "font": "\"PT Sans\", sans-serif",
+   "weight": "700",
+   "transform": "none",
+   "size": "28px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "normal"
+  }
+ ],
+ "buttons": [
+  {
+   "text": "Skip to main content",
+   "bg": "rgb(16, 16, 16)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "font": "\"PT Sans\", sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "Learn more",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "font": "\"PT Sans\", sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "Customize",
+   "bg": "rgb(20, 17, 29)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "2px",
+   "font": "Montserrat, sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "Reject Optional Cookies",
+   "bg": "rgb(2, 106, 254)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "2px",
+   "font": "Montserrat, sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "Accept Optional Cookies",
+   "bg": "rgb(2, 106, 254)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "2px",
+   "font": "Montserrat, sans-serif",
+   "transform": "none"
+  }
+ ]
+}

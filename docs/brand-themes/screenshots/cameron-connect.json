@@ -1,0 +1,137 @@
+{
+ "slug": "cameron-connect",
+ "name": "Cameron Connect",
+ "url": "https://www.cameronconnect.com/",
+ "status": 200,
+ "title": "Home - Cameron Connect",
+ "finalUrl": "https://www.cameronconnect.com/",
+ "themeColor": null,
+ "bodyBg": "rgb(248, 248, 248)",
+ "htmlBg": "rgba(0, 0, 0, 0)",
+ "headerBg": "rgba(0, 0, 0, 0)",
+ "bg": [
+  [
+   "rgb(255, 255, 255)",
+   5184
+  ],
+  [
+   "rgba(0, 0, 0, 0.5)",
+   4
+  ],
+  [
+   "rgba(0, 0, 0, 0.61)",
+   2
+  ]
+ ],
+ "fg": [
+  [
+   "rgb(255, 255, 255)",
+   293
+  ],
+  [
+   "rgb(2, 2, 2)",
+   168
+  ],
+  [
+   "rgb(10, 12, 14)",
+   63
+  ],
+  [
+   "rgb(29, 33, 39)",
+   34
+  ],
+  [
+   "rgb(27, 96, 169)",
+   18
+  ],
+  [
+   "rgb(26, 96, 171)",
+   14
+  ]
+ ],
+ "fonts": [
+  [
+   "\"Open Sans\", Tahoma, Geneva, sans-serif",
+   321
+  ],
+  [
+   "\"Nunito Sans\", Arial, Helvetica, sans-serif",
+   146
+  ],
+  [
+   "Arial, Helvetica, \"sans-serif\"",
+   67
+  ],
+  [
+   "Muli, Arial, Helvetica, sans-serif",
+   38
+  ],
+  [
+   "\"PT Serif\"",
+   18
+  ]
+ ],
+ "heads": [
+  {
+   "tag": "H1",
+   "text": "",
+   "font": "\"Nunito Sans\", Arial, Helvetica, sans-serif",
+   "weight": "700",
+   "transform": "none",
+   "size": "33px",
+   "color": "rgb(32, 32, 32)",
+   "spacing": "1px"
+  },
+  {
+   "tag": "H2",
+   "text": "In stock and available for immediate delivery",
+   "font": "\"Nunito Sans\", Arial, Helvetica, sans-serif",
+   "weight": "700",
+   "transform": "none",
+   "size": "35px",
+   "color": "rgb(10, 12, 14)",
+   "spacing": "1px"
+  },
+  {
+   "tag": "H1",
+   "text": "VFD, DLO & AL XHHW",
+   "font": "\"Nunito Sans\", Arial, Helvetica, sans-serif",
+   "weight": "700",
+   "transform": "none",
+   "size": "40px",
+   "color": "rgb(10, 12, 14)",
+   "spacing": "1px"
+  },
+  {
+   "tag": "H1",
+   "text": "Wired for Service!",
+   "font": "\"PT Serif\"",
+   "weight": "700",
+   "transform": "none",
+   "size": "72px",
+   "color": "rgb(27, 96, 169)",
+   "spacing": "1px"
+  },
+  {
+   "tag": "H1",
+   "text": "Who We Are",
+   "font": "\"Nunito Sans\", Arial, Helvetica, sans-serif",
+   "weight": "700",
+   "transform": "none",
+   "size": "40px",
+   "color": "rgb(10, 12, 14)",
+   "spacing": "1px"
+  },
+  {
+   "tag": "H1",
+   "text": "How can we help you?",
+   "font": "\"Nunito Sans\", Arial, Helvetica, sans-serif",
+   "weight": "700",
+   "transform": "none",
+   "size": "40px",
+   "color": "rgb(10, 12, 14)",
+   "spacing": "1px"
+  }
+ ],
+ "buttons": []
+}

@@ -1,0 +1,142 @@
+{
+ "slug": "recmar",
+ "name": "Recmar",
+ "url": "https://recmarineparts.com/en/",
+ "status": 200,
+ "title": "Recmarineparts - MARINE ENGINE SPARE PARTS - GLOBAL BRAND",
+ "finalUrl": "https://recmarineparts.com/en/",
+ "themeColor": "rgb(200, 16, 46)",
+ "bodyBg": "rgb(255, 255, 255)",
+ "htmlBg": "rgba(0, 0, 0, 0)",
+ "headerBg": "rgba(0, 0, 0, 0)",
+ "bg": [
+  [
+   "rgb(255, 255, 255)",
+   323
+  ],
+  [
+   "rgba(255, 236, 236, 0.28)",
+   180
+  ],
+  [
+   "rgba(255, 255, 255, 0.9)",
+   140
+  ],
+  [
+   "rgb(200, 16, 46)",
+   22
+  ]
+ ],
+ "fg": [
+  [
+   "rgb(34, 34, 34)",
+   331
+  ],
+  [
+   "rgb(255, 255, 255)",
+   185
+  ],
+  [
+   "rgb(27, 176, 206)",
+   105
+  ],
+  [
+   "rgb(0, 0, 0)",
+   90
+  ],
+  [
+   "rgb(61, 61, 61)",
+   81
+  ],
+  [
+   "rgb(136, 136, 136)",
+   44
+  ]
+ ],
+ "fonts": [
+  [
+   "Poppins",
+   806
+  ],
+  [
+   "Raleway, arial, sans-serif",
+   54
+  ],
+  [
+   "Poppins, sans-serif",
+   36
+  ]
+ ],
+ "heads": [
+  {
+   "tag": "H3",
+   "text": "Recmarineparts",
+   "font": "Raleway, arial, sans-serif",
+   "weight": "500",
+   "transform": "none",
+   "size": "24.0024px",
+   "color": "rgb(27, 176, 206)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H3",
+   "text": "How to perform an oil change on your manire engine: Step-by-",
+   "font": "Poppins",
+   "weight": "600",
+   "transform": "none",
+   "size": "28.0028px",
+   "color": "rgb(68, 68, 68)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H3",
+   "text": "Corrosion protection with high-quality RECMAR annodes",
+   "font": "Poppins",
+   "weight": "600",
+   "transform": "none",
+   "size": "28.0028px",
+   "color": "rgb(68, 68, 68)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H3",
+   "text": "How to prepare your boat for the hight boating season",
+   "font": "Poppins",
+   "weight": "600",
+   "transform": "none",
+   "size": "28.0028px",
+   "color": "rgb(68, 68, 68)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H3",
+   "text": "How to perform an oil change on your manire engine: Step-by-",
+   "font": "Poppins",
+   "weight": "600",
+   "transform": "none",
+   "size": "28.0028px",
+   "color": "rgb(61, 61, 61)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H3",
+   "text": "Corrosion protection with high-quality RECMAR annodes",
+   "font": "Poppins",
+   "weight": "600",
+   "transform": "none",
+   "size": "28.0028px",
+   "color": "rgb(61, 61, 61)",
+   "spacing": "normal"
+  }
+ ],
+ "buttons": [
+  {
+   "text": "Accept",
+   "bg": "rgb(200, 16, 46)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "6px",
+   "font": "Poppins",
+   "transform": "none"
+  }
+ ]
+}

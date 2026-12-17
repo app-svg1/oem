@@ -1,0 +1,158 @@
+{
+ "slug": "pettit",
+ "name": "Pettit",
+ "url": "https://www.pettitpaint.com/",
+ "status": 200,
+ "title": "Pettit Paint",
+ "finalUrl": "https://www.pettitpaint.com/",
+ "themeColor": "#025E96",
+ "bodyBg": "rgb(255, 255, 255)",
+ "htmlBg": "rgba(0, 0, 0, 0)",
+ "headerBg": "rgba(0, 0, 0, 0)",
+ "bg": [
+  [
+   "rgb(255, 255, 255)",
+   3113
+  ],
+  [
+   "rgb(244, 250, 255)",
+   1761
+  ],
+  [
+   "rgba(1, 18, 43, 0.75)",
+   517
+  ],
+  [
+   "rgba(0, 22, 39, 0.6)",
+   37
+  ],
+  [
+   "rgb(2, 45, 70)",
+   10
+  ],
+  [
+   "rgb(2, 94, 150)",
+   9
+  ],
+  [
+   "rgba(255, 255, 255, 0.114)",
+   1
+  ]
+ ],
+ "fg": [
+  [
+   "rgb(44, 115, 145)",
+   595
+  ],
+  [
+   "rgb(255, 255, 255)",
+   462
+  ],
+  [
+   "rgb(0, 0, 0)",
+   288
+  ],
+  [
+   "rgb(23, 23, 23)",
+   286
+  ],
+  [
+   "rgb(9, 26, 50)",
+   49
+  ],
+  [
+   "rgb(2, 94, 150)",
+   8
+  ]
+ ],
+ "fonts": [
+  [
+   "Roboto, sans-serif",
+   1394
+  ],
+  [
+   "Archivo, sans-serif",
+   294
+  ]
+ ],
+ "heads": [
+  {
+   "tag": "H1",
+   "text": "Pettit",
+   "font": "Archivo, sans-serif",
+   "weight": "700",
+   "transform": "uppercase",
+   "size": "28px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H2",
+   "text": "Pettit introduces new Easy-Pour Lids for Hydrocoat, Hydrocoa",
+   "font": "Archivo, sans-serif",
+   "weight": "700",
+   "transform": "uppercase",
+   "size": "36.3744px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H2",
+   "text": "Superior Marine Grade Finishing Products",
+   "font": "Archivo, sans-serif",
+   "weight": "700",
+   "transform": "uppercase",
+   "size": "36.3744px",
+   "color": "rgb(23, 23, 23)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H2",
+   "text": "Adventure is Calling. Answer the call.",
+   "font": "Archivo, sans-serif",
+   "weight": "700",
+   "transform": "uppercase",
+   "size": "36.3744px",
+   "color": "rgb(255, 255, 255)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H2",
+   "text": "Our Passion is Protecting Your Passion",
+   "font": "Archivo, sans-serif",
+   "weight": "700",
+   "transform": "uppercase",
+   "size": "36.3744px",
+   "color": "rgb(23, 23, 23)",
+   "spacing": "normal"
+  },
+  {
+   "tag": "H3",
+   "text": "Need help?",
+   "font": "Archivo, sans-serif",
+   "weight": "700",
+   "transform": "uppercase",
+   "size": "36.3744px",
+   "color": "rgb(23, 23, 23)",
+   "spacing": "normal"
+  }
+ ],
+ "buttons": [
+  {
+   "text": "Manage Cookies",
+   "bg": "rgb(2, 45, 70)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "2px",
+   "font": "Roboto, sans-serif",
+   "transform": "none"
+  },
+  {
+   "text": "Accept Cookies",
+   "bg": "rgb(2, 45, 70)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "2px",
+   "font": "Roboto, sans-serif",
+   "transform": "none"
+  }
+ ]
+}
