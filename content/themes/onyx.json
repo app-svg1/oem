@@ -1,0 +1,49 @@
+{
+  "band": "#0f0f0f",
+  "ink": "#ffffff",
+  "accent": "#82bc00",
+  "type": "condensed",
+  "case": "upper",
+  "checkedOn": "2026-12-17",
+  "source": "site",
+  "logo": "as-is",
+  "logoFile": "/brands/onyx-band.png",
+  "motif": {
+    "family": "custom",
+    "seed": 1201,
+    "density": 1,
+    "opacity": 0.16
+  },
+  "design": {
+    "glows": [
+      {
+        "x": 92,
+        "y": 2,
+        "size": 42,
+        "strength": 40
+      },
+      {
+        "x": 8,
+        "y": 55,
+        "size": 30,
+        "strength": 16
+      },
+      {
+        "x": 85,
+        "y": 92,
+        "size": 34,
+        "strength": 20
+      }
+    ],
+    "headerGlow": {
+      "x": 22,
+      "y": 40,
+      "strength": 42
+    },
+    "edge": "angle",
+    "rule": "bar",
+    "panel": "top-edge",
+    "radius": 6,
+    "motifPlace": "full"
+  }
+}
