@@ -22,6 +22,7 @@ import {
   getProsForCategory,
 } from "@/lib/content";
 import { formatDate, pad2, plural } from "@/lib/format";
+import { logoRatio } from "@/lib/logo-ratio";
 import { site } from "@/lib/site";
 
 type Params = { department: string; category: string };
@@ -76,11 +77,14 @@ export default async function CategoryRankingPage({ params }: Props) {
   const products = getProductsForCategory(category.slug);
   // Ranked = a real score with a breakdown on every criterion; the rest say "Not yet ranked".
   const { ranked: rankedPlain, unranked } = buildRanking(category, products);
-  // Each card takes a light version of its maker's theme; makers without a theme keep our plain row.
+  // Each card takes its maker's colours, drawing and logo; makers without a theme keep our plain row.
   const ranked = rankedPlain.map((r) => {
     const brand = getBrand(r.brand);
     if (!brand?.theme) return r;
-    return { ...r, card: rankCardTheme(brand.theme, brand.slug) };
+    // The same logo file the product page uses; no file (or an unreadable one) keeps the name as text.
+    const src = brand.theme.logoFile ?? brand.logo;
+    const ratio = logoRatio(src);
+    return { ...r, card: rankCardTheme(brand.theme, brand.slug), ...(src && ratio ? { logo: { src, ratio } } : {}) };
   });
   const pros = getProsForCategory(category.slug);
   const studies = getFieldStudiesForCategory(category.slug);

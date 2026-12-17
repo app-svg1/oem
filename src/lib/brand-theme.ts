@@ -140,7 +140,7 @@ function lum(hex: string): number {
 /**
  * A light version of the maker's theme for one product card in a category ranking (owner's ask
  * 2026-12-17: each ranking card in its maker's colourway, like the product page). Same token remap as
- * the product page, without the maker's stand-in font; the card's CSS is `.bfb-rank-card` in globals.css.
+ * the product page, without the maker's stand-in font (owner: cards keep our typography); the card's CSS is `.bfb-rank-card` in globals.css.
  * Computed on the server and passed to the client RankingBoard as plain data.
  */
 export type RankCardTheme = {
@@ -148,6 +148,8 @@ export type RankCardTheme = {
   light: boolean;
   nearOrange: boolean;
   ring: boolean;
+  /** "white" logos are made plain white with CSS, as on the product page. */
+  logoMode: BrandTheme["logo"];
 };
 
 export function rankCardTheme(theme: BrandTheme, slug: string): RankCardTheme {
@@ -156,5 +158,6 @@ export function rankCardTheme(theme: BrandTheme, slug: string): RankCardTheme {
     light: isLightBand(theme),
     nearOrange: accentNearOrange(theme),
     ring: needsOrangeRing(theme),
+    logoMode: theme.logo,
   };
 }

@@ -721,7 +721,7 @@
 
 /*
  * Category ranking cards in the maker's colours (owner's calls 2026-12-17: the maker's colour fill and
- * its own background drawing, no accent glow; rank number and score stay ours; maker name stays text).
+ * its own background drawing, no accent glow; rank number, score and typography stay ours; the maker's logo replaces its name).
  * Each themed <li> is also a .bfb-brand-page, so the token remap, photo spotlight, score bar and
  * orange-ring rules above apply; the page glows are switched off here.
  */
@@ -740,6 +740,10 @@
   mask-repeat: repeat;
   mask-position: 0 0;
   mask-composite: add;
+}
+/* theme.logo "white": logos that only read reversed are made plain white, as on the product page. */
+.bfb-rank-card[data-logo="white"] .bfb-rank-logo img {
+  filter: brightness(0) invert(1);
 }
 /* No glows on cards: score bars stay flat in the accent. */
 .bfb-rank-card .bg-navy {

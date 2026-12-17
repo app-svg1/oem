@@ -1,11 +1,12 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import type { CSSProperties } from "react";
 import { useState } from "react";
 import { Photo, ScoreChip } from "@/components/ui";
 import { cx } from "@/components/ui/cx";
-import { formatScore, pad2 } from "@/lib/format";
+import { formatScore } from "@/lib/format";
 import { median, type RankCriterion, type RankItem } from "./ranking-data";
 
 export type RankingBoardProps = {
@@ -19,7 +20,7 @@ export type RankingBoardProps = {
 
 /**
  * The sortable ranking from prototypes/5-category.html: "Sort by" chips (overall score, then each
- * criterion with its weight), a legend with the median, and one row per product with rank (ties share
+ * criterion with its weight), a legend with the median, and one row per product with rank ("#1", owner's call 2026-12-17; ties share
  * a place and say "Tied"), studio photo, brand, name, "why it ranks", a 0–10 bar with a dotted median
  * line and the score chip. Choosing a criterion re-ranks by that criterion's points and recomputes the
  * median, exactly as the prototype's script does. Server-rendered in the overall order.
@@ -105,6 +106,7 @@ export function RankingBoard({ criteria, items, label }: RankingBoardProps) {
               data-band={p.card ? (p.card.light ? "light" : "dark") : undefined}
               data-orange-ring={p.card?.ring ? "" : undefined}
               data-near-orange={p.card?.nearOrange ? "" : undefined}
+              data-logo={p.card?.logoMode}
             >
               <Link
                 href={`/products/${p.slug}`}
@@ -120,7 +122,7 @@ export function RankingBoard({ criteria, items, label }: RankingBoardProps) {
                   )}
                 >
                   <span className="sr-only">Rank </span>
-                  {pad2(rank)}
+                  #{rank}
                   {tied && <small className="mt-1 block font-body text-[11px] leading-tight font-medium text-ink-muted lg:text-[12px]">Tied</small>}
                 </span>
 
@@ -139,7 +141,23 @@ export function RankingBoard({ criteria, items, label }: RankingBoardProps) {
                 </div>
 
                 <div className="col-span-2 col-start-3 row-start-1 grid min-w-0 gap-[3px] lg:col-span-1">
-                  <span className="font-body text-[13px] leading-tight font-semibold text-ink-muted">{p.brand}</span>
+                  {p.logo ? (
+                    // The maker's logo in place of its name, as on its product page; the name stays for screen readers.
+                    <span
+                      className={cx(
+                        "bfb-rank-logo relative mb-1 block",
+                        // Long one-line wordmarks get more width so they don't shrink below the name's size.
+                        p.logo.ratio > 5 ? "max-w-[210px] lg:max-w-[260px]" : "max-w-[150px] lg:max-w-[190px]",
+                        p.logo.ratio < 2 ? "h-10 lg:h-12" : "h-6 lg:h-8",
+                      )}
+                      style={{ aspectRatio: String(p.logo.ratio) }}
+                    >
+                      <Image src={p.logo.src} alt="" fill unoptimized sizes="260px" className="object-contain object-left" />
+                      <span className="sr-only">{p.brand}</span>
+                    </span>
+                  ) : (
+                    <span className="font-body text-[13px] leading-tight font-semibold text-ink-muted">{p.brand}</span>
+                  )}
                   <span className="font-display text-[19px] leading-[1.08] font-bold text-ink group-hover:underline group-hover:underline-offset-[3px] lg:text-[22px]">
                     {p.name}
                   </span>

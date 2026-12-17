@@ -24,6 +24,8 @@ export type RankItem = {
   why: number | null;
   /** The maker's card colours, when the maker has a theme (content/themes/<slug>.json). Added by the page. */
   card?: RankCardTheme;
+  /** The maker's logo for a themed card (the cleaned band file where one exists) and its width ÷ height. */
+  logo?: { src: string; ratio: number };
 };
 
 export type RankCriterion = { name: string; weight: number };
