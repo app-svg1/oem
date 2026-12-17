@@ -1,5 +1,6 @@
 import type { RankCardTheme } from "@/lib/brand-theme";
 import type { Category, Product } from "@/lib/types";
+import { findText } from "@/lib/rank-search/local";
 
 /**
  * What the sortable ranking (RankingBoard, a client component) needs for one product, and nothing more.
@@ -22,6 +23,8 @@ export type RankItem = {
    * or null when it is not above the median on any criterion.
    */
   why: number | null;
+  /** Lower-case searchable text (brand, name, models, suits, description, specs, facts) for the smart bar. */
+  find: string;
   /** The maker's card colours, when the maker has a theme (content/themes/<slug>.json). Added by the page. */
   card?: RankCardTheme;
   /** The maker's logo for a themed card (the cleaned band file where one exists) and its width ÷ height. */
@@ -74,6 +77,7 @@ export function buildRanking(category: Category, products: Product[]): { ranked:
       score,
       pts: names.map((n) => byName.get(n)!.points),
       facts: names.map((n) => cleanFact(byName.get(n)!.fact ?? "")),
+      find: findText({ ...p, facts: names.map((n) => cleanFact(byName.get(n)!.fact ?? "")) }),
     });
   }
 

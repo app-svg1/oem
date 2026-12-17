@@ -11,7 +11,7 @@
     "check:content": "node scripts/check-content.mjs",
     "eval:ask": "node scripts/ask-eval/run.mjs",
     "check": "npm run check:content && npm run typecheck && npm run lint",
-    "test": "node --test \"src/lib/ask/__tests__/*.test.ts\""
+    "test": "node --test \"src/lib/ask/__tests__/*.test.ts\" \"src/lib/rank-search/__tests__/*.test.ts\""
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.21.0",
