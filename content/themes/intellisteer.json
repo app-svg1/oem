@@ -1,0 +1,50 @@
+{
+  "band": "#31363a",
+  "ink": "#ffffff",
+  "accent": "#ffffff",
+  "type": "sans",
+  "case": "none",
+  "checkedOn": "2026-12-17",
+  "source": "site",
+  "logo": "as-is",
+  "logoFile": "/brands/intellisteer-band.png",
+  "glow": "#87689f",
+  "motif": {
+    "family": "custom",
+    "seed": 2023,
+    "density": 1,
+    "opacity": 0.15
+  },
+  "design": {
+    "glows": [
+      {
+        "x": 85,
+        "y": 15,
+        "size": 40,
+        "strength": 40
+      },
+      {
+        "x": 15,
+        "y": 50,
+        "size": 36,
+        "strength": 30
+      },
+      {
+        "x": 60,
+        "y": 95,
+        "size": 44,
+        "strength": 30
+      }
+    ],
+    "headerGlow": {
+      "x": 70,
+      "y": 60,
+      "strength": 40
+    },
+    "edge": "angle",
+    "rule": "dots",
+    "panel": "top-edge",
+    "radius": 12,
+    "motifPlace": "full"
+  }
+}

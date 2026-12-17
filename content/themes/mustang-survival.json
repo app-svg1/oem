@@ -1,0 +1,49 @@
+{
+  "band": "#1b1b1c",
+  "ink": "#ffffff",
+  "accent": "#b5332e",
+  "type": "condensed",
+  "case": "upper",
+  "checkedOn": "2026-12-17",
+  "source": "site",
+  "logo": "as-is",
+  "logoFile": "/brands/mustang-survival-band.svg",
+  "motif": {
+    "family": "custom",
+    "seed": 1967,
+    "density": 1,
+    "opacity": 0.16
+  },
+  "design": {
+    "glows": [
+      {
+        "x": 0,
+        "y": 0,
+        "size": 40,
+        "strength": 34
+      },
+      {
+        "x": 100,
+        "y": 40,
+        "size": 30,
+        "strength": 20
+      },
+      {
+        "x": 0,
+        "y": 100,
+        "size": 44,
+        "strength": 28
+      }
+    ],
+    "headerGlow": {
+      "x": 15,
+      "y": 55,
+      "strength": 40
+    },
+    "edge": "wave",
+    "rule": "slash",
+    "panel": "top-edge",
+    "radius": 0,
+    "motifPlace": "full"
+  }
+}
