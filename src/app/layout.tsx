@@ -3,6 +3,7 @@ import type { Metadata, Viewport } from "next";
 import { Barlow, Barlow_Condensed } from "next/font/google";
 import { Footer } from "@/components/site/Footer";
 import { Nav } from "@/components/site/Nav";
+import { PageTransition } from "@/components/site/PageTransition";
 import { site } from "@/lib/site";
 import "./globals.css";
 
@@ -51,6 +52,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           Skip to content
         </a>
         <Nav />
+        <PageTransition />
         <main id="main" className="flex-1">
           {children}
         </main>
