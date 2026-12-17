@@ -1,0 +1,43 @@
+{
+  "band": "#00546e",
+  "ink": "#ffffff",
+  "accent": "#0085ad",
+  "type": "condensed",
+  "case": "upper",
+  "checkedOn": "2026-12-17",
+  "source": "site",
+  "logo": "as-is",
+  "logoFile": "/brands/jabsco-band.png",
+  "motif": {
+    "family": "custom",
+    "seed": 1938,
+    "density": 1,
+    "opacity": 0.13
+  },
+  "design": {
+    "glows": [
+      {
+        "x": 100,
+        "y": 10,
+        "size": 38,
+        "strength": 44
+      },
+      {
+        "x": 100,
+        "y": 60,
+        "size": 30,
+        "strength": 24
+      }
+    ],
+    "headerGlow": {
+      "x": 12,
+      "y": 30,
+      "strength": 46
+    },
+    "edge": "angle",
+    "rule": "slash",
+    "panel": "top-edge",
+    "radius": 0,
+    "motifPlace": "side"
+  }
+}
