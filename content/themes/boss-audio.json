@@ -1,0 +1,61 @@
+{
+  "band": "#121212",
+  "ink": "#ffffff",
+  "accent": "#009ada",
+  "type": "geometric",
+  "case": "none",
+  "checkedOn": "2026-12-17",
+  "source": "site",
+  "logo": "as-is",
+  "logoFile": "/brands/boss-audio-band.svg",
+  "motif": {
+    "family": "custom",
+    "seed": 10427,
+    "density": 1,
+    "opacity": 0.15
+  },
+  "design": {
+    "glows": [
+      {
+        "x": 10,
+        "y": 0,
+        "size": 34,
+        "strength": 44
+      },
+      {
+        "x": 90,
+        "y": 5,
+        "size": 34,
+        "strength": 40
+      },
+      {
+        "x": 50,
+        "y": 50,
+        "size": 40,
+        "strength": 18
+      },
+      {
+        "x": 0,
+        "y": 90,
+        "size": 32,
+        "strength": 26
+      },
+      {
+        "x": 100,
+        "y": 95,
+        "size": 32,
+        "strength": 26
+      }
+    ],
+    "headerGlow": {
+      "x": 50,
+      "y": 40,
+      "strength": 50
+    },
+    "edge": "wave",
+    "rule": "dots",
+    "panel": "glass",
+    "radius": 10,
+    "motifPlace": "fade"
+  }
+}

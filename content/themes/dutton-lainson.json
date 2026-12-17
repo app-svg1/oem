@@ -1,0 +1,44 @@
+{
+  "band": "#006aba",
+  "ink": "#ffffff",
+  "accent": "#ffffff",
+  "type": "serif",
+  "case": "upper",
+  "checkedOn": "2026-12-17",
+  "source": "site",
+  "logo": "as-is",
+  "logoFile": "/brands/dutton-lainson-band.png",
+  "glow": "#599ed2",
+  "motif": {
+    "family": "custom",
+    "seed": 4129,
+    "density": 1,
+    "opacity": 0.15
+  },
+  "design": {
+    "glows": [
+      {
+        "x": 100,
+        "y": 5,
+        "size": 44,
+        "strength": 30
+      },
+      {
+        "x": 0,
+        "y": 60,
+        "size": 40,
+        "strength": 24
+      }
+    ],
+    "headerGlow": {
+      "x": 20,
+      "y": 45,
+      "strength": 40
+    },
+    "edge": "double",
+    "rule": "slash",
+    "panel": "outline",
+    "radius": 4,
+    "motifPlace": "side"
+  }
+}

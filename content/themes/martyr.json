@@ -1,0 +1,56 @@
+{
+  "band": "#005695",
+  "ink": "#ffffff",
+  "accent": "#aeb1b3",
+  "type": "sans",
+  "case": "none",
+  "checkedOn": "2026-12-17",
+  "source": "logo",
+  "logo": "as-is",
+  "logoFile": "/brands/martyr-band.png",
+  "glow": "#5991ba",
+  "motif": {
+    "family": "custom",
+    "seed": 1123,
+    "density": 1,
+    "opacity": 0.16
+  },
+  "design": {
+    "glows": [
+      {
+        "x": 85,
+        "y": 3,
+        "size": 44,
+        "strength": 38
+      },
+      {
+        "x": 5,
+        "y": 35,
+        "size": 30,
+        "strength": 20
+      },
+      {
+        "x": 95,
+        "y": 70,
+        "size": 34,
+        "strength": 22
+      },
+      {
+        "x": 30,
+        "y": 98,
+        "size": 40,
+        "strength": 26
+      }
+    ],
+    "headerGlow": {
+      "x": 28,
+      "y": 40,
+      "strength": 45
+    },
+    "edge": "double",
+    "rule": "bar",
+    "panel": "outline",
+    "radius": 6,
+    "motifPlace": "full"
+  }
+}

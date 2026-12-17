@@ -264,13 +264,13 @@ The five samples (Gtechniq, Kanberra, Recmar, Perko, Fusion) are done; their bat
 | Maker | File | Taken from | What was done |
 | --- | --- | --- | --- |
 | Gtechniq | `gtechniq-band.svg` | gtechniq.co.uk footer logo (`/wp-content/uploads/2024/05/Gtechniq-Logo.svg`) | official white version, cropped |
-| Martyr | `martyr-band.png` | the existing `martyr.png` (site blocked) | background removed, made white; low-res |
+| Martyr | `martyr-band.png` | vector logo in martyranodes.com's `Martyr-Catalogue-2026-v5.pdf` (batch C) | made white, 2400 px |
 | Polyform | `polyform-band.png` | polyformus.com logo (`polyform_logo_RGB_1.jpg`, 2028 px) | background removed, made white |
-| Dock Edge+ | `dock-edge-plus-band.png` | the existing `dock-edge-plus.png` (site blocked) | background removed, made white; low-res |
+| Dock Edge+ | `dock-edge-plus-band.png` | vector logo in dockedge.com's catalog `DE18th.pdf` (batch C) | made white, 2400 px |
 | Dutton-Lainson | `dutton-lainson-band.png` | dutton-lainson.com transparent logo | cropped to the DL mark |
-| South Wind Designs | `south-wind-designs-band.png` | sowinddesigns.com `Logo.jpg` | background removed, made white; low-res |
+| South Wind Designs | `south-wind-designs-band.png` | sowinddesigns.com `Logo.jpg` | background removed, made white; low-res (606 px is the largest file on its site) |
 | Dometic | `dometic-band.svg` | dometic.com header SVG | made white |
-| Extreme Max | `extreme-max-band.png` | the existing `extreme-max.png` | black background removed; low-res |
+| Extreme Max | `extreme-max-band.png` | vector logo in extrememax.com's `instructions_3005.4236.pdf` (batch C) | made white, 2337 px (the red version exists only as a small file) |
 | FLEX | `flex-band.svg` | flex-tools.com header SVG | red background removed, white letters kept |
 | Makita | `makita-band.svg` | makita.co.jp logo SVG | red background removed, white letters kept |
 | BOSS Audio | `boss-audio-band.svg` | the existing SVG (same as bossaudio.com) | red square removed, white letters kept |
