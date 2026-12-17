@@ -1,0 +1,43 @@
+{
+  "band": "#1c2228",
+  "ink": "#ffffff",
+  "accent": "#e7e938",
+  "type": "sans",
+  "case": "none",
+  "checkedOn": "2026-12-17",
+  "source": "site",
+  "logo": "as-is",
+  "logoFile": "/brands/performance-metals-band.png",
+  "motif": {
+    "family": "custom",
+    "seed": 1000,
+    "density": 1,
+    "opacity": 0.12
+  },
+  "design": {
+    "glows": [
+      {
+        "x": 0,
+        "y": 5,
+        "size": 44,
+        "strength": 26
+      },
+      {
+        "x": 100,
+        "y": 50,
+        "size": 32,
+        "strength": 16
+      }
+    ],
+    "headerGlow": {
+      "x": 85,
+      "y": 70,
+      "strength": 30
+    },
+    "edge": "angle",
+    "rule": "double",
+    "panel": "outline",
+    "radius": 0,
+    "motifPlace": "header"
+  }
+}

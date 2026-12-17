@@ -1,0 +1,49 @@
+{
+  "band": "#000000",
+  "ink": "#ffffff",
+  "accent": "#ed1d24",
+  "type": "sans",
+  "case": "none",
+  "checkedOn": "2026-12-17",
+  "source": "site",
+  "logo": "as-is",
+  "logoFile": "/brands/titan-marine-products-band.svg",
+  "motif": {
+    "family": "custom",
+    "seed": 7070,
+    "density": 1,
+    "opacity": 0.15
+  },
+  "design": {
+    "glows": [
+      {
+        "x": 100,
+        "y": 0,
+        "size": 30,
+        "strength": 36
+      },
+      {
+        "x": 0,
+        "y": 55,
+        "size": 26,
+        "strength": 20
+      },
+      {
+        "x": 100,
+        "y": 100,
+        "size": 30,
+        "strength": 24
+      }
+    ],
+    "headerGlow": {
+      "x": 20,
+      "y": 60,
+      "strength": 32
+    },
+    "edge": "double",
+    "rule": "bar",
+    "panel": "outline",
+    "radius": 2,
+    "motifPlace": "side"
+  }
+}
