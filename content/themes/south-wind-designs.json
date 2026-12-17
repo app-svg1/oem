@@ -1,0 +1,49 @@
+{
+  "band": "#5a5a5a",
+  "ink": "#ffffff",
+  "accent": "#8cc63f",
+  "type": "sans",
+  "case": "upper",
+  "checkedOn": "2026-12-17",
+  "source": "site",
+  "logo": "as-is",
+  "logoFile": "/brands/south-wind-designs-band.png",
+  "motif": {
+    "family": "custom",
+    "seed": 5077,
+    "density": 1,
+    "opacity": 0.17
+  },
+  "design": {
+    "glows": [
+      {
+        "x": 0,
+        "y": 0,
+        "size": 50,
+        "strength": 40
+      },
+      {
+        "x": 100,
+        "y": 40,
+        "size": 34,
+        "strength": 24
+      },
+      {
+        "x": 20,
+        "y": 90,
+        "size": 38,
+        "strength": 22
+      }
+    ],
+    "headerGlow": {
+      "x": 80,
+      "y": 30,
+      "strength": 40
+    },
+    "edge": "glow-line",
+    "rule": "dots",
+    "panel": "top-edge",
+    "radius": 12,
+    "motifPlace": "full"
+  }
+}
