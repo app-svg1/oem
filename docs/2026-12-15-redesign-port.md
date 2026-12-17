@@ -54,7 +54,7 @@ These are owner decisions. Do not undo them without asking.
 ### Department page `/rankings/[department]`
 
 - **Header** and the "Need it installed?" band: unchanged.
-- **Category list:** `src/components/department/DepartmentRankList.tsx`, with equal rows.
+- **Category list:** `src/components/department/DepartmentRankList.tsx`, with equal rows. (Replaced on 2026-12-17 by `DepartmentChapters.tsx`.)
   - **Each row:**
     - Number and category name.
     - Description and a spec line: "N ranked · N criteria · updated <date>". The date is the category's `lastUpdated`.
