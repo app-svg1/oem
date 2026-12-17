@@ -68,3 +68,14 @@ test("AI answer: not covered shows no picks", () => {
   assert.equal(r.body.sort, -1);
   assert.deepEqual(r.body.picks, []);
 });
+
+test("AI summary: only the failing sentence is dropped", () => {
+  const raw = {
+    sortBy: "overall",
+    picks: [{ slug: "a", reason: "" }],
+    summary: "The Rule Automatic 1100 fits a small center console. It is rated top in this list.",
+    covered: true,
+  };
+  const r = checkRankAnswer(raw, category, products, "Rule Automatic 1100", "", { brands: ["Rule", "Johnson"] })!;
+  assert.equal(r.body.summary, "The Rule Automatic 1100 fits a small center console.");
+});

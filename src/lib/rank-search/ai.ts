@@ -10,7 +10,7 @@ import type { Category, Product } from "../types";
 import { clip } from "../ask/catalog-format.ts";
 
 export const MAX_PICKS = 6;
-const MAX_SUMMARY = 220;
+const MAX_SUMMARY = 480;
 const MAX_REASON = 140;
 
 /** What the browser gets from GET /api/rank-search. */
@@ -44,17 +44,20 @@ export type RankModelAnswer = {
   covered: boolean;
 };
 
-export const RANK_RULES = `You help a boater narrow ONE product ranking on Best for Boats, an independent site that ranks boat products on published criteria.
-You get the category, its criteria (name and weight), and every ranked product with its facts. The boater types a need in plain words.
+export const RANK_RULES = `You are the answer box on ONE product ranking page of Best for Boats, an independent site that ranks boat products on published criteria.
+You get the category, its criteria (name and weight), and every ranked product on this page with its facts. The boater types a question or a need in plain words. Answer it for THIS category only.
 
 Return JSON only:
+- summary: a direct answer to what they typed, in 2 or 3 short sentences, about this category and these products. Name the products that fit (brand and model as listed) and say why, from their facts. If the question is general ("what size do I need?", "what matters on a sailboat?"), answer it from the facts and criteria here and point to the products that fit. Plain, friendly, no hype.
 - sortBy: "overall", or the exact name of the one criterion the need is about (e.g. "strongest hold" -> the holding criterion). Use "overall" when no single criterion fits.
-- picks: the products that fit the need, best fit first, at most ${MAX_PICKS}. Leave it empty if nothing fits. If the need is only about a criterion (e.g. "sort by setting"), return every product.
-- each pick's reason: at most 18 words, plain English, saying why it fits, using only that product's own facts below. No numbers unless they are in that product's facts or the boater's words.
-- summary: one or two short sentences for the boater on what you did. No numbers unless they are in the facts or the boater's words.
-- covered: false when the need can't be judged from these facts (prices and deals, products or uses not listed here); then say so plainly in the summary and leave picks empty.
+- picks: the products that fit, best fit first, at most ${MAX_PICKS}. If the need is only a sort ("sort by setting"), return every product. Empty only when nothing fits.
+- each pick's reason: at most 18 words on why it fits, from that product's own facts.
+- covered: false only when these facts can't answer it at all (prices, deals, where to buy, products not listed); then say plainly what we don't have, suggest what they could ask instead, and leave picks empty.
 
-Never mention scores, ratings, ranks, "top pick", "#1", or testing: the page shows those itself. Never name a brand or product that isn't listed. Never give safety advice beyond what the facts say.`;
+Hard rules:
+- Use only the facts given. Any number you write must appear in those facts or in the boater's words.
+- Never use the words score, scored, rated, rating, ranked, ranking, stars, "top pick", "#1", "number one" or "best overall", and never mention testing: the page shows the order and scores itself. Say "fits best" or "strongest on" instead.
+- Never name a brand or product that isn't listed. Never give safety advice beyond what the facts say. Never talk about price.`;
 
 /** The category block the model reads: criteria, then one paragraph per ranked product. */
 export function rankCatalogText(
@@ -187,12 +190,16 @@ export function checkRankAnswer(
     });
   }
   const covered = r.covered !== false;
-  let summary =
-    typeof r.summary === "string" ? cut(r.summary, MAX_SUMMARY) : "";
-  if (!summary || !safe(summary, catalogText)) {
-    if (summary) clean = false;
-    summary = picks.length ? GENERIC_SUMMARY : NONE_SUMMARY;
+  // Keep every sentence that passes the checks; drop only the ones that don't.
+  const said = typeof r.summary === "string" ? cut(r.summary, MAX_SUMMARY) : "";
+  const sentences = said.match(/[^.!?]+[.!?]+(?:\s|$)|[^.!?]+$/g)?.map((x) => x.trim()).filter(Boolean) ?? [];
+  const kept = sentences.filter((x) => safe(x, catalogText));
+  if (kept.length < sentences.length) {
+    clean = false;
+    console.warn(`[rank-search] dropped summary sentence(s): ${sentences.filter((x) => !kept.includes(x)).join(" | ")}`);
   }
+  let summary = kept.join(" ");
+  if (!summary) summary = picks.length ? GENERIC_SUMMARY : NONE_SUMMARY;
   return {
     body: {
       kind: "answer",

@@ -42,7 +42,7 @@ function Sparkle({ className }: { className?: string }) {
 
 /**
  * The glass "Ask this ranking" bar that replaced the Sort by chips (owner's call 2026-12-17).
- * Typing re-sorts and filters at once from our own data; Return (or the arrow) asks the AI, which
+ * Typing re-sorts and filters at once from our own data; a pause in typing (or Return) asks the AI, which
  * can only pick a sort and products from this ranking. To sort by one criterion, type it ("sort by endurance"); there are no filter chips (owner's call).
  */
 export function SmartRankBar({
@@ -204,12 +204,6 @@ export function SmartRankBar({
             key="i"
           >
             {instant}
-            {ai.status === "idle" && query.trim() && (
-              <span className="max-sm:hidden">
-                {" "}
-                Press Return to ask the AI.
-              </span>
-            )}
           </p>
         )}
       </div>

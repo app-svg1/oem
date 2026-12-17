@@ -56,6 +56,9 @@ export function RankingBoard({
   // The list follows the words a moment after typing stops, so the re-order animates once, not per key.
   const [listQuery, setListQuery] = useState("");
   const typing = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const asking = useRef<ReturnType<typeof setTimeout> | null>(null);
+  /** Answers already fetched this visit, by query, so going back to the same words costs nothing. */
+  const seen = useRef(new Map<string, RankSearchResponse>());
   const q = listQuery.trim();
   const local = useMemo(
     () => (q ? localRankSearch(q, criteria, items, categoryName) : null),
@@ -135,23 +138,19 @@ export function RankingBoard({
 
   const ask = async (q: string) => {
     if (!q) return;
-    // "sort by endurance" needs no AI: the instant matcher already did it, for free.
-    const quick = localRankSearch(q, criteria, items, categoryName);
-    if (quick.sort >= 0 && !quick.slugs && !quick.unsupported) {
-      setAi({ status: "offline" });
-      return;
-    }
     pending.current?.abort();
     const ctl = new AbortController();
     pending.current = ctl;
-    setAi({ status: "thinking" });
+    const known = seen.current.get(q);
+    if (!known) setAi({ status: "thinking" });
     try {
-      const res = await fetch(
-        `/api/rank-search?c=${encodeURIComponent(category)}&q=${encodeURIComponent(q)}`,
-        { signal: ctl.signal },
-      );
-      const body = (await res.json()) as RankSearchResponse;
+      const body =
+        known ??
+        ((await (
+          await fetch(`/api/rank-search?c=${encodeURIComponent(category)}&q=${encodeURIComponent(q)}`, { signal: ctl.signal })
+        ).json()) as RankSearchResponse);
       if (ctl.signal.aborted) return;
+      if (body.kind !== "unavailable") seen.current.set(q, body);
       if (body.kind === "answer") {
         animate(() => {
           setAiAnswer({
@@ -200,13 +199,19 @@ export function RankingBoard({
             () => animate(() => setListQuery(v)),
             v.trim() ? 260 : 0,
           );
+          // Every search gets an AI answer: ask once typing pauses (owner's call 2026-12-17).
+          if (asking.current) clearTimeout(asking.current);
+          const words = v.trim();
+          if (words.length >= 3) asking.current = setTimeout(() => void ask(words), 850);
         }}
         onSubmit={() => {
           if (typing.current) clearTimeout(typing.current);
+          if (asking.current) clearTimeout(asking.current);
           if (query !== listQuery) setListQuery(query);
           void ask(query.trim());
         }}
         onClear={() => {
+          if (asking.current) clearTimeout(asking.current);
           pending.current?.abort();
           setAi({ status: "idle" });
           animate(() => {
