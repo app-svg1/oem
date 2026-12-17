@@ -10,8 +10,9 @@ import type { BrandTheme } from "./types";
  * for the parts that stay Best for Boats: score chips and maker logo tiles. The orange main button
  * keeps our accent because --color-accent is never remapped.
  */
-export function brandThemeStyle(theme: BrandTheme, fontFamily: string): CSSProperties {
+export function brandThemeStyle(theme: BrandTheme, slug: string, fontFamily: string): CSSProperties {
   const ink = theme.ink;
+  const light = isLightBand(theme);
   // Surfaces (cards, photo frame, panels) sit a step off the page colour, towards the ink.
   const surface = mix(theme.band, ink, 0.08);
   const surface2 = mix(theme.band, ink, 0.24);
@@ -25,6 +26,18 @@ export function brandThemeStyle(theme: BrandTheme, fontFamily: string): CSSPrope
     "--brand-strong": strong,
     "--brand-surface": surface,
     "--brand-font": fontFamily,
+    // Glows use `glow` when the accent is grey, white or black (docs/brand-themes-plan.md).
+    "--brand-glow": theme.glow ?? theme.accent,
+    // The header deepens towards black on dark bands, towards a slightly darker tint on light ones.
+    "--brand-deep": light ? mix(theme.band, ink, 0.08) : mix(theme.band, "#000000", 0.3),
+    // Our own pattern (scripts/make-motif.mjs); none when the theme has no motif.
+    "--brand-motif": theme.motif ? `url("/themes/${slug}.svg")` : "none",
+    "--brand-motif-size": `${theme.motif?.tile ?? 900}px`,
+    "--brand-motif-opacity": String(theme.motif?.opacity ?? 0.16),
+    "--brand-glows": glows(theme, light),
+    "--brand-header-glow-pos": `${theme.design?.headerGlow?.x ?? 70}% ${theme.design?.headerGlow?.y ?? 30}%`,
+    "--brand-header-glow-strength": `${Math.round((theme.design?.headerGlow?.strength ?? 45) * (light ? 0.5 : 1))}%`,
+    "--brand-radius": `${theme.design?.radius ?? 12}px`,
     "--color-paper": theme.band,
     "--color-ink": ink,
     "--color-ink-muted": mix(theme.band, ink, 0.75),
@@ -39,6 +52,56 @@ export function brandThemeStyle(theme: BrandTheme, fontFamily: string): CSSPrope
     "--color-accent-ink": strong,
     "--color-accent-ink-deep": strong,
   } as CSSProperties;
+}
+
+/** The glows down the page, as CSS gradients. Light bands get them at about half strength. */
+const DEFAULT_GLOWS = [
+  { x: 100, y: 0, size: 44, strength: 38 },
+  { x: -10, y: 38, size: 40, strength: 24 },
+  { x: 110, y: 62, size: 42, strength: 16 },
+  { x: 0, y: 96, size: 38, strength: 26 },
+];
+function glows(theme: BrandTheme, light: boolean): string {
+  return (theme.design?.glows ?? DEFAULT_GLOWS)
+    .map(
+      (g) =>
+        `radial-gradient(${g.size}rem ${Math.round(g.size * 0.85)}rem at ${g.x}% ${g.y}%, color-mix(in srgb, var(--brand-glow) ${Math.round(g.strength * (light ? 0.55 : 1))}%, transparent), transparent 70%)`,
+    )
+    .join(", ");
+}
+
+/** Our orange, which keeps its colour on every maker page (main button and "best" score fill). */
+export const OUR_ORANGE = "#ff7f4d";
+
+/** Light bands (dark ink) get the light version of the look: softer glows, light glass, no black. */
+export function isLightBand(theme: BrandTheme): boolean {
+  return theme.ink !== "#ffffff";
+}
+
+/** True when our orange is under 3:1 against the band, so it needs an ink ring to stand out. */
+export function needsOrangeRing(theme: BrandTheme): boolean {
+  return contrast(OUR_ORANGE, theme.band) < 3;
+}
+
+/**
+ * True when the maker's accent is close to our orange (coral, orange, amber). Then score bars use the
+ * page's ink instead of the accent, so "orange marks a criterion where this product is best" stays true.
+ */
+export function accentNearOrange(theme: BrandTheme): boolean {
+  const [h, sat] = hueSat(theme.accent);
+  const [oh] = hueSat(OUR_ORANGE);
+  const d = Math.min(Math.abs(h - oh), 360 - Math.abs(h - oh));
+  return sat > 0.45 && d < 22;
+}
+
+function hueSat(hex: string): [number, number] {
+  const [r, g, b] = rgb(hex).map((v) => v / 255);
+  const max = Math.max(r, g, b);
+  const min = Math.min(r, g, b);
+  const c = max - min;
+  if (c === 0) return [0, 0];
+  const h = max === r ? ((g - b) / c) % 6 : max === g ? (b - r) / c + 2 : (r - g) / c + 4;
+  return [(h * 60 + 360) % 360, c / max];
 }
 
 /** `a` blended towards `b` by t (0..1), as #rrggbb. */

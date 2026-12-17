@@ -1,0 +1,16 @@
+{
+  "band": "#070b18",
+  "ink": "#ffffff",
+  "accent": "#101ebe",
+  "type": "tech",
+  "case": "upper",
+  "checkedOn": "2026-12-17",
+  "source": "site",
+  "logo": "as-is",
+  "motif": {
+    "family": "contours",
+    "seed": 7,
+    "density": 1,
+    "opacity": 0.16
+  }
+}

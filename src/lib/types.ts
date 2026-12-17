@@ -99,8 +99,61 @@ export type BrandTheme = {
   checkedOn: string;
   /** Where the colours came from: the maker's site, or only its logo (site blocked). */
   source: "site" | "logo";
-  /** True when the maker's logo reads on the band as it is, so it drops its white tile. Default false. */
-  logoOnBand?: boolean;
+  /**
+   * How the maker's logo shows on themed pages, always without a tile: "as-is" (the file reads on the band)
+   * or "white" (made plain white with CSS, for logos that only read reversed).
+   */
+  logo: "as-is" | "white";
+  /** A cleaned logo for the band (no background block, maker's own artwork): /brands/<slug>-band.svg|png. */
+  logoFile?: string;
+  /** Glow colour, #rrggbb, for makers whose accent is grey, white or black. Defaults to the accent. */
+  glow?: string;
+  /** Our own background pattern; scripts/make-motif.mjs writes it to /themes/<slug>.svg. */
+  motif?: BrandMotif;
+  /** The maker's own page design: where the light falls, how the header ends, how panels and headings look. */
+  design?: BrandDesign;
+};
+
+/**
+ * Per-maker design choices (owner's call 2026-12-17: every maker has its own unique design). Each maker
+ * picks these to suit its own mood; the shared code only applies them. All optional.
+ */
+export type BrandDesign = {
+  /** Glows down the page: x and y in % of the page, size in rem, strength 0-60 (% of the glow colour). Up to 5. */
+  glows?: { x: number; y: number; size: number; strength: number }[];
+  /** Where the glow behind the header sits, in % of the header. Default x 70, y 30. */
+  headerGlow?: { x: number; y: number; strength?: number };
+  /** How the header ends: a glowing line, two thin lines, a wave, or a slanted cut. Default "glow-line". */
+  edge?: "glow-line" | "double" | "wave" | "angle";
+  /** The mark under section headings. Default "bar". */
+  rule?: "bar" | "dots" | "double" | "slash";
+  /** Panels (score card, photo, about): lit glass, a plain outline, or a bold top edge. Default "glass". */
+  panel?: "glass" | "outline" | "top-edge";
+  /** Panel corner radius in px, 0 to 24. Default 12. */
+  radius?: number;
+  /** Where the pattern shows: strongest at top and bottom, all over, header only, or down the right side. Default "fade". */
+  motifPlace?: "fade" | "full" | "header" | "side";
+};
+
+/** Settings for a generated background pattern (docs/brand-themes-plan.md, "The motif"). */
+export type BrandMotif = {
+  /**
+   * "custom": the maker's own drawing, from scripts/motifs/<slug>.mjs (preferred: every maker gets its own).
+   * The others are generic starting points.
+   */
+  family: "custom" | "contours" | "grid" | "speed" | "sonar" | "waves" | "weave";
+  /** Any whole number; the same seed and settings always draw the same pattern. */
+  seed: number;
+  /** Line spacing multiplier, 0.5 (tight) to 2 (open). Default 1. */
+  density?: number;
+  /** Degrees, for families with a direction (speed, weave, waves). */
+  angle?: number;
+  /** Line width in px at tile size. Default per family. */
+  stroke?: number;
+  /** How strong the pattern shows, 0.08 to 0.24. Default 0.16. */
+  opacity?: number;
+  /** Tile size on the page in CSS px. Default 900. */
+  tile?: number;
 };
 
 export type Product = {

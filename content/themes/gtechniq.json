@@ -1,0 +1,49 @@
+{
+  "band": "#0b0b0b",
+  "ink": "#ffffff",
+  "accent": "#ff0000",
+  "type": "tech",
+  "case": "none",
+  "checkedOn": "2026-12-17",
+  "source": "site",
+  "logo": "as-is",
+  "logoFile": "/brands/gtechniq-band.svg",
+  "motif": {
+    "family": "custom",
+    "seed": 311,
+    "density": 1,
+    "opacity": 0.18
+  },
+  "design": {
+    "glows": [
+      {
+        "x": 15,
+        "y": 4,
+        "size": 40,
+        "strength": 46
+      },
+      {
+        "x": 105,
+        "y": 30,
+        "size": 34,
+        "strength": 22
+      },
+      {
+        "x": -5,
+        "y": 70,
+        "size": 36,
+        "strength": 18
+      }
+    ],
+    "headerGlow": {
+      "x": 18,
+      "y": 45,
+      "strength": 50
+    },
+    "edge": "angle",
+    "rule": "slash",
+    "panel": "top-edge",
+    "radius": 4,
+    "motifPlace": "side"
+  }
+}

@@ -29,7 +29,7 @@ import {
 import { formatScore, pad2 } from "@/lib/format";
 import { site } from "@/lib/site";
 import type { CSSProperties } from "react";
-import { brandThemeStyle } from "@/lib/brand-theme";
+import { accentNearOrange, brandThemeStyle, isLightBand, needsOrangeRing } from "@/lib/brand-theme";
 import type { Category, Product, ProductSource, Spec } from "@/lib/types";
 
 type Params = { product: string };
@@ -120,7 +120,9 @@ export default async function ProductPage({ params }: Props) {
   // free stand-in for its heading type. Everything else stays ours. No theme: the page as it was.
   const theme = brand?.theme;
   const font = theme ? brandFont(theme.type) : null;
-  const bandStyle = theme && font ? brandThemeStyle(theme, font.family) : undefined;
+  const bandStyle = theme && font && brand ? brandThemeStyle(theme, brand.slug, font.family) : undefined;
+  // On a maker page the logo never sits on a tile; a cleaned band version replaces the file where one exists.
+  const pageBrand = brand && theme ? { ...brand, logo: theme.logoFile ?? brand.logo, logoOn: undefined } : brand;
   const brandType: CSSProperties | undefined = theme ? { fontFamily: "var(--brand-font)" } : undefined;
   const upper = theme?.case === "upper" ? "uppercase tracking-[0.01em]" : "";
   const inkText = theme ? "text-(--brand-ink)" : "text-ink";
@@ -180,7 +182,14 @@ export default async function ProductPage({ params }: Props) {
       <section
         className={cx("bg-paper pb-2xl lg:pb-3xl", theme ? cx("bfb-brand-page overflow-x-clip", font?.variableClass) : "pt-lg")}
         style={bandStyle}
-        data-logo-on-band={theme?.logoOnBand ? "" : undefined}
+        data-band={theme ? (isLightBand(theme) ? "light" : "dark") : undefined}
+        data-logo={theme?.logo}
+        data-orange-ring={theme && needsOrangeRing(theme) ? "" : undefined}
+        data-near-orange={theme && accentNearOrange(theme) ? "" : undefined}
+        data-edge={theme ? (theme.design?.edge ?? "glow-line") : undefined}
+        data-rule={theme ? (theme.design?.rule ?? "bar") : undefined}
+        data-panel={theme ? (theme.design?.panel ?? "glass") : undefined}
+        data-motif-place={theme ? (theme.design?.motifPlace ?? "fade") : undefined}
       >
         <div className="page-container flex flex-col gap-xl lg:gap-2xl">
           {!theme && breadcrumbs}
@@ -207,15 +216,10 @@ export default async function ProductPage({ params }: Props) {
                     {category.name}
                     <Arrow className="text-accent-ink" />
                   </Link>
-                  {brand?.logo ? (
-                    <div
-                      className={cx(
-                        "bfb-hero-logo relative h-24 w-full max-w-[560px] sm:h-32 lg:h-40",
-                        !theme.logoOnBand && "bfb-brand-keep rounded-md bg-paper p-md",
-                      )}
-                    >
+                  {pageBrand?.logo ? (
+                    <div className="bfb-hero-logo relative h-24 w-full max-w-[560px] sm:h-32 lg:h-40">
                       <Image
-                        src={brand.logo}
+                        src={pageBrand.logo}
                         alt={`${product.brand} logo`}
                         fill
                         unoptimized
@@ -224,7 +228,14 @@ export default async function ProductPage({ params }: Props) {
                       />
                     </div>
                   ) : (
-                    <p className="font-headline text-headline-lg uppercase text-(--brand-ink)" style={brandType}>
+                    // No logo file at all: the maker's name as a big wordmark in its stand-in type, with the glow.
+                    <p
+                      className={cx(
+                        "bfb-hero-wordmark font-display text-[56px] leading-none text-balance break-words text-(--brand-ink) sm:text-[96px] lg:text-[128px]",
+                        upper,
+                      )}
+                      style={brandType}
+                    >
                       {product.brand}
                     </p>
                   )}
@@ -309,7 +320,7 @@ export default async function ProductPage({ params }: Props) {
                 id="score-card"
                 productName={product.name}
                 brandName={product.brand}
-                brand={brand}
+                brand={pageBrand}
                 categoryName={category.name}
                 score={score}
                 scoreBasis={product.scoreBasis}
@@ -352,7 +363,7 @@ export default async function ProductPage({ params }: Props) {
                 rankingHref={catHref}
                 ranked={rank !== null}
               />
-              <AboutCompany brandName={product.brand} brand={brand} website={brandSite} />
+              <AboutCompany brandName={product.brand} brand={pageBrand} website={brandSite} />
               <ProsStrip pros={pros} categoryName={name} categorySlug={category.slug} />
             </div>
           </div>

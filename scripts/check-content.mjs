@@ -251,12 +251,18 @@ for (const b of brands) {
   if (hasFacts && !(Array.isArray(b.sources) && b.sources.length > 0)) err(`${where}: about, founded, headquarters and parent need sources`);
   for (const src of b.sources ?? []) if (!/^https?:\/\//.test(src.url ?? "")) err(`${where}: every source needs a URL`);
   if (b.checkedOn !== undefined && !ISO.test(b.checkedOn)) err(`${where}: checkedOn must be YYYY-MM-DD`);
-  if (b.theme !== undefined) checkTheme(b.theme, where);
+  if (b.theme !== undefined) err(`${where}: themes live in content/themes/${b.slug}.json, not in brands.json`);
+}
+// One theme file per maker (content/themes/<slug>.json), so parallel sessions never edit the same file.
+for (const { file, data } of readDir("themes")) {
+  const slug = path.basename(file, ".json");
+  if (!brandSlugs.has(slug)) err(`${file}: no brand in brands.json has the slug "${slug}"`);
+  checkTheme(data, file, slug);
 }
 
 // Brand themes (docs/brand-themes-plan.md): the product page band in the maker's colours.
 // Text on the band must reach 4.5:1; an accent under 3:1 may only be used for stripes, never text.
-function checkTheme(t, where) {
+function checkTheme(t, where, slug) {
   const HEX = /^#[0-9a-f]{6}$/;
   if (!t || typeof t !== "object") return err(`${where}: theme must be an object`);
   for (const k of ["band", "accent"]) if (!HEX.test(t[k] ?? "")) err(`${where}: theme.${k} must be a lowercase #rrggbb colour`);
@@ -265,8 +271,41 @@ function checkTheme(t, where) {
   if (t.case !== "upper" && t.case !== "none") err(`${where}: theme.case must be "upper" or "none"`);
   if (!ISO.test(t.checkedOn ?? "")) err(`${where}: theme.checkedOn must be YYYY-MM-DD`);
   if (t.source !== "site" && t.source !== "logo") err(`${where}: theme.source must be "site" or "logo"`);
-  if (t.logoOnBand !== undefined && typeof t.logoOnBand !== "boolean") err(`${where}: theme.logoOnBand must be true or false`);
-  const known = new Set(["band", "ink", "accent", "type", "case", "checkedOn", "source", "logoOnBand"]);
+  if (t.logo !== "as-is" && t.logo !== "white") err(`${where}: theme.logo must be "as-is" or "white"`);
+  if (t.logoFile !== undefined && !fs.existsSync(path.join(publicDir, t.logoFile))) err(`${where}: theme.logoFile ${t.logoFile} not found in /public`);
+  if (t.glow !== undefined && !HEX.test(t.glow)) err(`${where}: theme.glow must be a lowercase #rrggbb colour`);
+  if (t.glow === undefined && HEX.test(t.accent ?? "")) {
+    const [r, g, b] = [1, 3, 5].map((i) => parseInt(t.accent.slice(i, i + 2), 16));
+    if (Math.max(r, g, b) - Math.min(r, g, b) < 24) warn(`${where}: the accent is grey, white or black, so its glow will be weak; add theme.glow`);
+  }
+  if (t.motif !== undefined) {
+    const m = t.motif;
+    const FAMILIES = ["custom", "contours", "grid", "speed", "sonar", "waves", "weave"];
+    if (m.family === "custom" && !fs.existsSync(path.join(root, "..", "scripts", "motifs", `${slug}.mjs`))) err(`${where}: motif family "custom" needs scripts/motifs/${slug}.mjs`);
+    if (!FAMILIES.includes(m.family)) err(`${where}: theme.motif.family must be one of ${FAMILIES.join(", ")}`);
+    if (!Number.isInteger(m.seed)) err(`${where}: theme.motif.seed must be a whole number`);
+    if (m.opacity !== undefined && !(m.opacity >= 0.08 && m.opacity <= 0.24)) err(`${where}: theme.motif.opacity must be 0.08 to 0.24`);
+    if (m.density !== undefined && !(m.density >= 0.5 && m.density <= 2)) err(`${where}: theme.motif.density must be 0.5 to 2`);
+    const svg = path.join(publicDir, "themes", `${slug}.svg`);
+    if (!fs.existsSync(svg)) err(`${where}: motif file public/themes/${slug}.svg is missing; run node scripts/make-motif.mjs ${slug}`);
+    else if (fs.statSync(svg).size > 30 * 1024) err(`${where}: public/themes/${slug}.svg is over 30 KB; use a lower density`);
+  }
+  if (t.design !== undefined) {
+    const d = t.design;
+    const oneOf = (k, list) => d[k] !== undefined && !list.includes(d[k]) && err(`${where}: theme.design.${k} must be one of ${list.join(", ")}`);
+    oneOf("edge", ["glow-line", "double", "wave", "angle"]);
+    oneOf("rule", ["bar", "dots", "double", "slash"]);
+    oneOf("panel", ["glass", "outline", "top-edge"]);
+    oneOf("motifPlace", ["fade", "full", "header", "side"]);
+    if (d.radius !== undefined && !(d.radius >= 0 && d.radius <= 24)) err(`${where}: theme.design.radius must be 0 to 24`);
+    if (d.glows !== undefined) {
+      if (!Array.isArray(d.glows) || d.glows.length > 5) err(`${where}: theme.design.glows must be a list of up to 5`);
+      else for (const g of d.glows) if (![g.x, g.y, g.size, g.strength].every((v) => typeof v === "number") || g.strength < 0 || g.strength > 60) err(`${where}: each glow needs numbers x, y, size and strength (0 to 60)`);
+    }
+    const knownD = new Set(["glows", "headerGlow", "edge", "rule", "panel", "radius", "motifPlace"]);
+    for (const k of Object.keys(d)) if (!knownD.has(k)) err(`${where}: theme.design has an unknown field "${k}"`);
+  }
+  const known = new Set(["band", "ink", "accent", "type", "case", "checkedOn", "source", "logo", "logoFile", "glow", "motif", "design"]);
   for (const k of Object.keys(t)) if (!known.has(k)) err(`${where}: theme has an unknown field "${k}"`);
   if (HEX.test(t.band ?? "") && (t.ink === "#ffffff" || t.ink === "#0c1e24")) {
     const ratio = contrast(t.ink, t.band);

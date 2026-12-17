@@ -1,6 +1,6 @@
 # Plan: brand-themed product pages (v2, from the approved Abyss page)
 
-**For:** Claude Code sessions working on `claude/best-for-boats`. **Written:** 2026-12-17, rewritten the same day after the owner approved the Abyss Battery test page (commit `2261d14`, live). **Status:** plan only. Abyss is the only themed maker. Nothing below is built yet; wait for the owner's OK of this plan, and deploy only when the owner asks.
+**For:** Claude Code sessions working on `claude/best-for-boats`. **Written:** 2026-12-17, rewritten the same day after the owner approved the Abyss Battery test page (commit `2261d14`, live), then updated with the owner's answers. **Status:** phase 0 (the plumbing every maker page uses) is built, with five sample makers. The five batches wait for the owner's OK of the samples. Deploy only when the owner asks.
 
 This version replaces the first plan. The first plan put the maker's colours on a header band only. The owner rejected that and approved a much bolder page. Everything below is written from what the owner actually approved.
 
@@ -23,7 +23,7 @@ Reference: `src/lib/brand-theme.ts`, `.bfb-brand-page` in `src/app/globals.css`,
 - **The header has no big rank number and no repeated maker name.** The rank lives in the score card ("#6 of 12"). The maker's name appears once, as the logo.
 - **Order of the header:** breadcrumbs, category link, big logo, product name (in the maker's stand-in font and case), "Made for", the independence line.
 - **Independence line, always:** "Styled after {maker}'s colors. Best for Boats is independent, with no paid rankings."
-- **Ours, outside the theme for now:** the white nav, the footer and the phone score bar (see **Questions for the owner**).
+- **Ours, always:** the white nav, the footer and the phone score bar (owner's answer, 2026-12-17).
 
 **What the owner rejected on the way** (screenshots v1 to v3, same folder):
 
@@ -42,47 +42,65 @@ These turn the owner's calls into rules a builder can follow without asking.
 - `band` is the page colour, `ink` is the text colour (white or our navy `#0c1e24`, at least 4.5:1 on band; the checker enforces it).
 - `accent` drives glows, lines, the motif, panel edges and score bars. `brand-theme.ts` makes a readable shade of it (`--brand-strong`, 4.5:1) for links and small text. Never put the raw accent on text when it is under 4.5:1.
 - **Grey, white or black accents make weak glows** (Bennett, Kent, Polyform, Yamaha, Battle Born, Makita, Recmar, Dometic, Thetford and others). Give those makers a `glow` colour: a second colour from the maker's own site if it has one, otherwise a lighter tint of the band (band mixed 35% towards white). Never invent a colour the maker doesn't use.
+- **Accents close to our orange** (coral, orange, amber and strong reds, such as Perko, SmartPlug, Cobra, LiTime, Gtechniq): score bars take the page's ink instead, so orange on a score bar still means "best in category". The code works this out from the accent.
 - **Our orange must still stand out.** When our orange button is under 3:1 against the band (about 14 makers: BOOYAH, Bennett, Kent, Dutton-Lainson, Johnson Pump, SEAFLO, South Wind, Cameron, EDURA, Makita, Recmar, Kanberra, Interactive Technologies, Le Tonkinois), the shared code gives the button and the "best" fill a 2 px ink ring. Don't change the orange.
 - **Light bands** (Kanberra, Interactive Technologies, Le Tonkinois): the same look turned around. The header deepens towards a slightly darker tint, not black. Glows are softer (about half strength). Panels are light glass (band mixed 6% towards ink) with an accent edge, and the photo spotlight is white. They must not read as white boxes: no panel may be plain `#ffffff`, and each panel needs its accent edge and glow.
 - Bright bands (BOOYAH blue, Recmar red, Makita teal, EDURA green) keep the true colour on the whole page, as the owner asked. Check long text for comfort in the screenshots. If it is tiring to read, say so in the batch report rather than changing the rule.
 
 ### 2. The logo
 
-Every themed page shows the maker's logo big in the header, and small at the top of the score card. One field, `theme.logo`, says how:
+Every themed page shows the maker's logo big in the header, small at the top of the score card, and in About the company, never on a tile. The owner wants every logo **as crisp as Abyss's**: clean edges, no background block, sharp on a retina screen.
 
-| `theme.logo` | When | What the page does |
+| Field | When | What the page does |
 | --- | --- | --- |
-| `"as-is"` | The logo reads on the band as it is (about 35 makers; Abyss) | The logo file with a soft accent glow, no tile |
-| `"white"` | The logo only reads when made all white (about 24 makers, e.g. Perko, Cobra, Scanstrut, Titan, Recmar, Thetford) | Use the maker's own white or reversed logo if its site or press kit has one (save as `public/brands/<slug>-white.svg` or `.png`). If not, the shared code makes the logo file white with CSS (`brightness(0) invert(1)`). |
-| `"own-white"` | The logo file is a solid block, so CSS white turns it into a blank rectangle (14 makers: Martyr, Polyform, Dock Edge+, Dutton-Lainson, South Wind, Dometic, Extreme Max, FLEX, Makita, Gtechniq, BOSS, Hubbell, RUPES, Taylor Made) | Needs the maker's own white or transparent logo file (`public/brands/<slug>-white.*`). Until one is found, see **Questions for the owner**. |
-| `"wordmark"` | No logo file at all (Fusion, Attwood, JL Audio, Le Tonkinois) | The maker's name, large, in the theme font and case, with the accent glow. This is the only case where the name is written out in the header. |
+| `logo: "as-is"` | The logo reads on the band as it is (about 35 makers; Abyss) | The logo file with a soft accent glow |
+| `logo: "white"` | The logo only reads when made all white (about 24 makers, e.g. Perko, Cobra, Scanstrut, Titan, Recmar, Thetford) | The page makes it plain white with CSS. Better: save the maker's own white or reversed logo as `logoFile` and use `"as-is"`. |
+| `logoFile` | The brand's logo file has a solid background block, is low-res, or has a better version for dark backgrounds | Replaces the brand's logo on that maker's page only: `public/brands/<slug>-band.svg` or `.png` (at least 1200 px wide), from the maker's own site or press kit, with any background block removed. |
+| no logo at all | The maker has no logo file yet (Fusion, Attwood, JL Audio, Le Tonkinois) | First try to get the maker's own logo. Only if there is none, the page writes the maker's name large in the theme font, with the glow (Fusion sample). |
+
+**The 14 solid-block logos are already cleaned** (owner's answer: "clean up the logo and make it as high quality as abyss"). Files `public/brands/<slug>-band.*` for Martyr, Polyform, Dock Edge+, Dutton-Lainson, South Wind Designs, Dometic, Extreme Max, FLEX, Makita, Gtechniq, BOSS Audio, Hubbell, RUPES, Taylor Made and Performance Metals. Sources are listed in **Logo sources** below. Martyr, Dock Edge+, South Wind Designs and Extreme Max only had small files (under 600 px) and are still soft on retina screens; the batch building them should try again for larger files from the maker (Martyr's and Dock Edge+'s sites blocked our visit).
 
 Rules for logos:
 - Take logo files only from the maker's own site or press kit, as `content/README.md` already says. No logo sites, no Wikimedia.
-- Never recolour a logo to anything but plain white, and never stretch, crop, outline or redraw it. The soft glow behind it is allowed (approved on Abyss).
+- Removing a solid background and making a logo plain white are fine. Never recolour it to any other colour, never stretch, outline or redraw it, and never remove a shape that is part of the mark (the RUPES red square, the Taylor Made red disc, the Dutton-Lainson tile stay). The soft glow behind it is allowed (approved on Abyss).
 - On light bands, never make a logo white. Use `"as-is"`.
-- Check sheets made from the current logo files are in project files: `best-for-boats-docs/plans/brand-themes-logos-on-band.png` (as-is) and `brand-themes-logos-white.png` (made white). The modes in the batch tables below come from those sheets; confirm each one in the page screenshot.
+- Check sheets: `best-for-boats-docs/plans/brand-themes-logos-on-band.png` (as-is), `brand-themes-logos-white.png` (made white) and `previews/brand-themes/phase1/logos-band-sheet.png` (the cleaned files) in project files.
 
-### 3. The motif (our own background lines)
+### 3. Each maker's own design
 
-Each maker gets one faint line pattern behind the page, like the contour lines on Abyss. It is what makes the page feel designed rather than pasted together. It must be ours, never the maker's.
+Owner's call (2026-12-17): **every maker has its own unique design**, not one template in different colours. The shared code only applies a maker's design; the design itself is chosen and drawn for that maker. Two parts:
 
-**Making it original:**
-- Every motif comes out of our generator, `scripts/make-motif.mjs` (built in phase 0), from a **family**, a **seed** and a few settings. Because it is generated from our own code and a recorded seed, it is ours and can be re-made.
-- **Families**, picked from the product type and the maker's mood, never from the maker's artwork:
+**a) Its own drawing (the motif).** A faint pattern behind the page, drawn for that maker by code in `scripts/motifs/<slug>.mjs` (theme `motif.family: "custom"`). `node scripts/make-motif.mjs <slug>` turns it into `public/themes/<slug>.svg`. The samples show the range:
 
-| Family | Fits | Looks like |
+| Maker | Its drawing | Why |
 | --- | --- | --- |
-| `contours` | water, depth, marine-care, batteries for boats | topographic lines (Abyss) |
-| `grid` | tools, electrical, wire, switches, plumbing parts | a fine blueprint grid with a few heavier lines |
-| `speed` | propellers, performance, watersports, trim | long diagonal lines that thin out |
-| `sonar` | electronics, audio, steering, autopilots | rings spreading from one corner |
-| `waves` | pumps, toilets, washdown, cleaners | soft stacked wave lines |
-| `weave` | anchors, docking, fenders, rope, safety gear | an open crossing-line lattice |
+| Abyss Battery | topographic depth contours | deep water |
+| Gtechniq | water droplets beading in clusters, with highlight arcs | what a ceramic coating does |
+| Kanberra | drifting tea-tree and gum-leaf sprigs | natural, gentle, Australian tea tree |
+| Recmar | flanges with bolt circles, centre lines and dimension marks | an engine-parts technical drawing |
+| Perko | three-strand rope runs and rope coils | classic boat hardware and dock lines |
+| Fusion | audio waveform strips and speaker-cone rings | sound |
 
-- **Settings per maker:** seed, density (line spacing), angle, stroke width and where the pattern is strongest. Two makers never share the same seed and settings, even when their colours match (Rule and Jabsco).
-- **Never:** trace or copy a maker's background, pattern, texture, photo, mascot (the Abyss manta) or logo shape; draw letters or the maker's name (the giant "ABYSS" word was rejected); copy a signature graphic from the maker's site, such as a stripe set or badge. A motif may only echo the maker's mood through the family and settings.
-- **Limits:** one colour (the shared code tints it with the accent), at most 30 KB per SVG, opacity 0.10 to 0.20, never behind text strong enough to lower its contrast below 4.5:1.
+How to make it original:
+- Start from the maker's products and mood (what it makes, who uses it, how its site feels), never from the maker's artwork.
+- **Never:** trace or copy a maker's background, pattern, texture, photo, mascot (the Abyss manta, the Kanberra koala) or logo shape; draw letters or the maker's name (the giant "ABYSS" word was rejected); copy a signature graphic from its site, such as a stripe set or badge.
+- Use the seeded `rand()` for every random choice, so the file can be re-made exactly; `h.wrap()` keeps the tile seamless. Rules are in `scripts/motifs/README.md`.
+- Limits: one colour (the page tints it), at most 30 KB, opacity 0.08 to 0.24 (the checker enforces both).
+- The generic families in `make-motif.mjs` (`contours`, `grid`, `speed`, `sonar`, `waves`, `weave`) are only a fallback. Every batch maker should get its own drawing.
+
+**b) Its own page design** (`theme.design`), chosen for its mood and so that it doesn't look like the makers next to it:
+
+| Field | Options | Samples |
+| --- | --- | --- |
+| `glows` | up to 5 glows: position, size, strength | Fusion: five stage-light spots; Recmar: one wide wash from the top |
+| `headerGlow` | where the light sits behind the header | Gtechniq and Fusion: behind the logo on the left |
+| `edge` | how the header ends: `glow-line`, `double`, `wave`, `angle` | Gtechniq: slanted cut; Kanberra: wave; Recmar: double line |
+| `rule` | the mark under section headings: `bar`, `dots`, `double`, `slash` | Gtechniq: slash; Kanberra and Fusion: dots; Recmar: double |
+| `panel` | `glass`, `outline`, `top-edge` | Gtechniq: bold top edge; Kanberra and Recmar: outline |
+| `radius` | panel corners, 0 to 24 px | Recmar 2 (machined), Kanberra 22 (soft) |
+| `motifPlace` | where the drawing shows: `fade`, `full`, `header`, `side` | Gtechniq: down the right side; Recmar: header only |
+
+If a maker needs something these options can't do, the batch asks for a new option to be added to the shared code; it doesn't edit `globals.css` itself.
 
 ### 4. Type
 
@@ -97,43 +115,42 @@ Bombora Gear, Kenwood, Ritchie and Rocna have no theme (their sites blocked our 
 Take screenshots at 1440 px and 390 px (header, score card, photo, one section below) and check:
 
 1. The page is the maker's colour top to bottom; there is no white or light tile anywhere on a dark band.
-2. The logo (or wordmark) is the biggest thing in the header. There is no big rank number, and the maker's name isn't repeated.
+2. The logo (or, only when the maker has no logo, the wordmark) is the biggest thing in the header and is crisp at 2x. There is no big rank number, and the maker's name isn't repeated.
 3. Glows, the motif and accent lines are visible but faint, and all text still reads.
 4. Our orange appears only on the main button and the "best" fill, and stands out.
 5. The independence line is there.
-6. No sideways scroll at 390 px, no console errors, and `npm run check` and `npm run build` pass.
+6. The page looks like its own design, not like the makers before it in the batch: its own drawing and a different mix of edge, rule, panel and glows.
+7. No sideways scroll at 390 px, no console errors (the Speed Insights 404 on a local server is expected), and `npm run check` and `npm run build` pass.
 
 ## How the work splits
 
-### Phase 0: shared code (one thread, before any batch)
+### Phase 0: the plumbing (done 2026-12-17)
 
-All code changes happen here, once, so the batch threads only add data, a motif and a logo file per maker and never touch the same files.
+Built once so the batch threads only add files of their own and never touch the same files:
 
-1. **One theme file per maker:** move `theme` out of `content/brands.json` into `content/themes/<slug>.json`. `src/lib/content.ts` merges it into the brand, and `scripts/check-content.mjs` validates it (existing rules, plus the new fields). Move Abyss's theme across. This stops five threads from editing `brands.json` at once.
-2. **New theme fields:** `logo` (`as-is`, `white`, `own-white`, `wordmark`; replaces `logoOnBand`), optional `glow` (hex), and `motif` (`{ "family", "seed", "density", "angle", "stroke", "opacity" }`, with the file at `public/themes/<slug>.svg`). Update `types.ts`, the checker and `content/README.md`. The checker warns when the accent is grey, white or black and there's no `glow`.
-3. **Motif generator:** `scripts/make-motif.mjs <slug>` reads the theme file and writes `public/themes/<slug>.svg` for the six families. The CSS reads the motif from a CSS variable set by `brand-theme.ts`, not from the hard-coded `contours-v1.svg`. Re-make Abyss's contours with it, under 30 KB (the current file is 66 KB).
-4. **Logo modes** in the header and the score card's small logo, including the CSS white fallback and `<slug>-white.*` files.
-5. **Light-band mode,** worked out from the band's brightness (no field needed), and the **2 px ink ring** on our orange when it is under 3:1.
-6. **`scripts/shoot-brand.mjs <slug>...`**: builds the screenshot set from check 6 for given makers, saved into project files under `best-for-boats-docs/previews/brand-themes/<batch>/`.
-7. **Samples for the owner:** themes for five hard cases, one per rule: Gtechniq (solid-block logo; the owner's own pick for ceramic coatings), Kanberra (light band, serif), Recmar (bright red band, white accent, logo made white), Perko (blue band, coral accent, logo made white), Fusion (no logo, wordmark). Plus an Abyss screenshot to show nothing changed. Send them to the owner; batches start only after the owner's OK.
-8. Docs: `CLAUDE.md`, `REPO-INDEX.md`, this plan, and an audit-log entry.
+1. **One theme file per maker:** `content/themes/<slug>.json`, merged into the brand by `src/lib/content.ts` and checked by `scripts/check-content.mjs`. Abyss moved there from `brands.json`.
+2. **Theme fields:** `logo` (`as-is`, `white`), `logoFile`, `glow`, `motif` and `design` (types in `src/lib/types.ts`, rules in `content/README.md`). `logoOnBand` is gone: no maker page ever puts a logo on a tile.
+3. **Motif generator:** `scripts/make-motif.mjs`, which runs the maker's own `scripts/motifs/<slug>.mjs`. The page reads the file through a CSS variable. Abyss's contours were re-made at 5 KB (the old file was 66 KB).
+4. **The page applies each maker's design:** `brand-theme.ts` turns the theme into CSS variables and the product page into `data-` attributes, and `globals.css` (`.bfb-brand-page`) has the options. Light-band mode, the ink ring on our orange, ink score bars for orange-like accents, and a bright photo spotlight that keeps product colours true on any band are all worked out from the colours.
+5. **Logos:** the 15 cleaned `public/brands/<slug>-band.*` files.
+6. **Samples:** Gtechniq, Kanberra, Recmar, Perko and Fusion, each with its own drawing and design. Screenshots: `best-for-boats-docs/previews/brand-themes/phase1/` in project files.
 
 ### Batches (five threads in parallel, after phase 0 and the owner's OK)
 
 A batch thread may touch only these, for its own makers:
 - `content/themes/<slug>.json`
-- `public/themes/<slug>.svg`
-- `public/brands/<slug>-white.*`
+- `scripts/motifs/<slug>.mjs` and the `public/themes/<slug>.svg` it makes
+- `public/brands/<slug>-band.*`
 - screenshots in project files
 - one new row at the top of the `REPO-INDEX.md` session log, which is newest first (if two threads add rows at once, keep both when merging)
 
 It may not touch `src/`, `globals.css`, `content/brands.json` or another batch's makers. If shared code needs a change, it stops and asks the phase 0 owner instead of patching it. Before every push: pull, `npm run check`, `npm run build`, small commits, never force-push.
 
-Each batch starts from the colour data in **Theme data** below, adds `logo`, `glow` where needed and `motif`, generates the motif, runs check 6 for every maker, and sends the owner one contact sheet of its makers at 1440 and 390 before pushing. The motif families in the tables are suggestions; the batch can change them within the rules.
+Each batch starts from the colour data in **Theme data** below, adds `logo` (and `logoFile` where cleaned), `glow` where needed, the maker's own drawing and its `design`, runs the check for every maker, and sends the owner one contact sheet of its makers at 1440 and 390 before pushing. The "Drawing idea" column is only a starting point; each maker still gets its own drawing.
 
 **Batch A: dark bands, logo as it is (18 makers).** The easiest batch; start here if there's only one thread.
 
-| Maker | Logo | Glow | Motif |
+| Maker | Logo | Glow | Drawing idea |
 | --- | --- | --- | --- |
 | Onyx | as-is | | weave |
 | Epifanes | as-is | | waves |
@@ -156,7 +173,7 @@ Each batch starts from the colour data in **Theme data** below, adds `logo`, `gl
 
 **Batch B: dark bands, logo made white (14 makers).** Look for each maker's own white logo first.
 
-| Maker | Logo | Glow | Motif |
+| Maker | Logo | Glow | Drawing idea |
 | --- | --- | --- | --- |
 | Lenco Marine | white | | speed |
 | Raritan | white | | waves |
@@ -170,36 +187,36 @@ Each batch starts from the colour data in **Theme data** below, adds `logo`, `gl
 | EZ-Steer | as-is (check) | needed (white accent) | sonar |
 | Intellisteer | white | needed | sonar |
 | HMG | as-is | needed (silver accent) | grid |
-| Performance Metals | check: partly a solid block | | grid |
+| Performance Metals | `logoFile` (cleaned) | | grid |
 | Octopus | white | needed | sonar |
 
-**Batch C: logo is a solid block (14 makers).** Needs each maker's own white or transparent logo from its site or press kit. Can find and save the logo files straight away; the page styling waits for the owner's answer on the fallback (question 2).
+**Batch C: logo was a solid block (14 makers).** The cleaned logos are done (`public/brands/<slug>-band.*`); try again for larger Martyr, Dock Edge+, South Wind Designs and Extreme Max files.
 
-| Maker | Logo | Glow | Motif |
+| Maker | Logo | Glow | Drawing idea |
 | --- | --- | --- | --- |
-| Martyr | own-white | needed | contours |
-| Polyform | own-white | needed | weave |
-| Dock Edge+ | own-white | | weave |
-| Dutton-Lainson | own-white | needed | weave |
-| South Wind Designs | own-white | | speed |
-| Dometic | own-white | needed | waves |
-| Extreme Max | own-white | | weave |
-| FLEX | own-white | | grid |
-| Makita | own-white | needed | grid |
-| Gtechniq | own-white (done in phase 0) | | waves |
-| BOSS Audio | own-white | | sonar |
-| Hubbell | own-white | | grid |
-| RUPES | own-white | | waves |
-| Taylor Made | own-white | | weave |
+| Martyr | `logoFile` (cleaned) | needed | contours |
+| Polyform | `logoFile` (cleaned) | needed | weave |
+| Dock Edge+ | `logoFile` (cleaned) | | weave |
+| Dutton-Lainson | `logoFile` (cleaned) | needed | weave |
+| South Wind Designs | `logoFile` (cleaned) | | speed |
+| Dometic | `logoFile` (cleaned) | needed | waves |
+| Extreme Max | `logoFile` (cleaned) | | weave |
+| FLEX | `logoFile` (cleaned) | | grid |
+| Makita | `logoFile` (cleaned) | needed | grid |
+| Gtechniq | `logoFile` (sample, done) | | waves |
+| BOSS Audio | `logoFile` (cleaned) | | sonar |
+| Hubbell | `logoFile` (cleaned) | | grid |
+| RUPES | `logoFile` (cleaned) | | waves |
+| Taylor Made | `logoFile` (cleaned) | | weave |
 
 **Batch D: blue and navy bands (12 makers).** Several need the orange ring and a `glow`.
 
-| Maker | Logo | Glow | Motif |
+| Maker | Logo | Glow | Drawing idea |
 | --- | --- | --- | --- |
 | Rule | as-is | | waves |
 | Jabsco | as-is | | waves (different seed from Rule) |
 | SmartPlug | as-is | | grid |
-| Perko | white (done in phase 0) | | weave |
+| Perko | white (sample, done) | | weave |
 | Cobra Wire & Cable | white | | grid |
 | Johnson Pump | as-is | | waves |
 | Yamaha | as-is | needed (white accent) | speed |
@@ -211,12 +228,12 @@ Each batch starts from the colour data in **Theme data** below, adds `logo`, `gl
 
 **Batch E: bright and light bands, makers with no logo (14 makers).** The hardest batch for colour; uses light-band mode and the orange ring most.
 
-| Maker | Logo | Glow | Motif |
+| Maker | Logo | Glow | Drawing idea |
 | --- | --- | --- | --- |
-| Kanberra | as-is (light band; done in phase 0) | | waves |
+| Kanberra | as-is (light band; sample, done) | | waves |
 | Interactive Technologies | as-is (light band) | | sonar |
 | Le Tonkinois | wordmark (light band, serif) | | contours |
-| Fusion | wordmark (done in phase 0) | | sonar |
+| Fusion | no logo yet: find Fusion's own; wordmark until then (sample, done) | | sonar |
 | JL Audio | wordmark | needed (white accent) | sonar |
 | Attwood | wordmark | | weave |
 | BOOYAH Clean | as-is | | waves |
@@ -225,21 +242,39 @@ Each batch starts from the colour data in **Theme data** below, adds `logo`, `gl
 | SEAFLO | white | | waves |
 | Cameron Connect | white | needed | grid |
 | EDURA Marine | white | | grid |
-| Recmar | white (done in phase 0) | needed | waves |
+| Recmar | white (sample, done) | needed | waves |
 | Scanstrut | white | needed | sonar |
 
-The five phase-0 samples (Gtechniq, Kanberra, Recmar, Perko, Fusion) are done before the batches; their batch skips them except for a final check.
+The five samples (Gtechniq, Kanberra, Recmar, Perko, Fusion) are done; their batch skips them except for a final check.
 
 **After all batches:** one thread runs the full screenshot set for all 73 themed makers, fixes nothing in shared code without asking, and reports to the owner. Deploy only when the owner asks.
 
-## Questions for the owner
+## Owner's answers (2026-12-17)
 
-1. **Should the nav, the footer and the phone score bar stay Best for Boats' own,** or take the maker's colours too? Recommendation: keep all three ours. The white nav with our logo and orange, and our footer, frame every maker page as a Best for Boats page, which keeps the "independent, no paid rankings" message believable. The phone score bar is part of "the score", which you asked to keep ours.
-2. **When a maker's logo only exists as a solid block and we can't find its own white logo** (up to 14 makers), what should the header show? Options:
-   - (a) The maker's name as a big wordmark in the theme font, with no logo in the header (recommended: no boxes);
-   - (b) The logo on a soft glass panel tinted with the band colour, not white;
-   - (c) A small white tile, like the rejected v3.
-3. **Makers with no theme** (Bombora Gear, Kenwood, Ritchie, Rocna): keep today's page, or give them the new logo-led header on our own navy? Recommendation: keep today's page until their colours are found.
+1. **Nav, footer and phone score bar stay Best for Boats' own.** ("yes don't worry about that")
+2. **Logos that only exist on a solid block:** no name fallback; clean them up to Abyss's quality ("u need to clean up the logo and make it as high quality as abyss"). Done for all 14, see **The logo**.
+3. **Makers with no colours** (Bombora Gear, Kenwood, Ritchie, Rocna) keep today's page.
+4. **Every maker gets its own unique design** ("they should all have their unique designs"), see **Each maker's own design**.
+
+## Logo sources (cleaned files, 2026-12-17)
+
+| Maker | File | Taken from | What was done |
+| --- | --- | --- | --- |
+| Gtechniq | `gtechniq-band.svg` | gtechniq.co.uk footer logo (`/wp-content/uploads/2024/05/Gtechniq-Logo.svg`) | official white version, cropped |
+| Martyr | `martyr-band.png` | the existing `martyr.png` (site blocked) | background removed, made white; low-res |
+| Polyform | `polyform-band.png` | polyformus.com logo (`polyform_logo_RGB_1.jpg`, 2028 px) | background removed, made white |
+| Dock Edge+ | `dock-edge-plus-band.png` | the existing `dock-edge-plus.png` (site blocked) | background removed, made white; low-res |
+| Dutton-Lainson | `dutton-lainson-band.png` | dutton-lainson.com transparent logo | cropped to the DL mark |
+| South Wind Designs | `south-wind-designs-band.png` | sowinddesigns.com `Logo.jpg` | background removed, made white; low-res |
+| Dometic | `dometic-band.svg` | dometic.com header SVG | made white |
+| Extreme Max | `extreme-max-band.png` | the existing `extreme-max.png` | black background removed; low-res |
+| FLEX | `flex-band.svg` | flex-tools.com header SVG | red background removed, white letters kept |
+| Makita | `makita-band.svg` | makita.co.jp logo SVG | red background removed, white letters kept |
+| BOSS Audio | `boss-audio-band.svg` | the existing SVG (same as bossaudio.com) | red square removed, white letters kept |
+| Hubbell | `hubbell-band.svg` | hubbell.com Wiring Device-Kellems logo SVG | made white |
+| RUPES | `rupes-band.png` | rupes-marine.com `Logo_RUPES_MARINE01.png` | official transparent file, cropped |
+| Taylor Made | `taylor-made-band.svg` | the existing SVG (same as taylormadeproducts.com) | white backing circle removed |
+| Performance Metals | `performance-metals-band.png` | performancemetals.com transparent logo | cropped |
 
 ## Rules carried over from the first plan
 

@@ -152,8 +152,16 @@ export function getLineup(categorySlug: string, max = 3): Product[] {
 
 /* Brands */
 
+let brandsCache: Brand[] | null = null;
+
+/** Brands with their theme merged in from content/themes/<slug>.json (one file per maker). */
 export function getBrands(): Brand[] {
-  return readJson<Brand[]>("brands.json");
+  if (brandsCache) return brandsCache;
+  brandsCache = readJson<Brand[]>("brands.json").map((b) => {
+    const file = path.join(CONTENT_DIR, "themes", `${b.slug}.json`);
+    return fs.existsSync(file) ? { ...b, theme: JSON.parse(fs.readFileSync(file, "utf8")) } : b;
+  });
+  return brandsCache;
 }
 
 /** The brand a product names in `brand`, or undefined if brands.json has no entry yet. */

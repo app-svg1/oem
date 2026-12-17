@@ -16,17 +16,7 @@
         "url": "https://www.abyssbattery.com/"
       }
     ],
-    "checkedOn": "2026-12-15",
-    "theme": {
-      "band": "#070b18",
-      "ink": "#ffffff",
-      "accent": "#101ebe",
-      "type": "tech",
-      "case": "upper",
-      "checkedOn": "2026-12-17",
-      "source": "site",
-      "logoOnBand": true
-    }
+    "checkedOn": "2026-12-15"
   },
   {
     "name": "Astel",

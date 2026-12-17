@@ -1,0 +1,60 @@
+{
+  "band": "#111111",
+  "ink": "#ffffff",
+  "accent": "#6dcff6",
+  "type": "condensed",
+  "case": "none",
+  "checkedOn": "2026-12-17",
+  "source": "site",
+  "logo": "as-is",
+  "motif": {
+    "family": "custom",
+    "seed": 1207,
+    "density": 1,
+    "opacity": 0.16
+  },
+  "design": {
+    "glows": [
+      {
+        "x": 20,
+        "y": 2,
+        "size": 30,
+        "strength": 40
+      },
+      {
+        "x": 80,
+        "y": 12,
+        "size": 28,
+        "strength": 30
+      },
+      {
+        "x": 50,
+        "y": 45,
+        "size": 40,
+        "strength": 16
+      },
+      {
+        "x": 10,
+        "y": 80,
+        "size": 30,
+        "strength": 24
+      },
+      {
+        "x": 95,
+        "y": 92,
+        "size": 34,
+        "strength": 28
+      }
+    ],
+    "headerGlow": {
+      "x": 20,
+      "y": 50,
+      "strength": 55
+    },
+    "edge": "glow-line",
+    "rule": "dots",
+    "panel": "glass",
+    "radius": 16,
+    "motifPlace": "full"
+  }
+}
