@@ -1,0 +1,49 @@
+{
+  "band": "#f3f3f3",
+  "ink": "#0c1e24",
+  "accent": "#da932e",
+  "type": "geometric",
+  "case": "none",
+  "checkedOn": "2026-12-17",
+  "source": "site",
+  "logo": "as-is",
+  "logoFile": "/brands/interactive-technologies-band.png",
+  "motif": {
+    "family": "custom",
+    "seed": 4401,
+    "density": 1,
+    "opacity": 0.2
+  },
+  "design": {
+    "glows": [
+      {
+        "x": 85,
+        "y": 5,
+        "size": 44,
+        "strength": 44
+      },
+      {
+        "x": 5,
+        "y": 40,
+        "size": 36,
+        "strength": 30
+      },
+      {
+        "x": 60,
+        "y": 90,
+        "size": 42,
+        "strength": 32
+      }
+    ],
+    "headerGlow": {
+      "x": 22,
+      "y": 40,
+      "strength": 42
+    },
+    "edge": "double",
+    "rule": "bar",
+    "panel": "outline",
+    "radius": 6,
+    "motifPlace": "header"
+  }
+}

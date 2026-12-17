@@ -1,0 +1,56 @@
+{
+  "band": "#475561",
+  "ink": "#ffffff",
+  "accent": "#ffffff",
+  "type": "grotesk",
+  "case": "none",
+  "checkedOn": "2026-12-17",
+  "source": "site",
+  "logo": "as-is",
+  "logoFile": "/brands/scanstrut-band.svg",
+  "glow": "#879098",
+  "motif": {
+    "family": "custom",
+    "seed": 1133,
+    "density": 1,
+    "opacity": 0.16
+  },
+  "design": {
+    "glows": [
+      {
+        "x": 80,
+        "y": 0,
+        "size": 44,
+        "strength": 44
+      },
+      {
+        "x": 0,
+        "y": 30,
+        "size": 30,
+        "strength": 28
+      },
+      {
+        "x": 75,
+        "y": 70,
+        "size": 38,
+        "strength": 24
+      },
+      {
+        "x": 15,
+        "y": 100,
+        "size": 40,
+        "strength": 30
+      }
+    ],
+    "headerGlow": {
+      "x": 22,
+      "y": 46,
+      "strength": 50
+    },
+    "edge": "double",
+    "rule": "slash",
+    "panel": "outline",
+    "radius": 8,
+    "motifPlace": "full"
+  }
+}

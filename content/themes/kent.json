@@ -1,0 +1,50 @@
+{
+  "band": "#0065bd",
+  "ink": "#ffffff",
+  "accent": "#0f0f0f",
+  "type": "condensed",
+  "case": "upper",
+  "checkedOn": "2026-12-17",
+  "source": "site",
+  "logo": "as-is",
+  "logoFile": "/brands/kent-band.png",
+  "glow": "#599bd4",
+  "motif": {
+    "family": "custom",
+    "seed": 1919,
+    "density": 1,
+    "opacity": 0.16
+  },
+  "design": {
+    "glows": [
+      {
+        "x": 10,
+        "y": 0,
+        "size": 40,
+        "strength": 44
+      },
+      {
+        "x": 90,
+        "y": 40,
+        "size": 34,
+        "strength": 30
+      },
+      {
+        "x": 20,
+        "y": 85,
+        "size": 40,
+        "strength": 28
+      }
+    ],
+    "headerGlow": {
+      "x": 22,
+      "y": 48,
+      "strength": 48
+    },
+    "edge": "glow-line",
+    "rule": "double",
+    "panel": "top-edge",
+    "radius": 0,
+    "motifPlace": "full"
+  }
+}

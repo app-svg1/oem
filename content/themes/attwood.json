@@ -1,0 +1,55 @@
+{
+  "band": "#152843",
+  "ink": "#ffffff",
+  "accent": "#77a4dc",
+  "type": "sans",
+  "case": "none",
+  "checkedOn": "2026-12-17",
+  "source": "site",
+  "logo": "as-is",
+  "logoFile": "/brands/attwood-band.png",
+  "motif": {
+    "family": "custom",
+    "seed": 1894,
+    "density": 1,
+    "opacity": 0.18
+  },
+  "design": {
+    "glows": [
+      {
+        "x": 70,
+        "y": 2,
+        "size": 46,
+        "strength": 40
+      },
+      {
+        "x": 0,
+        "y": 45,
+        "size": 40,
+        "strength": 26
+      },
+      {
+        "x": 100,
+        "y": 75,
+        "size": 36,
+        "strength": 24
+      },
+      {
+        "x": 30,
+        "y": 100,
+        "size": 44,
+        "strength": 30
+      }
+    ],
+    "headerGlow": {
+      "x": 28,
+      "y": 55,
+      "strength": 46
+    },
+    "edge": "wave",
+    "rule": "dots",
+    "panel": "top-edge",
+    "radius": 14,
+    "motifPlace": "fade"
+  }
+}

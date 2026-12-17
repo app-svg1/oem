@@ -1,0 +1,43 @@
+{
+  "band": "#f8f8f8",
+  "ink": "#0c1e24",
+  "accent": "#b50606",
+  "type": "serif",
+  "case": "none",
+  "checkedOn": "2026-12-17",
+  "source": "site",
+  "logo": "as-is",
+  "logoFile": "/brands/le-tonkinois-band.svg",
+  "motif": {
+    "family": "custom",
+    "seed": 1902,
+    "density": 1,
+    "opacity": 0.16
+  },
+  "design": {
+    "glows": [
+      {
+        "x": 50,
+        "y": 0,
+        "size": 60,
+        "strength": 30
+      },
+      {
+        "x": 100,
+        "y": 60,
+        "size": 34,
+        "strength": 22
+      }
+    ],
+    "headerGlow": {
+      "x": 25,
+      "y": 35,
+      "strength": 34
+    },
+    "edge": "glow-line",
+    "rule": "double",
+    "panel": "top-edge",
+    "radius": 0,
+    "motifPlace": "fade"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "band": "#0060b0",
+  "ink": "#ffffff",
+  "accent": "#f05000",
+  "type": "sans",
+  "case": "none",
+  "checkedOn": "2026-12-17",
+  "source": "site",
+  "logo": "as-is",
+  "logoFile": "/brands/seaflo-band.png",
+  "motif": {
+    "family": "custom",
+    "seed": 1100,
+    "density": 1,
+    "opacity": 0.18
+  },
+  "design": {
+    "glows": [
+      {
+        "x": 50,
+        "y": 0,
+        "size": 64,
+        "strength": 36
+      },
+      {
+        "x": 95,
+        "y": 55,
+        "size": 34,
+        "strength": 22
+      },
+      {
+        "x": 5,
+        "y": 95,
+        "size": 40,
+        "strength": 26
+      }
+    ],
+    "headerGlow": {
+      "x": 24,
+      "y": 52,
+      "strength": 44
+    },
+    "edge": "wave",
+    "rule": "double",
+    "panel": "glass",
+    "radius": 20,
+    "motifPlace": "side"
+  }
+}

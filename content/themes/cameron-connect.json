@@ -1,0 +1,50 @@
+{
+  "band": "#1060a0",
+  "ink": "#ffffff",
+  "accent": "#ffffff",
+  "type": "sans",
+  "case": "none",
+  "checkedOn": "2026-12-17",
+  "source": "site",
+  "logo": "as-is",
+  "logoFile": "/brands/cameron-connect-band.png",
+  "glow": "#6498c1",
+  "motif": {
+    "family": "custom",
+    "seed": 1948,
+    "density": 1,
+    "opacity": 0.16
+  },
+  "design": {
+    "glows": [
+      {
+        "x": 30,
+        "y": 0,
+        "size": 50,
+        "strength": 40
+      },
+      {
+        "x": 100,
+        "y": 30,
+        "size": 30,
+        "strength": 26
+      },
+      {
+        "x": 60,
+        "y": 100,
+        "size": 50,
+        "strength": 24
+      }
+    ],
+    "headerGlow": {
+      "x": 20,
+      "y": 55,
+      "strength": 44
+    },
+    "edge": "double",
+    "rule": "dots",
+    "panel": "outline",
+    "radius": 2,
+    "motifPlace": "header"
+  }
+}
