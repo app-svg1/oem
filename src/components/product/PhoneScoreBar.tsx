@@ -31,8 +31,8 @@ export type PhoneScoreBarProps = {
 /**
  * Floating navy bar on phones (hidden from lg up) with the maker's logo, the score and the rank. On phones it
  * stands in for the score card, which only shows from lg up (owner's call, 2026-12-18), so it has no button.
- * It sits just above the nav dock and never touches the screen edge (iOS Safari would paint its colour into
- * the toolbar area). Watches the trigger with IntersectionObserver; no scroll listeners.
+ * It floats at the top of the screen (owner, 2026-12-18), below the status bar, and never touches the screen
+ * edge (iOS Safari would paint its colour into the toolbar area). Watches the trigger with IntersectionObserver; no scroll listeners.
  */
 export function PhoneScoreBar({ triggerId, endId, score, rankText, best, logo }: PhoneScoreBarProps) {
   const [pastTrigger, setPastTrigger] = useState(false);
@@ -65,8 +65,8 @@ export function PhoneScoreBar({ triggerId, endId, score, rankText, best, logo }:
       aria-hidden={!show}
       inert={!show}
       className={cx(
-        "fixed inset-x-3 bottom-[calc(max(12px,env(safe-area-inset-bottom))+74px)] z-40 flex min-h-[64px] items-center gap-3.5 rounded-[20px] bg-navy/90 px-4 py-2.5 text-paper shadow-[inset_0_3px_0_var(--color-accent),0_12px_30px_-12px_rgb(0_0_0/0.6)] backdrop-blur-md transition-[translate,opacity] duration-[250ms] ease-out lg:hidden",
-        show ? "translate-y-0 opacity-100" : "pointer-events-none translate-y-4 opacity-0",
+        "fixed inset-x-3 top-[calc(max(12px,env(safe-area-inset-top))+4px)] z-40 flex min-h-[64px] items-center gap-3.5 rounded-[20px] bg-navy/90 px-4 py-2.5 text-paper shadow-[inset_0_-3px_0_var(--color-accent),0_12px_30px_-12px_rgb(0_0_0/0.6)] backdrop-blur-md transition-[translate,opacity] duration-[250ms] ease-out lg:hidden",
+        show ? "translate-y-0 opacity-100" : "pointer-events-none -translate-y-4 opacity-0",
       )}
     >
       {logo && (
