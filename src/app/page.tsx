@@ -8,7 +8,6 @@ import { TopShowroom, type ShowroomItem } from "@/components/home/TopShowroom";
 import {
   Button,
   JsonLd,
-  LockIcon,
   Photo,
   ProCard,
   ProGrid,
@@ -21,10 +20,8 @@ import {
   getCategories,
   getCategory,
   getDepartment,
-  getDepartments,
   getFeaturedList,
   getHomeHero,
-  getProducts,
   getPros,
   getSmartSearchExamples,
   getRankedProducts,
@@ -140,14 +137,6 @@ export default function Home() {
 
   const pros = getPros();
 
-  const testedCount = getProducts().filter((p) => typeof p.score === "number").length;
-  const stats = [
-    { value: getCategories().length, label: "categories" },
-    { value: getDepartments().length, label: "departments" },
-    ...(testedCount > 0 ? [{ value: testedCount, label: "products tested" }] : []),
-    ...(pros.length > 0 ? [{ value: pros.length, label: "local pros" }] : []),
-  ];
-
   const jsonLd = {
     "@context": "https://schema.org",
     "@graph": [
@@ -210,13 +199,6 @@ export default function Home() {
 
         <div className="page-container relative pt-[112px] pb-xl md:pb-2xl">
           <div className="mx-auto flex max-w-[1040px] flex-col items-center text-center">
-            <p
-              className="bfb-rise flex items-center justify-center gap-sm font-label text-[12px] leading-none font-semibold tracking-[0.16em] text-paper/90 uppercase md:text-[13px]"
-              style={{ "--rise-delay": "150ms" } as CSSProperties}
-            >
-              <LockIcon size={16} className="shrink-0" />
-              Free <span aria-hidden="true">·</span> No login <span aria-hidden="true">·</span> No paid rankings
-            </p>
             <h1
               id="home-title"
               className="bfb-rise-move mt-md font-body text-[40px] leading-[1.04] font-medium tracking-[-0.03em] sm:text-[56px] lg:text-[72px] lg:leading-[1.02]"
@@ -228,17 +210,12 @@ export default function Home() {
             <div className="bfb-rise relative z-20 mt-lg w-full max-w-[560px] text-left md:mt-xl" style={{ "--rise-delay": "380ms" } as CSSProperties}>
               <SearchField variant="home" id="home-search" examples={getSmartSearchExamples()} />
             </div>
-            {/* Real counts only: tested products and pros appear once there are some. */}
-            <ul
-              className="bfb-rise mt-lg flex flex-wrap items-center justify-center gap-x-lg gap-y-xs font-label text-[12px] leading-5 font-semibold tracking-[0.14em] text-paper/75 uppercase tabular-nums md:text-[13px]"
+            <p
+              className="bfb-rise mt-lg font-label text-[12px] leading-5 font-semibold tracking-[0.14em] text-paper/75 uppercase md:text-[13px]"
               style={{ "--rise-delay": "500ms" } as CSSProperties}
             >
-              {stats.map((s) => (
-                <li key={s.label}>
-                  <span className="text-paper">{s.value.toLocaleString("en-US")}</span> {s.label}
-                </li>
-              ))}
-            </ul>
+              Free <span aria-hidden="true" className="mx-sm">·</span> No login <span aria-hidden="true" className="mx-sm">·</span> No paid rankings
+            </p>
           </div>
         </div>
       </section>
