@@ -214,6 +214,21 @@ const dockLabels: Record<string, string> = {
 };
 
 
+/** The "b." badge (same outlines as src/app/icon.svg and design/brand/bestfor-boats-mark.svg), for the dock's home button. */
+const MARK_B = "M27.19 -15.22Q27.19 -11.34 26.68 -8.95Q25.76 -4.5 23.54 -2.02Q21.32 0.46 17.78 0.46Q13.96 0.46 11.91 -1.77Q11.8 -1.88 11.69 -1.85Q11.57 -1.82 11.57 -1.65V-0.68Q11.57 -0.4 11.37 -0.2Q11.17 0 10.89 0H2.79Q2.51 0 2.31 -0.2Q2.11 -0.4 2.11 -0.68V-39.22Q2.11 -39.5 2.31 -39.7Q2.51 -39.9 2.79 -39.9H10.89Q11.17 -39.9 11.37 -39.7Q11.57 -39.5 11.57 -39.22V-27.93Q11.57 -27.76 11.69 -27.73Q11.8 -27.7 11.91 -27.82Q13.85 -29.93 17.73 -29.93Q21.38 -29.93 23.63 -27.56Q25.88 -25.19 26.73 -20.86Q27.19 -18.41 27.19 -15.22ZM17.44 -19.04Q17.16 -20.35 16.42 -21.09Q15.68 -21.83 14.65 -21.83Q13.51 -21.83 12.8 -21.06Q12.08 -20.29 11.86 -18.98Q11.57 -17.44 11.57 -14.82Q11.57 -11.97 11.86 -10.66Q12.14 -9.29 12.85 -8.46Q13.57 -7.64 14.65 -7.64Q15.79 -7.64 16.5 -8.46Q17.21 -9.29 17.5 -10.66Q17.73 -12.31 17.73 -15.9Q17.73 -18.07 17.44 -19.04Z";
+const MARK_DOT = "M30.03 -5.18a5.87 5.87 0 1 0 11.73 0a5.87 5.87 0 1 0 -11.73 0Z";
+function Mark({ className }: { className?: string }) {
+  return (
+    <svg viewBox="0 0 64 64" aria-hidden="true" focusable="false" className={className}>
+      <rect width="64" height="64" rx="16" fill="#0C1E24" />
+      <g transform="translate(10.07 51.95)">
+        <path fill="#fff" d={MARK_B} />
+        <path fill="#FF7F4D" d={MARK_DOT} />
+      </g>
+    </svg>
+  );
+}
+
 /** The SVG lens the liquid glass bends the page through (Chrome and Edge; others get blur only). */
 function LiquidLens() {
   return (
@@ -300,8 +315,25 @@ export function Nav() {
           element touching the bottom edge into its toolbar area (a white band); this way the page shows there instead. */}
       <div className="pointer-events-none fixed inset-x-3 bottom-[max(12px,env(safe-area-inset-bottom))] z-50 *:pointer-events-auto lg:hidden">
         <div ref={dockRef} data-tone={dock.tone} style={tint(dock.tint)} className={cx(s.liquid, s.dock, "mx-auto max-w-[480px] rounded-[30px]")}>
-          <nav aria-label="Primary" className="relative z-[2] grid h-[66px] grid-cols-4 gap-[2px] p-[5px]">
-            {mainNav.map((item) => {
+          <nav aria-label="Primary" className="relative z-[2] grid h-[66px] grid-cols-5 items-center gap-[2px] p-[5px]">
+            {[...mainNav.slice(0, 2), null, ...mainNav.slice(2)].map((item) => {
+              if (!item)
+                return (
+                  <Link
+                    key="home"
+                    href="/"
+                    aria-current={pathname === "/" ? "page" : undefined}
+                    className="group mx-auto flex size-[52px] items-center justify-center rounded-[18px] transition-transform duration-200 ease-out active:scale-95"
+                  >
+                    <Mark
+                      className={cx(
+                        "size-11 rounded-[14px] shadow-[0_0_0_1px_rgb(255_255_255/0.35),0_6px_16px_-6px_rgb(0_0_0/0.6)] transition-shadow",
+                        pathname === "/" && "shadow-[0_0_0_2px_var(--color-accent),0_6px_16px_-6px_rgb(0_0_0/0.6)]",
+                      )}
+                    />
+                    <span className="sr-only">Home</span>
+                  </Link>
+                );
               const active = isActive(pathname, item.href);
               return (
                 <Link
