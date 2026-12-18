@@ -36,7 +36,7 @@ export type ScoreCardProps = {
 /**
  * The prototype's score card: maker logo, score chip, rank pill, a 2x2 of the product's own specs,
  * "See the ranking" (act) and "Find a pro" (quiet), and the dates behind it.
- * Sticky beside the page on desktop; straight under the header on phones.
+ * Sticky beside the page on desktop. Hidden on phones (owner's call, 2026-12-18): PhoneScoreBar stands in there.
  */
 export function ScoreCard(props: ScoreCardProps) {
   const { id, brand, score, rank, best, keySpecs } = props;

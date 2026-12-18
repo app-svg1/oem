@@ -6,7 +6,7 @@ import { BrandLogo } from "@/components/category-product/BrandLogo";
 import { inSentence } from "@/components/category-product/text";
 import { AboutCompany } from "@/components/product/AboutCompany";
 import { brandFont } from "@/components/product/brand-fonts";
-import { PhoneScoreBar } from "@/components/product/PhoneScoreBar";
+import { PhoneScoreBar, type PhoneScoreBarLogo } from "@/components/product/PhoneScoreBar";
 import { ProsStrip } from "@/components/product/ProsStrip";
 import { ScoreAddsUp, type ScoreAddsUpRow } from "@/components/product/ScoreAddsUp";
 import { ScoreCard } from "@/components/product/ScoreCard";
@@ -138,6 +138,23 @@ export default async function ProductPage({ params }: Props) {
   const upper = theme?.case === "upper" ? "uppercase tracking-[0.01em]" : "";
   const inkText = theme ? "text-(--brand-ink)" : "text-ink";
   const mutedText = theme ? "text-(--brand-ink-muted)" : "text-ink-muted";
+  // The phone score bar is navy: a themed maker's band logo reads there as it does on a dark band (or made white);
+  // on a light band, or with no theme, a dark logo gets a small white tile and a light one ("logoOn": "dark") shows plain.
+  const barLogo: PhoneScoreBarLogo | undefined = pageBrand?.logo
+    ? {
+        src: pageBrand.logo,
+        alt: `${product.brand} logo`,
+        mode: theme
+          ? theme.logo === "white"
+            ? "white"
+            : isLightBand(theme)
+              ? "tile"
+              : "plain"
+          : brand?.logoOn === "dark"
+            ? "plain"
+            : "tile",
+      }
+    : undefined;
   const breadcrumbs = (
     <Breadcrumbs
       // On themed pages "light" reads our remapped ink tokens, so it works on dark and light bands.
@@ -298,6 +315,7 @@ export default async function ProductPage({ params }: Props) {
                   </div>
                 )}
                 <h1
+                  id="product-title"
                   className={cx(
                     // Wide maker faces (tech) take the smaller size, so long names stay on a few lines; next to a compact
                     // (square or round) logo the name drops a size so the logo stays the biggest thing.
@@ -336,7 +354,9 @@ export default async function ProductPage({ params }: Props) {
 
             <div
               className={cx(
-                "lg:sticky lg:top-24 lg:col-start-2 lg:row-span-3 lg:row-start-1 lg:self-start",
+                // Phones: no score card (owner's call, 2026-12-18); the photo follows the title and the floating
+                // PhoneScoreBar carries the logo, score and rank once the title scrolls away.
+                "max-lg:hidden lg:sticky lg:top-24 lg:col-start-2 lg:row-span-3 lg:row-start-1 lg:self-start",
                 // On a maker band, our white card starts a little below the band's top and overlaps its edge.
                 theme && "relative z-10 lg:mt-2xl",
               )}
@@ -380,7 +400,10 @@ export default async function ProductPage({ params }: Props) {
               {breakdownRows && score !== null && (
                 <ScoreAddsUp rows={breakdownRows} score={score} scoreBasis={product.scoreBasis} rulesHref={`${catHref}#how-we-rank`} />
               )}
-              <SpecRows specs={specs} models={models} specsCheckedOn={product.specsCheckedOn} sources={sources} />
+              {/* Phones: specs come straight after the photo; desktop keeps the score breakdown first. */}
+              <div className="max-lg:-order-1">
+                <SpecRows specs={specs} models={models} specsCheckedOn={product.specsCheckedOn} sources={sources} />
+              </div>
               <WhereItRanks
                 rows={neighbours}
                 rankedCount={rankedInCategory.length}
@@ -398,11 +421,12 @@ export default async function ProductPage({ params }: Props) {
 
       {score !== null && rank !== null && (
         <PhoneScoreBar
-          cardId="score-card"
+          triggerId="product-title"
           endId="product-end"
           score={score}
           rankText={`${rankText} in ${name}`}
-          rankingHref={catHref}
+          best={best}
+          logo={barLogo}
         />
       )}
     </>
