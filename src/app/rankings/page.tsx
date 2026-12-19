@@ -2,12 +2,12 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Suspense } from "react";
 import { DepartmentDesigns, type DeptDesignItem } from "@/components/rankings/DepartmentDesigns";
-import { RankingsHero } from "@/components/rankings/RankingsHero";
 import cutoutList from "@/components/department/cutouts.json";
 import { getNumberOnes } from "@/components/rankings/number-ones";
 import { RankingsAsk, RankingsSearchField, RankingsSearchResults } from "@/components/rankings/RankingsSearch";
 import {
   Arrow,
+  BigWordHeader,
   FeaturedCard,
   FeaturedCards,
   JsonLd,
@@ -88,12 +88,15 @@ export default function RankingsPage() {
         }}
       />
 
-      {/* Opening in the home page's look: the wake shot, one headline, the search bar */}
-      <RankingsHero>
-        <Suspense fallback={<SearchField variant="rankings" id="rankings-search" examples={searchExamples} className="max-w-[560px]" />}>
-          <RankingsSearchField examples={searchExamples} />
-        </Suspense>
-      </RankingsHero>
+      {/* Navy band: cropped "Ranked.", headline, search. No counts line under the search (owner's call 2026-12-19),
+          and the search sits a little lower under the headline. */}
+      <BigWordHeader word="Ranked." title="Every product that goes on a boat, ranked by the same rules.">
+        <div className="pt-md pb-sm">
+          <Suspense fallback={<SearchField variant="rankings" id="rankings-search" examples={searchExamples} className="max-w-[560px]" />}>
+            <RankingsSearchField examples={searchExamples} />
+          </Suspense>
+        </div>
+      </BigWordHeader>
 
       {/* AI summary for /rankings?q=… when it reads as a problem or question, then the keyword results
           (both client-side, so the page stays static) */}
