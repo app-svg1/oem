@@ -22,7 +22,7 @@ import {
   getSmartSearchExamples,
   getProsForCategory,
 } from "@/lib/content";
-import { formatDate, pad2, plural } from "@/lib/format";
+import { formatDate, plural } from "@/lib/format";
 import { logoRatio } from "@/lib/logo-ratio";
 import { site } from "@/lib/site";
 
@@ -91,7 +91,7 @@ export default async function CategoryRankingPage({ params }: Props) {
   const studies = getFieldStudiesForCategory(category.slug);
   const name = inSentence(category.name);
   const deptHref = `/rankings/${department.slug}`;
-  const deptLabel = `${pad2(department.number)} ${department.name}`;
+  const deptLabel = department.name;
   const pageHref = categoryHref(category);
   const rankedSlugs = new Set(ranked.map((r) => r.slug));
   const bases = products.filter((p) => rankedSlugs.has(p.slug)).map((p) => p.scoreBasis);
@@ -142,7 +142,6 @@ export default async function CategoryRankingPage({ params }: Props) {
           { label: deptLabel, href: deptHref },
           { label: category.name },
         ]}
-        kicker={pad2(department.number)}
         kickerLabel={department.name}
         title={category.name}
         intro={category.description}

@@ -1,12 +1,13 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Suspense } from "react";
-import { DepartmentList, type DepartmentListItem } from "@/components/rankings/DepartmentList";
+import { DepartmentDesigns, type DeptDesignItem } from "@/components/rankings/DepartmentDesigns";
+import { RankingsHero } from "@/components/rankings/RankingsHero";
+import cutoutList from "@/components/department/cutouts.json";
 import { getNumberOnes } from "@/components/rankings/number-ones";
 import { RankingsAsk, RankingsSearchField, RankingsSearchResults } from "@/components/rankings/RankingsSearch";
 import {
   Arrow,
-  BigWordHeader,
   FeaturedCard,
   FeaturedCards,
   JsonLd,
@@ -21,13 +22,11 @@ import {
   getFeaturedList,
   getLineup,
   getProblems,
-  getProducts,
-  getProductsForCategory,
   getRankedProducts,
   getSmartSearchExamples,
   getTopPick,
 } from "@/lib/content";
-import { formatDate, pad2, plural } from "@/lib/format";
+import { formatDate, plural } from "@/lib/format";
 import { site } from "@/lib/site";
 
 export function generateMetadata(): Metadata {
@@ -38,31 +37,12 @@ export function generateMetadata(): Metadata {
   };
 }
 
-/** Latest real date across the rankings (category updates and test dates), or null. */
-function latestUpdate(dates: (string | null | undefined)[]): string | null {
-  const real = dates.filter((d): d is string => typeof d === "string" && /^\d{4}-\d{2}-\d{2}/.test(d));
-  return real.length ? real.sort().at(-1)! : null;
-}
-
 export default function RankingsPage() {
   const departments = getDepartments();
   const searchExamples = getSmartSearchExamples();
   const categories = getCategories();
   const catBySlug = new Map(categories.map((c) => [c.slug, c]));
   const deptBySlug = new Map(departments.map((d) => [d.slug, d]));
-  // Meta line: real counts only.
-  const rankedLists = categories.filter((c) => getTopPick(c.slug)).length;
-  const tested = getProducts().filter((p) => typeof p.score === "number" && Number.isFinite(p.score));
-  const updated = latestUpdate([...categories.map((c) => c.lastUpdated), ...tested.map((p) => p.testedOn)]);
-  const meta = [
-    plural(departments.length, "department"),
-    plural(categories.length, "category", "categories"),
-    rankedLists > 0 ? `${rankedLists} ranked` : "None ranked yet",
-    updated ? `Updated ${formatDate(updated)}` : null,
-  ]
-    .filter(Boolean)
-    .join(" · ");
-
   // Featured band: the first three featured categories that exist. It links to /rankings/featured,
   // which lists the #1 of every ranked category; the count, date and card numbers come from that list.
   const featured = getFeaturedList();
@@ -79,17 +59,17 @@ export default function RankingsPage() {
     .filter((p): p is { label: string; category: NonNullable<typeof p.category> } => Boolean(p.category))
     .map((p) => ({ label: p.label, href: categoryHref(p.category) }));
 
-  // Departments list: "N rankings, N products", counted from the content.
-  const departmentItems: DepartmentListItem[] = departments.map((d) => {
-    const cats = getCategoriesForDepartment(d.slug);
-    const products = cats.reduce((sum, c) => sum + getProductsForCategory(c.slug).length, 0);
-    return {
-      slug: d.slug,
-      number: d.number,
-      name: d.name,
-      description: d.description,
-      counts: `${plural(cats.length, "ranking")}, ${plural(products, "product")}`,
-    };
+  // Departments: each with the photos of its categories' #1 picks (cut-outs first), for the prototype designs.
+  const cutouts = new Set<string>(cutoutList);
+  const departmentItems: DeptDesignItem[] = departments.map((d) => {
+    const photos = getCategoriesForDepartment(d.slug)
+      .map((c) => getTopPick(c.slug)?.photo)
+      .filter((src): src is string => Boolean(src));
+    const picks = [
+      ...photos.filter((src) => cutouts.has(src)).map((src) => ({ src: src.replace("/photos/products/", "/photos/cutouts/"), cut: true })),
+      ...photos.filter((src) => !cutouts.has(src)).map((src) => ({ src, cut: false })),
+    ].slice(0, 4);
+    return { slug: d.slug, name: d.name, description: d.description, href: `/rankings/${d.slug}`, picks };
   });
 
   return (
@@ -108,12 +88,12 @@ export default function RankingsPage() {
         }}
       />
 
-      {/* Navy band: cropped "Ranked.", headline, search, meta */}
-      <BigWordHeader word="Ranked." title="Every product that goes on a boat, ranked by the same rules." meta={meta}>
+      {/* Opening in the home page's look: the wake shot, one headline, the search bar */}
+      <RankingsHero>
         <Suspense fallback={<SearchField variant="rankings" id="rankings-search" examples={searchExamples} className="max-w-[560px]" />}>
           <RankingsSearchField examples={searchExamples} />
         </Suspense>
-      </BigWordHeader>
+      </RankingsHero>
 
       {/* AI summary for /rankings?q=… when it reads as a problem or question, then the keyword results
           (both client-side, so the page stays static) */}
@@ -124,15 +104,8 @@ export default function RankingsPage() {
         <RankingsSearchResults />
       </Suspense>
 
-      {/* Departments: two-column list from prototypes/3-rankings.html, counts from /content */}
-      <section aria-labelledby="department-index" className="bg-paper py-2xl">
-        <div className="page-container">
-          <h2 id="department-index" className="mb-lg font-headline text-headline-lg text-ink max-sm:text-[34px]">
-            Departments
-          </h2>
-          <DepartmentList items={departmentItems} />
-        </div>
-      </section>
+      {/* Departments: three prototype designs with a switch (owner's ask 2026-12-19) */}
+      <DepartmentDesigns items={departmentItems} />
 
       {/* Featured List band */}
       {lead && (
@@ -172,7 +145,7 @@ export default function RankingsPage() {
                 <FeaturedCard
                   href={categoryHref(lead.category)}
                   title={lead.category.name}
-                  label={`${pad2(deptBySlug.get(lead.category.department)?.number ?? 0)} · ${deptBySlug.get(lead.category.department)?.name ?? ""}`}
+                  label={deptBySlug.get(lead.category.department)?.name ?? ""}
                   topPick={getTopPick(lead.category.slug)}
                   testedCount={getRankedProducts(lead.category.slug).length}
                   shot={`${lead.category.name}, studio shot`}
@@ -181,7 +154,7 @@ export default function RankingsPage() {
               }
               side={
                 side.length > 0
-                  ? side.map((f, i) => (
+                  ? side.map((f) => (
                       <FeaturedCard
                         key={f.category.slug}
                         size="small"
@@ -189,7 +162,6 @@ export default function RankingsPage() {
                         title={f.category.name}
                         label={deptBySlug.get(f.category.department)?.name ?? ""}
                         topPick={getTopPick(f.category.slug)}
-                        number={i + 2}
                         shot={`${f.category.name}, studio shot`}
                         lineup={getLineup(f.category.slug)}
                       />

@@ -1,7 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
 import { Breadcrumbs, Button, PhotoPlaceholder, ScoreChip, testedScore } from "@/components/ui";
-import { formatDate, plural } from "@/lib/format";
 import type { Product } from "@/lib/types";
 import s from "./DepartmentChapters.module.css";
 import cutoutList from "./cutouts.json";
@@ -39,21 +38,11 @@ export type DepartmentChaptersProps = {
   proLine: string;
 };
 
-function specLine(c: DepartmentChapterItem, ranked: boolean): string {
-  return [
-    ranked ? `${c.rankedCount} ranked` : c.productCount > 0 ? `${plural(c.productCount, "product")} listed` : null,
-    c.criteriaCount > 0 ? plural(c.criteriaCount, "criterion", "criteria") : null,
-    ranked && c.lastUpdated ? `updated ${formatDate(c.lastUpdated)}` : null,
-  ]
-    .filter(Boolean)
-    .join(" · ");
-}
-
 /**
  * Department page, "Chapters" (owner's pick 2026-12-17). A light opening with the department name and
  * its line (no stats, no photos, no big word: owner's call), then one full-width chapter per category,
  * alternating navy and light with an orange boot stripe between them, so each category reads as its own
- * unit on phones. Each chapter: spec line, name, description, link, and the category's #1 pick on a
+ * unit on phones. Each chapter: name, description, link, and the category's #1 pick on a
  * pool of light with its score. No list numbers. Orange score fill only for the highest #1 score here.
  */
 export function DepartmentChapters({ name, slug, description, categories, proLine }: DepartmentChaptersProps) {
@@ -78,7 +67,7 @@ export function DepartmentChapters({ name, slug, description, categories, proLin
           {description && <p className="max-w-[44ch] font-body text-body-lg text-pretty text-ink-muted">{description}</p>}
           {categories.length > 0 && (
             <p className="flex items-center gap-2 pt-lg font-label text-label-caps tracking-[1.6px] text-accent-ink uppercase tabular-nums">
-              Scroll to flip through {plural(categories.length, "ranking")}
+              Scroll to flip through
               <span aria-hidden="true" className={`${s.hint} inline-block text-[18px]`}>↓</span>
             </p>
           )}
@@ -99,7 +88,6 @@ export function DepartmentChapters({ name, slug, description, categories, proLin
             const score = testedScore(c.topPick);
             const pick = score !== null ? c.topPick : undefined;
             const best = score !== null && score === bestScore;
-            const spec = specLine(c, Boolean(pick));
             const count = c.rankedCount || c.productCount;
             return (
               <li key={c.href} data-screen className={`${s.chapter} ${s.screen} ${dark ? s.dark : s.light}`}>
@@ -109,11 +97,6 @@ export function DepartmentChapters({ name, slug, description, categories, proLin
                   className={`${s.flip} page-container group relative grid w-full items-center gap-lg py-xl lg:min-h-[340px] lg:grid-cols-12 lg:gap-xl lg:py-2xl ${dark ? "text-paper" : "text-ink"}`}
                 >
                   <div className={`grid gap-3 lg:col-span-6 ${dark ? "" : "lg:order-2 lg:col-start-7"}`}>
-                    {spec && (
-                      <p className={`font-label text-[12px] font-semibold tracking-[1.6px] uppercase tabular-nums ${dark ? "text-accent" : "text-accent-ink"}`}>
-                        {spec}
-                      </p>
-                    )}
                     <h3 className="font-headline text-[40px] leading-[0.92] font-bold tracking-[-0.5px] text-balance group-hover:underline group-hover:decoration-accent group-hover:underline-offset-8 lg:text-[64px] lg:tracking-[-1px]">
                       {c.name}
                     </h3>
@@ -123,7 +106,7 @@ export function DepartmentChapters({ name, slug, description, categories, proLin
                       </p>
                     )}
                     <span className={`pt-2 font-body text-[15px] font-semibold ${dark ? "text-accent" : "text-accent-ink"}`}>
-                      {pick ? `See all ${count} ranked →` : count > 0 ? `See all ${count} →` : "See the criteria →"}
+                      {pick ? "See the ranking →" : count > 0 ? "See the products →" : "See the criteria →"}
                     </span>
                   </div>
 

@@ -1,6 +1,5 @@
 import Link from "next/link";
 import { getDepartments, getProducts } from "@/lib/content";
-import { pad2 } from "@/lib/format";
 import { listYourShop, mainNav, site } from "@/lib/site";
 import { BootStripe } from "./BootStripe";
 import { FooterSignup } from "./FooterSignup";
@@ -60,9 +59,6 @@ export function Footer() {
               {departments.map((d) => (
                 <li key={d.slug} className="break-inside-avoid lg:py-xs">
                   <Link href={`/rankings/${d.slug}`} className={linkClasses}>
-                    <span aria-hidden="true" className="mr-sm font-display text-[13px] leading-none font-semibold tabular-nums text-navy-muted">
-                      {pad2(d.number)}
-                    </span>
                     {d.name}
                   </Link>
                 </li>

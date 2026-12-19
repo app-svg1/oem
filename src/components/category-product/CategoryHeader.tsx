@@ -3,12 +3,9 @@ import { BootStripe, Breadcrumbs, type BreadcrumbItem } from "@/components/ui";
 
 export type CategoryHeaderProps = {
   breadcrumbs: BreadcrumbItem[];
-  /**
-   * The department's number, e.g. "01", set in accent above the title as on the department page.
-   * Always shown with `kickerLabel` (the department name) so it can't be read as a product rank.
-   */
-  kicker: ReactNode;
-  /** The department name, in label caps beside the number. */
+  /** Optional accent text before the department name. Not used for list numbers (owner's call 2026-12-19). */
+  kicker?: ReactNode;
+  /** The department name, in label caps above the title. */
   kickerLabel?: ReactNode;
   /** The category name. The page's h1. */
   title: string;
@@ -32,7 +29,7 @@ export function CategoryHeader({ breadcrumbs, kicker, kickerLabel, title, intro,
       <div className="page-container grid grid-cols-1 gap-x-lg gap-y-lg pt-xl pb-xl lg:grid-cols-12 lg:items-end lg:pt-2xl lg:pb-3xl">
         <div className="flex min-w-0 flex-col gap-sm lg:col-span-6">
           <p className="flex flex-wrap items-baseline gap-x-md gap-y-xs">
-            <span className="font-headline text-headline-md tabular-nums text-accent max-sm:text-[24px]">{kicker}</span>
+            {kicker && <span className="font-headline text-headline-md tabular-nums text-accent max-sm:text-[24px]">{kicker}</span>}
             {kickerLabel && <span className="font-label text-label-caps uppercase text-navy-muted">{kickerLabel}</span>}
           </p>
           <h1 className="font-display text-[clamp(52px,7.6vw,112px)] leading-[0.9] font-bold tracking-[-0.02em] text-balance break-words text-paper">
