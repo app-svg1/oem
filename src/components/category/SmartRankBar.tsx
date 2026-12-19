@@ -1,8 +1,9 @@
 "use client";
 
 import Link from "next/link";
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState, type CSSProperties } from "react";
 import { cx } from "@/components/ui/cx";
+import { SearchIcon } from "@/components/ui/icons";
 import { useTypedExamples } from "@/components/ui/useTypedExamples";
 
 export type SmartState =
@@ -41,10 +42,33 @@ function Sparkle({ className }: { className?: string }) {
   );
 }
 
+/** What the thinking card says while the AI reads this ranking, in order (same rhythm as the site search). */
+function thinkingSteps(categoryName: string): string[] {
+  return [`Reading ${categoryName.toLowerCase()}`, "Checking scores and specs", "Picking what fits", "Writing your summary"];
+}
+
+/** The status line in the thinking card: steps through the list every 1.4 s and stays on the last one. Mounted fresh for each ask. */
+function ThinkingStatus({ steps }: { steps: string[] }) {
+  const [step, setStep] = useState(0);
+  useEffect(() => {
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    const t = window.setInterval(() => setStep((s) => Math.min(s + 1, steps.length - 1)), 1400);
+    return () => window.clearInterval(t);
+  }, [steps.length]);
+  return (
+    <span key={step} className="bfb-ask-status absolute inset-0 truncate">
+      {steps[step]}
+      <span className="bfb-ask-dots" />
+    </span>
+  );
+}
+
 /**
  * The glass "Ask this ranking" bar that replaced the Sort by chips (owner's call 2026-12-17).
  * Typing re-sorts and filters at once from our own data; a pause in typing (or Return) asks the AI, which
  * can only pick a sort and products from this ranking. To sort by one criterion, type it ("sort by endurance"); there are no filter chips (owner's call).
+ * Looks like the home hero search (owner's call 2026-12-19: every search bar matches it): same pill, size, search
+ * glyph and small round arrow, in light glass because it sits on a white page; the arrow turns into a spinner while the AI reads.
  */
 export function SmartRankBar({
   query,
@@ -69,6 +93,10 @@ export function SmartRankBar({
         aria-label={`Ask the ${categoryName} ranking`}
         onSubmit={(e) => {
           e.preventDefault();
+          if (!query.trim()) {
+            input.current?.focus();
+            return;
+          }
           input.current?.blur();
           onSubmit();
         }}
@@ -81,18 +109,13 @@ export function SmartRankBar({
             query && "has-text",
           )}
         >
-          <Sparkle
-            className={cx(
-              "bfb-smart-spark size-5 flex-none",
-              thinking && "is-spinning",
-            )}
-          />
+          <SearchIcon size={18} className="bfb-smart-glyph shrink-0" />
           <label htmlFor="smart-rank" className="sr-only">
             Ask this ranking
           </label>
           <div className="relative flex min-w-0 flex-1 items-center self-stretch">
             {!query && (
-              <span aria-hidden="true" className="pointer-events-none absolute inset-0 flex items-center overflow-hidden font-body text-[16px] whitespace-nowrap text-ink-muted lg:text-[17px]">
+              <span aria-hidden="true" className="pointer-events-none absolute inset-0 flex items-center overflow-hidden font-body text-[16px] whitespace-nowrap text-ink-muted">
                 {focused ? "Ask anything about these" : typed.text}
                 {!focused && typed.typing && <span className="bfb-type-caret" />}
               </span>
@@ -108,14 +131,14 @@ export function SmartRankBar({
               onChange={(e) => onQuery(e.target.value)}
               onFocus={() => setFocused(true)}
               onBlur={() => setFocused(false)}
-              className="relative w-full min-w-0 bg-transparent font-body text-[16px] leading-none text-ink outline-none lg:text-[17px]"
+              className="relative w-full min-w-0 bg-transparent font-body text-[16px] leading-none text-ink caret-accent outline-none"
             />
           </div>
           {query && (
             <button
               type="button"
               onClick={onClear}
-              className="bfb-smart-x grid size-9 flex-none place-items-center rounded-full"
+              className="bfb-smart-x grid size-8 flex-none place-items-center rounded-full"
               aria-label="Clear"
             >
               <svg
@@ -133,10 +156,14 @@ export function SmartRankBar({
           )}
           <button
             type="submit"
-            disabled={!query.trim() || thinking}
-            className="bfb-smart-go grid size-10 flex-none place-items-center rounded-full"
-            aria-label="Ask"
+            disabled={thinking}
+            aria-busy={thinking}
+            className="bfb-smart-go grid aspect-square h-full flex-none place-items-center rounded-full"
+            aria-label={thinking ? "Reading" : "Ask"}
           >
+            {thinking ? (
+              <span aria-hidden="true" className="bfb-go-spinner" />
+            ) : (
             <svg
               viewBox="0 0 24 24"
               aria-hidden="true"
@@ -149,6 +176,7 @@ export function SmartRankBar({
             >
               <path d="M5 12h13M13 6l6 6-6 6" />
             </svg>
+            )}
           </button>
         </div>
       </form>
@@ -157,21 +185,26 @@ export function SmartRankBar({
       <div aria-live="polite" className="min-h-0 lg:max-w-[820px]">
         {ai.status === "thinking" && (
           <div className="bfb-smart-card is-thinking" key="t">
-            <p className="bfb-smart-label">
-              <Sparkle className="size-3.5" /> Reading{" "}
-              {categoryName.toLowerCase()}…
+            <p className="flex items-center gap-2">
+              <span className="bfb-smart-label">
+                <Sparkle className="bfb-ask-spark size-3.5" /> AI summary
+              </span>
+              <span aria-hidden="true" className="h-3 w-px bg-hairline" />
+              <span className="relative h-5 min-w-0 flex-1 overflow-hidden font-body text-[13px] leading-5 text-ink-muted">
+                <ThinkingStatus steps={thinkingSteps(categoryName)} />
+              </span>
             </p>
             {instant && (
               <p className="mt-1 font-body text-[14px] leading-snug text-ink-muted">
                 {instant}
               </p>
             )}
-            <span className="bfb-shimmer mt-2.5 block h-2.5 w-[86%] rounded-full" />
-            <span className="bfb-shimmer mt-2 block h-2.5 w-[58%] rounded-full" />
+            <span className="bfb-ask-line mt-2.5 block h-2.5 w-[86%] rounded-full" />
+            <span className="bfb-ask-line mt-2 block h-2.5 w-[58%] rounded-full" style={{ "--d": "180ms" } as CSSProperties} />
           </div>
         )}
         {ai.status === "answer" && (
-          <div className="bfb-smart-card" key="a">
+          <div className="bfb-smart-card bfb-ask-in" key="a">
             <p className="bfb-smart-label">
               <Sparkle className="size-3.5" /> AI summary
             </p>

@@ -108,7 +108,7 @@ src/components/
   site/                    Nav (+ Nav.module.css: liquid glass pill on desktop, bottom dock on phones; links only, no dropdowns), PageTransition (content rise-in on navigation), Footer, BootStripe, Wordmark/Logo (logo-paths.ts is generated, don't hand-edit)
   home/                    BoatDiagram, BoatSilhouette
   rankings/                FeaturedRail, RankingsSearch (+ RankingsAsk, the AI answer above ?q= results)
-  search/                  AskAnswer (AI summary box), ask-rule.ts (when a query gets an AI answer), samples for /components
+  search/                  AskAnswer (AI summary box + thinking animation), ask-fetch.ts (shared /api/ask fetch, prefetch on Search), ask-rule.ts (when a query gets an AI answer), samples for /components
   category-product/        CategoryHeader, CriteriaList, InstallBand, text helpers
   field-studies/           FieldStudiesFeed, MDX components, metadata helper
   pros/                    ProFinder, ShopForm, NumberedNotes, labels
@@ -206,6 +206,7 @@ Newest first. One or two lines per piece of work: what changed, where, and what'
 
 | Date (UTC) | Session | Work |
 | --- | --- | --- |
+| 2026-12-19 | Match all search bars to home hero | Owner: every search bar matches the home hero. The Rankings hub bar is now the same frosted glass pill (`SearchField` has one look for both variants, with the home example questions typing out); the ranking Ask bar (`SmartRankBar`) is its light twin (same size, search glyph, round navy arrow; sparkle, colour wash and thinking ring removed). Smoother home to results: Search starts the AI answer at once (`src/components/search/ask-fetch.ts`, picked up by `AskAnswer`) and the arrow turns into a spinner until `/rankings?q=` is ready. New AI summary loading animation: a light along the orange top edge, a status line that steps through the work, lines that write themselves in under a shimmer, then the answer rises in block by block; same on the Ask bar's thinking card. Deployed to production. |
 | 2026-12-18 | Reorder the mobile product page | Owner: "How the score adds up" on product pages (`ScoreAddsUp.tsx`) is now folded in a `<details>` ("Show all N criteria"); the heading, the how-it-works line and the weighted total always show. Phones and desktop. Deployed to production. |
 | 2026-12-18 | Reorder the mobile product page | Owner: the phone score bar now floats at the top of the screen (below the status bar, orange line along its foot) instead of above the dock. Deployed to production. |
 | 2026-12-18 | Update the home hero tagline | Owner: home hero drops the lock icon and the "Free · No login · No paid rankings" line above the headline; that line now sits under the search bar in place of the counts row (categories, departments, products tested, pros), which is gone. Deployed to production. |

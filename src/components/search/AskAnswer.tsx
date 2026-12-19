@@ -1,13 +1,14 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useId, useState } from "react";
+import { useEffect, useId, useState, type CSSProperties } from "react";
 import { Badge } from "@/components/ui/Badge";
 import { cx } from "@/components/ui/cx";
 import { Arrow } from "@/components/ui/icons";
 import { Photo } from "@/components/ui/Photo";
 import { Score } from "@/components/ui/Score";
 import type { AskCategory, AskProduct, AskResponse, AskStep } from "@/lib/ask/types";
+import { answerCache, loadAnswer } from "./ask-fetch";
 import { askHref, normalizeAskQuery } from "./ask-rule";
 import { SparkleIcon, WarningIcon } from "./icons";
 
@@ -16,48 +17,31 @@ export type AskState = { status: "loading" } | { status: "done"; data: AskRespon
 
 const FOOTER = "AI summary from Best for Boats rankings and guides. Check the product page before you buy.";
 
-/* ---------- Fetching ---------- */
-
-/** Answers already fetched this visit, so Back and Forward don't ask again. Errors aren't kept. */
-const cache = new Map<string, AskResponse>();
-
-function isAskResponse(v: unknown): v is AskResponse {
-  const kind = (v as { kind?: unknown } | null)?.kind;
-  return kind === "answer" || kind === "safety" || kind === "unavailable";
-}
-
-async function fetchAnswer(q: string, signal: AbortSignal): Promise<AskResponse> {
-  const res = await fetch(`/api/ask?q=${encodeURIComponent(q)}`, { signal, headers: { accept: "application/json" } });
-  const body: unknown = await res.json().catch(() => null);
-  if (isAskResponse(body)) return body;
-  return { kind: "unavailable", reason: res.status === 429 ? "rate_limited" : "error" };
-}
+/* ---------- Fetching (shared with the search bars: ./ask-fetch.ts) ---------- */
 
 /**
  * The AI summary above the keyword results on /rankings?q=…: asks GET /api/ask for the normalised
- * query and shows a skeleton, the answer, a safety alert, or nothing when answers are unavailable.
- * The request is cancelled when the query changes.
+ * query and shows the thinking animation, the answer, a safety alert, or nothing when answers are unavailable.
+ * A late answer for an old query is ignored when the query changes.
  */
 export function AskAnswer({ q }: { q: string }) {
   const query = normalizeAskQuery(q);
   const [result, setResult] = useState<{ q: string; data: AskResponse } | null>(null);
 
   useEffect(() => {
-    if (!query || cache.has(query)) return;
-    const controller = new AbortController();
-    fetchAnswer(query, controller.signal)
-      .then((data) => {
-        if (data.kind !== "unavailable") cache.set(query, data);
-        setResult({ q: query, data });
-      })
-      .catch(() => {
-        if (!controller.signal.aborted) setResult({ q: query, data: { kind: "unavailable", reason: "error" } });
-      });
-    return () => controller.abort();
+    if (!query || answerCache.has(query)) return;
+    let live = true;
+    // Picks up the request the search bar already started on Search (prefetchAnswer), if there is one.
+    loadAnswer(query).then((data) => {
+      if (live) setResult({ q: query, data });
+    });
+    return () => {
+      live = false;
+    };
   }, [query]);
 
   if (!query) return null;
-  const data = cache.get(query) ?? (result?.q === query ? result.data : null);
+  const data = answerCache.get(query) ?? (result?.q === query ? result.data : null);
   const state: AskState = data ? { status: "done", data } : { status: "loading" };
   if (state.status === "done" && state.data.kind === "unavailable" && state.data.reason !== "rate_limited") return null;
 
@@ -101,30 +85,67 @@ function BoxLabel() {
 
 const boxClasses = "flex flex-col gap-lg border border-hairline border-t-4 border-t-accent bg-paper p-md sm:p-xl";
 
+/** What the thinking line says while the answer is on its way, in order. All true of every search. */
+const THINKING_STEPS = ["Reading your question", "Checking our rankings and guides", "Picking products that fit", "Writing your summary"];
+
+/** Steps through THINKING_STEPS every 1.4 s and stays on the last one. */
+function useThinkingStep(): number {
+  const [step, setStep] = useState(0);
+  useEffect(() => {
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    const t = window.setInterval(() => setStep((s) => (s < THINKING_STEPS.length - 1 ? s + 1 : s)), 1400);
+    return () => window.clearInterval(t);
+  }, []);
+  return step;
+}
+
+/**
+ * The loading state (owner's ask 2026-12-19: a better loading animation): a light that runs along the orange
+ * top edge, the sparkle turning slowly, a status line that steps through what the search is doing, and lines
+ * that "write" themselves in under a soft shimmer. Same height as a short answer so the page doesn't jump.
+ */
 function AskSkeleton() {
-  const bar = "block h-[14px] rounded-sm bg-fog motion-safe:animate-pulse";
+  const step = useThinkingStep();
+  const line = "bfb-ask-line block h-[14px] rounded-full";
   return (
-    <div className={boxClasses}>
-      <BoxLabel />
+    <div className={cx(boxClasses, "relative")}>
+      <span aria-hidden="true" className="bfb-ask-sweep" />
+      <span className="flex items-center gap-sm">
+        <span className="flex items-center gap-xs font-label text-label-caps uppercase text-ink">
+          <SparkleIcon size={16} className="bfb-ask-spark text-accent-ink" />
+          AI summary
+        </span>
+        <span aria-hidden="true" className="h-3 w-px bg-hairline" />
+        <span aria-hidden="true" className="relative h-5 min-w-0 flex-1 overflow-hidden font-body text-[14px] leading-5 text-ink-muted">
+          <span key={step} className="bfb-ask-status absolute inset-0 truncate">
+            {THINKING_STEPS[step]}
+            <span className="bfb-ask-dots" />
+          </span>
+        </span>
+      </span>
       <span className="sr-only">Working on an answer for you.</span>
       <div aria-hidden="true" className="flex flex-col gap-sm py-xs">
-        <span className={cx(bar, "h-[18px] w-full")} />
-        <span className={cx(bar, "h-[18px] w-[92%]")} />
-        <span className={cx(bar, "h-[18px] w-[64%]")} />
+        <span className={cx(line, "h-[18px] w-full")} style={{ "--d": "0ms" } as CSSProperties} />
+        <span className={cx(line, "h-[18px] w-[92%]")} style={{ "--d": "180ms" } as CSSProperties} />
+        <span className={cx(line, "h-[18px] w-[64%]")} style={{ "--d": "360ms" } as CSSProperties} />
       </div>
       <div aria-hidden="true" className="grid grid-cols-1 gap-sm sm:grid-cols-2 lg:grid-cols-3">
         {[0, 1, 2].map((i) => (
-          <div key={i} className={cx("gap-md rounded-md border border-hairline p-sm", i === 0 ? "flex" : i === 1 ? "hidden sm:flex" : "hidden lg:flex")}>
-            <span className="size-20 shrink-0 rounded-sm bg-fog motion-safe:animate-pulse" />
+          <div
+            key={i}
+            className={cx("bfb-ask-card gap-md rounded-md border border-hairline p-sm", i === 0 ? "flex" : i === 1 ? "hidden sm:flex" : "hidden lg:flex")}
+            style={{ "--d": `${500 + i * 120}ms` } as CSSProperties}
+          >
+            <span className="bfb-ask-line size-20 shrink-0 rounded-sm" />
             <span className="flex flex-1 flex-col gap-sm py-xs">
-              <span className={cx(bar, "w-1/3")} />
-              <span className={cx(bar, "w-5/6")} />
-              <span className={cx(bar, "w-2/3")} />
+              <span className={cx(line, "w-1/3")} />
+              <span className={cx(line, "w-5/6")} />
+              <span className={cx(line, "w-2/3")} />
             </span>
           </div>
         ))}
       </div>
-      <span className={cx(bar, "h-[12px] w-1/2")} aria-hidden="true" />
+      <span className={cx(line, "h-[12px] w-1/2")} aria-hidden="true" />
     </div>
   );
 }
@@ -132,8 +153,9 @@ function AskSkeleton() {
 function AnswerBox({ q, data }: { q: string; data: Extract<AskResponse, { kind: "answer" }> }) {
   const steps = data.steps.filter((s) => s.text || s.categories.length);
   const numbered = steps.length >= 2;
+  // The answer comes in as one piece: each block rises out of a short fade, one after another (bfb-ask-in).
   return (
-    <div className={boxClasses}>
+    <div className={cx(boxClasses, "bfb-ask-in")}>
       <BoxLabel />
       <p className="font-body text-[18px] leading-[1.45] font-medium text-pretty text-ink sm:text-[21px]">{data.answer}</p>
 
@@ -292,7 +314,7 @@ function ProLine({ pro }: { pro: string }) {
 
 function SafetyBox({ data }: { data: Extract<AskResponse, { kind: "safety" }> }) {
   return (
-    <div role="alert" className="flex gap-md border-t-4 border-accent bg-navy p-md text-paper sm:gap-lg sm:p-xl">
+    <div role="alert" className="bfb-ask-in flex gap-md border-t-4 border-accent bg-navy p-md text-paper sm:gap-lg sm:p-xl">
       <WarningIcon size={32} className="mt-[2px] shrink-0 text-accent" />
       <div className="flex min-w-0 flex-col gap-sm">
         <span className="font-label text-label-caps uppercase text-accent">Safety first</span>

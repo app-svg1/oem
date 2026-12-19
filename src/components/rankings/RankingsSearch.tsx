@@ -19,10 +19,10 @@ function useQuery(): string {
   return (useSearchParams().get("q") ?? "").trim().slice(0, ASK_MAX_LENGTH);
 }
 
-/** The hub's search field, prefilled with ?q= when there is one. */
-export function RankingsSearchField() {
+/** The hub's search field (the same glass bar as the home hero), prefilled with ?q= when there is one. */
+export function RankingsSearchField({ examples }: { examples?: string[] }) {
   const q = useQuery();
-  return <SearchField key={q} variant="rankings" defaultQuery={q} id="rankings-search" />;
+  return <SearchField key={q} variant="rankings" defaultQuery={q} id="rankings-search" examples={examples} className="max-w-[560px]" />;
 }
 
 const kindLabels: Record<SearchItem["kind"], string> = {

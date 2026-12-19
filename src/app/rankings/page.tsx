@@ -24,6 +24,7 @@ import {
   getProducts,
   getProductsForCategory,
   getRankedProducts,
+  getSmartSearchExamples,
   getTopPick,
 } from "@/lib/content";
 import { formatDate, pad2, plural } from "@/lib/format";
@@ -45,6 +46,7 @@ function latestUpdate(dates: (string | null | undefined)[]): string | null {
 
 export default function RankingsPage() {
   const departments = getDepartments();
+  const searchExamples = getSmartSearchExamples();
   const categories = getCategories();
   const catBySlug = new Map(categories.map((c) => [c.slug, c]));
   const deptBySlug = new Map(departments.map((d) => [d.slug, d]));
@@ -108,8 +110,8 @@ export default function RankingsPage() {
 
       {/* Navy band: cropped "Ranked.", headline, search, meta */}
       <BigWordHeader word="Ranked." title="Every product that goes on a boat, ranked by the same rules." meta={meta}>
-        <Suspense fallback={<SearchField variant="rankings" id="rankings-search" />}>
-          <RankingsSearchField />
+        <Suspense fallback={<SearchField variant="rankings" id="rankings-search" examples={searchExamples} className="max-w-[560px]" />}>
+          <RankingsSearchField examples={searchExamples} />
         </Suspense>
       </BigWordHeader>
 
