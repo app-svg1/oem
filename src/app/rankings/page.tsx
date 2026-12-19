@@ -21,7 +21,6 @@ import {
   getFeaturedList,
   getLineup,
   getProblems,
-  getProducts,
   getProductsForCategory,
   getRankedProducts,
   getSmartSearchExamples,
@@ -38,31 +37,12 @@ export function generateMetadata(): Metadata {
   };
 }
 
-/** Latest real date across the rankings (category updates and test dates), or null. */
-function latestUpdate(dates: (string | null | undefined)[]): string | null {
-  const real = dates.filter((d): d is string => typeof d === "string" && /^\d{4}-\d{2}-\d{2}/.test(d));
-  return real.length ? real.sort().at(-1)! : null;
-}
-
 export default function RankingsPage() {
   const departments = getDepartments();
   const searchExamples = getSmartSearchExamples();
   const categories = getCategories();
   const catBySlug = new Map(categories.map((c) => [c.slug, c]));
   const deptBySlug = new Map(departments.map((d) => [d.slug, d]));
-  // Meta line: real counts only.
-  const rankedLists = categories.filter((c) => getTopPick(c.slug)).length;
-  const tested = getProducts().filter((p) => typeof p.score === "number" && Number.isFinite(p.score));
-  const updated = latestUpdate([...categories.map((c) => c.lastUpdated), ...tested.map((p) => p.testedOn)]);
-  const meta = [
-    plural(departments.length, "department"),
-    plural(categories.length, "category", "categories"),
-    rankedLists > 0 ? `${rankedLists} ranked` : "None ranked yet",
-    updated ? `Updated ${formatDate(updated)}` : null,
-  ]
-    .filter(Boolean)
-    .join(" · ");
-
   // Featured band: the first three featured categories that exist. It links to /rankings/featured,
   // which lists the #1 of every ranked category; the count, date and card numbers come from that list.
   const featured = getFeaturedList();
@@ -108,11 +88,14 @@ export default function RankingsPage() {
         }}
       />
 
-      {/* Navy band: cropped "Ranked.", headline, search, meta */}
-      <BigWordHeader word="Ranked." title="Every product that goes on a boat, ranked by the same rules." meta={meta}>
-        <Suspense fallback={<SearchField variant="rankings" id="rankings-search" examples={searchExamples} className="max-w-[560px]" />}>
-          <RankingsSearchField examples={searchExamples} />
-        </Suspense>
+      {/* Navy band: cropped "Ranked.", headline, search. No counts line under the search (owner's call 2026-12-19),
+          and the search sits a little lower under the headline. */}
+      <BigWordHeader word="Ranked." title="Every product that goes on a boat, ranked by the same rules.">
+        <div className="pt-md pb-sm">
+          <Suspense fallback={<SearchField variant="rankings" id="rankings-search" examples={searchExamples} className="max-w-[560px]" />}>
+            <RankingsSearchField examples={searchExamples} />
+          </Suspense>
+        </div>
       </BigWordHeader>
 
       {/* AI summary for /rankings?q=… when it reads as a problem or question, then the keyword results
