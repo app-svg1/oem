@@ -70,7 +70,7 @@ export default function RankingsPage() {
 
       {/* Navy band: cropped "Ranked.", headline, search. No counts line under the search (owner's call 2026-12-19),
           and the search sits a little lower under the headline. */}
-      <BigWordHeader word="Ranked." title="Every product that goes on a boat, ranked by the same rules.">
+      <BigWordHeader blend word="Ranked." title="Every product that goes on a boat, ranked by the same rules.">
         <div className="pt-md pb-sm">
           <Suspense fallback={<SearchField variant="rankings" id="rankings-search" examples={searchExamples} className="max-w-[560px]" />}>
             <RankingsSearchField examples={searchExamples} />

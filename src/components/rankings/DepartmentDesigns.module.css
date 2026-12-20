@@ -44,6 +44,16 @@ a:hover .go {
 }
 
 /* ---- Harbor: liquid glass tiles over a dark teal sea ---- */
+/* Starts in the same colour the Rankings header ends in (#081519), so there is no seam; the teal glows come in below. */
+.harbor::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 220px;
+  background: linear-gradient(180deg, #081519, rgb(8 21 25 / 0));
+  pointer-events: none;
+  z-index: 0;
+}
 .harbor {
   background:
     radial-gradient(40rem 26rem at 10% 10%, rgb(29 106 114 / 0.55), transparent 70%),

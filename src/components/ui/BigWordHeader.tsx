@@ -20,6 +20,11 @@ export type BigWordHeaderProps = {
   children?: ReactNode;
   /** Heading level for the title. Default "h1" (the big word is decorative, so the title is the page heading). */
   as?: "h1" | "h2" | "p";
+  /**
+   * Flow into a dark section below instead of ending on the boot stripe (Rankings hub, owner 2026-12-20):
+   * no stripe, the band darkens to #081519 and the word fades out at its foot instead of a hard crop.
+   */
+  blend?: boolean;
   className?: string;
 };
 
@@ -59,11 +64,18 @@ export function BigWordHeader({
   meta,
   children,
   as: Heading = "h1",
+  blend = false,
   className,
 }: BigWordHeaderProps) {
   const hasCrumbs = Boolean(breadcrumbs && breadcrumbs.length > 0);
   return (
-    <section className={cx("relative z-20 overflow-x-clip bg-navy text-paper", className)}>
+    <section
+      className={cx(
+        "relative z-20 overflow-x-clip text-paper",
+        blend ? "bg-[linear-gradient(180deg,#0c1e24_0%,#0c1e24_45%,#081519_100%)]" : "bg-navy",
+        className,
+      )}
+    >
       {hasCrumbs && (
         <div className="page-container pt-lg">
           <Breadcrumbs items={breadcrumbs!} tone="dark" />
@@ -88,7 +100,7 @@ export function BigWordHeader({
         <div aria-hidden="true" className="relative flex flex-col gap-xs select-none lg:order-1 lg:col-span-6">
           {number && <span className="font-headline text-headline-md tabular-nums text-accent">{number}</span>}
           <span
-            className="bfb-big-word block font-display font-bold whitespace-nowrap text-paper"
+            className={cx("bfb-big-word block font-display font-bold whitespace-nowrap text-paper", blend && "bfb-big-word-fade")}
             style={{ "--bw-w": visibleWidthEm(word) } as CSSProperties}
           >
             {word}
@@ -96,7 +108,7 @@ export function BigWordHeader({
         </div>
       </div>
 
-      <BootStripe />
+      {!blend && <BootStripe />}
     </section>
   );
 }
