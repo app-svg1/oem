@@ -55,15 +55,19 @@ a:hover .go {
   z-index: 0;
 }
 .harbor {
+  /* Dark under the header, then the sea lightens to white at the foot so the page flows into the white
+     sections below and the light department pages (owner 2026-12-20). */
   background:
-    radial-gradient(40rem 26rem at 10% 10%, rgb(29 106 114 / 0.55), transparent 70%),
-    radial-gradient(44rem 28rem at 95% 45%, rgb(255 127 77 / 0.16), transparent 70%),
-    radial-gradient(40rem 30rem at 30% 100%, rgb(29 106 114 / 0.4), transparent 70%),
-    #081519;
+    radial-gradient(40rem 26rem at 10% 12%, rgb(29 106 114 / 0.55), transparent 70%),
+    radial-gradient(44rem 28rem at 95% 35%, rgb(255 127 77 / 0.16), transparent 70%),
+    linear-gradient(180deg, #081519 0%, #0c1e24 45%, #1d4a52 70%, #cfe2e1 88%, #ffffff 100%);
 }
 .glassTile {
   border-radius: 28px;
-  background: linear-gradient(160deg, rgb(255 255 255 / 0.11), rgb(255 255 255 / 0.03) 60%);
+  /* Deep-water glass: a navy body under the white sheen, so the tiles hold together where the sea turns white. */
+  background:
+    linear-gradient(160deg, rgb(255 255 255 / 0.11), rgb(255 255 255 / 0.03) 60%),
+    rgb(12 30 36 / 0.72);
   -webkit-backdrop-filter: blur(22px) saturate(150%);
   backdrop-filter: blur(22px) saturate(150%);
   box-shadow:

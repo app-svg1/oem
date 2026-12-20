@@ -92,15 +92,15 @@ export default function RankingsPage() {
 
       {/* Start with a problem */}
       {problems.length > 0 && (
-        <section aria-labelledby="problems-title" className="bg-navy py-2xl text-paper lg:py-3xl">
+        <section aria-labelledby="problems-title" className="bg-paper py-2xl text-ink lg:py-3xl">
           <div className="page-container grid grid-cols-1 items-start gap-xl lg:grid-cols-12 lg:gap-lg">
             <div className="flex flex-col gap-md lg:col-span-5">
-              <span className="font-label text-label-caps uppercase text-navy-muted">Start with a problem</span>
-              <h2 id="problems-title" className="font-headline text-headline-lg text-balance text-paper max-sm:text-[36px]">
+              <span className="font-label text-label-caps uppercase text-ink-muted">Start with a problem</span>
+              <h2 id="problems-title" className="font-body text-[34px] leading-[1.06] font-medium tracking-[-0.03em] text-balance text-ink sm:text-[48px]">
                 Something wrong on board?
               </h2>
             </div>
-            <ProblemList items={problems} className="lg:col-span-6 lg:col-start-7" />
+            <ProblemList tone="light" items={problems} className="lg:col-span-6 lg:col-start-7" />
           </div>
         </section>
       )}

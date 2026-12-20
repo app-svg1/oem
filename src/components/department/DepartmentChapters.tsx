@@ -4,7 +4,6 @@ import { Breadcrumbs, Button, PhotoPlaceholder, ScoreChip, testedScore } from "@
 import type { Product } from "@/lib/types";
 import s from "./DepartmentChapters.module.css";
 import cutoutList from "./cutouts.json";
-import { PickerScroll } from "./PickerScroll";
 
 /** Photos with a cut-out version (white background removed by scripts/make-cutouts.py). */
 const cutouts = new Set<string>(cutoutList);
@@ -52,7 +51,6 @@ export function DepartmentChapters({ name, slug, description, categories, proLin
 
   return (
     <>
-      <PickerScroll />
       {/* Opening: a full screen of its own; scrolling then locks onto one category at a time. */}
       <section className={`${s.light} ${s.snapRoot} ${s.screen} relative grid-rows-[auto_1fr] overflow-hidden`} data-screen>
         <div aria-hidden="true" className={`${s.wavesInk} pointer-events-none absolute inset-0`} />
@@ -66,7 +64,7 @@ export function DepartmentChapters({ name, slug, description, categories, proLin
           </h1>
           {description && <p className="max-w-[44ch] font-body text-body-lg text-pretty text-ink-muted">{description}</p>}
           {categories.length > 0 && (
-            <p className="flex items-center gap-2 pt-lg font-label text-label-caps tracking-[1.6px] text-accent-ink uppercase tabular-nums">
+            <p className="flex items-center lg:hidden gap-2 pt-lg font-label text-label-caps tracking-[1.6px] text-accent-ink uppercase tabular-nums">
               Scroll to flip through
               <span aria-hidden="true" className={`${s.hint} inline-block text-[18px]`}>↓</span>
             </p>
