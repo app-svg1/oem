@@ -107,7 +107,7 @@ src/components/
   ui/                      Shared components, import from "@/components/ui". Every one is shown at /components
   site/                    Nav (+ Nav.module.css: liquid glass pill on desktop, bottom dock on phones; links only, no dropdowns), PageTransition (content rise-in on navigation), Footer, BootStripe, Wordmark/Logo (logo-paths.ts is generated, don't hand-edit)
   home/                    BoatDiagram, BoatSilhouette
-  rankings/                DepartmentDesigns + DesignSwitch (3 prototype department designs: Tide, Harbor, Shelf), FeaturedRail, RankingsSearch (+ RankingsAsk, the AI answer above ?q= results)
+  rankings/                DepartmentDesigns (Harbor department tiles), FeaturedRail, RankingsSearch (+ RankingsAsk, the AI answer above ?q= results)
   search/                  AskAnswer (AI summary box + thinking animation), ask-fetch.ts (shared /api/ask fetch, prefetch on Search), ask-rule.ts (when a query gets an AI answer), samples for /components
   category-product/        CategoryHeader, CriteriaList, InstallBand, text helpers
   field-studies/           FieldStudiesFeed, MDX components, metadata helper
@@ -132,7 +132,7 @@ Every page is static, generated at build time. Dynamic routes set `dynamicParams
 | Route | File | Reads | Design |
 | --- | --- | --- | --- |
 | `/` | `src/app/page.tsx` | home.json, boat-diagram.json, featured.json, departments, categories, products, pros | `design/index.html` |
-| `/rankings` | `src/app/rankings/page.tsx` | departments, categories, products, featured.json, problems.json | Departments in 3 prototype designs with a switch (`#tide`, `#harbor`, `#shelf`), waiting on the owner's pick |
+| `/rankings` | `src/app/rankings/page.tsx` | departments, categories, products, featured.json, problems.json | Departments as Harbor glass tiles (owner's pick 2026-12-19); no #1 band for now |
 | `/rankings/[department]` (×10) | `src/app/rankings/[department]/page.tsx` | departments, categories, products, pros | Own "Chapters" design (2026-12-17, `DepartmentChapters`); replaced `design/batteries-and-power.html` |
 | `/rankings/featured` | `src/app/rankings/featured/page.tsx` | featured.json, departments, categories, products | `design/featured-list.html` |
 | `/rankings/[department]/[category]` (×43) | `src/app/rankings/[department]/[category]/page.tsx` | department, category criteria, products, pros, field studies | none yet (milestone 7) |
@@ -206,6 +206,7 @@ Newest first. One or two lines per piece of work: what changed, where, and what'
 
 | Date (UTC) | Session | Work |
 | --- | --- | --- |
+| 2026-12-20 | Prototype department page redesigns | Owner picked Harbor: Tide, Shelf and the design switch removed (`DesignSwitch.tsx` deleted). The "#1 in every category" band is off the Rankings hub for now (owner); `/rankings/featured` is unchanged. Deployed to production. |
 | 2026-12-19 | Prototype department page redesigns | Owner: departments need the home page's high-end look, three designs, no numbers or AI-looking filler. The Departments list ("01"–"10" numbers, count lines) is replaced by three prototype designs, `DepartmentDesigns.tsx`: Tide (deep-water rows, #1 picks floating), Harbor (liquid-glass tiles), Shelf (sideways shelf of deep-water cards). A floating glass switch picks one; `#tide`/`#harbor`/`#shelf` in the address opens one. Also removed department numbers from the footer, the category page breadcrumb and header, the hub's featured cards ("01 ·" label, big "02"/"03"), and the department pages' stat line above each category ("5 ranked · 4 criteria · updated") and the count in "Scroll to flip through". `DepartmentList.tsx` deleted. Deployed to production. Open: owner's pick, then delete the other two and the switch. |
 | 2026-12-19 | Match all search bars to home hero | Owner: Rankings hub header drops the counts line under the search bar (departments, categories, ranked, updated) and the bar sits a little lower. Deployed to production. |
 | 2026-12-19 | Match all search bars to home hero | Owner: every search bar matches the home hero. The Rankings hub bar is now the same frosted glass pill (`SearchField` has one look for both variants, with the home example questions typing out); the ranking Ask bar (`SmartRankBar`) is its light twin (same size, search glyph, round navy arrow; sparkle, colour wash and thinking ring removed). Smoother home to results: Search starts the AI answer at once (`src/components/search/ask-fetch.ts`, picked up by `AskAnswer`) and the arrow turns into a spinner until `/rankings?q=` is ready. New AI summary loading animation: a light along the orange top edge, a status line that steps through the work, lines that write themselves in under a shimmer, then the answer rises in block by block; same on the Ask bar's thinking card. Deployed to production. |

@@ -1,15 +1,10 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { Suspense } from "react";
 import { DepartmentDesigns, type DeptDesignItem } from "@/components/rankings/DepartmentDesigns";
 import cutoutList from "@/components/department/cutouts.json";
-import { getNumberOnes } from "@/components/rankings/number-ones";
 import { RankingsAsk, RankingsSearchField, RankingsSearchResults } from "@/components/rankings/RankingsSearch";
 import {
-  Arrow,
   BigWordHeader,
-  FeaturedCard,
-  FeaturedCards,
   JsonLd,
   ProblemList,
   SearchField,
@@ -19,14 +14,10 @@ import {
   getCategories,
   getCategoriesForDepartment,
   getDepartments,
-  getFeaturedList,
-  getLineup,
   getProblems,
-  getRankedProducts,
   getSmartSearchExamples,
   getTopPick,
 } from "@/lib/content";
-import { formatDate, plural } from "@/lib/format";
 import { site } from "@/lib/site";
 
 export function generateMetadata(): Metadata {
@@ -42,17 +33,6 @@ export default function RankingsPage() {
   const searchExamples = getSmartSearchExamples();
   const categories = getCategories();
   const catBySlug = new Map(categories.map((c) => [c.slug, c]));
-  const deptBySlug = new Map(departments.map((d) => [d.slug, d]));
-  // Featured band: the first three featured categories that exist. It links to /rankings/featured,
-  // which lists the #1 of every ranked category; the count, date and card numbers come from that list.
-  const featured = getFeaturedList();
-  const numberOnes = getNumberOnes();
-  const positionBySlug = new Map(numberOnes.items.map((n) => [n.category.slug, n.position]));
-  const featuredItems = featured.items
-    .map((item) => ({ item, position: positionBySlug.get(item.category), category: catBySlug.get(item.category) }))
-    .filter((f): f is typeof f & { category: NonNullable<typeof f.category> } => Boolean(f.category))
-    .slice(0, 3);
-  const [lead, ...side] = featuredItems;
 
   const problems = getProblems()
     .map((p) => ({ label: p.problem, category: catBySlug.get(p.category) }))
@@ -109,72 +89,6 @@ export default function RankingsPage() {
 
       {/* Departments: three prototype designs with a switch (owner's ask 2026-12-19) */}
       <DepartmentDesigns items={departmentItems} />
-
-      {/* Featured List band */}
-      {lead && (
-        <section aria-labelledby="featured-title" className="border-t border-hairline bg-stone py-2xl lg:py-3xl">
-          <div className="page-container">
-            <div className="mb-xl flex flex-col gap-md border-b border-hairline pb-lg sm:flex-row sm:items-end sm:justify-between sm:gap-lg">
-              <div className="min-w-0">
-                <span className="mb-xs block font-label text-label-caps uppercase text-ink-muted">
-                  The single best in each category
-                </span>
-                <Link href="/rankings/featured" className="group inline-flex items-baseline gap-md">
-                  <h2
-                    id="featured-title"
-                    className="font-display text-display-lg text-ink transition-colors duration-150 ease-out group-hover:text-accent-ink max-sm:text-[52px]"
-                  >
-                    #1 in every category
-                  </h2>
-                  <Arrow className="font-headline text-headline-lg text-accent-ink" />
-                </Link>
-              </div>
-              <div className="flex flex-col gap-xs sm:items-end sm:text-right">
-                <span className="font-label text-label-caps uppercase tabular-nums text-ink-muted">
-                  {plural(numberOnes.items.length, "category", "categories")}
-                  {numberOnes.updated ? ` · Updated ${formatDate(numberOnes.updated)}` : ""}
-                </span>
-                <Link
-                  href="/rankings/featured"
-                  className="group inline-flex min-h-11 items-center gap-xs font-body text-body-md font-semibold text-ink transition-colors duration-150 ease-out hover:text-accent-ink sm:min-h-0"
-                >
-                  See the whole list <Arrow />
-                </Link>
-              </div>
-            </div>
-
-            <FeaturedCards
-              lead={
-                <FeaturedCard
-                  href={categoryHref(lead.category)}
-                  title={lead.category.name}
-                  label={deptBySlug.get(lead.category.department)?.name ?? ""}
-                  topPick={getTopPick(lead.category.slug)}
-                  testedCount={getRankedProducts(lead.category.slug).length}
-                  shot={`${lead.category.name}, studio shot`}
-                  lineup={getLineup(lead.category.slug)}
-                />
-              }
-              side={
-                side.length > 0
-                  ? side.map((f) => (
-                      <FeaturedCard
-                        key={f.category.slug}
-                        size="small"
-                        href={categoryHref(f.category)}
-                        title={f.category.name}
-                        label={deptBySlug.get(f.category.department)?.name ?? ""}
-                        topPick={getTopPick(f.category.slug)}
-                        shot={`${f.category.name}, studio shot`}
-                        lineup={getLineup(f.category.slug)}
-                      />
-                    ))
-                  : undefined
-              }
-            />
-          </div>
-        </section>
-      )}
 
       {/* Start with a problem */}
       {problems.length > 0 && (
