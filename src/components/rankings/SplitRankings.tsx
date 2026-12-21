@@ -1,85 +1,95 @@
+import { Barlow_Condensed, Commissioner, Fragment_Mono } from "next/font/google";
 import Image from "next/image";
 import Link from "next/link";
 import type { ReactNode } from "react";
 import s from "./SplitRankings.module.css";
 
+// The owner's reference uses these three faces; loaded here only, so other pages don't fetch them.
+const display = Barlow_Condensed({ subsets: ["latin"], weight: "900", variable: "--split-display", display: "swap" });
+const sans = Commissioner({ subsets: ["latin"], weight: ["400", "600", "700"], variable: "--split-sans", display: "swap" });
+const mono = Fragment_Mono({ subsets: ["latin"], weight: "400", variable: "--split-mono", display: "swap" });
+
 export type SplitDeptItem = {
   slug: string;
   name: string;
   href: string;
-  /** The department's categories, shown as the tile's dark-gray line. */
-  subcategories: string[];
-  /** ONE #1 pick photo: a cut-out (white background removed) when there is one, else the photo in a frosted frame. */
+  /** The department's one-line description. */
+  description: string;
+  /** ONE #1 pick photo: a cut-out (white background removed) when there is one, else the photo in a small frame. */
   pick?: { src: string; cut: boolean };
 };
 
 const pad = (n: number) => String(n).padStart(2, "0");
 
 /**
- * Prototype (owner's brief 2026-12-21): the Rankings hub as an asymmetric split screen.
- * Left 35%: a sticky dark smoked-glass column over deep teal-charcoal, with coral and ocean-blue light along its
- * frosted edge, holding "RANKED.", the line, the search and a 01–10 quick-jump list (the brief asks for numbers here).
- * Right 65%: an off-white #F6F7F7 canvas with wave contours and a 2-column grid of light frosted tiles, each with
- * ONE product cut-out and a frosted round arrow. Phones stack the two.
+ * Prototype (owner's reference 2026-12-21, "35/65 Dark Split"): the Rankings hub all dark.
+ * Left 35%: a smoked liquid-glass rail with "RANKED.", the line, a recessed glass search with a coral arrow, and a
+ * 01–10 quick-jump list (the reference has numbers). Right 65%: a coral rule, then one smoked-glass vessel holding
+ * the departments as a 2-column grid of cells divided by hairlines, each with a coral index, title, line, a
+ * frosted round arrow and ONE #1 cut-out. Phones stack the two.
  */
 export function SplitRankings({ items, search }: { items: SplitDeptItem[]; search: ReactNode }) {
   return (
-    <section aria-labelledby="split-ranked" className={s.split}>
-      <aside className={s.side}>
-        <div className={s.sideInner}>
-          <div className={s.panel}>
-            <span aria-hidden="true" className={s.refract} />
+    <section aria-labelledby="split-ranked" className={`${s.split} ${display.variable} ${sans.variable} ${mono.variable}`}>
+      <aside className={s.rail}>
+        <div className={s.railInner}>
+          <div className={s.intro}>
             <h1 id="split-ranked" className={s.ranked}>
               Ranked<span className={s.dot}>.</span>
             </h1>
             <p className={s.lede}>Every product that goes on a boat, ranked by the same rules.</p>
             <div className={s.search}>{search}</div>
-            <nav aria-label="Jump to a department" className={s.jump}>
-              <ol>
-                {items.map((d, i) => (
-                  <li key={d.slug}>
-                    <a href={`#dept-${d.slug}`} className={s.jumpLink}>
-                      <span className={s.mono}>{pad(i + 1)}</span>
-                      <span className={s.jumpName}>{d.name}</span>
-                      <span aria-hidden="true" className={s.jumpArrow}>→</span>
-                    </a>
-                  </li>
-                ))}
-              </ol>
-            </nav>
           </div>
+          <nav aria-label="Jump to a department" className={s.jump}>
+            <ul>
+              {items.map((d, i) => (
+                <li key={d.slug}>
+                  <a href={`#dept-${d.slug}`} className={s.jumpLink}>
+                    <span className={s.mono}>{pad(i + 1)}</span>
+                    <span>{d.name}</span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </nav>
         </div>
       </aside>
 
-      <div className={s.canvas}>
-        <span aria-hidden="true" className={s.contours} />
-        <ul className={s.grid}>
-          {items.map((d, i) => (
-            <li key={d.slug} id={`dept-${d.slug}`} className={s.cell}>
-              <Link href={d.href} className={s.tile}>
-                <span className={`${s.mono} ${s.index}`}>{pad(i + 1)}</span>
-                <h2 className={s.title}>{d.name}</h2>
-                <p className={s.subs}>{d.subcategories.join(" · ")}</p>
-                <span aria-hidden="true" className={s.media}>
-                  {d.pick && (
-                    <span className={d.pick.cut ? s.cut : s.photo}>
-                      <Image
-                        src={d.pick.src}
-                        alt=""
-                        fill
-                        sizes="(min-width: 1024px) 240px, 200px"
-                        className={d.pick.cut ? "object-contain" : "object-cover"}
-                      />
+      <div className={s.main}>
+        <hr className={s.rule} />
+        <div className={s.vessel}>
+          <ul className={s.grid}>
+            {items.map((d, i) => (
+              <li key={d.slug} id={`dept-${d.slug}`} className={s.cell}>
+                <Link href={d.href} className={s.card}>
+                  <div className={s.head}>
+                    <span className={`${s.mono} ${s.index}`}>{pad(i + 1)}</span>
+                    <h2 className={s.title}>{d.name}</h2>
+                    <p className={s.desc}>{d.description}</p>
+                  </div>
+                  <div className={s.foot}>
+                    <span aria-hidden="true" className={s.go}>
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
+                        <path d="M5 12h14M13 6l6 6-6 6" />
+                      </svg>
                     </span>
-                  )}
-                </span>
-                <span aria-hidden="true" className={s.go}>
-                  →
-                </span>
-              </Link>
-            </li>
-          ))}
-        </ul>
+                    {d.pick && (
+                      <span aria-hidden="true" className={d.pick.cut ? s.cut : s.photo}>
+                        <Image
+                          src={d.pick.src}
+                          alt=""
+                          fill
+                          sizes="144px"
+                          className={d.pick.cut ? "object-contain" : "object-cover"}
+                        />
+                      </span>
+                    )}
+                  </div>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </div>
       </div>
     </section>
   );

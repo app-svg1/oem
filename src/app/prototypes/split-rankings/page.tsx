@@ -27,7 +27,7 @@ export default function SplitRankingsPrototype() {
       : photos[0]
         ? { src: photos[0], cut: false }
         : undefined;
-    return { slug: d.slug, name: d.name, href: `/rankings/${d.slug}`, subcategories: cats.map((c) => c.name), pick };
+    return { slug: d.slug, name: d.name, href: `/rankings/${d.slug}`, description: d.description, pick };
   });
 
   return (
