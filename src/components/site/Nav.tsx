@@ -73,6 +73,34 @@ function colorAt(x: number, y: number, skip: HTMLElement | null, base = false): 
   }
   return null;
 }
+/**
+ * Sampling what is under the glass (elementsFromPoint + getComputedStyle up the tree) is the most expensive script
+ * on a scroll, so it runs at most every SAMPLE_MS while scrolling, at 3 points per piece, plus once when the scroll
+ * stops, not every frame (speed audit 2026-12-21).
+ */
+const SAMPLE_MS = 200;
+function throttledSampler(run: () => void) {
+  let last = 0;
+  let trail: number | undefined;
+  return {
+    on() {
+      const now = performance.now();
+      window.clearTimeout(trail);
+      if (now - last >= SAMPLE_MS) {
+        last = now;
+        run();
+      } else {
+        trail = window.setTimeout(() => {
+          last = performance.now();
+          run();
+        }, SAMPLE_MS - (now - last));
+      }
+    },
+    stop() {
+      window.clearTimeout(trail);
+    },
+  };
+}
 function useToneUnder(ref: RefObject<HTMLElement | null>, deps: unknown[] = []): Tone {
   const [tone, setTone] = useState<Tone>("light");
   useEffect(() => {
@@ -82,6 +110,8 @@ function useToneUnder(ref: RefObject<HTMLElement | null>, deps: unknown[] = []):
       const el = ref.current;
       if (!el) return;
       const r = el.getBoundingClientRect();
+      // Hidden at this width, or (the phone logo) scrolled off the screen: nothing to match.
+      if (!r.width || r.bottom < 0 || r.top > window.innerHeight) return;
       // Near the top, the space above the page is the first section's transparent border: look just below it.
       const space = parseFloat(getComputedStyle(document.documentElement).getPropertyValue("--nav-space")) || 0;
       const mid = r.top + r.height / 2;
@@ -92,16 +122,17 @@ function useToneUnder(ref: RefObject<HTMLElement | null>, deps: unknown[] = []):
       const avg = vals.reduce((a, b) => a + b, 0) / vals.length;
       setTone(avg < 0.35 ? "dark" : "light");
     };
-    const on = () => {
+    const sampler = throttledSampler(() => {
       if (!frame) frame = requestAnimationFrame(measure);
-    };
+    });
     const t = window.setTimeout(measure, 60);
-    window.addEventListener("scroll", on, { passive: true });
-    window.addEventListener("resize", on);
+    window.addEventListener("scroll", sampler.on, { passive: true });
+    window.addEventListener("resize", sampler.on);
     return () => {
       window.clearTimeout(t);
-      window.removeEventListener("scroll", on);
-      window.removeEventListener("resize", on);
+      sampler.stop();
+      window.removeEventListener("scroll", sampler.on);
+      window.removeEventListener("resize", sampler.on);
       if (frame) cancelAnimationFrame(frame);
     };
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -119,27 +150,31 @@ function useGlassUnder(ref: RefObject<HTMLElement | null>, deps: unknown[] = [],
       const el = ref.current;
       if (!el) return;
       const r = el.getBoundingClientRect();
+      if (!r.width) return; // hidden at this width (pill on phones, dock on desktop)
       const space = parseFloat(getComputedStyle(document.documentElement).getPropertyValue("--nav-space")) || 0;
       const mid = r.top + r.height / 2;
       const y = mid < space - window.scrollY ? space - window.scrollY + 8 : mid;
-      const cols = [0.12, 0.35, 0.5, 0.65, 0.88]
+      const cols = [0.15, 0.5, 0.85]
         .map((f) => colorAt(r.left + r.width * f, y, el, base))
         .filter((c): c is RGB => c !== null);
       if (!cols.length) return;
       const avg = [0, 1, 2].map((i) => Math.round(cols.reduce((a, c) => a + c[i], 0) / cols.length));
       const l = cols.reduce((a, c) => a + lum(c), 0) / cols.length;
-      setState({ tone: l < 0.35 ? "dark" : "light", tint: avg.join(" ") });
+      const next = { tone: (l < 0.35 ? "dark" : "light") as Tone, tint: avg.join(" ") };
+      // Same colour as last time: keep the old object so the nav doesn't re-render.
+      setState((prev) => (prev.tone === next.tone && prev.tint === next.tint ? prev : next));
     };
-    const on = () => {
+    const sampler = throttledSampler(() => {
       if (!frame) frame = requestAnimationFrame(measure);
-    };
+    });
     const t = window.setTimeout(measure, 60);
-    window.addEventListener("scroll", on, { passive: true });
-    window.addEventListener("resize", on);
+    window.addEventListener("scroll", sampler.on, { passive: true });
+    window.addEventListener("resize", sampler.on);
     return () => {
       window.clearTimeout(t);
-      window.removeEventListener("scroll", on);
-      window.removeEventListener("resize", on);
+      sampler.stop();
+      window.removeEventListener("scroll", sampler.on);
+      window.removeEventListener("resize", sampler.on);
       if (frame) cancelAnimationFrame(frame);
     };
     // eslint-disable-next-line react-hooks/exhaustive-deps

@@ -20,11 +20,12 @@
   margin-top: auto;
   padding: 28px 28px calc(28px + var(--sw-dock, 0px));
   color: var(--sw-white);
+  /* Colours pre-boosted by the saturate(165%) the glass panel used to apply on top (speed audit 2026-12-21). */
   background:
-    radial-gradient(62% 85% at 14% 18%, rgba(24, 96, 114, 0.52) 0%, transparent 65%),
-    radial-gradient(50% 75% at 88% 72%, rgba(255, 122, 69, 0.26) 0%, transparent 62%),
-    radial-gradient(45% 60% at 52% 95%, rgba(18, 122, 138, 0.28) 0%, transparent 70%),
-    linear-gradient(165deg, #09161b 0%, #050d10 100%);
+    radial-gradient(62% 85% at 14% 18%, rgba(0, 105, 135, 0.52) 0%, transparent 65%),
+    radial-gradient(50% 75% at 88% 72%, rgba(255, 106, 19, 0.26) 0%, transparent 62%),
+    radial-gradient(45% 60% at 52% 95%, rgba(0, 136, 162, 0.28) 0%, transparent 70%),
+    linear-gradient(165deg, #021820 0%, #010e13 100%);
 }
 /* Room for the phone dock goes inside the stage, in its own colours, so nothing white shows behind Safari's toolbar. */
 html[data-nav-float] .stage { --sw-dock: var(--nav-bottom-space, 0px); }
@@ -35,8 +36,8 @@ html[data-nav-float] .stage { --sw-dock: var(--nav-bottom-space, 0px); }
   position: absolute;
   inset: -20%;
   background:
-    radial-gradient(circle at 78% 28%, rgba(255, 138, 88, 0.14), transparent 38%),
-    radial-gradient(circle at 26% 74%, rgba(114, 220, 228, 0.12), transparent 42%);
+    radial-gradient(circle at 78% 28%, rgba(255, 124, 42, 0.14), transparent 38%),
+    radial-gradient(circle at 26% 74%, rgba(59, 234, 248, 0.12), transparent 42%);
   filter: blur(40px);
   pointer-events: none;
 }
@@ -49,8 +50,8 @@ html[data-nav-float] .stage { --sw-dock: var(--nav-bottom-space, 0px); }
   border-radius: 26px;
   padding: 36px 40px 26px;
   background: linear-gradient(155deg, rgba(255, 255, 255, 0.085) 0%, rgba(255, 255, 255, 0.025) 48%, rgba(255, 255, 255, 0.05) 100%);
-  -webkit-backdrop-filter: blur(36px) saturate(165%);
-  backdrop-filter: blur(36px) saturate(165%);
+  /* No backdrop-filter (speed audit 2026-12-21): its blur(36px) saturate(165%) cost most of every scroll frame and
+     only ever blurred the stage's own soft glows. The stage colours above carry the saturation boost instead. */
   border: 1px solid var(--sw-rim);
   box-shadow:
     inset 0 1px 0 rgba(255, 255, 255, 0.26),
@@ -192,8 +193,6 @@ html[data-nav-float] .stage { --sw-dock: var(--nav-bottom-space, 0px); }
   flex-direction: column;
   justify-content: space-between;
   background: linear-gradient(148deg, rgba(255, 134, 84, 0.94) 0%, rgba(255, 108, 52, 0.84) 55%, rgba(232, 84, 34, 0.88) 100%);
-  -webkit-backdrop-filter: blur(20px) saturate(140%);
-  backdrop-filter: blur(20px) saturate(140%);
   border: 1px solid rgba(255, 214, 194, 0.48);
   box-shadow:
     inset 0 1.5px 0 rgba(255, 240, 232, 0.65),
@@ -239,20 +238,31 @@ html[data-nav-float] .stage { --sw-dock: var(--nav-bottom-space, 0px); }
   .statement { font-size: clamp(32px, 5cqw, 44px); }
 }
 
+/* Phones (owner 2026-12-21: the stacked footer was too long and big): a compact poster. Smaller statement, site
+   links as a wrapped row, departments side by side in two columns, a slim signup card, one short legal block. */
 @media (max-width: 640px) {
-  .stage { padding: 14px 14px calc(14px + var(--sw-dock, 0px)); }
-  .panel { padding: 24px 20px 20px; border-radius: 20px; }
-  .wordmark { padding-bottom: 16px; }
-  .grid { grid-template-columns: 1fr; }
+  .stage { padding: 12px 12px calc(12px + var(--sw-dock, 0px)); }
+  .panel { padding: 20px 16px 16px; border-radius: 20px; }
+  .wordmark { padding-bottom: 12px; }
+  .grid { grid-template-columns: 1fr 1fr; border-bottom: 0; }
   .col,
   .col:nth-child(3),
-  .col:last-child { padding: 22px 0; border-right: 0; }
-  .col:nth-child(2) { border-bottom: 0; padding-bottom: 0; }
-  .col .depts li:first-child { border-top: 0; }
-  .col:nth-child(2) { padding-top: 6px; }
-  .statement { margin-bottom: 24px; font-size: 36px; }
-  .nav a { min-height: 44px; }
-  .base { flex-direction: column; align-items: flex-start; }
+  .col:last-child { padding: 16px 0; border-right: 0; border-bottom: 0; }
+  .col:first-child,
+  .col:last-child { grid-column: 1 / -1; }
+  .col:first-child { border-bottom: 1px solid var(--sw-hair); }
+  .col:nth-child(2) { padding-right: 8px; }
+  .col:nth-child(3) { padding-left: 12px; border-left: 1px solid var(--sw-hair); }
+  .statement { margin-bottom: 10px; font-size: 25px; line-height: 0.98; }
+  .nav { flex-direction: row; flex-wrap: wrap; column-gap: 18px; }
+  .nav a { min-height: 44px; font-size: 14px; }
+  .depts li,
+  .depts li:last-child { border: 0; }
+  .depts a { min-height: 44px; padding: 4px 0; margin: 0; font-size: 13.5px; line-height: 1.2; }
+  .signup { padding: 16px; border-radius: 14px; }
+  .signupTitle { font-size: 19px; margin-bottom: 4px; }
+  .signupNote { font-size: 13px; margin-bottom: 12px; }
+  .base { flex-direction: column; align-items: flex-start; gap: 2px; padding-top: 12px; border-top: 1px solid var(--sw-hair); font-size: 10.5px; }
 }
 
 /*

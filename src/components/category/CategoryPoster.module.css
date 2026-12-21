@@ -4,6 +4,10 @@
  * one smoked-glass vessel holding the leaderboard, and a bento strip for "How we rank". Coral #FF7A45.
  * Barlow Condensed 900, Commissioner, Fragment Mono (poster-fonts.ts). Maker-themed cards keep their own colours
  * (.bfb-rank-card in globals.css); everything else here is ours.
+ *
+ * Speed (audit 2026-12-21): the big smoked-glass panels have NO backdrop-filter. They are 70%+ opaque over the page's
+ * own soft light, so the blur showed nothing, but it cost most of every scroll frame. Keep backdrop-filter to small
+ * floating pieces (search pill, round buttons). Don't add it back to large panels.
  */
 .poster {
   --coral: #ff7a45;
@@ -244,8 +248,6 @@
 .poster :global(.bfb-smart-card),
 .poster :global(.bfb-smart-empty) {
   background: linear-gradient(160deg, rgb(255 255 255 / 0.065) 0%, rgb(15 30 34 / 0.72) 100%);
-  -webkit-backdrop-filter: blur(22px) saturate(150%);
-  backdrop-filter: blur(22px) saturate(150%);
   box-shadow:
     inset 0 1px 0 rgb(255 255 255 / 0.18),
     0 0 0 1px rgb(248 253 255 / 0.14),
@@ -264,8 +266,6 @@
   border-radius: 28px;
   padding: 14px 8px 8px;
   background: linear-gradient(160deg, rgb(255 255 255 / 0.055) 0%, rgb(14 29 33 / 0.78) 50%, rgb(255 255 255 / 0.03) 100%);
-  -webkit-backdrop-filter: blur(36px) saturate(155%);
-  backdrop-filter: blur(36px) saturate(155%);
   border: 1px solid rgb(248 253 255 / 0.15);
   box-shadow:
     inset 0 1px 0 rgb(255 255 255 / 0.22),
@@ -818,8 +818,6 @@
   padding: 16px;
   border-radius: 24px;
   background: linear-gradient(160deg, rgb(255 255 255 / 0.065) 0%, rgb(15 30 34 / 0.68) 100%);
-  -webkit-backdrop-filter: blur(22px) saturate(150%);
-  backdrop-filter: blur(22px) saturate(150%);
   border: 1px solid rgb(248 253 255 / 0.14);
   box-shadow:
     inset 0 1px 0 rgb(255 255 255 / 0.18),
@@ -974,8 +972,6 @@
     border-top: 0;
     border-radius: 18px;
     background: linear-gradient(160deg, rgb(36 54 60), rgb(16 31 36));
-    -webkit-backdrop-filter: blur(24px) saturate(160%);
-    backdrop-filter: blur(24px) saturate(160%);
     box-shadow:
       inset 0 0 0 1px rgb(248 253 255 / 0.16),
       inset 0 1px 0 rgb(255 255 255 / 0.14),
@@ -1010,8 +1006,6 @@
   border-radius: 28px;
   padding: 24px 20px;
   background: linear-gradient(160deg, rgb(255 255 255 / 0.055) 0%, rgb(14 29 33 / 0.78) 50%, rgb(255 255 255 / 0.03) 100%);
-  -webkit-backdrop-filter: blur(36px) saturate(155%);
-  backdrop-filter: blur(36px) saturate(155%);
   border: 1px solid rgb(248 253 255 / 0.15);
   box-shadow:
     inset 0 1px 0 rgb(255 255 255 / 0.22),
