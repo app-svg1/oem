@@ -25,6 +25,8 @@ export type RankItem = {
   why: number | null;
   /** Lower-case searchable text (brand, name, models, suits, description, specs, facts) for the smart bar. */
   find: string;
+  /** A clean cut-out of the photo (white background removed, public/photos/cutouts), when one exists. Added by the page. */
+  cut?: string;
   /** The maker's card colours, when the maker has a theme (content/themes/<slug>.json). Added by the page. */
   card?: RankCardTheme;
   /** The maker's logo for a themed card (the cleaned band file where one exists) and its width ÷ height. */

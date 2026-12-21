@@ -5,12 +5,14 @@ import Link from "next/link";
 import type { CSSProperties } from "react";
 import { useMemo, useRef, useState } from "react";
 import { flushSync } from "react-dom";
-import { Photo, ScoreChip } from "@/components/ui";
+import { Photo } from "@/components/ui";
 import { cx } from "@/components/ui/cx";
 import { formatScore } from "@/lib/format";
 import type { RankSearchResponse } from "@/lib/rank-search/ai";
 import { localRankSearch } from "@/lib/rank-search/local";
 import { median, type RankCriterion, type RankItem } from "./ranking-data";
+import s from "./CategoryPoster.module.css";
+import { PosterHero, type PosterHeroProps } from "./PosterHero";
 import { SmartRankBar, type SmartState } from "./SmartRankBar";
 
 export type RankingBoardProps = {
@@ -26,15 +28,20 @@ export type RankingBoardProps = {
   categoryName: string;
   /** Example questions the Ask bar types out (content/smart-search-examples.json). */
   askExamples?: string[];
+  /** The poster hero around the Ask bar (breadcrumbs, name, line, the mono facts line). */
+  hero: Omit<PosterHeroProps, "search">;
 };
 
 /**
- * The category ranking from prototypes/5-category.html, with the smart bar (SmartRankBar) in place of
- * the old "Sort by" label (owner's call 2026-12-17). Typing sorts and filters at once from our own data
- * (src/lib/rank-search/local.ts); Return asks the AI (/api/rank-search), which may only choose a sort
- * and pick products from this list, with a short reason each. No filter chips (owner's call): type "sort by <criterion>".
- * Rows: rank ("#1"; ties share a place and say "Tied"), studio photo, logo or brand, name, the AI's
- * reason when there is one, "why it ranks", a 0–10 bar with a dotted median line and the score chip.
+ * The category ranking page body in the owner's "Dark Poster" reference (2026-12-21): the poster hero with the Ask bar
+ * (SmartRankBar, restyled as a recessed smoked-glass pill with a coral arrow) and one smoked-glass vessel holding the
+ * leaderboard. Typing sorts and filters at once from our own data (src/lib/rank-search/local.ts); a pause or Return
+ * asks the AI (/api/rank-search), which may only choose a sort and pick products from this list, with a short reason
+ * each. No filter chips (owner's call): type "sort by <criterion>".
+ * Cards: rank ("#1"; ties share a place and say "Tied"), the #1 cut-out (or the studio photo in a small frame), logo or
+ * maker, name, the AI's reason, "why it ranks", a 0–10 bar, the score (the top one in a coral block) and a button that
+ * opens the points on every criterion. Each card keeps its maker's theme (.bfb-rank-card); makers without one get our
+ * charcoal glass. The median is one dashed coral line across all the bars on desktop, a tick on each bar on phones.
  * Ranks and order always come from our scores, never from the AI. Server-rendered in the overall order.
  */
 export function RankingBoard({
@@ -44,7 +51,10 @@ export function RankingBoard({
   category,
   categoryName,
   askExamples = [],
+  hero,
 }: RankingBoardProps) {
+  /** Cards whose per-criterion breakdown is open. */
+  const [open, setOpen] = useState<Set<string>>(() => new Set());
   const [query, setQuery] = useState("");
   const [ai, setAi] = useState<SmartState>({ status: "idle" });
   const [aiAnswer, setAiAnswer] = useState<{
@@ -102,10 +112,6 @@ export function RankingBoard({
     : sortBy < 0
       ? "Best weighted score first. Bars run from 0 to 10."
       : `Best ${sortName} first: points out of 10 on this one criterion.`;
-
-  // Any maker theme on the list: every row becomes its own card (themed in the maker's colours, the
-  // rest in our plain colours with a hairline), so the list keeps one rhythm.
-  const cards = items.some((p) => p.card);
 
   // The instant line under the bar, from our own data, before (or instead of) the AI.
   let instant: string | null = null;
@@ -182,135 +188,139 @@ export function RankingBoard({
     [askExamples, criteria],
   );
 
-  return (
-    <div className="flex flex-col">
-      <SmartRankBar
-        categoryName={categoryName}
-        query={query}
-        onQuery={(v) => {
-          pending.current?.abort();
-          setAi({ status: "idle" });
-          setQuery(v);
-          if (typing.current) clearTimeout(typing.current);
-          typing.current = setTimeout(
-            () => animate(() => setListQuery(v)),
-            v.trim() ? 260 : 0,
-          );
-          // Every search gets an AI answer: ask once typing pauses (owner's call 2026-12-17).
-          if (asking.current) clearTimeout(asking.current);
-          const words = v.trim();
-          if (words.length >= 3) asking.current = setTimeout(() => void ask(words), 850);
-        }}
-        onSubmit={() => {
-          if (typing.current) clearTimeout(typing.current);
-          if (asking.current) clearTimeout(asking.current);
-          if (query !== listQuery) setListQuery(query);
-          void ask(query.trim());
-        }}
-        onClear={() => {
-          if (asking.current) clearTimeout(asking.current);
-          pending.current?.abort();
-          setAi({ status: "idle" });
-          animate(() => {
-            setQuery("");
-            setListQuery("");
-            setAiAnswer(null);
-          });
-        }}
-        ai={ai}
-        instant={instant}
-        examples={examples}
-      />
+  const bar = (
+    <SmartRankBar
+      categoryName={categoryName}
+      query={query}
+      onQuery={(v) => {
+        pending.current?.abort();
+        setAi({ status: "idle" });
+        setQuery(v);
+        if (typing.current) clearTimeout(typing.current);
+        typing.current = setTimeout(
+          () => animate(() => setListQuery(v)),
+          v.trim() ? 260 : 0,
+        );
+        // Every search gets an AI answer: ask once typing pauses (owner's call 2026-12-17).
+        if (asking.current) clearTimeout(asking.current);
+        const words = v.trim();
+        if (words.length >= 3) asking.current = setTimeout(() => void ask(words), 850);
+      }}
+      onSubmit={() => {
+        if (typing.current) clearTimeout(typing.current);
+        if (asking.current) clearTimeout(asking.current);
+        if (query !== listQuery) setListQuery(query);
+        void ask(query.trim());
+      }}
+      onClear={() => {
+        if (asking.current) clearTimeout(asking.current);
+        pending.current?.abort();
+        setAi({ status: "idle" });
+        animate(() => {
+          setQuery("");
+          setListQuery("");
+          setAiAnswer(null);
+        });
+      }}
+      ai={ai}
+      instant={instant}
+      examples={examples}
+    />
+  );
 
-      {/* Legend */}
-      <div className="mt-[28px] flex flex-wrap justify-between gap-x-[20px] gap-y-1.5 border-b border-ink pb-2.5 font-body text-[13px] leading-snug text-ink-muted">
-        <span aria-live="polite">{note}</span>
-        <span className="inline-flex items-center gap-sm tabular-nums">
-          <i
-            aria-hidden="true"
-            className="h-3.5 w-0 border-l-2 border-dotted border-ink-muted"
-          />
-          Median {formatScore(med)}
-        </span>
-      </div>
-
-      {noMatch && (
-        <div className="bfb-smart-empty mt-md">
-          <p className="font-display text-[24px] leading-tight font-bold text-ink">
-            Nothing here fits “{q}”.
-          </p>
-          {ai.status !== "answer" && (
-            <p className="mt-1.5 max-w-[40rem] font-body text-[15px] leading-[1.45] text-ink-muted">
-              {local?.unsupported === "price"
-                ? "We don't list prices yet. Try what matters most to you instead."
-                : `Try other words, like what the boat is or what you need it to do, or “sort by ${criteria[0]?.name.toLowerCase() ?? "score"}”.`}
-            </p>
-          )}
-          <div className="mt-md flex flex-wrap gap-sm">
-            <Link
-              href={`/rankings?q=${encodeURIComponent(q)}`}
-              className="inline-flex min-h-11 items-center font-body text-[14px] font-semibold text-accent-ink underline underline-offset-2"
-            >
-              Search the whole site
-            </Link>
-          </div>
-        </div>
-      )}
-
-      {shown.length > 0 && (
-        <ol
-          aria-label={label}
-          className={
-            cards
-              ? "mt-md flex flex-col gap-sm lg:gap-md"
-              : "divide-y divide-hairline border-b border-hairline"
-          }
-        >
-          {shown.map((p) => row(p))}
-        </ol>
-      )}
-
-      {others.length > 0 && (
-        <div className="mt-lg">
-          <button
-            type="button"
-            aria-expanded={showOthers}
-            onClick={() => animate(() => setShowOthers((v) => !v))}
-            className="inline-flex min-h-11 items-center gap-2 font-body text-[14px] font-semibold text-ink underline underline-offset-4"
-          >
-            {showOthers ? "Hide" : "Show"} the other {others.length} in this
-            ranking
-            <svg
-              viewBox="0 0 24 24"
-              aria-hidden="true"
-              className={cx(
-                "size-4 transition-transform",
-                showOthers && "rotate-180",
-              )}
-              fill="none"
-              stroke="currentColor"
-              strokeWidth="2.4"
-              strokeLinecap="round"
-            >
-              <path d="m6 9 6 6 6-6" />
-            </svg>
-          </button>
-          {showOthers && (
-            <ol
-              aria-label={`${label}, others`}
-              className={cx(
-                "bfb-smart-others",
-                cards
-                  ? "mt-md flex flex-col gap-sm lg:gap-md"
-                  : "mt-md divide-y divide-hairline border-b border-hairline",
-              )}
-            >
-              {others.map((p) => row(p))}
-            </ol>
-          )}
-        </div>
-      )}
+  const boardLabel = sortBy < 0 ? "Weighted score leaderboard (0–10)" : `${criteria[sortBy].name}: points (0–10)`;
+  const laser = (
+    <div aria-hidden="true" className={s.laser} style={{ "--median": `${med * 10}%` } as CSSProperties}>
+      <i />
     </div>
+  );
+
+  return (
+    <>
+      <PosterHero {...hero} search={bar} />
+
+      {/* The leaderboard: one smoked-glass vessel, each product a card in its maker's theme (or our charcoal glass). */}
+      <section id="ranking" aria-labelledby="ranking-title" className={s.vessel}>
+        <h2 id="ranking-title" className="sr-only">
+          The ranking
+        </h2>
+        <div className={`${s.mono} ${s.boardHead}`}>
+          <span className={s.boardLabel}>
+            {boardLabel}
+            <span className="sr-only"> {note}</span>
+          </span>
+          <span className={`${s.boardMedian} ${s.coral}`}>
+            <span style={{ left: `${med * 10}%` }}>Median {formatScore(med)}</span>
+          </span>
+        </div>
+        <p aria-live="polite" className="sr-only">
+          {note}
+        </p>
+        {fit && !noMatch && (
+          <p className={`${s.mono} mb-4 px-2 uppercase`} style={{ color: "var(--variant)" }}>
+            {shown.length} of {items.length} fit
+          </p>
+        )}
+
+        {noMatch && (
+          <div className="bfb-smart-empty mb-4">
+            <p className="font-display text-[24px] leading-tight font-bold text-ink">Nothing here fits “{q}”.</p>
+            {ai.status !== "answer" && (
+              <p className="mt-1.5 max-w-[40rem] font-body text-[15px] leading-[1.45] text-ink-muted">
+                {local?.unsupported === "price"
+                  ? "We don't list prices yet. Try what matters most to you instead."
+                  : `Try other words, like what the boat is or what you need it to do, or “sort by ${criteria[0]?.name.toLowerCase() ?? "score"}”.`}
+              </p>
+            )}
+            <div className="mt-md flex flex-wrap gap-sm">
+              <Link
+                href={`/rankings?q=${encodeURIComponent(q)}`}
+                className="inline-flex min-h-11 items-center font-body text-[14px] font-semibold text-accent-ink underline underline-offset-2"
+              >
+                Search the whole site
+              </Link>
+            </div>
+          </div>
+        )}
+
+        {shown.length > 0 && (
+          <ol aria-label={label} className={s.list}>
+            {laser}
+            {shown.map((p) => row(p))}
+          </ol>
+        )}
+
+        {others.length > 0 && (
+          <div>
+            <button
+              type="button"
+              aria-expanded={showOthers}
+              onClick={() => animate(() => setShowOthers((v) => !v))}
+              className={s.showOthers}
+            >
+              {showOthers ? "Hide" : "Show"} the other {others.length} in this ranking
+              <svg
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+                className={cx("size-4 transition-transform", showOthers && "rotate-180")}
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="2.4"
+                strokeLinecap="round"
+              >
+                <path d="m6 9 6 6 6-6" />
+              </svg>
+            </button>
+            {showOthers && (
+              <ol aria-label={`${label}, others`} className={cx(s.list, s.others, "mt-4")}>
+                {laser}
+                {others.map((p) => row(p))}
+              </ol>
+            )}
+          </div>
+        )}
+      </section>
+    </>
   );
 
   function row(p: RankItem) {
@@ -320,13 +330,15 @@ export function RankingBoard({
     const tied = values.filter((x) => x === v).length > 1;
     const best = v === top;
     const wi = sortBy < 0 ? p.why : sortBy;
+    const isOpen = open.has(p.slug);
+    const panelId = `breakdown-${p.slug}`;
     return (
       <li
         key={p.slug}
         className={cx(
-          p.card && "bfb-brand-page bfb-rank-card overflow-hidden",
-          cards && !p.card && "rounded-[12px] border border-hairline",
-          cards && "px-md lg:px-lg",
+          s.card,
+          p.card ? cx("bfb-brand-page bfb-rank-card", s.themed) : s.plain,
+          best && s.top,
         )}
         style={{
           ...(p.card?.style as CSSProperties | undefined),
@@ -337,87 +349,72 @@ export function RankingBoard({
         data-near-orange={p.card?.nearOrange ? "" : undefined}
         data-logo={p.card?.logoMode}
       >
-        <Link
-          href={`/products/${p.slug}`}
-          className={cx(
-            "group grid grid-cols-[34px_72px_minmax(0,1fr)_auto] items-center gap-x-md gap-y-2.5 pt-md pb-3",
-            "lg:min-h-[116px] lg:grid-cols-[64px_112px_minmax(0,1fr)_minmax(180px,320px)_112px] lg:gap-lg lg:py-md",
-          )}
-        >
+        <div className={s.row}>
           <span
             className={cx(
-              "col-start-1 row-start-1 font-display text-[30px] leading-[0.9] font-bold tabular-nums lg:text-[44px]",
+              s.display,
+              s.rank,
               best
                 ? p.card
                   ? p.card.light
                     ? "text-(--bfb-accent-ink)"
                     : "text-accent"
-                  : "text-accent-ink"
+                  : "text-[#ff7a45]"
                 : "text-ink",
             )}
           >
             <span className="sr-only">Rank </span>#{rank}
-            {tied && (
-              <small className="mt-1 block font-body text-[11px] leading-tight font-medium text-ink-muted lg:text-[12px]">
-                Tied
-              </small>
-            )}
+            {tied && <small className={s.tied}>Tied</small>}
           </span>
 
-          <div className="col-start-2 row-start-1">
-            <Photo
-              decorative
-              src={p.photo}
-              alt={p.photoAlt ?? p.name}
-              shot={`${p.name}, studio shot`}
-              label={p.brand}
-              aspect="4/3"
-              fit="contain"
-              compact
-              sizes="(min-width: 1024px) 112px, 72px"
-            />
+          <div className={s.pic}>
+            {p.cut ? (
+              <Image src={p.cut} alt="" fill sizes="(min-width: 1024px) 84px, 56px" className={`${s.cut} object-contain`} />
+            ) : (
+              <div className={s.frame}>
+                <Photo
+                  decorative
+                  src={p.photo}
+                  alt={p.photoAlt ?? p.name}
+                  shot={`${p.name}, studio shot`}
+                  label={p.brand}
+                  aspect="1/1"
+                  fit="contain"
+                  compact
+                  sizes="(min-width: 1024px) 84px, 56px"
+                />
+              </div>
+            )}
           </div>
 
-          <div className="col-span-2 col-start-3 row-start-1 grid min-w-0 gap-[3px] lg:col-span-1">
+          <div className={s.info}>
             {p.logo ? (
               // The maker's logo in place of its name, as on its product page; the name stays for screen readers.
               <span
                 className={cx(
-                  "bfb-rank-logo relative mb-1 block",
-                  // Long one-line wordmarks get more width so they don't shrink below the name's size.
-                  p.logo.ratio > 5
-                    ? "max-w-[210px] lg:max-w-[260px]"
-                    : "max-w-[150px] lg:max-w-[190px]",
-                  p.logo.ratio < 2 ? "h-10 lg:h-12" : "h-6 lg:h-8",
+                  "bfb-rank-logo relative mb-0.5 block",
+                  p.logo.ratio > 5 ? "max-w-[190px] lg:max-w-[240px]" : "max-w-[130px] lg:max-w-[170px]",
+                  p.logo.ratio < 2 ? "h-9 lg:h-11" : "h-5 lg:h-7",
                 )}
                 style={{ aspectRatio: String(p.logo.ratio) }}
               >
-                <Image
-                  src={p.logo.src}
-                  alt=""
-                  fill
-                  unoptimized
-                  sizes="260px"
-                  className="object-contain object-left"
-                />
+                <Image src={p.logo.src} alt="" fill unoptimized sizes="240px" className="object-contain object-left" />
                 <span className="sr-only">{p.brand}</span>
               </span>
             ) : (
-              <span className="font-body text-[13px] leading-tight font-semibold text-ink-muted">
-                {p.brand}
-              </span>
+              <span className={s.maker}>{p.brand}</span>
             )}
-            <span className="font-display text-[19px] leading-[1.08] font-bold text-ink group-hover:underline group-hover:underline-offset-[3px] lg:text-[22px]">
+            <Link href={`/products/${p.slug}`} className={s.name}>
               {p.name}
-            </span>
+            </Link>
             {reasons.has(p.slug) && (
-              <span className="bfb-ai-reason mt-[3px] font-body text-[13px] leading-[1.4] text-ink lg:text-[14px]">
+              <span className="bfb-ai-reason font-body text-[13px] leading-[1.4] text-ink lg:text-[14px]">
                 <span className="bfb-ai-tag">AI</span> {reasons.get(p.slug)}
               </span>
             )}
             {wi !== null && p.facts[wi] && (
-              <span className="mt-[3px] line-clamp-3 font-body text-[13px] leading-[1.4] text-ink-muted lg:line-clamp-2 lg:text-[14px]">
-                <b className="font-semibold text-ink tabular-nums">
+              <span className={s.why}>
+                <b className="tabular-nums">
                   {criteria[wi].name} {p.pts[wi]}/10:
                 </b>{" "}
                 {p.facts[wi]}
@@ -425,41 +422,53 @@ export function RankingBoard({
             )}
           </div>
 
-          <div
-            aria-hidden="true"
-            className="relative col-span-3 col-start-1 row-start-2 h-2.5 bg-fog shadow-[inset_0_0_0_1px_var(--color-hairline)] lg:col-span-1 lg:col-start-4 lg:row-start-1"
-          >
-            <div
-              className={cx(
-                "absolute inset-y-0 left-0",
-                best ? "bg-accent" : "bg-navy",
-              )}
-              style={{ width: `${v * 10}%` }}
-            />
-            <div
-              className="absolute -top-[7px] -bottom-[7px] border-l-2 border-dotted border-ink-muted"
-              style={{ left: `${med * 10}%` }}
-            />
+          <div aria-hidden="true" className={s.track}>
+            <div className={cx(s.fill, best && cx(s.fillBest, "bg-accent"))} style={{ width: `${v * 10}%` }} />
+            <div className={s.trackMedian} style={{ left: `${med * 10}%` }} />
           </div>
 
-          <div className="col-start-4 row-start-2 justify-self-end lg:col-start-5 lg:row-start-1">
-            <ScoreChip
-              score={v}
-              label={chipLabel}
-              best={best}
-              whole={sortBy >= 0}
-              size="sm"
-              className="lg:hidden"
-            />
-            <ScoreChip
-              score={v}
-              label={chipLabel}
-              best={best}
-              whole={sortBy >= 0}
-              className="max-lg:hidden"
-            />
+          <div className={cx(s.score, best && s.scoreBest)}>
+            <span className="sr-only">{chipLabel} </span>
+            <span className={cx(s.display, s.scoreNum)}>{sortBy >= 0 ? v : formatScore(v)}</span>
+            <span className={s.of}>/10</span>
           </div>
-        </Link>
+
+          <button
+            type="button"
+            className={s.toggle}
+            aria-expanded={isOpen}
+            aria-controls={panelId}
+            aria-label={`${isOpen ? "Hide" : "Show"} how ${p.name} scores on each criterion`}
+            onClick={() =>
+              setOpen((o) => {
+                const n = new Set(o);
+                if (n.has(p.slug)) n.delete(p.slug);
+                else n.add(p.slug);
+                return n;
+              })
+            }
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round">
+              <path d="m6 9 6 6 6-6" />
+            </svg>
+          </button>
+        </div>
+
+        {isOpen && (
+          <ul id={panelId} className={s.breakdown} aria-label={`${p.name}: points per criterion`}>
+            {criteria.map((c, ci) => (
+              <li key={c.name}>
+                <span className={s.crit}>{c.name}</span>
+                <span className={s.pts}>
+                  {p.pts[ci]} / 10 <span className={s.ptsWeight}>· {c.weight}%</span>
+                </span>
+              </li>
+            ))}
+            <li className={s.more}>
+              <Link href={`/products/${p.slug}`}>See the facts behind each score</Link>
+            </li>
+          </ul>
+        )}
       </li>
     );
   }

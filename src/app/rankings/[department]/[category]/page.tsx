@@ -1,14 +1,17 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { CriteriaRows } from "@/components/category/CriteriaRows";
+import s from "@/components/category/CategoryPoster.module.css";
+import { CriteriaBento } from "@/components/category/CriteriaBento";
 import { FieldStudyCovers } from "@/components/category/FieldStudyCover";
 import { InstallerStrip } from "@/components/category/InstallerStrip";
 import { RankingBoard } from "@/components/category/RankingBoard";
-import { buildRanking } from "@/components/category/ranking-data";
+import { posterFontVars } from "@/components/category/poster-fonts";
+import { PosterHero } from "@/components/category/PosterHero";
+import { buildRanking, median } from "@/components/category/ranking-data";
 import { UnrankedRows } from "@/components/category/UnrankedRows";
-import { CategoryHeader } from "@/components/category-product/CategoryHeader";
 import { inSentence } from "@/components/category-product/text";
+import cutoutList from "@/components/department/cutouts.json";
 import { EmptyState, JsonLd, ListHeader, testedScore } from "@/components/ui";
 import { rankCardTheme } from "@/lib/brand-theme";
 import {
@@ -22,7 +25,7 @@ import {
   getSmartSearchExamples,
   getProsForCategory,
 } from "@/lib/content";
-import { formatDate, plural } from "@/lib/format";
+import { formatDate, formatScore, plural } from "@/lib/format";
 import { logoRatio } from "@/lib/logo-ratio";
 import { site } from "@/lib/site";
 
@@ -76,6 +79,7 @@ export default async function CategoryRankingPage({ params }: Props) {
   const { category, department } = data;
 
   const products = getProductsForCategory(category.slug);
+  const cutouts = new Set<string>(cutoutList);
   // Ranked = a real score with a breakdown on every criterion; the rest say "Not yet ranked".
   const { ranked: rankedPlain, unranked } = buildRanking(category, products);
   // Each card takes its maker's colours, drawing and logo; makers without a theme keep our plain row.
@@ -86,7 +90,7 @@ export default async function CategoryRankingPage({ params }: Props) {
     const src = brand.theme.logoFile ?? brand.logo;
     const ratio = logoRatio(src);
     return { ...r, card: rankCardTheme(brand.theme, brand.slug), ...(src && ratio ? { logo: { src, ratio } } : {}) };
-  });
+  }).map((r) => (r.photo && cutouts.has(r.photo) ? { ...r, cut: r.photo.replace("/photos/products/", "/photos/cutouts/") } : r));
   const pros = getProsForCategory(category.slug);
   const studies = getFieldStudiesForCategory(category.slug);
   const name = inSentence(category.name);
@@ -96,14 +100,26 @@ export default async function CategoryRankingPage({ params }: Props) {
   const rankedSlugs = new Set(ranked.map((r) => r.slug));
   const bases = products.filter((p) => rankedSlugs.has(p.slug)).map((p) => p.scoreBasis);
 
+  // The hero's mono line (owner's reference): every number computed from content.
   const meta = [
-    ranked.length > 0 ? `${plural(ranked.length, "product")} ranked` : "Not yet ranked",
-    unranked.length > 0 && ranked.length > 0 ? `${unranked.length} not yet tested` : null,
-    `${category.criteria.length} criteria`,
+    ranked.length > 0 ? `${ranked.length} ranked` : "Not yet ranked",
+    unranked.length > 0 && ranked.length > 0 ? `${unranked.length} not yet scored` : null,
+    `${category.criteria.length} weighted criteria`,
+    ranked.length > 0 ? `Median ${formatScore(median(ranked.map((r) => r.score)))}` : null,
     category.lastUpdated ? `Updated ${formatDate(category.lastUpdated)}` : null,
   ]
     .filter(Boolean)
-    .join(" · ");
+    .join(" • ");
+  const hero = {
+    breadcrumbs: [
+      { label: "Rankings", href: "/rankings" },
+      { label: deptLabel, href: deptHref },
+      { label: category.name },
+    ],
+    title: category.name,
+    intro: category.description,
+    meta,
+  };
 
   const breadcrumbLd = {
     "@context": "https://schema.org",
@@ -136,91 +152,70 @@ export default async function CategoryRankingPage({ params }: Props) {
       <JsonLd data={breadcrumbLd} />
       {itemListLd && <JsonLd data={itemListLd} />}
 
-      <CategoryHeader
-        breadcrumbs={[
-          { label: "Rankings", href: "/rankings" },
-          { label: deptLabel, href: deptHref },
-          { label: category.name },
-        ]}
-        kickerLabel={department.name}
-        title={category.name}
-        intro={category.description}
-        meta={meta}
-      />
+      {/* Owner's "Dark Poster" reference (2026-12-21): all dark, the hero and leaderboard in RankingBoard, then How we rank. */}
+      <div className={`${s.poster} ${posterFontVars}`}>
+        <div className={s.wrap}>
+          {ranked.length > 0 ? (
+            <RankingBoard
+              criteria={category.criteria.map((c) => ({ name: c.name, weight: c.weight }))}
+              items={ranked}
+              label={`${category.name}, ranked`}
+              category={category.slug}
+              categoryName={category.name}
+              askExamples={getSmartSearchExamples(category.slug)}
+              hero={hero}
+            />
+          ) : (
+            <PosterHero {...hero} />
+          )}
 
-      {/* The ranking: sortable by overall score or by one criterion (prototypes/5-category.html) */}
-      <section aria-labelledby="ranking-title" className="page-container pt-[40px] md:pt-[56px]">
-        <div className="flex flex-wrap items-end justify-between gap-x-lg gap-y-sm">
-          <h2 id="ranking-title" className="font-headline text-[34px] leading-none font-bold tracking-[-0.5px] text-ink md:text-headline-lg">
-            The ranking
-          </h2>
-          {ranked.length > 0 && <p className="font-body text-[14px] leading-snug text-ink-muted">{basisNote(bases)}</p>}
-        </div>
-
-        {products.length === 0 && (
-          <div className="mt-lg">
+          {products.length === 0 && (
             <EmptyState
               eyebrow="Not yet ranked"
               title={`We're testing ${name} now.`}
               body="Nothing gets a score until it's been tested. When results are in, the ranking appears here, best score first."
               action={{ label: "See what we measure", href: "#how-we-rank" }}
             />
-          </div>
-        )}
+          )}
 
-        {ranked.length > 0 && (
-          <RankingBoard
-            criteria={category.criteria.map((c) => ({ name: c.name, weight: c.weight }))}
-            items={ranked}
-            label={`${category.name}, ranked`}
-            category={category.slug}
-            categoryName={category.name}
-            askExamples={getSmartSearchExamples(category.slug)}
-          />
-        )}
+          {unranked.length > 0 && (
+            <div className={`${s.panel} flex flex-col gap-md`}>
+              {ranked.length === 0 && (
+                <p className="max-w-[46rem] font-body text-body-lg text-pretty text-ink-muted">
+                  Nothing in {name} has been scored yet, so nothing is ranked. These are listed without a score until they are.
+                </p>
+              )}
+              <ListHeader left={`Not yet ranked · ${plural(unranked.length, "product")}`} right="No score yet" />
+              <UnrankedRows products={unranked} label={`${category.name} not yet ranked`} />
+            </div>
+          )}
 
-        {unranked.length > 0 && (
-          <div className="mt-xl flex flex-col gap-md">
-            {ranked.length === 0 && (
-              <p className="max-w-[46rem] font-body text-body-lg text-pretty text-ink-muted">
-                Nothing in {name} has been scored yet, so nothing is ranked. These are listed without a score until they are.
-              </p>
-            )}
-            <ListHeader left={`Not yet ranked · ${plural(unranked.length, "product")}`} right="No score yet" />
-            <UnrankedRows products={unranked} label={`${category.name} not yet ranked`} />
-          </div>
-        )}
-      </section>
-
-      {/* How we rank this category: criteria and weights from content/categories.json */}
-      <section
-        id="how-we-rank"
-        aria-labelledby="criteria-title"
-        className="mt-2xl scroll-mt-lg bg-stone pt-[48px] pb-[56px] lg:mt-[88px] lg:pt-[72px] lg:pb-[80px]"
-      >
-        <div className="page-container">
-          <div className="grid grid-cols-1 items-end gap-x-xl gap-y-lg lg:grid-cols-2">
-            <h2 id="criteria-title" className="font-headline text-[34px] leading-none font-bold tracking-[-0.5px] text-balance text-ink md:text-headline-lg">
-              How we rank {name}
-            </h2>
-            <p className="max-w-[56ch] font-body text-body-md text-pretty text-ink-muted">
-              Every product is scored on the same {category.criteria.length} criteria. Each bar is that criterion&rsquo;s share of the
-              score, and the shares add up to 100%.{" "}
-              <Link
-                href="/how-we-rank"
-                className="py-3 font-semibold text-sea underline decoration-1 underline-offset-[3px] hover:decoration-2"
-              >
+          {/* How we rank this category: criteria and weights from content/categories.json */}
+          <section id="how-we-rank" aria-labelledby="criteria-title" className="scroll-mt-24">
+            <div className={s.howHead}>
+              <h2 id="criteria-title" className={s.howTitle}>
                 How we rank
-              </Link>
-            </p>
+              </h2>
+              <p className={s.howNote}>
+                {plural(category.criteria.length, "weighted criterion", "weighted criteria")} adding up to 100%.{" "}
+                {ranked.length > 0 ? basisNote(bases) : "Nothing gets a score until it has a sourced fact on every criterion."}{" "}
+                <Link href="/how-we-rank">Our method</Link>
+              </p>
+            </div>
+            <CriteriaBento criteria={category.criteria} label={`Ranking criteria for ${name}`} />
+          </section>
+
+          {studies.length > 0 && (
+            <div className={s.panel}>
+              <FieldStudyCovers studies={studies} />
+            </div>
+          )}
+
+          <div className={s.panel}>
+            <InstallerStrip name={name} categorySlug={category.slug} pros={pros} />
           </div>
-          <CriteriaRows criteria={category.criteria} label={`Ranking criteria for ${name}`} />
         </div>
-      </section>
-
-      <FieldStudyCovers studies={studies} />
-
-      <InstallerStrip name={name} categorySlug={category.slug} pros={pros} />
+      </div>
     </>
   );
 }
