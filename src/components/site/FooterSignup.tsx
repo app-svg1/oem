@@ -57,7 +57,7 @@ export function FooterSignup() {
   }
 
   return (
-    <form onSubmit={onSubmit} aria-busy={status === "submitting"} className="grid gap-[10px]">
+    <form onSubmit={onSubmit} aria-busy={status === "submitting"} className="grid gap-[10px] max-[640px]:grid-cols-[1fr_auto] max-[640px]:gap-2">
       <label htmlFor={inputId} className="sr-only">
         Email address
       </label>
@@ -76,12 +76,12 @@ export function FooterSignup() {
       <input type="text" name="_gotcha" tabIndex={-1} autoComplete="off" aria-hidden="true" className="hidden" />
       <button
         type="submit"
-        className="inline-flex min-h-11 w-full items-center justify-between rounded-[10px] border border-white/16 bg-[linear-gradient(180deg,#162328_0%,#070d10_100%)] px-[16px] font-body text-[15px] font-semibold text-white shadow-[inset_0_1px_0_rgba(255,255,255,0.22),0_8px_18px_-6px_rgba(0,0,0,0.45)] transition-[filter,transform] duration-150 ease-out hover:-translate-y-px hover:brightness-115"
+        className="inline-flex min-h-11 w-full items-center justify-between max-[640px]:justify-center rounded-[10px] border border-white/16 bg-[linear-gradient(180deg,#162328_0%,#070d10_100%)] px-[16px] font-body text-[15px] font-semibold text-white shadow-[inset_0_1px_0_rgba(255,255,255,0.22),0_8px_18px_-6px_rgba(0,0,0,0.45)] transition-[filter,transform] duration-150 ease-out hover:-translate-y-px hover:brightness-115"
       >
         {status === "submitting" ? "Signing up…" : "Sign up"}
-        <span aria-hidden="true">&rarr;</span>
+        <span aria-hidden="true" className="max-[640px]:hidden">&rarr;</span>
       </button>
-      <p id={noteId} aria-live="polite" className="min-h-5 font-body text-[13px] leading-5 font-semibold text-[#0b1518]">
+      <p id={noteId} aria-live="polite" className="min-h-5 font-body max-[640px]:col-span-2 max-[640px]:min-h-0 text-[13px] leading-5 font-semibold text-[#0b1518]">
         {error}
       </p>
     </form>
