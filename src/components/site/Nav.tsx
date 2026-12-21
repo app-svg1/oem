@@ -141,8 +141,13 @@ function useToneUnder(ref: RefObject<HTMLElement | null>, deps: unknown[] = []):
 }
 
 /** Like useToneUnder, but also returns the page colour behind the element, so the glass can pick it up. */
-function useGlassUnder(ref: RefObject<HTMLElement | null>, deps: unknown[] = [], base = false): { tone: Tone; tint: string } {
-  const [state, setState] = useState<{ tone: Tone; tint: string }>({ tone: "light", tint: "255 255 255" });
+function useGlassUnder(
+  ref: RefObject<HTMLElement | null>,
+  deps: unknown[] = [],
+  base = false,
+  initial: { tone: Tone; tint: string } = { tone: "light", tint: "255 255 255" },
+): { tone: Tone; tint: string } {
+  const [state, setState] = useState<{ tone: Tone; tint: string }>(initial);
   useEffect(() => {
     let frame = 0;
     const measure = () => {
@@ -277,6 +282,11 @@ function LiquidLens() {
   );
 }
 
+/** The top-edge colour a page opens with, before the sampler runs (see the edge hairline in Nav). */
+function edgeStart(pathname: string): { tone: Tone; tint: string } {
+  return /^\/rankings\/[^/]+\/?$/.test(pathname) ? { tone: "light", tint: "244 246 247" } : { tone: "dark", tint: "12 30 36" };
+}
+
 /**
  * Site navigation in "liquid glass" (owner's picks, 2026-12-17).
  * Desktop (lg+): a floating glass pill at the top with the logo and the four main links (no Search button: owner's call).
@@ -306,7 +316,10 @@ export function Nav() {
   // iOS Safari 26 tints its status bar area from a fixed element touching the top edge, else from the (white) body:
   // this hairline at the top carries the colour of the page right under it, so the top edge matches the page.
   const edgeRef = useRef<HTMLDivElement>(null);
-  const edge = useGlassUnder(edgeRef, [pathname, wide], true);
+  // It must be right in the server HTML: Safari picks the colour as the page loads, before any script measures
+  // (owner's iPhone 17, 2026-12-21: a white band over the home video). Every page opens dark today except the
+  // department pages, which open on fog; the sampler then keeps it in step as you scroll.
+  const edge = useGlassUnder(edgeRef, [pathname, wide], true, edgeStart(pathname));
 
   const tint = (t: string) => ({ ["--tint" as string]: t });
 

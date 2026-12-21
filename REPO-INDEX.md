@@ -8,6 +8,7 @@ The repo `app-svg1/oem` holds two separate projects on two branches. They share 
 
 | Branch | Project | What's in it |
 | --- | --- | --- |
+| 2026-12-21 | Prototype Swiss poster footer | Owner (iPhone 17): white band behind the status bar. The top-edge hairline shipped white in the server HTML and Safari tints from it at load; it now starts navy (fog on department pages, `edgeStart` in `Nav.tsx`) and the body is navy instead of white. Bottom fade left alone (owner). Deployed to production. |
 | `claude/best-for-boats` | **Best for Boats**, the consumer site | Next.js site in the repo root. Everything below is about this branch. |
 | `claude/loving-newton-nrezkl` | Modus OEM audio research | `data/exports/modus-oem/` (builder doc .docx, results CSV/MD) and `data/runs/` (batch JSON). Not related to the site. |
 
