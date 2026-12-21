@@ -41,7 +41,7 @@ export type RankingBoardProps = {
  * Cards: rank ("#1"; ties share a place and say "Tied"), the #1 cut-out (or the studio photo in a small frame), logo or
  * maker, name, the AI's reason, "why it ranks", a 0–10 bar, the score (the top one in a coral block) and a button that
  * opens the points on every criterion. Each card keeps its maker's theme (.bfb-rank-card); makers without one get our
- * charcoal glass. The median is one dashed coral line across all the bars on desktop, a tick on each bar on phones.
+ * charcoal glass. The median is a short coral tick on each bar.
  * Ranks and order always come from our scores, never from the AI. Server-rendered in the overall order.
  */
 export function RankingBoard({
@@ -229,12 +229,6 @@ export function RankingBoard({
   );
 
   const boardLabel = sortBy < 0 ? "Weighted score leaderboard (0–10)" : `${criteria[sortBy].name}: points (0–10)`;
-  const laser = (
-    <div aria-hidden="true" className={s.laser} style={{ "--median": `${med * 10}%` } as CSSProperties}>
-      <i />
-    </div>
-  );
-
   return (
     <>
       <PosterHero {...hero} search={bar} />
@@ -285,7 +279,6 @@ export function RankingBoard({
 
         {shown.length > 0 && (
           <ol aria-label={label} className={s.list}>
-            {laser}
             {shown.map((p) => row(p))}
           </ol>
         )}
@@ -313,8 +306,7 @@ export function RankingBoard({
             </button>
             {showOthers && (
               <ol aria-label={`${label}, others`} className={cx(s.list, s.others, "mt-4")}>
-                {laser}
-                {others.map((p) => row(p))}
+                    {others.map((p) => row(p))}
               </ol>
             )}
           </div>

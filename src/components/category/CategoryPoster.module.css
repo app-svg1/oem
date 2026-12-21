@@ -329,36 +329,6 @@
   }
 }
 
-/* The median as one continuous dashed coral "laser" across every card, on desktop. Same columns as the rows. */
-.laser {
-  display: none;
-}
-@media (min-width: 1024px) {
-  .laser {
-    position: absolute;
-    inset: 0;
-    z-index: 3;
-    display: grid;
-    grid-template-columns: var(--cols);
-    column-gap: 16px;
-    padding: 0 calc(var(--card-px) + 1px);
-    pointer-events: none;
-  }
-  .laser > i {
-    grid-column: 4;
-    position: relative;
-  }
-  .laser > i::after {
-    content: "";
-    position: absolute;
-    top: 0;
-    bottom: 0;
-    left: var(--median);
-    border-left: 1.5px dashed rgb(255 122 69 / 0.72);
-    box-shadow: 0 0 12px rgb(255 122 69 / 0.28);
-  }
-}
-
 /* ---- One card ---- */
 .card {
   position: relative;
@@ -586,17 +556,20 @@
 .fillBest {
   background: var(--coral);
 }
-/* The median on each bar for phones; desktop draws one line across all cards (.laser). */
+/* No dark ring round the top bar on light maker cards (the globals.css orange-ring rule is for chips). */
+.track .fillBest {
+  box-shadow: none !important;
+}
+/* The median: a short solid coral tick on each bar (owner 2026-12-21: no long dashed line across the cards). */
 .trackMedian {
   position: absolute;
-  top: -5px;
-  bottom: -5px;
-  border-left: 1.5px dashed rgb(255 122 69 / 0.85);
-}
-@media (min-width: 1024px) {
-  .trackMedian {
-    display: none;
-  }
+  top: -4px;
+  bottom: -4px;
+  width: 3px;
+  margin-left: -1.5px;
+  border-radius: 2px;
+  background: var(--coral);
+  box-shadow: 0 0 0 1.5px color-mix(in srgb, var(--color-paper) 55%, transparent);
 }
 .score {
   grid-column: 4;
@@ -635,7 +608,7 @@
   color: #0e1d21;
   background: var(--coral);
 }
-.scoreBest .toggle {
+.toggle {
   grid-column: 5;
   grid-row: 2;
   position: relative;
