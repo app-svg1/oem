@@ -9,12 +9,14 @@ import styles from "./PageTransition.module.css";
  *
  * On an in-site link: the page sinks back (scales to 96.5%, corners round, a navy shade dims it), then a dark navy
  * curtain wipes up from the bottom edge and covers it, with our mark and a thin coral ring turning in the middle
- * while the next page loads. Once the new page is in, the curtain lifts off the top and the new content rises out
- * of a soft blur, its headline a beat behind.
+ * while the next page loads. Once the new page is in, the curtain lifts off the top and the new content slides up
+ * into place, its headline a beat behind.
  *
  * - Clicks are caught in the capture phase, so Next's <Link> sees `defaultPrevented` and leaves the navigation to us
  *   (we prefetch at once and `router.push` when the curtain is down).
- * - Back/forward, programmatic pushes and search forms skip the exit; they still get the rise on arrival.
+ * - Back/forward drops the curtain at once (the address has already changed) and then lifts it as usual.
+ *   Programmatic pushes and search forms skip the curtain and only get the slide on arrival.
+ * - No opacity or blur on #main: fading the whole page flashed the white body and lagged on phones.
  * - Never on the first load (the page's largest element must not start invisible) and off for reduced motion.
  * - Not the View Transitions API: its snapshots freeze the nav's live glass blur.
  */
@@ -135,8 +137,31 @@ export function PageTransition() {
         })
         .catch(() => reset());
     }
+    // Back/forward: the browser has already changed the address, so there is no time for the exit. Drop the
+    // curtain at once (before Next renders the old page) and let the arrival lift it like any other move.
+    function onPopState() {
+      if (location.pathname === lastPath.current || reducedMotion()) return;
+      const curtain = curtainRef.current;
+      if (!curtain?.animate) return;
+      if (phase.current !== "idle") reset();
+      curtain.animate(
+        [
+          { clipPath: "inset(0 0 0 0)", visibility: "visible" },
+          { clipPath: "inset(0 0 0 0)", visibility: "visible" },
+        ],
+        { duration: 1, fill: "forwards" },
+      );
+      phase.current = "covered";
+      coveredAt.current = performance.now();
+      window.clearTimeout(failsafe.current);
+      failsafe.current = window.setTimeout(() => lift(), FAILSAFE_MS);
+    }
     document.addEventListener("click", onClick, true);
-    return () => document.removeEventListener("click", onClick, true);
+    window.addEventListener("popstate", onPopState);
+    return () => {
+      document.removeEventListener("click", onClick, true);
+      window.removeEventListener("popstate", onPopState);
+    };
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [router]);
 
@@ -155,16 +180,16 @@ export function PageTransition() {
     if (!main?.animate) return;
     main.animate(
       [
-        { opacity: 0, transform: "translateY(28px)", filter: "blur(10px)" },
-        { opacity: 1, transform: "none", filter: "blur(0)" },
+        { transform: "translateY(28px)" },
+        { transform: "none" },
       ],
       { duration: 760, easing: EASE_OUT },
     );
     const h1 = main.querySelector("h1");
     h1?.animate(
       [
-        { opacity: 0, transform: "translateY(0.45em)", filter: "blur(12px)" },
-        { opacity: 1, transform: "none", filter: "blur(0)" },
+        { opacity: 0, transform: "translateY(0.45em)" },
+        { opacity: 1, transform: "none" },
       ],
       { duration: 900, delay: 120, easing: EASE_OUT, fill: "backwards" },
     );
