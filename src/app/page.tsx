@@ -4,7 +4,7 @@ import type { CSSProperties } from "react";
 import { BoatDiagram, type DiagramPart, type DiagramZone } from "@/components/home/BoatDiagram";
 import { BoatSilhouette } from "@/components/home/BoatSilhouette";
 import { HeroVideo } from "@/components/home/HeroVideo";
-import { JsonLd, Photo, SearchField, SectionHeader } from "@/components/ui";
+import { JsonLd, Photo, SearchField } from "@/components/ui";
 import {
   categoryHref,
   getBoatDiagram,
@@ -29,26 +29,6 @@ export const metadata: Metadata = {
   openGraph: { type: "website", siteName: site.name, locale: "en_US", title, description, url: "/" },
   twitter: { card: "summary_large_image", title, description },
 };
-
-/**
- * "How we rank" columns from the export. They describe the method, not finished tests, and are
- * kept in line with /how-we-rank: criteria differ by category (not the export's fixed list), and
- * testing is in South Florida conditions (not the export's "saltwater and freshwater seasons").
- */
-const principles = [
-  {
-    title: "Published criteria",
-    body: "Every category starts with a public scoring sheet—what we measure, how we measure it, and how much each part counts—before we test a single unit.",
-  },
-  {
-    title: "Hands-on testing",
-    body: `We buy gear at retail, test it on working boats and test rigs, and measure draw, flow, and UV wear in ${site.region} sun, heat, and salt air.`,
-  },
-  {
-    title: "No payment buys a rank",
-    body: "No manufacturer sponsorships, no affiliate-driven order, and no paid shop placements. Local pros are listed and verified by hand.",
-  },
-];
 
 export default function Home() {
   const hero = getHomeHero();
@@ -202,25 +182,6 @@ export default function Home() {
         </div>
       </section>
 
-      {/* How we rank */}
-      <section id="how-we-rank" aria-labelledby="how-we-rank-title" className="bg-paper py-2xl lg:py-[80px]">
-        <div className="page-container">
-          <SectionHeader
-            id="how-we-rank-title"
-            title="How we rank"
-            action={{ label: "Read the methodology", href: "/how-we-rank" }}
-            className="mb-lg sm:mb-xl"
-          />
-          <ul className="grid grid-cols-1 gap-lg border-t border-hairline pt-lg md:grid-cols-3 md:gap-xl">
-            {principles.map((p) => (
-              <li key={p.title} className="flex flex-col gap-sm">
-                <h3 className="font-body text-[20px] leading-[26px] font-semibold text-ink">{p.title}</h3>
-                <p className="font-body text-body-md text-pretty text-ink-muted">{p.body}</p>
-              </li>
-            ))}
-          </ul>
-        </div>
-      </section>
     </>
   );
 }
