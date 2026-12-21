@@ -1,5 +1,5 @@
 /*
- * Swiss poster footer prototype, glass version (owner's reference 2026-12-21).
+ * Site footer (Footer.tsx): Swiss poster layout in liquid glass (owner's reference 2026-12-21).
  * A dark "stage" lit by teal and coral glows holds one rounded liquid-glass panel: the edge-to-edge
  * BESTFOR.BOATS headline with a glowing coral period, a luminous coral rule, a four-column grid with
  * hairlines (statement + links, departments over two cyan columns, a coral glass signup card) and a
@@ -17,6 +17,7 @@
   --sw-hair: rgba(255, 255, 255, 0.1);
   position: relative;
   overflow: hidden;
+  margin-top: auto;
   padding: 28px 28px calc(28px + var(--sw-dock, 0px));
   color: var(--sw-white);
   background:
@@ -25,7 +26,7 @@
     radial-gradient(45% 60% at 52% 95%, rgba(18, 122, 138, 0.28) 0%, transparent 70%),
     linear-gradient(165deg, #09161b 0%, #050d10 100%);
 }
-/* Room for the phone dock, in the stage's own colour (the site footer is hidden on the prototype page). */
+/* Room for the phone dock goes inside the stage, in its own colours, so nothing white shows behind Safari's toolbar. */
 html[data-nav-float] .stage { --sw-dock: var(--nav-bottom-space, 0px); }
 
 /* Soft light caustics behind the glass. */

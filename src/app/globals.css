@@ -942,11 +942,8 @@ html[data-nav-float] main > :nth-child(1 of :not(script, style, link, template))
 html[data-nav-float] .bfb-brand-band::before {
   top: calc(-1 * var(--nav-space, 0px));
 }
-/* Room for the phone dock goes inside the navy footer (not under the body), so nothing white shows below it behind
-   Safari's see-through toolbar. html is navy so overscroll past the footer stays navy too. */
-html[data-nav-float] body > footer {
-  border-bottom: var(--nav-bottom-space, 0px) solid var(--color-navy);
-}
+/* Room for the phone dock goes inside the footer (Footer.module.css pads its stage by --nav-bottom-space), so nothing
+   white shows below it behind Safari's see-through toolbar. html is navy so overscroll past the footer stays dark too. */
 html {
   background-color: var(--color-navy);
 }

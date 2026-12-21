@@ -105,7 +105,7 @@ scripts/
 src/app/                 Routes (App Router); see the route table below
 src/components/
   ui/                      Shared components, import from "@/components/ui". Every one is shown at /components
-  site/                    Nav (+ Nav.module.css: liquid glass pill on desktop, bottom dock on phones; links only, no dropdowns), PageTransition (content rise-in on navigation), Footer, SwissFooter (+ .module.css, prototype only, see /prototypes/swiss-footer), BootStripe, Wordmark/Logo (logo-paths.ts is generated, don't hand-edit)
+  site/                    Nav (+ Nav.module.css: liquid glass pill on desktop, bottom dock on phones; links only, no dropdowns), PageTransition (content rise-in on navigation), Footer (+ Footer.module.css: Swiss poster layout in liquid glass), FooterSignup, BootStripe, Wordmark/Logo (logo-paths.ts is generated, don't hand-edit)
   home/                    BoatDiagram, BoatSilhouette, HeroVideo, ZoneIcon
   rankings/                DepartmentDesigns (Harbor department tiles), FeaturedRail, RankingsSearch (+ RankingsAsk, the AI answer above ?q= results)
   search/                  AskAnswer (AI summary box + thinking animation), ask-fetch.ts (shared /api/ask fetch, prefetch on Search), ask-rule.ts (when a query gets an AI answer), samples for /components
@@ -143,7 +143,6 @@ Every page is static, generated at build time. Dynamic routes set `dynamicParams
 | `/pros/[pro]` | `src/app/pros/[pro]/page.tsx` | pros, departments, categories | none yet |
 | `/how-we-rank` | `src/app/how-we-rank/page.tsx` | departments, every category's criteria, products | none yet |
 | `/list-your-shop` | `src/app/list-your-shop/page.tsx` | departments (form checkboxes), Formspree | none yet |
-| `/prototypes/swiss-footer` | `src/app/prototypes/swiss-footer/page.tsx` | departments, products (score basis line) | Owner's Swiss poster footer prototype (2026-12-21); hides the site footer on that page only; noindex, not in the sitemap. Delete once the owner decides |
 | `/components` | `src/app/components/page.tsx` | sample-data.ts plus live content | Component check page; kept out of robots and the sitemap |
 | `/search-index.json` | `src/app/search-index.json/route.ts` | departments, categories, products, problems.json | Static JSON for the search fields, fetched on first focus or when there is a ?q= (`useSearchItems`), so it isn't baked into the home and Rankings pages |
 | `sitemap.xml`, `robots.txt` | `src/app/sitemap.ts`, `robots.ts` | all content | |
@@ -207,6 +206,7 @@ Newest first. One or two lines per piece of work: what changed, where, and what'
 
 | Date (UTC) | Session | Work |
 | --- | --- | --- |
+| 2026-12-21 | Prototype Swiss poster footer | Owner: put the glass Swiss poster footer on the whole site. `SwissFooter` became `Footer.tsx` + `Footer.module.css` (old navy footer deleted), `FooterSignup` now has only the coral-card look, `/prototypes/swiss-footer` deleted, and the `body > footer` navy dock border in `globals.css` removed (the footer pads its own stage for the dock). Deployed to production. |
 | 2026-12-21 | Prototype Swiss poster footer | Owner sent a reference: the prototype footer is now a rounded liquid-glass panel on a dark stage with teal and coral glows; Barlow Condensed 800 headline (weight added in `layout.tsx`) with a glowing coral period and rule; statement in uppercase condensed with "and sourced." in coral; departments as cyan rows (no numbers, owner's rule); coral glass signup card with a frosted field and dark glass button; monospace legal line. Still only at `/prototypes/swiss-footer`. Deployed to production. |
 | 2026-12-21 | Prototype Swiss poster footer | Owner asked for a prototype footer in the Swiss International Style: oversized BESTFOR.BOATS headline fitted edge to edge (orange period), coral rule, four-column grid with hairlines (promise + site links; departments over two cyan columns; coral signup block with a black Sign up), small uppercase legal line. `SwissFooter.tsx` + `.module.css`, `FooterSignup` gets `tone="swiss"`. Live at `/prototypes/swiss-footer` only; `Footer.tsx` unchanged. Deployed to production. Open: owner's call on making it the site footer. |
 | 2026-12-21 | Remove Top rankings and Find a pro from home | Owner asked to undo the move-right/resize of "Ranked." (8b59d07 reverted): the word is back to the moved-up version below (left bleed kept, no bottom crop). Deployed to production. |
