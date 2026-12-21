@@ -105,7 +105,7 @@ scripts/
 src/app/                 Routes (App Router); see the route table below
 src/components/
   ui/                      Shared components, import from "@/components/ui". Every one is shown at /components
-  site/                    Nav (+ Nav.module.css: liquid glass pill on desktop, bottom dock on phones; links only, no dropdowns), PageTransition (content rise-in on navigation), Footer, BootStripe, Wordmark/Logo (logo-paths.ts is generated, don't hand-edit)
+  site/                    Nav (+ Nav.module.css: liquid glass pill on desktop, bottom dock on phones; links only, no dropdowns), PageTransition (content rise-in on navigation), Footer, SwissFooter (+ .module.css, prototype only, see /prototypes/swiss-footer), BootStripe, Wordmark/Logo (logo-paths.ts is generated, don't hand-edit)
   home/                    BoatDiagram, BoatSilhouette, HeroVideo, ZoneIcon
   rankings/                DepartmentDesigns (Harbor department tiles), FeaturedRail, RankingsSearch (+ RankingsAsk, the AI answer above ?q= results)
   search/                  AskAnswer (AI summary box + thinking animation), ask-fetch.ts (shared /api/ask fetch, prefetch on Search), ask-rule.ts (when a query gets an AI answer), samples for /components
@@ -143,6 +143,7 @@ Every page is static, generated at build time. Dynamic routes set `dynamicParams
 | `/pros/[pro]` | `src/app/pros/[pro]/page.tsx` | pros, departments, categories | none yet |
 | `/how-we-rank` | `src/app/how-we-rank/page.tsx` | departments, every category's criteria, products | none yet |
 | `/list-your-shop` | `src/app/list-your-shop/page.tsx` | departments (form checkboxes), Formspree | none yet |
+| `/prototypes/swiss-footer` | `src/app/prototypes/swiss-footer/page.tsx` | departments, products (score basis line) | Owner's Swiss poster footer prototype (2026-12-21); hides the site footer on that page only; noindex, not in the sitemap. Delete once the owner decides |
 | `/components` | `src/app/components/page.tsx` | sample-data.ts plus live content | Component check page; kept out of robots and the sitemap |
 | `/search-index.json` | `src/app/search-index.json/route.ts` | departments, categories, products, problems.json | Static JSON for the search fields, fetched on first focus or when there is a ?q= (`useSearchItems`), so it isn't baked into the home and Rankings pages |
 | `sitemap.xml`, `robots.txt` | `src/app/sitemap.ts`, `robots.ts` | all content | |
@@ -206,6 +207,7 @@ Newest first. One or two lines per piece of work: what changed, where, and what'
 
 | Date (UTC) | Session | Work |
 | --- | --- | --- |
+| 2026-12-21 | Prototype Swiss poster footer | Owner asked for a prototype footer in the Swiss International Style: oversized BESTFOR.BOATS headline fitted edge to edge (orange period), coral rule, four-column grid with hairlines (promise + site links; departments over two cyan columns; coral signup block with a black Sign up), small uppercase legal line. `SwissFooter.tsx` + `.module.css`, `FooterSignup` gets `tone="swiss"`. Live at `/prototypes/swiss-footer` only; `Footer.tsx` unchanged. Deployed to production. Open: owner's call on making it the site footer. |
 | 2026-12-21 | Remove Top rankings and Find a pro from home | Owner: the "Ranked." R and period were still clipped. The hub word no longer bleeds off the left edge (R lines up with the page margin) and is sized from its full advance width (new `--bw-full` from `BigWordHeader`) so the period fits inside the left column at every width. Deployed to production. |
 | 2026-12-21 | Remove Top rankings and Find a pro from home | Owner: the big "Ranked." word on the Rankings hub was cut off at the bottom; it now sits fully inside the band (`.bfb-big-word.bfb-big-word-fade` in `globals.css`: no crop, lifted 0.08em, soft fade only on its lower part). Other big-word headers keep the cropped look. Deployed to production. |
 | 2026-12-21 | Remove Top rankings and Find a pro from home | Owner: the home page's "Top rankings" showroom and "Detailers near you" (Find a pro) section are removed, then (same day) the "How we rank" section; home is now hero, boat diagram, footer. `src/components/home/TopShowroom.tsx` deleted. `/find-a-pro` and `/rankings/featured` are unchanged. Deployed to production. |
