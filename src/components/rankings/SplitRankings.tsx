@@ -22,15 +22,24 @@ export type SplitDeptItem = {
 const pad = (n: number) => String(n).padStart(2, "0");
 
 /**
- * Prototype (owner's reference 2026-12-21, "35/65 Dark Split"): the Rankings hub all dark.
+ * The Rankings hub (owner's reference and go 2026-12-21, "35/65 Dark Split"; replaced Harbor): all dark.
  * Left 35%: a smoked liquid-glass rail with "RANKED.", the line, a recessed glass search with a coral arrow, and a
  * 01–10 quick-jump list (the reference has numbers). Right 65%: a coral rule, then one smoked-glass vessel holding
  * the departments as a 2-column grid of cells divided by hairlines, each with a coral index, title, line, a
  * frosted round arrow and ONE #1 cut-out. Phones stack the two.
  */
-export function SplitRankings({ items, search }: { items: SplitDeptItem[]; search: ReactNode }) {
+export function SplitRankings({
+  items,
+  search,
+  results,
+}: {
+  items: SplitDeptItem[];
+  search: ReactNode;
+  /** The AI answer and keyword results for /rankings?q= (render nothing without a query), shown above the grid. */
+  results?: ReactNode;
+}) {
   return (
-    <section aria-labelledby="split-ranked" className={`${s.split} ${display.variable} ${sans.variable} ${mono.variable}`}>
+    <section id="departments" aria-labelledby="split-ranked" className={`${s.split} ${display.variable} ${sans.variable} ${mono.variable}`}>
       <aside className={s.rail}>
         <div className={s.railInner}>
           <div className={s.intro}>
@@ -56,6 +65,7 @@ export function SplitRankings({ items, search }: { items: SplitDeptItem[]; searc
       </aside>
 
       <div className={s.main}>
+        {results && <div className={s.results}>{results}</div>}
         <hr className={s.rule} />
         <div className={s.vessel}>
           <ul className={s.grid}>

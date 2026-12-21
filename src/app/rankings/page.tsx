@@ -1,14 +1,9 @@
 import type { Metadata } from "next";
 import { Suspense } from "react";
-import { DepartmentDesigns, type DeptDesignItem } from "@/components/rankings/DepartmentDesigns";
 import cutoutList from "@/components/department/cutouts.json";
 import { RankingsAsk, RankingsSearchField, RankingsSearchResults } from "@/components/rankings/RankingsSearch";
-import {
-  BigWordHeader,
-  JsonLd,
-  ProblemList,
-  SearchField,
-} from "@/components/ui";
+import { SplitRankings, type SplitDeptItem } from "@/components/rankings/SplitRankings";
+import { JsonLd, ProblemList, SearchField } from "@/components/ui";
 import {
   categoryHref,
   getCategories,
@@ -30,26 +25,27 @@ export function generateMetadata(): Metadata {
 
 export default function RankingsPage() {
   const departments = getDepartments();
-  const searchExamples = getSmartSearchExamples();
-  const categories = getCategories();
-  const catBySlug = new Map(categories.map((c) => [c.slug, c]));
+  const examples = getSmartSearchExamples();
+  const catBySlug = new Map(getCategories().map((c) => [c.slug, c]));
 
   const problems = getProblems()
     .map((p) => ({ label: p.problem, category: catBySlug.get(p.category) }))
     .filter((p): p is { label: string; category: NonNullable<typeof p.category> } => Boolean(p.category))
     .map((p) => ({ label: p.label, href: categoryHref(p.category) }));
 
-  // Departments: each with the photos of its categories' #1 picks (cut-outs first), for the prototype designs.
+  // Each department with ONE #1 pick photo: a cut-out when one of its categories' #1 picks has one, else the first photo.
   const cutouts = new Set<string>(cutoutList);
-  const departmentItems: DeptDesignItem[] = departments.map((d) => {
+  const items: SplitDeptItem[] = departments.map((d) => {
     const photos = getCategoriesForDepartment(d.slug)
       .map((c) => getTopPick(c.slug)?.photo)
       .filter((src): src is string => Boolean(src));
-    const picks = [
-      ...photos.filter((src) => cutouts.has(src)).map((src) => ({ src: src.replace("/photos/products/", "/photos/cutouts/"), cut: true })),
-      ...photos.filter((src) => !cutouts.has(src)).map((src) => ({ src, cut: false })),
-    ].slice(0, 4);
-    return { slug: d.slug, name: d.name, description: d.description, href: `/rankings/${d.slug}`, picks };
+    const cut = photos.find((src) => cutouts.has(src));
+    const pick = cut
+      ? { src: cut.replace("/photos/products/", "/photos/cutouts/"), cut: true }
+      : photos[0]
+        ? { src: photos[0], cut: false }
+        : undefined;
+    return { slug: d.slug, name: d.name, href: `/rankings/${d.slug}`, description: d.description, pick };
   });
 
   return (
@@ -68,39 +64,38 @@ export default function RankingsPage() {
         }}
       />
 
-      {/* Navy band: cropped "Ranked.", headline, search. No counts line under the search (owner's call 2026-12-19),
-          and the search sits a little lower under the headline. */}
-      <BigWordHeader blend word="Ranked." title="Every product that goes on a boat, ranked by the same rules.">
-        <div className="pt-md pb-sm">
-          <Suspense fallback={<SearchField variant="rankings" id="rankings-search" examples={searchExamples} className="max-w-[560px]" />}>
-            <RankingsSearchField examples={searchExamples} />
+      {/* "35/65 Dark Split" (owner's reference and go, 2026-12-21; replaced Harbor and the big-word header). The AI
+          summary and keyword results for /rankings?q= sit above the departments grid (client-side, page stays static). */}
+      <SplitRankings
+        items={items}
+        search={
+          <Suspense fallback={<SearchField variant="rankings" id="rankings-search" examples={examples} />}>
+            <RankingsSearchField examples={examples} />
           </Suspense>
-        </div>
-      </BigWordHeader>
+        }
+        results={
+          <>
+            <Suspense fallback={null}>
+              <RankingsAsk />
+            </Suspense>
+            <Suspense fallback={null}>
+              <RankingsSearchResults />
+            </Suspense>
+          </>
+        }
+      />
 
-      {/* AI summary for /rankings?q=… when it reads as a problem or question, then the keyword results
-          (both client-side, so the page stays static) */}
-      <Suspense fallback={null}>
-        <RankingsAsk />
-      </Suspense>
-      <Suspense fallback={null}>
-        <RankingsSearchResults />
-      </Suspense>
-
-      {/* Departments: three prototype designs with a switch (owner's ask 2026-12-19) */}
-      <DepartmentDesigns items={departmentItems} />
-
-      {/* Start with a problem */}
+      {/* Start with a problem: dark, so it carries on from the split */}
       {problems.length > 0 && (
-        <section aria-labelledby="problems-title" className="bg-paper py-2xl text-ink lg:py-3xl">
+        <section aria-labelledby="problems-title" className="bg-[#0E1D21] py-2xl text-paper lg:py-3xl">
           <div className="page-container grid grid-cols-1 items-start gap-xl lg:grid-cols-12 lg:gap-lg">
             <div className="flex flex-col gap-md lg:col-span-5">
-              <span className="font-label text-label-caps uppercase text-ink-muted">Start with a problem</span>
-              <h2 id="problems-title" className="font-body text-[34px] leading-[1.06] font-medium tracking-[-0.03em] text-balance text-ink sm:text-[48px]">
+              <span className="font-label text-label-caps uppercase text-paper/60">Start with a problem</span>
+              <h2 id="problems-title" className="font-body text-[34px] leading-[1.06] font-medium tracking-[-0.03em] text-balance text-paper sm:text-[48px]">
                 Something wrong on board?
               </h2>
             </div>
-            <ProblemList tone="light" items={problems} className="lg:col-span-6 lg:col-start-7" />
+            <ProblemList items={problems} className="lg:col-span-6 lg:col-start-7" />
           </div>
         </section>
       )}

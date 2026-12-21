@@ -1,5 +1,5 @@
 /*
- * Split Rankings prototype, matched to the owner's "35/65 Dark Split" reference (2026-12-21). All dark: teal-charcoal
+ * The Rankings hub (/rankings), matched to the owner's "35/65 Dark Split" reference (2026-12-21). All dark: teal-charcoal
  * #0E1D21 with teal and faint coral light, a smoked-glass rail on the left, a smoked-glass vessel of department
  * cells on the right. Coral #FF7A45. Barlow Condensed 900, Commissioner, Fragment Mono (loaded in SplitRankings.tsx).
  */
@@ -191,6 +191,13 @@
   .main {
     padding: 32px 32px 48px;
   }
+}
+.results {
+  border-radius: 28px;
+  overflow: hidden;
+}
+.results:empty {
+  display: none;
 }
 .rule {
   margin: 0;
