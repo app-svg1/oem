@@ -195,6 +195,8 @@ function useNavSpace(space: string, bottom = "0px") {
   useEffect(() => {
     const html = document.documentElement;
     html.dataset.navFloat = "";
+    // The SVG lens in the glass works in Chromium only (Safari accepts it and then draws no blur): flag Chromium.
+    if ("userAgentData" in navigator) html.dataset.navLens = "";
     html.style.setProperty("--nav-space", pathname === "/" ? "0px" : space);
     html.style.setProperty("--nav-bottom-space", bottom);
     return () => {
