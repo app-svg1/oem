@@ -255,13 +255,18 @@
   border: 1px solid rgb(255 255 255 / 0.2);
   background: rgb(255 255 255 / 0.08);
   box-shadow: inset 0 1px 2px rgb(0 0 0 / 0.3);
-  transition: border-color 180ms, box-shadow 180ms;
+  transition:
+    border-color 0.32s cubic-bezier(0.32, 0.72, 0, 1),
+    box-shadow 0.32s cubic-bezier(0.32, 0.72, 0, 1),
+    background-color 0.32s cubic-bezier(0.32, 0.72, 0, 1);
 }
+/* Focus: the pill answers (brighter rim, soft halo, a touch lighter), never the bare input (owner's ask 2026-12-21). */
 .field:focus-within {
-  border-color: rgb(255 122 69 / 0.7);
+  border-color: rgb(255 255 255 / 0.55);
+  background: rgb(255 255 255 / 0.12);
   box-shadow:
     inset 0 1px 2px rgb(0 0 0 / 0.3),
-    0 0 0 3px rgb(255 122 69 / 0.18);
+    0 0 0 4px rgb(255 255 255 / 0.08);
 }
 .input {
   flex: 1;

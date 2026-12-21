@@ -124,7 +124,7 @@ export function SignupForm({
           aria-describedby={note ? noteId : undefined}
           className={cx(
             "h-[52px] w-full min-w-0 flex-1 rounded-sm bg-paper px-md font-body text-body-md text-ink placeholder:text-ink-muted sm:max-w-[360px]",
-            dark ? "border-0" : "border border-hairline",
+            dark ? "bfb-field-dark border-0" : "border border-hairline",
           )}
         />
         {/* Formspree honeypot: people never see or fill this. */}

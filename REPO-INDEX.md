@@ -207,6 +207,7 @@ Newest first. One or two lines per piece of work: what changed, where, and what'
 
 | Date (UTC) | Session | Work |
 | --- | --- | --- |
+| 2026-12-21 | Match all search bars to home hero | Owner: removed the clunky rectangle that showed inside search and email pills on focus (the site-wide focus box-shadow hit the bare input). New focus micro-interaction: the pill answers with a brighter rim, soft halo and lit glyph on one eased curve; standalone fields get a rim + halo. Covers home, Rankings and category bars, product Ask box, Find a pro Notify me, footer and page signups, ZIP and list-your-shop fields. Deployed to production. |
 | 2026-12-21 | Add page transitions like the reference video | Faster (owner: links felt slower than the back button): link to covered about 0.3 s instead of 0.7 s, no hold, lift 380 ms instead of 620, slide 480 ms; next page prefetched on pointerdown. Deployed to production. |
 | 2026-12-21 | Prototype Swiss poster footer | Owner: the phone footer was too long and big. Phones only (640px and under): smaller statement, site links in a wrapped row, departments in two columns, slim signup card with field and button on one row, smaller legal block; about 900px tall instead of 1,500+. Desktop unchanged. Deployed to production. |
 | 2026-12-21 | Add page transitions like the reference video | Back/forward now use the curtain too (it drops at once on `popstate`, then lifts). Removed the old fade: `#main` no longer animates opacity or blur (white flash, lag on phones), only a transform slide. Deployed to production. |

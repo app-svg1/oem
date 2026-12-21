@@ -81,7 +81,7 @@ export function LaunchAlertForm() {
           </label>
         ))}
       </fieldset>
-      <div className={s.field}>
+      <div className={`${s.field} bfb-field`}>
         <label htmlFor={`${base}-email`} className="sr-only">
           Email address
         </label>

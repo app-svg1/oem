@@ -787,8 +787,9 @@
   box-shadow:
     inset 0 0 0 1px rgb(12 30 36 / 0.12),
     inset 0 1px 0 rgb(255 255 255 / 0.9),
+    0 0 0 0 rgb(12 30 36 / 0),
     0 8px 28px -14px rgb(12 30 36 / 0.35);
-  transition: background-color 0.25s ease, box-shadow 0.25s ease;
+  transition: background-color 0.32s cubic-bezier(0.32, 0.72, 0, 1), box-shadow 0.32s cubic-bezier(0.32, 0.72, 0, 1);
 }
 @media (min-width: 48rem) {
   .bfb-glass-bar {
@@ -800,14 +801,19 @@
   background: rgb(255 255 255 / 0.82);
 }
 .bfb-glass-bar:focus-within {
-  background: rgb(255 255 255 / 0.9);
+  background: rgb(255 255 255 / 0.95);
   box-shadow:
-    inset 0 0 0 1px rgb(12 30 36 / 0.26),
+    inset 0 0 0 1px rgb(12 30 36 / 0.4),
     inset 0 1px 0 rgb(255 255 255 / 0.9),
-    0 8px 28px -14px rgb(12 30 36 / 0.4);
+    0 0 0 4px rgb(12 30 36 / 0.07),
+    0 10px 30px -14px rgb(12 30 36 / 0.42);
 }
 .bfb-smart-glyph {
   color: var(--color-ink-muted);
+  transition: color 0.32s ease;
+}
+.bfb-glass-bar:focus-within .bfb-smart-glyph {
+  color: var(--color-ink);
 }
 .bfb-glass-bar input::-webkit-search-cancel-button {
   display: none;
@@ -964,21 +970,28 @@ html {
   box-shadow:
     inset 0 0 0 1px rgb(255 255 255 / 0.18),
     inset 0 1px 0 rgb(255 255 255 / 0.22),
+    0 0 0 0 rgb(255 255 255 / 0),
     0 8px 32px -12px rgb(0 0 0 / 0.45);
-  transition: background-color 0.25s ease, box-shadow 0.25s ease;
+  transition: background-color 0.32s cubic-bezier(0.32, 0.72, 0, 1), box-shadow 0.32s cubic-bezier(0.32, 0.72, 0, 1);
 }
 .bfb-hero-glass:hover {
   background: rgb(255 255 255 / 0.13);
 }
+/* Focus (owner's ask 2026-12-21): the whole pill answers, never the bare input. The rim brightens, a soft halo
+   opens around it and the glyph lights up, all on one eased curve. See "Text field focus" below. */
 .bfb-hero-glass:focus-within {
   background: rgb(255 255 255 / 0.15);
   box-shadow:
-    inset 0 0 0 1px rgb(255 255 255 / 0.38),
-    inset 0 1px 0 rgb(255 255 255 / 0.28),
-    0 8px 32px -12px rgb(0 0 0 / 0.5);
+    inset 0 0 0 1px rgb(255 255 255 / 0.55),
+    inset 0 1px 0 rgb(255 255 255 / 0.3),
+    0 0 0 4px rgb(255 255 255 / 0.09),
+    0 10px 36px -12px rgb(0 0 0 / 0.55);
 }
-.bfb-hero-glass input:focus-visible {
-  outline: none;
+.bfb-hero-glass > svg {
+  transition: color 0.32s ease;
+}
+.bfb-hero-glass:focus-within > svg {
+  color: #fff;
 }
 .bfb-hero-go {
   color: var(--color-navy);
@@ -1394,11 +1407,15 @@ html {
   border-radius: calc(var(--pp-radius) - 6px);
   background: rgb(0 0 0 / 0.34);
   border: 1px solid rgb(255 255 255 / 0.13);
-  box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.12);
-  transition: border-color 150ms ease;
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.12), 0 0 0 0 transparent;
+  transition: border-color 0.32s cubic-bezier(0.32, 0.72, 0, 1), box-shadow 0.32s cubic-bezier(0.32, 0.72, 0, 1);
 }
+/* Focus: the box answers (rim in the maker's accent, soft halo), never the bare input (owner's ask 2026-12-21). */
 .bfb-pp .pp-ask:focus-within {
-  border-color: color-mix(in srgb, var(--brand-accent) 55%, transparent);
+  border-color: color-mix(in srgb, var(--brand-accent) 70%, transparent);
+  box-shadow:
+    inset 0 1px 0 rgb(255 255 255 / 0.12),
+    0 0 0 4px color-mix(in srgb, var(--brand-accent) 20%, transparent);
 }
 .bfb-pp[data-band="light"] .pp-ask {
   background: rgb(255 255 255 / 0.7);
@@ -1453,4 +1470,38 @@ html {
 }
 .bfb-pp[data-band="light"] .pp-logo img {
   filter: drop-shadow(0 6px 14px color-mix(in srgb, var(--brand-ink) 16%, transparent));
+}
+
+/* ── Text field focus (owner's ask 2026-12-21: no clunky outlines, one high-end micro-interaction) ────────────────
+   Typing fields never get the site's orange outline + navy edge (that drew a hard rectangle inside the pills on iPhone).
+   A field on its own (signup, ZIP, list-your-shop) gets a crisp rim and a soft halo that ease in together. A field
+   inside a bar (.bfb-hero-glass, .bfb-glass-bar, .pp-ask, .bfb-field) shows nothing itself: the bar answers through
+   its own :focus-within. Both stay clearly visible for keyboard users. */
+:is(input:not([type="checkbox"], [type="radio"], [type="range"], [type="submit"], [type="button"], [type="file"]), textarea, select) {
+  transition-property: background-color, border-color, box-shadow;
+  transition-duration: 0.32s;
+  transition-timing-function: cubic-bezier(0.32, 0.72, 0, 1);
+}
+:is(input:not([type="checkbox"], [type="radio"], [type="range"], [type="submit"], [type="button"], [type="file"]), textarea, select):focus-visible {
+  outline: none;
+  border-color: rgb(12 30 36 / 0.55);
+  box-shadow:
+    0 0 0 1px rgb(12 30 36 / 0.55),
+    0 0 0 5px rgb(12 30 36 / 0.08);
+}
+input.bfb-field-dark:focus-visible {
+  border-color: rgb(255 255 255 / 0.9);
+  box-shadow:
+    0 0 0 1px rgb(255 255 255 / 0.9),
+    0 0 0 5px rgb(255 255 255 / 0.16);
+}
+:is(.bfb-hero-glass, .bfb-glass-bar, .pp-ask, .bfb-field) :is(input, textarea):focus-visible {
+  outline: none;
+  box-shadow: none;
+  border-color: transparent;
+}
+@media (prefers-reduced-motion: reduce) {
+  :is(input, textarea, select) {
+    transition: none;
+  }
 }
