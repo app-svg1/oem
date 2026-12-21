@@ -10,7 +10,7 @@
   --on-surface: #f8fdff;
   --variant: #c3c7c9;
   /* Desktop leaderboard columns: rank, photo, name, bar, score, breakdown button. The median line overlay uses the same. */
-  --cols: 64px 96px minmax(0, 1fr) 220px 124px 40px;
+  --cols: 96px 96px minmax(0, 1fr) 220px 124px 40px;
   --card-px: 24px;
 
   /* Our tokens, turned for a dark page. Themed cards set their own on the card, so they are not touched. */
@@ -392,7 +392,7 @@
   position: relative;
   z-index: 2;
   display: grid;
-  grid-template-columns: 34px 56px minmax(0, 1fr) auto auto;
+  grid-template-columns: 58px 56px minmax(0, 1fr) auto auto;
   align-items: center;
   gap: 12px 10px;
 }
@@ -411,19 +411,29 @@
 }
 @media (min-width: 1024px) {
   .rank {
-    font-size: 34px;
+    font-size: 40px;
   }
 }
-.outOf {
-  display: block;
-  margin-top: 6px;
-  font-family: var(--poster-mono), ui-monospace, monospace;
-  font-size: 11px;
-  font-weight: 400;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
+/* "3/12" with a hand-drawn coral slash. */
+.place {
+  display: inline-flex;
+  align-items: flex-start;
   white-space: nowrap;
-  opacity: 0.85;
+}
+.slash {
+  flex: none;
+  width: 0.42em;
+  height: 0.92em;
+  margin: 0.02em -0.02em 0 0.02em;
+  color: var(--coral);
+  transform: rotate(4deg);
+}
+.total {
+  align-self: flex-end;
+  margin-bottom: -0.06em;
+  font-size: 0.52em;
+  line-height: 1;
+  opacity: 0.8;
 }
 .tied {
   display: block;

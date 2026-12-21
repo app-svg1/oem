@@ -355,11 +355,18 @@ export function RankingBoard({
                 : "text-ink",
             )}
           >
-            <span className="sr-only">Rank </span>#{rank}
-            {/* Out of how many (owner 2026-12-21), so a long list shows where you are. */}
-            <small className={s.outOf}>
-              <span className="sr-only"> </span>of {items.length}
-            </small>
+            {/* "3/12": place and how many in the list, with a hand-drawn slash (owner 2026-12-21: no letters). */}
+            <span className="sr-only">
+              Rank {rank} of {items.length}
+            </span>
+            <span aria-hidden="true" className={s.place}>
+              <span>{rank}</span>
+              <svg viewBox="0 0 20 40" className={s.slash} fill="none" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round">
+                <path d="M16.8 3c-.6 2.1-1.9 5.3-2.6 7.6-.9 2.7-2.4 6-3.4 9.1-1.1 3.2-2.8 7.4-3.9 10.2-.7 1.9-1.6 4.1-2.4 6.3" strokeWidth="3" />
+                <path d="M15 6.2c-.9 3-2.6 8.1-4.4 13.2-1.3 3.9-3.1 8.6-5.1 13.4" strokeWidth="1.4" opacity=".55" />
+              </svg>
+              <small className={s.total}>{items.length}</small>
+            </span>
             {tied && <small className={s.tied}>Tied</small>}
           </span>
 
