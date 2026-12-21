@@ -100,7 +100,7 @@ export function SmartRankBar({
           input.current?.blur();
           onSubmit();
         }}
-        className="bfb-smart-sticky sticky top-2 z-30 lg:top-[80px] lg:max-w-[820px]"
+        className="bfb-smart-sticky sticky top-[calc(8px+env(safe-area-inset-top,0px))] z-30 lg:top-[80px] lg:max-w-[820px]"
       >
         <div
           className={cx(

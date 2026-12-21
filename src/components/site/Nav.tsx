@@ -309,7 +309,7 @@ export function Nav() {
     mq.addEventListener("change", on);
     return () => mq.removeEventListener("change", on);
   }, []);
-  useNavSpace(wide ? "84px" : "64px", wide ? "0px" : "100px");
+  useNavSpace(wide ? "calc(84px + env(safe-area-inset-top, 0px))" : "calc(64px + env(safe-area-inset-top, 0px))", wide ? "0px" : "100px");
   const pill = useGlassUnder(pillRef, [pathname, wide]);
   const dock = useGlassUnder(dockRef, [pathname, wide]);
   const logoTone = useToneUnder(logoRef, [pathname, wide]);
@@ -326,12 +326,16 @@ export function Nav() {
   return (
     <>
       <LiquidLens />
-      <div
-        ref={edgeRef}
-        aria-hidden="true"
-        className="pointer-events-none fixed inset-x-0 top-0 z-[60] h-px"
-        style={{ backgroundColor: `rgb(${edge.tint})` }}
-      />
+      {/* Not on the home page: with nothing fixed at the top edge, Safari lets the hero video show behind the status
+          bar instead of a flat fill (owner's ask 2026-12-21; viewport-fit=cover in layout.tsx). */}
+      {pathname !== "/" && (
+        <div
+          ref={edgeRef}
+          aria-hidden="true"
+          className="pointer-events-none fixed inset-x-0 top-0 z-[60] h-px"
+          style={{ backgroundColor: `rgb(${edge.tint})` }}
+        />
+      )}
 
       {/* ---------- Desktop: liquid glass pill ---------- */}
       <header className="pointer-events-none fixed inset-x-0 top-0 z-50 hidden px-md pt-md lg:block">
@@ -349,7 +353,7 @@ export function Nav() {
       </header>
 
       {/* ---------- Phones: logo on the page (scrolls away) ---------- */}
-      <div className="pointer-events-none absolute inset-x-0 top-0 z-40 lg:hidden [&_a]:pointer-events-auto">
+      <div className="pointer-events-none absolute inset-x-0 top-0 z-40 pt-[env(safe-area-inset-top,0px)] lg:hidden [&_a]:pointer-events-auto">
         <div className="page-container flex h-16 items-center">
           <Link ref={logoRef} href="/" className={cx("flex items-center transition-colors", logoTone === "dark" || pathname === "/" ? "text-white" : "text-ink")}>
             <Logo className="block h-[24px] w-auto" />

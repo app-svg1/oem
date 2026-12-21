@@ -40,6 +40,9 @@ export const metadata: Metadata = {
 
 export const viewport: Viewport = {
   themeColor: "#0C1E24",
+  // Lets the page draw under the iPhone status bar (the home video runs up behind it); content keeps clear of it
+  // with env(safe-area-inset-top) in Nav.tsx (owner's ask 2026-12-21).
+  viewportFit: "cover",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

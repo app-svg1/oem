@@ -82,7 +82,7 @@ export function FeaturedRail({ items }: { items: FeaturedRailItem[] }) {
   const total = String(items.length).padStart(2, "0");
 
   return (
-    <div className="sticky top-0 z-40 border-b border-hairline bg-paper/95 backdrop-blur-sm lg:top-[80px]">
+    <div className="sticky top-[env(safe-area-inset-top,0px)] z-40 border-b border-hairline bg-paper/95 backdrop-blur-sm lg:top-[80px]">
       <div className="page-container flex h-[52px] items-center justify-between gap-lg">
         <nav ref={railRef} aria-label="Jump to a category" className="-mx-xs min-w-0 overflow-x-auto [mask-image:linear-gradient(to_right,black_calc(100%-24px),transparent)] [scrollbar-width:none]">
           <ol className="flex items-center gap-xs px-xs">
