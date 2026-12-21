@@ -381,8 +381,8 @@ export function Nav() {
                   >
                     <Mark
                       className={cx(
-                        "size-11 rounded-[14px] shadow-[0_0_0_1px_rgb(255_255_255/0.35),0_6px_16px_-6px_rgb(0_0_0/0.6)] transition-shadow",
-                        pathname === "/" && "shadow-[0_0_0_2px_var(--color-accent),0_6px_16px_-6px_rgb(0_0_0/0.6)]",
+                        "size-11 rounded-[14px] shadow-[0_0_0_1px_rgb(255_255_255/0.35)] transition-shadow",
+                        pathname === "/" && "shadow-[0_0_0_2px_var(--color-accent)]",
                       )}
                     />
                     <span className="sr-only">Home</span>
