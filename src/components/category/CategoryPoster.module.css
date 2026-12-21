@@ -414,6 +414,17 @@
     font-size: 34px;
   }
 }
+.outOf {
+  display: block;
+  margin-top: 6px;
+  font-family: var(--poster-mono), ui-monospace, monospace;
+  font-size: 11px;
+  font-weight: 400;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  opacity: 0.85;
+}
 .tied {
   display: block;
   margin-top: 4px;

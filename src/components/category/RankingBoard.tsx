@@ -356,6 +356,10 @@ export function RankingBoard({
             )}
           >
             <span className="sr-only">Rank </span>#{rank}
+            {/* Out of how many (owner 2026-12-21), so a long list shows where you are. */}
+            <small className={s.outOf}>
+              <span className="sr-only"> </span>of {items.length}
+            </small>
             {tied && <small className={s.tied}>Tied</small>}
           </span>
 
