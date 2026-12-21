@@ -121,3 +121,18 @@
   .cut { transition: none; }
   .chapter:hover .cut { transform: none; }
 }
+
+/* The installers band ends in one plain colour, so the footer can fade out of it without a seam (owner 2026-12-21). */
+.installers.light {
+  background:
+    linear-gradient(180deg, transparent 45%, #ffffff 100%),
+    radial-gradient(50rem 26rem at 85% 50%, #e3f0ef, transparent 70%),
+    linear-gradient(180deg, #f4f6f7, #ffffff);
+}
+.installers.dark {
+  background:
+    linear-gradient(180deg, transparent 45%, #081519 100%),
+    radial-gradient(50rem 26rem at 15% 50%, rgb(255 127 77 / 0.16), transparent 70%),
+    radial-gradient(40rem 24rem at 100% 0%, rgb(29 106 114 / 0.4), transparent 70%),
+    linear-gradient(180deg, #0c1e24, #081519);
+}

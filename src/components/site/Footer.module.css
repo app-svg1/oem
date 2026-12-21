@@ -18,7 +18,9 @@
   position: relative;
   overflow: hidden;
   margin-top: auto;
-  padding: 28px 28px calc(28px + var(--sw-dock, 0px));
+  /* The top --sw-blend of the stage is the fade out of the page above (see .blend). */
+  --sw-blend: clamp(120px, 14vw, 220px);
+  padding: var(--sw-blend) 28px calc(28px + var(--sw-dock, 0px));
   color: var(--sw-white);
   background:
     radial-gradient(62% 85% at 14% 18%, rgba(24, 96, 114, 0.52) 0%, transparent 65%),
@@ -39,6 +41,42 @@ html[data-nav-float] .stage { --sw-dock: var(--nav-bottom-space, 0px); }
     radial-gradient(circle at 26% 74%, rgba(114, 220, 228, 0.12), transparent 42%);
   filter: blur(40px);
   pointer-events: none;
+}
+
+/*
+ * Fade from the colour at the foot of the page (--footer-from, set by FooterBlend; white until then) into the
+ * dark stage, eased so it never shows a band or a hard edge (owner's ask 2026-12-21).
+ */
+.blend {
+  position: absolute;
+  inset: 0 0 auto;
+  height: calc(var(--sw-blend) + 140px);
+  pointer-events: none;
+  background: linear-gradient(
+    180deg,
+    var(--footer-from, #ffffff) 0%,
+    color-mix(in srgb, var(--footer-from, #ffffff) 92%, transparent) 14%,
+    color-mix(in srgb, var(--footer-from, #ffffff) 74%, transparent) 30%,
+    color-mix(in srgb, var(--footer-from, #ffffff) 48%, transparent) 48%,
+    color-mix(in srgb, var(--footer-from, #ffffff) 24%, transparent) 66%,
+    color-mix(in srgb, var(--footer-from, #ffffff) 8%, transparent) 84%,
+    transparent 100%
+  );
+}
+/* A short lead-in just above the footer, over the page's own foot, that hides any small mismatch (glows, photos). */
+.lead {
+  position: relative;
+  z-index: 1;
+  height: 96px;
+  margin-top: -96px;
+  pointer-events: none;
+  background: linear-gradient(
+    180deg,
+    transparent 0%,
+    color-mix(in srgb, var(--footer-from, #ffffff) 30%, transparent) 45%,
+    color-mix(in srgb, var(--footer-from, #ffffff) 75%, transparent) 75%,
+    var(--footer-from, #ffffff) 100%
+  );
 }
 
 .panel {
@@ -240,7 +278,7 @@ html[data-nav-float] .stage { --sw-dock: var(--nav-bottom-space, 0px); }
 }
 
 @media (max-width: 640px) {
-  .stage { padding: 14px 14px calc(14px + var(--sw-dock, 0px)); }
+  .stage { --sw-blend: 96px; padding: var(--sw-blend) 14px calc(14px + var(--sw-dock, 0px)); }
   .panel { padding: 24px 20px 20px; border-radius: 20px; }
   .wordmark { padding-bottom: 16px; }
   .grid { grid-template-columns: 1fr; }

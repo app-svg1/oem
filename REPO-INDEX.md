@@ -105,7 +105,7 @@ scripts/
 src/app/                 Routes (App Router); see the route table below
 src/components/
   ui/                      Shared components, import from "@/components/ui". Every one is shown at /components
-  site/                    Nav (+ Nav.module.css: liquid glass pill on desktop, bottom dock on phones; links only, no dropdowns), PageTransition (content rise-in on navigation), Footer (+ Footer.module.css: Swiss poster layout in liquid glass), FooterSignup, BootStripe, Wordmark/Logo (logo-paths.ts is generated, don't hand-edit)
+  site/                    Nav (+ Nav.module.css: liquid glass pill on desktop, bottom dock on phones; links only, no dropdowns), PageTransition (content rise-in on navigation), Footer (+ Footer.module.css: Swiss poster layout in liquid glass), FooterBlend (fades the page's foot colour into the footer), FooterSignup, BootStripe, Wordmark/Logo (logo-paths.ts is generated, don't hand-edit)
   home/                    BoatDiagram, BoatSilhouette, HeroVideo, ZoneIcon
   rankings/                SplitRankings (the hub's dark split layout), FeaturedRail, RankingsSearch (+ RankingsAsk, the AI answer above ?q= results)
   search/                  AskAnswer (AI summary box + thinking animation), ask-fetch.ts (shared /api/ask fetch, prefetch on Search), ask-rule.ts (when a query gets an AI answer), samples for /components
