@@ -4,29 +4,17 @@ import type { CSSProperties } from "react";
 import { BoatDiagram, type DiagramPart, type DiagramZone } from "@/components/home/BoatDiagram";
 import { BoatSilhouette } from "@/components/home/BoatSilhouette";
 import { HeroVideo } from "@/components/home/HeroVideo";
-import { TopShowroom, type ShowroomItem } from "@/components/home/TopShowroom";
-import {
-  Button,
-  JsonLd,
-  Photo,
-  ProCard,
-  ProGrid,
-  SearchField,
-  SectionHeader,
-} from "@/components/ui";
+import { JsonLd, Photo, SearchField, SectionHeader } from "@/components/ui";
 import {
   categoryHref,
   getBoatDiagram,
-  getCategories,
   getCategory,
   getDepartment,
-  getFeaturedList,
   getHomeHero,
-  getPros,
   getSmartSearchExamples,
   getRankedProducts,
 } from "@/lib/content";
-import { listYourShop, site } from "@/lib/site";
+import { site } from "@/lib/site";
 
 const title = `${site.name}: the right boat gear, and the right pro to install it`;
 const description =
@@ -41,10 +29,6 @@ export const metadata: Metadata = {
   openGraph: { type: "website", siteName: site.name, locale: "en_US", title, description, url: "/" },
   twitter: { card: "summary_large_image", title, description },
 };
-
-/** How many featured rankings get a tile, and how many pros get a card, as in the export. */
-const TILE_COUNT = 4;
-const PRO_COUNT = 3;
 
 /**
  * "How we rank" columns from the export. They describe the method, not finished tests, and are
@@ -111,31 +95,6 @@ export default function Home() {
     icon: z.icon,
     parts: z.hotspots.map((n) => parts.get(n)).filter((p) => p !== undefined),
   }));
-
-  // Top rankings showroom: the first featured categories that have a scored #1, with the next two in line.
-  const showroom: ShowroomItem[] = getFeaturedList()
-    .items.map((item) => getCategory(item.category))
-    .filter((c) => c !== undefined)
-    .flatMap((c) => {
-      const ranked = getRankedProducts(c.slug).filter((p) => typeof p.score === "number");
-      const [top, ...rest] = ranked;
-      if (!top || typeof top.score !== "number") return [];
-      const pick = (p: (typeof ranked)[number]) => ({ brand: p.brand, name: p.name, score: p.score as number, photo: p.photo });
-      return [
-        {
-          slug: c.slug,
-          name: c.name,
-          href: categoryHref(c),
-          count: ranked.length,
-          tiedWith: ranked.filter((p) => p.score === top.score).length - 1,
-          top: pick(top),
-          next: rest.slice(0, 2).map(pick),
-        },
-      ];
-    })
-    .slice(0, TILE_COUNT);
-
-  const pros = getPros();
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -240,61 +199,6 @@ export default function Home() {
               )
             }
           />
-        </div>
-      </section>
-
-      {/* Top rankings */}
-      <section id="top-rankings" aria-labelledby="top-rankings-title" className="bg-paper py-2xl lg:py-[80px]">
-        <div className="page-container">
-          <SectionHeader
-            id="top-rankings-title"
-            title="Top rankings"
-            action={{ label: `See all ${getCategories().length} rankings`, href: "/rankings" }}
-            className="mb-lg sm:mb-xl"
-          />
-          <TopShowroom items={showroom} />
-        </div>
-      </section>
-
-      {/* Detailers near you */}
-      <section id="detailers" aria-labelledby="detailers-title" className="bg-fog py-2xl lg:py-[80px]">
-        <div className="page-container">
-          <SectionHeader
-            id="detailers-title"
-            title="Detailers near you"
-            aside="Listed by hand. No one pays for placement."
-            className="mb-lg sm:mb-xl"
-          />
-          {pros.length > 0 ? (
-            <>
-              <ProGrid>
-                {pros.slice(0, PRO_COUNT).map((pro) => (
-                  <ProCard key={pro.slug} pro={pro} />
-                ))}
-              </ProGrid>
-              <div className="mt-lg flex flex-wrap gap-sm sm:mt-xl">
-                <Button href="/find-a-pro" variant="navy">
-                  {pros.length > PRO_COUNT ? `See all ${pros.length} pros` : "Find a pro"}
-                </Button>
-                <Button href={listYourShop.href} variant="outline">
-                  Run a shop? List it free
-                </Button>
-              </div>
-            </>
-          ) : (
-            <div className="flex flex-col items-start gap-lg rounded-md border border-hairline bg-paper p-lg shadow-xs sm:p-xl md:flex-row md:items-center md:justify-between">
-              <div className="flex max-w-[44rem] flex-col gap-sm">
-                <span className="font-label text-label-caps uppercase text-ink-muted">No pros listed yet</span>
-                <h3 className="font-headline text-headline-md text-balance text-ink">
-                  We&rsquo;re adding South Florida detailers and installers now.
-                </h3>
-                <p className="font-body text-body-md text-ink-muted">Run a shop? List it free.</p>
-              </div>
-              <Button href={listYourShop.href} variant="navy" className="shrink-0">
-                List your shop
-              </Button>
-            </div>
-          )}
         </div>
       </section>
 
