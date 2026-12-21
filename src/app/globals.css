@@ -947,6 +947,14 @@ html[data-nav-float] .bfb-brand-band::before {
 html {
   background-color: var(--color-navy);
 }
+/* The page rides above the footer, which rises from behind it as it scrolls in (Footer.module.css); a soft
+   shadow at the page's foot sells the lift. The paper background covers the footer behind any gaps. */
+#main {
+  position: relative;
+  z-index: 1;
+  background-color: var(--color-paper);
+  box-shadow: 0 28px 60px -24px rgb(0 0 0 / 0.55);
+}
 
 /* ── Home hero search (SearchField variant "home", owner's calls 2026-12-17): quiet frosted glass ───── */
 .bfb-hero-glass {
