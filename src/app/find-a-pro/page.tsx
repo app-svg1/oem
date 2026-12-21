@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Suspense } from "react";
+import { ComingSoon } from "@/components/pros/ComingSoon";
 import { NumberedNotes } from "@/components/pros/NumberedNotes";
 import { ProFinder, ProFinderView, type FinderDepartment } from "@/components/pros/ProFinder";
 import { BigWordHeader, Button } from "@/components/ui";
@@ -8,14 +9,17 @@ import { plural } from "@/lib/format";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Find a pro: South Florida boat detailers and installers",
+  title: "Find a pro: Florida boat detailers and installers, coming soon",
   description:
-    "Find a boat detailer or installer in South Florida by product, department and city. Listings are free, checked by phone and sorted by name. No one pays for placement.",
+    "A free directory of Florida boat detailers and installers is coming. Every shop checked by phone, no paid placement. Boat owners and shops can get one email when it opens.",
   alternates: { canonical: "/find-a-pro" },
 };
 
 export default function FindAProPage() {
   const pros = getPros();
+  // No real listings yet: the owner's "coming soon" poster with a launch alert (2026-12-21). The finder below comes
+  // back on its own once content/pros holds a real listing.
+  if (pros.length === 0) return <ComingSoon />;
   const categories = new Map(getCategories().map((c) => [c.slug, c]));
   const departments: FinderDepartment[] = getDepartments().map((d) => ({
     slug: d.slug,
