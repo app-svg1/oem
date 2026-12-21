@@ -1,0 +1,77 @@
+/* Page transition layers (PageTransition.tsx). Both are hidden until the Web Animations in the component run. */
+
+/* The page "card": while the page sinks back, this rounds its corners and shades it. The navy outside the rounded
+   rect is a huge spread shadow, so the edges read as a card on navy whatever is under them. */
+.frame {
+  position: fixed;
+  inset: 0;
+  z-index: 90;
+  pointer-events: none;
+  opacity: 0;
+  border-radius: 0;
+  background: rgb(12 30 36 / 0.32);
+  box-shadow: 0 0 0 200vmax #0c1e24;
+}
+
+/* The curtain: our dark poster navy with a faint teal and coral light, wiping up from the bottom edge. */
+.curtain {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: grid;
+  place-items: center;
+  visibility: hidden;
+  clip-path: inset(100% 0 0 0);
+  background:
+    radial-gradient(60vmax 40vmax at 20% 110%, rgb(255 122 69 / 0.1), transparent 70%),
+    radial-gradient(70vmax 50vmax at 85% -10%, rgb(64 160 170 / 0.12), transparent 70%),
+    #0e1d21;
+}
+
+.loader {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 64px;
+  height: 64px;
+}
+
+.mark {
+  width: 34px;
+  height: 34px;
+}
+
+.ring {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  animation: bfb-pt-spin 0.9s linear infinite;
+}
+
+.ringTrack {
+  fill: none;
+  stroke: rgb(255 255 255 / 0.1);
+  stroke-width: 2;
+}
+
+.ringArc {
+  fill: none;
+  stroke: #ff7a45;
+  stroke-width: 2.5;
+  stroke-linecap: round;
+  stroke-dasharray: 72 217;
+}
+
+@keyframes bfb-pt-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .frame,
+  .curtain {
+    display: none;
+  }
+}

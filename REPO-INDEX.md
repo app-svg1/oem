@@ -8,6 +8,7 @@ The repo `app-svg1/oem` holds two separate projects on two branches. They share 
 
 | Branch | Project | What's in it |
 | --- | --- | --- |
+| 2026-12-21 | Add page transitions like the reference video | `PageTransition.tsx` rebuilt to the owner's reference video (went by stills): page sinks back with rounded corners and a shade, a dark navy curtain with the "b." mark and a coral ring wipes up from the bottom, the next page loads, the curtain lifts off the top and the content rises out of a blur. Our colours and mark only. Reduced motion: none. Deployed to production. |
 | 2026-12-17 | Replace ranking sort with smart search | Typing effect (owner's ask): the home search and every ranking Ask bar type out example questions as their placeholder, erase and move to the next (`useTypedExamples` in `src/components/ui`, caret `.bfb-type-caret`); stops on focus or typing, still for reduced motion. Questions live in `content/smart-search-examples.json` (5 for home, 3 per category, via `getSmartSearchExamples`). Also: AI summary split only at real sentence ends. Deployed to production. |
 | 2026-12-17 | Replace ranking sort with smart search | Ranking Ask bar now always gives an AI answer (owner's ask): it asks the AI by itself when typing pauses (850 ms), including "sort by" queries; answers are kept per visit. New prompt: a direct 2–3 sentence answer for that category naming the products that fit, with the banned words spelled out. Summary checks now drop only the failing sentence instead of swapping in generic text (that was why answers felt canned). 160 tests. Deployed to production. |
 | 2026-12-17 | Replace ranking sort with smart search | Home hero search redone smaller and quieter (owner: "too AI vibe-coded, less big and wide"): 560px wide, 52/56px tall, plain frosted glass with a hairline rim, search glyph, small white round arrow button; removed the sparkle, sheen, colour ring and orange "Find the best" button. Deployed to production. |
@@ -105,7 +106,7 @@ scripts/
 src/app/                 Routes (App Router); see the route table below
 src/components/
   ui/                      Shared components, import from "@/components/ui". Every one is shown at /components
-  site/                    Nav (+ Nav.module.css: liquid glass pill on desktop, bottom dock on phones; links only, no dropdowns), PageTransition (content rise-in on navigation), Footer (+ Footer.module.css: Swiss poster layout in liquid glass), FooterSignup, BootStripe, Wordmark/Logo (logo-paths.ts is generated, don't hand-edit)
+  site/                    Nav (+ Nav.module.css: liquid glass pill on desktop, bottom dock on phones; links only, no dropdowns), PageTransition (+ .module.css: page sinks back, navy curtain with the "b." mark wipes up, lifts off the new page), Footer (+ Footer.module.css: Swiss poster layout in liquid glass), FooterSignup, BootStripe, Wordmark/Logo (logo-paths.ts is generated, don't hand-edit)
   home/                    BoatDiagram, BoatSilhouette, HeroVideo, ZoneIcon
   rankings/                SplitRankings (the hub's dark split layout), FeaturedRail, RankingsSearch (+ RankingsAsk, the AI answer above ?q= results)
   search/                  AskAnswer (AI summary box + thinking animation), ask-fetch.ts (shared /api/ask fetch, prefetch on Search), ask-rule.ts (when a query gets an AI answer), samples for /components
