@@ -38,16 +38,11 @@ const charWidths: Record<string, number> = {
   "'": 0.145, "&": 0.578, "-": 0.306, "!": 0.254, "?": 0.412, " ": 0.15,
 };
 
-/** Advance width of the word in em. */
-function advanceWidthEm(word: string): number {
-  let w = 0;
-  for (const ch of word) w += charWidths[ch] ?? (/\d/.test(ch) ? 0.415 : 0.43);
-  return w;
-}
-
 /** Visible width of the word in em: its advance width minus the 0.157em cropped off the left edge. */
 function visibleWidthEm(word: string): number {
-  return Math.max(1, Math.round((advanceWidthEm(word) - 0.157) * 1000) / 1000);
+  let w = 0;
+  for (const ch of word) w += charWidths[ch] ?? (/\d/.test(ch) ? 0.415 : 0.43);
+  return Math.max(1, Math.round((w - 0.157) * 1000) / 1000);
 }
 
 /**
@@ -106,7 +101,7 @@ export function BigWordHeader({
           {number && <span className="font-headline text-headline-md tabular-nums text-accent">{number}</span>}
           <span
             className={cx("bfb-big-word block font-display font-bold whitespace-nowrap text-paper", blend && "bfb-big-word-fade")}
-            style={{ "--bw-w": visibleWidthEm(word), "--bw-full": Math.round((advanceWidthEm(word) + 0.04) * 1000) / 1000 } as CSSProperties}
+            style={{ "--bw-w": visibleWidthEm(word) } as CSSProperties}
           >
             {word}
           </span>
