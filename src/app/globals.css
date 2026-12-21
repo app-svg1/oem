@@ -192,10 +192,14 @@
   }
 }
 
-/* Rankings hub (owner 2026-12-20): the word dissolves into the dark section below instead of a hard crop. */
-.bfb-big-word-fade {
-  -webkit-mask-image: linear-gradient(to bottom, #000 18%, rgb(0 0 0 / 0.4) 50%, transparent 80%);
-  mask-image: linear-gradient(to bottom, #000 18%, rgb(0 0 0 / 0.4) 50%, transparent 80%);
+/* Rankings hub (owner 2026-12-20): the word dissolves into the dark section below instead of a hard crop.
+   Owner 2026-12-21: the word sits fully inside the band (no crop at the foot, lifted clear of the edge),
+   with only a soft fade on its lowest part. */
+.bfb-big-word.bfb-big-word-fade {
+  margin-bottom: 0.08em;
+  clip-path: none;
+  -webkit-mask-image: linear-gradient(to bottom, #000 45%, rgb(0 0 0 / 0.55) 80%, rgb(0 0 0 / 0.2) 100%);
+  mask-image: linear-gradient(to bottom, #000 45%, rgb(0 0 0 / 0.55) 80%, rgb(0 0 0 / 0.2) 100%);
 }
 
 /* =============================================================================
