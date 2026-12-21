@@ -28,20 +28,30 @@ export function CriteriaBento({ criteria, label }: { criteria: Criterion[]; labe
               <div aria-hidden="true" className={s.weightBar}>
                 {weight !== null && <i style={{ width: `${(weight / max) * 100}%` }} />}
               </div>
+              {/* Apple-style disclosure (owner 2026-12-21): one quiet glass row, a chevron that turns, a smooth open. */}
               <details className={s.ruleFold}>
-                <summary className={s.mono}>
-                  <span className={s.ruleClosed}>+ Points rule</span>
-                  <span className={s.ruleOpen}>&minus; Points rule</span>
-                  <span className="sr-only"> for {c.name}</span>
+                <summary className={s.ruleBtn}>
+                  <span>
+                    Points rule<span className="sr-only"> for {c.name}</span>
+                  </span>
+                  <span aria-hidden="true" className={s.chev}>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round">
+                      <path d="m6 9 6 6 6-6" />
+                    </svg>
+                  </span>
                 </summary>
-                {c.rule && (
+                <div className={s.ruleBody}>
+                  {c.rule && (
+                    <p>
+                      <span className={s.ruleLabel}>Points</span>
+                      {c.rule}
+                    </p>
+                  )}
                   <p>
-                    <b>Points:</b> {c.rule}
+                    <span className={s.ruleLabel}>How it&rsquo;s measured</span>
+                    {c.description}
                   </p>
-                )}
-                <p>
-                  <b>How it&rsquo;s measured:</b> {c.description}
-                </p>
+                </div>
               </details>
             </div>
           </li>

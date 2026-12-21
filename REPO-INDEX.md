@@ -207,6 +207,7 @@ Newest first. One or two lines per piece of work: what changed, where, and what'
 
 | Date (UTC) | Session | Work |
 | --- | --- | --- |
+| 2026-12-21 | Revamp the product category page | Owner: the "+ Points rule" pill looked clunky. Now an Apple-style disclosure on each How we rank card: one-line glass row, chevron in a circle that turns coral and flips; opens in place on phones (full-width card), as a glass popover on desktop. Deployed to production. |
 | 2026-12-21 | Revamp the product category page | Owner didn't like "of 12": ranks now read "3/12" with a hand-drawn coral slash (inline SVG in `RankingBoard.tsx`, `.place`/`.slash`/`.total` in the module), no letters or "#". Deployed to production. |
 | 2026-12-21 | Revamp the product category page | Owner: show where you are in a long list. Each category card's rank now reads "#3" with a small mono "of 12" under it (total ranked in that category). Deployed to production. |
 | 2026-12-21 | Revamp the product category page | Owner: "fix this orange line". The dashed median line across all cards is replaced by a short solid coral tick on each score bar; the dark ring round the #1 orange bar is gone; the round breakdown button's circle is restored (a CSS slip in the first deploy). Deployed to production. |
