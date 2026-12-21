@@ -161,3 +161,28 @@ export function rankCardTheme(theme: BrandTheme, slug: string): RankCardTheme {
     logoMode: theme.logo,
   };
 }
+
+/**
+ * Our own look for makers without a theme on the glass product page (owner's call 2026-12-21: "makers without
+ * a theme use our navy and orange"). Run through brandThemeStyle like a maker theme, without a pattern or a stand-in font.
+ */
+export const HOUSE_THEME: BrandTheme = {
+  band: "#0c1e24",
+  ink: "#ffffff",
+  accent: "#ff7f4d",
+  glow: "#2f6f80",
+  type: "sans",
+  case: "none",
+  checkedOn: "2026-12-21",
+  source: "site",
+  logo: "as-is",
+  design: {
+    glows: [
+      { x: 22, y: 4, size: 40, strength: 30 },
+      { x: 92, y: 18, size: 34, strength: 22 },
+      { x: 8, y: 58, size: 36, strength: 18 },
+      { x: 70, y: 92, size: 34, strength: 20 },
+    ],
+    radius: 22,
+  },
+};

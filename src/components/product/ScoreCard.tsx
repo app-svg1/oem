@@ -1,17 +1,13 @@
 import Link from "next/link";
-import { BrandLogo } from "@/components/category-product/BrandLogo";
-import { ScoreChip } from "@/components/ui";
 import { cx } from "@/components/ui/cx";
-import { formatDate } from "@/lib/format";
-import type { Brand, Spec } from "@/lib/types";
-import { actButton, quietButton, seaLinkBlock } from "./styles";
+import { formatDate, formatScore } from "@/lib/format";
+import type { Spec } from "@/lib/types";
+import { ProductAsk, type ProductAskProps } from "./ProductAsk";
 
 export type ScoreCardProps = {
-  /** Element id, watched by the phone score bar. */
+  /** Element id. */
   id: string;
-  productName: string;
-  brandName: string;
-  brand?: Brand;
+  /** Category name, mid-sentence ("marine speakers"). */
   categoryName: string;
   /** Tested score, or null: then the card says "Not yet ranked" and shows no number. */
   score: number | null;
@@ -21,119 +17,100 @@ export type ScoreCardProps = {
   rankedCount: number;
   /** How many other products share this score. */
   tiedWith: number;
-  /** Top score in the category (orange chip and pill). */
+  /** Top score in the category (orange pill). */
   best: boolean;
-  /** Up to four of the product's own specs, already picked. */
+  /** Up to two of the product's own specs, already picked. */
   keySpecs: Spec[];
   rankingHref: string;
   proHref: string;
   specsCheckedOn?: string;
   testedOn: string | null;
   study?: { slug: string; title: string };
-  makerUrl?: string;
+  ask: ProductAskProps;
 };
 
 /**
- * The prototype's score card: maker logo, score chip, rank pill, a 2x2 of the product's own specs,
- * "See the ranking" (act) and "Find a pro" (quiet), and the dates behind it.
- * Sticky beside the page on desktop. Hidden on phones (owner's call, 2026-12-18): PhoneScoreBar stands in there.
+ * The sticky liquid-glass score card on the right (owner's reference 2026-12-21): overall score, rank pill
+ * ("#2 of 8", our orange for the category's top score), two of the product's own specs, "See all N" (orange)
+ * and "Find an installer", the Ask box, and the dates behind it.
+ * Desktop only. On phones the PhoneScoreBar stands in (owner's call, 2026-12-18).
  */
 export function ScoreCard(props: ScoreCardProps) {
-  const { id, brand, score, rank, best, keySpecs } = props;
+  const { id, score, rank, best, keySpecs } = props;
   const ranked = score !== null && rank !== null;
   return (
-    <aside
-      id={id}
-      aria-label="Score card"
-      className="border border-t-4 border-hairline border-t-navy bg-paper p-[18px] lg:p-lg"
-    >
-      {brand?.logo && (
-        <div className="mb-md">
-          <BrandLogo brand={brand} size="md" />
-        </div>
-      )}
-      <p className="font-body text-[13px] leading-tight font-semibold text-ink-muted">
-        {props.brandName} · {props.categoryName}
-      </p>
-      {/* On phones the header's title sits right above, so the name only repeats beside the page on desktop. */}
-      <p className="mt-1.5 hidden font-display text-[24px] leading-[1.05] font-bold text-ink lg:block">{props.productName}</p>
-
+    <aside id={id} aria-label="Score card" className="pp-scorecard flex flex-col gap-lg p-lg">
       {ranked ? (
-        <div className="mt-[18px] flex items-end justify-between gap-md">
-          <ScoreChip score={score} size="lg" best={best} />
-          <div className="grid justify-items-end gap-1.5 text-right font-body text-[13px] leading-tight text-ink-muted tabular-nums">
-            <span
-              className={cx(
-                "inline-flex min-h-[26px] items-center whitespace-nowrap rounded-full px-2.5 font-body text-[13px] font-semibold",
-                best ? "bg-accent text-on-accent" : "bg-sea-light text-navy",
-              )}
-            >
+        <div className="flex items-start justify-between gap-sm">
+          <div>
+            <p className="pp-soft font-body text-[12px]">Overall score</p>
+            <p className="mt-1.5 font-body leading-none tabular-nums">
+              <span className={cx("text-[52px] font-semibold tracking-[-0.03em]", best && "text-accent")}>{formatScore(score)}</span>
+              <span className="pp-soft text-[15px]"> / 10</span>
+            </p>
+          </div>
+          <div className="flex flex-col items-end gap-1.5 pt-1 text-right">
+            <span className={cx("rounded-full px-2.5 py-1 font-body text-[12px] font-semibold whitespace-nowrap tabular-nums", best ? "pp-pill-best" : "pp-pill")}>
               #{rank} of {props.rankedCount}
             </span>
             {props.tiedWith > 0 && (
-              <span>
+              <span className="pp-soft font-body text-[12px]">
                 Tied with {props.tiedWith} {props.tiedWith === 1 ? "other" : "others"}
               </span>
             )}
-            {props.scoreBasis === "specs" && <span>From maker specs</span>}
-            {props.scoreBasis === "tests" && <span>From our tests</span>}
+            {props.scoreBasis === "specs" && <span className="pp-soft font-body text-[12px]">From maker specs</span>}
+            {props.scoreBasis === "tests" && <span className="pp-soft font-body text-[12px]">From our tests</span>}
           </div>
         </div>
       ) : (
-        <div className="mt-[18px] flex flex-col gap-sm">
-          <span className="inline-block w-fit rounded-sm bg-studio px-sm py-xs font-label text-label-caps uppercase text-ink">
-            Not yet ranked
-          </span>
-          <p className="font-body text-[15px] leading-normal text-pretty text-ink-muted">
+        <div className="flex flex-col gap-sm">
+          <span className="pp-pill w-fit rounded-full px-2.5 py-1 font-body text-[12px] font-semibold">Not yet ranked</span>
+          <p className="pp-soft font-body text-[14px] leading-normal text-pretty">
             We haven&rsquo;t scored this one yet, so it has no score or rank. Nothing gets a number until it has one.
           </p>
         </div>
       )}
 
       {keySpecs.length > 0 && (
-        <dl className="mt-5 grid grid-cols-2 border-t border-hairline">
+        <dl className={cx("pp-hair grid border-y py-sm", keySpecs.length > 1 && "grid-cols-2")}>
           {keySpecs.map((s, i) => (
-            <div
-              key={`${s.label}-${i}`}
-              className={cx(
-                "min-w-0 border-b border-hairline py-3",
-                keySpecs.length === 1 && "col-span-2",
-                i % 2 === 0 ? "border-r pr-3" : "pl-3.5",
-                keySpecs.length === 1 && "border-r-0",
-              )}
-            >
-              <dt className="font-body text-[12px] leading-tight font-semibold text-ink-muted">{s.label}</dt>
-              <dd className="mt-0.5 font-display text-[20px] leading-[1.1] font-bold break-words text-ink tabular-nums">
-                {s.value}
-              </dd>
+            <div key={`${s.label}-${i}`} className={cx("min-w-0", i === 0 && keySpecs.length > 1 ? "pp-hair border-r pr-md" : i === 1 && "pl-md")}>
+              <dt className="pp-soft font-body text-[12px] leading-tight">{s.label}</dt>
+              <dd className="mt-0.5 font-body text-[15px] leading-snug font-semibold break-words tabular-nums">{s.value}</dd>
             </div>
           ))}
         </dl>
       )}
 
-      <div className="mt-5 grid gap-2.5">
-        <Link href={props.rankingHref} className={actButton}>
-          See the ranking
+      <div className="flex flex-col gap-sm">
+        <Link
+          href={props.rankingHref}
+          className="inline-flex min-h-11 w-full items-center justify-center rounded-full bg-accent px-lg font-body text-[15px] font-semibold text-on-accent transition-opacity hover:opacity-95"
+        >
+          {props.rankedCount > 0 ? `See all ${props.rankedCount} ${props.categoryName} →` : "See the ranking →"}
         </Link>
-        <Link href={props.proHref} className={quietButton}>
-          Find a pro
+        <Link
+          href={props.proHref}
+          className="pp-quiet-btn inline-flex min-h-11 w-full items-center justify-center rounded-full px-lg font-body text-[15px] font-semibold transition-colors"
+        >
+          Find an installer
         </Link>
         {props.study && (
-          <Link href={`/field-studies/${props.study.slug}`} className={quietButton}>
+          <Link
+            href={`/field-studies/${props.study.slug}`}
+            className="pp-quiet-btn inline-flex min-h-11 w-full items-center justify-center rounded-full px-lg font-body text-[15px] font-semibold transition-colors"
+          >
             Read the Field Study
           </Link>
         )}
       </div>
 
-      {(props.specsCheckedOn || props.testedOn || props.makerUrl) && (
-        <p className="mt-1.5 flex flex-wrap items-center gap-x-1 font-body text-[13px] leading-normal text-ink-muted tabular-nums">
-          {props.testedOn && <span>Tested {formatDate(props.testedOn)}.</span>}
+      <ProductAsk {...props.ask} />
+
+      {(props.specsCheckedOn || props.testedOn) && (
+        <p className="pp-soft -mt-sm font-body text-[12px] tabular-nums">
+          {props.testedOn && <span>Tested {formatDate(props.testedOn)}. </span>}
           {props.specsCheckedOn && <span>Specs checked {formatDate(props.specsCheckedOn)}.</span>}
-          {props.makerUrl && (
-            <a href={props.makerUrl} target="_blank" rel="noopener noreferrer" className={seaLinkBlock}>
-              Maker&rsquo;s site<span className="sr-only"> (opens in a new tab)</span>
-            </a>
-          )}
         </p>
       )}
     </aside>

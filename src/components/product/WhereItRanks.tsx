@@ -1,8 +1,7 @@
 import Link from "next/link";
-import { ScoreChip } from "@/components/ui";
 import { cx } from "@/components/ui/cx";
-import { pad2 } from "@/lib/format";
-import { sectionSub, sectionTitle, seaLinkBlock } from "./styles";
+import { formatScore } from "@/lib/format";
+import { PanelHead } from "./PanelHead";
 
 export type RankNeighbour = {
   slug: string;
@@ -28,53 +27,66 @@ export type WhereItRanksProps = {
   ranked: boolean;
 };
 
-/** "Where it ranks": this product and its neighbours in the category ranking, own row highlighted. */
+/**
+ * "Where it ranks" as a liquid-glass panel: this product and its neighbours in the category ranking. Its own
+ * row is backlit glass in the maker's accent; the category's top score keeps our orange. Ranks read "#1", never "#01".
+ */
 export function WhereItRanks({ rows, rankedCount, categoryName, rankingHref, ranked }: WhereItRanksProps) {
   return (
-    <section aria-labelledby="ranks-title">
-      <h2 id="ranks-title" className={sectionTitle}>
-        Where it ranks
-      </h2>
-      <p className={sectionSub}>
-        {ranked
-          ? `This product and its neighbours in the ${categoryName} ranking.`
-          : rankedCount > 0
+    <section aria-labelledby="ranks-title" className="pp-glass p-lg md:p-xl">
+      <PanelHead
+        id="ranks-title"
+        title="Where it ranks"
+        aside={
+          rankedCount > 0 ? (
+            <Link href={rankingHref} className="pp-accent inline-flex min-h-8 items-center font-body text-[13px] font-semibold tabular-nums hover:underline">
+              See all {rankedCount} →
+            </Link>
+          ) : undefined
+        }
+      />
+      {!ranked && (
+        <p className="pp-soft mt-md font-body text-[14px]">
+          {rankedCount > 0
             ? `Not ranked yet. The top of the ${categoryName} ranking so far:`
-            : `Not ranked yet. Nothing in ${categoryName} has a score so far, so the ranking is still empty.`}
-      </p>
+            : `Not ranked yet. Nothing in ${categoryName} has a score so far.`}
+        </p>
+      )}
       {rows.length > 0 && (
-        <ol className="border-t border-ink">
+        <ol className="mt-md flex flex-col gap-1">
           {rows.map((p) => (
             <li key={p.slug}>
               <Link
                 href={`/products/${p.slug}`}
                 aria-current={p.mine ? "page" : undefined}
                 className={cx(
-                  "group grid min-h-11 grid-cols-[56px_minmax(0,1fr)_auto] items-center gap-md border-b border-hairline py-3 pr-3.5",
-                  p.mine && "bg-sea-light shadow-[inset_4px_0_0_var(--color-navy)]",
+                  "group grid min-h-11 grid-cols-[44px_minmax(0,1fr)_auto] items-center gap-md px-md py-3.5",
+                  p.mine ? "pp-mine" : "pp-hair border-b last:border-b-0",
                 )}
               >
-                <span className="pl-3.5 font-display text-[30px] leading-none font-bold text-ink tabular-nums">
-                  {pad2(p.rank)}
-                  {p.tied && <small className="block font-body text-[11px] leading-tight font-medium text-ink-muted">Tied</small>}
+                <span className={cx("font-body text-[13px] font-semibold tabular-nums", p.mine ? "pp-accent" : "pp-soft")}>
+                  #{p.rank}
+                  {p.tied && <small className="block text-[11px] leading-tight font-medium">Tied</small>}
                 </span>
                 <span className="min-w-0">
-                  <span className="font-body text-[13px] font-semibold text-ink-muted">{p.brand}</span>
-                  {p.mine && <span className="ml-sm font-body text-[12px] font-semibold text-sea">This product</span>}
-                  <span className="block font-display text-[19px] leading-[1.1] font-bold break-words text-ink group-hover:underline">
-                    {p.name}
+                  <span className={cx("block font-body text-[12px]", p.mine ? "pp-accent font-semibold" : "pp-soft")}>
+                    {p.brand}
+                    {p.mine && " · This product"}
                   </span>
+                  <span className="block font-body text-[15px] leading-snug font-semibold break-words group-hover:underline">{p.name}</span>
                 </span>
-                <ScoreChip score={p.score} size="sm" best={p.rank === 1} />
+                <span
+                  className={cx(
+                    "font-body text-[22px] leading-none font-semibold tracking-tight tabular-nums",
+                    p.rank === 1 ? "text-accent" : p.mine && "pp-accent",
+                  )}
+                >
+                  {formatScore(p.score)}
+                </span>
               </Link>
             </li>
           ))}
         </ol>
-      )}
-      {rankedCount > 0 && (
-        <Link href={rankingHref} className={cx(seaLinkBlock, "mt-1.5 tabular-nums")}>
-          See all {rankedCount} in the ranking
-        </Link>
       )}
     </section>
   );

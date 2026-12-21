@@ -1155,3 +1155,292 @@ html {
     width: auto;
   }
 }
+
+/*
+ * Glass product page (owner's reference 2026-12-21, "Apple level"): a 65/35 layout with a sticky glass
+ * score card, the product photo on a lit stage with leader-line spec callouts, and liquid-glass panels.
+ * Lives on .bfb-brand-page, so every maker keeps its own band colour, glows, drawing, radius and panel style;
+ * makers without a theme get HOUSE_THEME (src/lib/brand-theme.ts), our navy and orange. Dark bands get
+ * white glass; light bands (data-band="light") get frosted white panels with soft shadows.
+ */
+.bfb-pp {
+  --pp-radius: calc(var(--brand-radius, 12px) + 8px);
+  --pp-edge: rgb(255 255 255 / 0.16);
+  --pp-hair: rgb(255 255 255 / 0.09);
+  --pp-ink-soft: color-mix(in srgb, var(--brand-ink) 72%, transparent);
+  color: var(--brand-ink);
+}
+.bfb-pp[data-band="light"] {
+  --pp-edge: color-mix(in srgb, var(--brand-ink) 12%, transparent);
+  --pp-hair: color-mix(in srgb, var(--brand-ink) 10%, transparent);
+  --pp-ink-soft: color-mix(in srgb, var(--brand-ink) 70%, transparent);
+}
+.bfb-pp .pp-hair {
+  border-color: var(--pp-hair);
+}
+.bfb-pp .pp-soft {
+  color: var(--pp-ink-soft);
+}
+.bfb-pp .pp-accent {
+  color: var(--brand-strong);
+}
+
+/* Liquid-glass panel (How the score adds up, Specs, Where it ranks, About). */
+.bfb-pp .pp-glass {
+  border-radius: var(--pp-radius);
+  background: linear-gradient(155deg, rgb(255 255 255 / 0.088) 0%, rgb(255 255 255 / 0.026) 50%, rgb(255 255 255 / 0.052) 100%);
+  -webkit-backdrop-filter: blur(44px) saturate(195%);
+  backdrop-filter: blur(44px) saturate(195%);
+  border: 1px solid var(--pp-edge);
+  box-shadow:
+    inset 0 1px 0 rgb(255 255 255 / 0.28),
+    inset 0 -1px 0 rgb(255 255 255 / 0.05),
+    0 24px 52px -18px rgb(0 0 0 / 0.78);
+}
+.bfb-pp[data-band="light"] .pp-glass {
+  background: linear-gradient(155deg, rgb(255 255 255 / 0.78) 0%, rgb(255 255 255 / 0.5) 55%, rgb(255 255 255 / 0.66) 100%);
+  box-shadow:
+    inset 0 1px 0 rgb(255 255 255 / 0.9),
+    0 24px 50px -28px color-mix(in srgb, var(--brand-ink) 35%, transparent);
+}
+/* Per-maker panel styles carry over: a plain accent outline, or a bold accent top edge. */
+.bfb-pp[data-panel="outline"] .pp-glass {
+  background: color-mix(in srgb, var(--brand-band) 60%, transparent);
+  border: 1.5px solid color-mix(in srgb, var(--brand-accent) 70%, var(--brand-ink));
+  box-shadow: none;
+}
+.bfb-pp[data-panel="top-edge"] .pp-glass {
+  border-top: 4px solid var(--brand-strong);
+}
+
+/* Bento tile inside a panel. */
+.bfb-pp .pp-tile {
+  border-radius: calc(var(--pp-radius) - 8px);
+  background: linear-gradient(160deg, rgb(255 255 255 / 0.065) 0%, rgb(255 255 255 / 0.02) 100%);
+  border: 1px solid rgb(255 255 255 / 0.11);
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.18);
+}
+.bfb-pp[data-band="light"] .pp-tile {
+  background: rgb(255 255 255 / 0.62);
+  border-color: color-mix(in srgb, var(--brand-ink) 9%, transparent);
+  box-shadow: inset 0 1px 0 #fff;
+}
+
+/* The photo stage: a faint lit plate, and a soft white spotlight the product photo is multiplied into. */
+.bfb-pp .pp-stage {
+  border-radius: calc(var(--pp-radius) + 4px);
+  background: radial-gradient(circle at 50% 50%, rgb(255 255 255 / 0.045) 0%, rgb(255 255 255 / 0.012) 60%, transparent 100%);
+  border: 1px solid var(--pp-hair);
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.12);
+}
+.bfb-pp .pp-spot {
+  background: radial-gradient(closest-side, #ffffff 0%, #ffffff 52%, color-mix(in srgb, #ffffff 55%, var(--brand-band)) 74%, transparent 100%);
+}
+.bfb-pp .pp-spot::after {
+  content: "";
+  position: absolute;
+  inset: 8%;
+  z-index: -1;
+  border-radius: 9999px;
+  box-shadow: 0 0 90px 10px color-mix(in srgb, var(--brand-glow) 45%, transparent);
+}
+.bfb-pp[data-band="light"] .pp-spot::after {
+  box-shadow: 0 30px 60px -20px color-mix(in srgb, var(--brand-ink) 30%, transparent);
+}
+.bfb-pp .pp-spot .bg-studio {
+  background: transparent;
+}
+/* Glass callout chips around the photo, and the leader lines that join them to it. */
+.bfb-pp .pp-callout {
+  border-radius: 18px;
+  background: color-mix(in srgb, var(--brand-band) 62%, transparent);
+  -webkit-backdrop-filter: blur(28px) saturate(180%);
+  backdrop-filter: blur(28px) saturate(180%);
+  border: 1px solid var(--pp-edge);
+  box-shadow:
+    inset 0 1px 0 rgb(255 255 255 / 0.22),
+    0 14px 32px -12px rgb(0 0 0 / 0.78);
+}
+.bfb-pp[data-band="light"] .pp-callout {
+  background: rgb(255 255 255 / 0.72);
+  box-shadow: 0 14px 32px -18px color-mix(in srgb, var(--brand-ink) 40%, transparent);
+}
+.bfb-pp .pp-lead {
+  stroke: var(--brand-ink);
+  stroke-opacity: 0.48;
+}
+.bfb-pp .pp-dot {
+  background: var(--brand-accent);
+  box-shadow: 0 0 10px var(--brand-glow);
+}
+
+/* The sticky score card: deeper glass in the band's own colour. */
+.bfb-pp .pp-scorecard {
+  border-radius: var(--pp-radius);
+  background: linear-gradient(160deg, color-mix(in srgb, color-mix(in srgb, var(--brand-band) 86%, #ffffff) 74%, transparent) 0%, color-mix(in srgb, var(--brand-deep) 88%, transparent) 100%);
+  -webkit-backdrop-filter: blur(44px) saturate(190%);
+  backdrop-filter: blur(44px) saturate(190%);
+  border: 1px solid var(--pp-edge);
+  box-shadow:
+    inset 0 1px 0 rgb(255 255 255 / 0.26),
+    0 28px 64px -20px rgb(0 0 0 / 0.85);
+}
+.bfb-pp[data-band="light"] .pp-scorecard {
+  background: linear-gradient(160deg, rgb(255 255 255 / 0.86), rgb(255 255 255 / 0.64));
+  box-shadow:
+    inset 0 1px 0 #fff,
+    0 28px 60px -30px color-mix(in srgb, var(--brand-ink) 40%, transparent);
+}
+.bfb-pp[data-panel="top-edge"] .pp-scorecard {
+  border-top: 4px solid var(--brand-strong);
+}
+/* Rank pill: the maker's accent; our orange when it is the category's top score. */
+.bfb-pp .pp-pill {
+  background: color-mix(in srgb, var(--brand-accent) 14%, transparent);
+  border: 1px solid color-mix(in srgb, var(--brand-accent) 38%, transparent);
+  color: var(--brand-strong);
+}
+.bfb-pp .pp-pill-best {
+  background: var(--color-accent);
+  border: 1px solid var(--color-accent);
+  color: var(--color-on-accent);
+}
+.bfb-pp .pp-quiet-btn {
+  border: 1px solid var(--pp-edge);
+  background: rgb(255 255 255 / 0.06);
+  color: var(--brand-ink);
+}
+.bfb-pp .pp-quiet-btn:hover {
+  border-color: color-mix(in srgb, var(--brand-ink) 45%, transparent);
+}
+.bfb-pp[data-band="light"] .pp-quiet-btn {
+  background: rgb(255 255 255 / 0.7);
+}
+
+/* Precision score bars in a recessed channel: accent fill, our orange where the product is best in category. */
+.bfb-pp .pp-track {
+  height: 6px;
+  border-radius: 9999px;
+  overflow: hidden;
+  background: rgb(0 0 0 / 0.4);
+  border: 1px solid rgb(255 255 255 / 0.08);
+  box-shadow: inset 0 1px 2px rgb(0 0 0 / 0.45);
+}
+.bfb-pp[data-band="light"] .pp-track {
+  background: color-mix(in srgb, var(--brand-ink) 10%, transparent);
+  border-color: transparent;
+  box-shadow: inset 0 1px 2px color-mix(in srgb, var(--brand-ink) 18%, transparent);
+}
+.bfb-pp .pp-fill {
+  height: 100%;
+  border-radius: 9999px;
+  background: linear-gradient(90deg, var(--brand-accent), color-mix(in srgb, var(--brand-accent) 70%, #ffffff));
+  box-shadow: 0 0 10px color-mix(in srgb, var(--brand-glow) 45%, transparent);
+}
+.bfb-pp[data-near-orange] .pp-fill {
+  background: linear-gradient(90deg, color-mix(in srgb, var(--brand-ink) 45%, transparent), color-mix(in srgb, var(--brand-ink) 80%, transparent));
+  box-shadow: none;
+}
+.bfb-pp .pp-fill-best {
+  height: 100%;
+  border-radius: 9999px;
+  background: linear-gradient(90deg, #ff7f4d 0%, #ff9b70 100%);
+  box-shadow: 0 0 10px rgb(255 122 69 / 0.38);
+}
+/* "Rule" chip on each criterion row. */
+.bfb-pp .pp-chip {
+  border-radius: 9999px;
+  padding: 2px 9px;
+  color: var(--pp-ink-soft);
+  background: rgb(255 255 255 / 0.06);
+  border: 1px solid rgb(255 255 255 / 0.12);
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.14);
+  transition: color 150ms ease, background-color 150ms ease, border-color 150ms ease;
+}
+.bfb-pp[data-band="light"] .pp-chip {
+  background: rgb(255 255 255 / 0.7);
+  border-color: color-mix(in srgb, var(--brand-ink) 14%, transparent);
+}
+.bfb-pp details[open] > summary .pp-chip,
+.bfb-pp summary:hover .pp-chip {
+  color: var(--brand-strong);
+  background: color-mix(in srgb, var(--brand-accent) 12%, transparent);
+  border-color: color-mix(in srgb, var(--brand-accent) 34%, transparent);
+}
+/* This product's row in Where it ranks: backlit glass in the maker's accent. */
+.bfb-pp .pp-mine {
+  border-radius: calc(var(--pp-radius) - 8px);
+  background: linear-gradient(135deg, color-mix(in srgb, var(--brand-accent) 18%, transparent), color-mix(in srgb, var(--brand-accent) 6%, transparent));
+  border: 1px solid color-mix(in srgb, var(--brand-accent) 42%, transparent);
+  box-shadow:
+    inset 0 1px 0 rgb(255 255 255 / 0.2),
+    0 12px 28px -12px rgb(0 0 0 / 0.65);
+}
+.bfb-pp[data-band="light"] .pp-mine {
+  box-shadow: inset 0 1px 0 #fff;
+}
+/* The Ask box inside the score card. */
+.bfb-pp .pp-ask {
+  border-radius: calc(var(--pp-radius) - 6px);
+  background: rgb(0 0 0 / 0.34);
+  border: 1px solid rgb(255 255 255 / 0.13);
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.12);
+  transition: border-color 150ms ease;
+}
+.bfb-pp .pp-ask:focus-within {
+  border-color: color-mix(in srgb, var(--brand-accent) 55%, transparent);
+}
+.bfb-pp[data-band="light"] .pp-ask {
+  background: rgb(255 255 255 / 0.7);
+  border-color: color-mix(in srgb, var(--brand-ink) 14%, transparent);
+  box-shadow: none;
+}
+/* Glass headings get no extra rule underneath: the panel's hairline does that job. Page h2s outside panels keep theirs. */
+.bfb-pp .pp-glass h2::after,
+.bfb-pp .pp-scorecard h2::after {
+  display: none;
+}
+/* The maker's heading mark sits at the start of each panel header instead. */
+.bfb-pp .pp-mark {
+  display: block;
+  width: 36px;
+  height: 3px;
+  margin-bottom: 10px;
+  border-radius: 9999px;
+  background: linear-gradient(90deg, var(--brand-strong), var(--brand-accent));
+  box-shadow: 0 0 12px var(--brand-glow);
+}
+.bfb-pp[data-rule="dots"] .pp-mark {
+  width: 44px;
+  height: 6px;
+  border-radius: 0;
+  background: radial-gradient(circle, var(--brand-strong) 2.5px, transparent 3px) 0 0 / 14px 6px repeat-x;
+  box-shadow: none;
+}
+.bfb-pp[data-rule="double"] .pp-mark {
+  width: 56px;
+  height: 6px;
+  border-radius: 0;
+  background:
+    linear-gradient(var(--brand-strong), var(--brand-strong)) top / 100% 2px no-repeat,
+    linear-gradient(var(--brand-accent), var(--brand-accent)) bottom / 60% 2px no-repeat;
+  box-shadow: none;
+}
+.bfb-pp[data-rule="slash"] .pp-mark {
+  border-radius: 0;
+  transform: skewX(-30deg);
+  transform-origin: left;
+}
+.bfb-pp[data-band="light"] .pp-mark {
+  box-shadow: none;
+}
+/* The maker logo above the title glows softly in its accent (white logos made plain white, as before). */
+.bfb-pp .pp-logo img {
+  filter: drop-shadow(0 0 22px color-mix(in srgb, var(--brand-glow) 60%, transparent));
+}
+.bfb-pp[data-logo="white"] .pp-logo img {
+  filter: brightness(0) invert(1) drop-shadow(0 0 22px color-mix(in srgb, var(--brand-glow) 60%, transparent));
+}
+.bfb-pp[data-band="light"] .pp-logo img {
+  filter: drop-shadow(0 6px 14px color-mix(in srgb, var(--brand-ink) 16%, transparent));
+}
