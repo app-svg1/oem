@@ -22,12 +22,14 @@ import styles from "./PageTransition.module.css";
  */
 
 const EASE_OUT = "cubic-bezier(0.16, 1, 0.3, 1)";
-const EASE_IN_OUT = "cubic-bezier(0.76, 0, 0.24, 1)";
-const SINK_MS = 340;
-const WIPE_MS = 460;
-const WIPE_DELAY_MS = 220;
-const MIN_HOLD_MS = 180;
-const LIFT_MS = 620;
+const EASE_IN_OUT = "cubic-bezier(0.65, 0, 0.35, 1)";
+// Owner 2026-12-21: must feel as quick as the browser's own back button. Link to covered ≈ 300 ms, the lift
+// starts the moment the new page is in (no extra hold) and takes 380 ms.
+const SINK_MS = 240;
+const WIPE_MS = 280;
+const WIPE_DELAY_MS = 30;
+const MIN_HOLD_MS = 0;
+const LIFT_MS = 380;
 const FAILSAFE_MS = 8000;
 
 type Phase = "idle" | "leaving" | "covered";
@@ -156,9 +158,19 @@ export function PageTransition() {
       window.clearTimeout(failsafe.current);
       failsafe.current = window.setTimeout(() => lift(), FAILSAFE_MS);
     }
+    // Fetch the next page as soon as a finger or mouse goes down on a link (Next only prefetches links in view, and
+    // only part of a dynamic page), so it is ready by the time the curtain is down.
+    function onPointerDown(e: PointerEvent) {
+      const a = (e.target as Element | null)?.closest?.("a[href]") as HTMLAnchorElement | null;
+      if (!a) return;
+      const url = new URL(a.href, location.href);
+      if (url.origin === location.origin && url.pathname !== location.pathname) router.prefetch(url.pathname + url.search);
+    }
+    document.addEventListener("pointerdown", onPointerDown, { capture: true, passive: true });
     document.addEventListener("click", onClick, true);
     window.addEventListener("popstate", onPopState);
     return () => {
+      document.removeEventListener("pointerdown", onPointerDown, true);
       document.removeEventListener("click", onClick, true);
       window.removeEventListener("popstate", onPopState);
     };
@@ -183,7 +195,7 @@ export function PageTransition() {
         { transform: "translateY(28px)" },
         { transform: "none" },
       ],
-      { duration: 760, easing: EASE_OUT },
+      { duration: 480, easing: EASE_OUT },
     );
     const h1 = main.querySelector("h1");
     h1?.animate(
@@ -191,7 +203,7 @@ export function PageTransition() {
         { opacity: 0, transform: "translateY(0.45em)" },
         { opacity: 1, transform: "none" },
       ],
-      { duration: 900, delay: 120, easing: EASE_OUT, fill: "backwards" },
+      { duration: 520, delay: 60, easing: EASE_OUT, fill: "backwards" },
     );
   }
 
