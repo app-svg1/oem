@@ -17,7 +17,8 @@ const barlow = Barlow({
 const barlowCondensed = Barlow_Condensed({
   variable: "--font-barlow-condensed",
   subsets: ["latin"],
-  weight: ["600", "700"],
+  // 800 is only used by the Swiss footer prototype's headline and statement; browsers fetch a weight only where it's used.
+  weight: ["600", "700", "800"],
   display: "swap",
 });
 

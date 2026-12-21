@@ -15,9 +15,10 @@ function scoreBasisLine(): string | null {
 }
 
 /**
- * Prototype footer in the Swiss International Style (owner's ask 2026-12-21), shown at /prototypes/swiss-footer.
- * Oversized BESTFOR.BOATS headline fitted edge to edge, a coral rule, then a strict four-column grid with hairlines:
- * the promise and site links; the departments split over two columns; a coral signup block; and the legal line.
+ * Prototype footer, Swiss poster layout in liquid glass (owner's reference 2026-12-21), shown at /prototypes/swiss-footer.
+ * A glass panel on a teal and coral glow: BESTFOR.BOATS fitted edge to edge, a glowing coral rule, then a four-column
+ * grid with hairlines: the promise ("and sourced." in coral) and site links; the departments over two cyan columns
+ * (no list numbers); a coral glass signup card; and a monospace legal line.
  * Not the site footer yet: Footer.tsx is unchanged until the owner picks this.
  */
 export function SwissFooter() {
@@ -28,21 +29,22 @@ export function SwissFooter() {
   const links = [...mainNav, listYourShop];
 
   return (
-    <footer className={styles.footer}>
-      <div className={styles.frame}>
-        <div className={styles.mast}>
-          <Link href="/" className={styles.wordmark}>
-            <span aria-hidden="true">
-              Bestfor<span className={styles.dot}>.</span>Boats
-            </span>
-            <span className="sr-only">{site.domain}, home</span>
-          </Link>
-        </div>
+    <footer className={styles.stage}>
+      <div className={styles.panel}>
+        <Link href="/" className={styles.wordmark}>
+          <span aria-hidden="true">
+            Bestfor<span className={styles.dot}>.</span>Boats
+          </span>
+          <span className="sr-only">{site.domain}, home</span>
+        </Link>
         <div className={styles.rule} aria-hidden="true" />
 
         <div className={styles.grid}>
           <div className={styles.col}>
-            <p className={styles.statement}>No paid rankings. Every score is dated and sourced.</p>
+            <p className={styles.statement}>
+              No paid rankings.
+              <br /> Every score is dated <span className={styles.statementAccent}>and sourced.</span>
+            </p>
             <nav aria-label="Footer">
               <ul className={styles.nav}>
                 {links.map((item) => (
@@ -55,14 +57,8 @@ export function SwissFooter() {
           </div>
 
           {columns.map((list, i) => (
-            <div key={i} className={`${styles.col} ${styles.colDept}`}>
-              {i === 0 ? (
-                <h2 className={styles.label}>Rankings by department</h2>
-              ) : (
-                <p className={`${styles.label} ${styles.labelSpacer}`} aria-hidden="true">
-                  Rankings by department
-                </p>
-              )}
+            <div key={i} className={styles.col}>
+              {i === 0 && <h2 className="sr-only">Rankings by department</h2>}
               <ul className={styles.depts}>
                 {list.map((d) => (
                   <li key={d.slug}>
@@ -73,10 +69,14 @@ export function SwissFooter() {
             </div>
           ))}
 
-          <div className={`${styles.col} ${styles.signup}`}>
-            <h2 className={styles.signupTitle}>New rankings by email</h2>
-            <p className={styles.signupNote}>One email when a ranking changes. No spam.</p>
-            <FooterSignup tone="swiss" />
+          <div className={styles.col}>
+            <div className={styles.signup}>
+              <div>
+                <h2 className={styles.signupTitle}>New rankings by email</h2>
+                <p className={styles.signupNote}>One email when a ranking changes. No spam.</p>
+              </div>
+              <FooterSignup tone="swiss" />
+            </div>
           </div>
         </div>
 
