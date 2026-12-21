@@ -107,7 +107,7 @@ src/components/
   ui/                      Shared components, import from "@/components/ui". Every one is shown at /components
   site/                    Nav (+ Nav.module.css: liquid glass pill on desktop, bottom dock on phones; links only, no dropdowns), PageTransition (content rise-in on navigation), Footer (+ Footer.module.css: Swiss poster layout in liquid glass), FooterSignup, BootStripe, Wordmark/Logo (logo-paths.ts is generated, don't hand-edit)
   home/                    BoatDiagram, BoatSilhouette, HeroVideo, ZoneIcon
-  rankings/                DepartmentDesigns (Harbor department tiles), FeaturedRail, RankingsSearch (+ RankingsAsk, the AI answer above ?q= results)
+  rankings/                DepartmentDesigns (Harbor department tiles), SplitRankings (split-screen prototype), FeaturedRail, RankingsSearch (+ RankingsAsk, the AI answer above ?q= results)
   search/                  AskAnswer (AI summary box + thinking animation), ask-fetch.ts (shared /api/ask fetch, prefetch on Search), ask-rule.ts (when a query gets an AI answer), samples for /components
   category-product/        CategoryHeader, CriteriaList, InstallBand, text helpers
   field-studies/           FieldStudiesFeed, MDX components, metadata helper
@@ -133,6 +133,7 @@ Every page is static, generated at build time. Dynamic routes set `dynamicParams
 | --- | --- | --- | --- |
 | `/` | `src/app/page.tsx` | home.json, boat-diagram.json, departments, categories, products | `design/index.html` |
 | `/rankings` | `src/app/rankings/page.tsx` | departments, categories, products, featured.json, problems.json | Departments as Harbor glass tiles (owner's pick 2026-12-19); no #1 band for now |
+| `/prototypes/split-rankings` | `src/app/prototypes/split-rankings/page.tsx` | departments, categories, products | Prototype (2026-12-21): split-screen Rankings hub, noindex, not in sitemap; `/rankings` keeps Harbor until the owner picks |
 | `/rankings/[department]` (×10) | `src/app/rankings/[department]/page.tsx` | departments, categories, products, pros | Own "Chapters" design (2026-12-17, `DepartmentChapters`); replaced `design/batteries-and-power.html` |
 | `/rankings/featured` | `src/app/rankings/featured/page.tsx` | featured.json, departments, categories, products | `design/featured-list.html` |
 | `/rankings/[department]/[category]` (×43) | `src/app/rankings/[department]/[category]/page.tsx` | department, category criteria, products, pros, field studies | none yet (milestone 7) |
@@ -206,6 +207,7 @@ Newest first. One or two lines per piece of work: what changed, where, and what'
 
 | Date (UTC) | Session | Work |
 | --- | --- | --- |
+| 2026-12-21 | Prototype split-screen Rankings page | Owner's brief: Rankings hub as an asymmetric split screen. Left 35%: sticky dark smoked-glass panel over teal-charcoal with coral and ocean-blue light on its edge, "RANKED." (coral period), the line, the hub search and a 01–10 quick-jump list (numbers asked for in this brief). Right 65%: `#F6F7F7` canvas with wave contours, departments as a 2-column grid of light frosted tiles (coral index, condensed title, categories line, one #1 cut-out, frosted round arrow top right). Hardware has no clean cut-out (its #1 photos are scenes), so it shows the photo in a frosted frame. `SplitRankings.tsx` + `.module.css`, page `/prototypes/split-rankings`. `/rankings` unchanged. Deployed to production. Open: owner's call. |
 | 2026-12-21 | Prototype Swiss poster footer | Owner: put the glass Swiss poster footer on the whole site. `SwissFooter` became `Footer.tsx` + `Footer.module.css` (old navy footer deleted), `FooterSignup` now has only the coral-card look, `/prototypes/swiss-footer` deleted, and the `body > footer` navy dock border in `globals.css` removed (the footer pads its own stage for the dock). Deployed to production. |
 | 2026-12-21 | Prototype Swiss poster footer | Owner sent a reference: the prototype footer is now a rounded liquid-glass panel on a dark stage with teal and coral glows; Barlow Condensed 800 headline (weight added in `layout.tsx`) with a glowing coral period and rule; statement in uppercase condensed with "and sourced." in coral; departments as cyan rows (no numbers, owner's rule); coral glass signup card with a frosted field and dark glass button; monospace legal line. Still only at `/prototypes/swiss-footer`. Deployed to production. |
 | 2026-12-21 | Prototype Swiss poster footer | Owner asked for a prototype footer in the Swiss International Style: oversized BESTFOR.BOATS headline fitted edge to edge (orange period), coral rule, four-column grid with hairlines (promise + site links; departments over two cyan columns; coral signup block with a black Sign up), small uppercase legal line. `SwissFooter.tsx` + `.module.css`, `FooterSignup` gets `tone="swiss"`. Live at `/prototypes/swiss-footer` only; `Footer.tsx` unchanged. Deployed to production. Open: owner's call on making it the site footer. |
