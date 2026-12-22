@@ -12,6 +12,7 @@ export { Breadcrumbs, type BreadcrumbItem, type BreadcrumbsProps } from "./Bread
 export { Button, buttonClasses, type ButtonProps, type ButtonSize, type ButtonVariant } from "./Button";
 export { Chip, ChipGroup, type ChipProps } from "./Chip";
 export { EmptyState, type EmptyStateProps } from "./EmptyState";
+export { FlowButton, type FlowButtonProps } from "./flow-button";
 export { FeaturedCard, FeaturedCards, type FeaturedCardProps } from "./FeaturedCard";
 export { IndexList, IndexRow, ListHeader, type IndexListProps, type IndexRowProps, type ListHeaderProps } from "./IndexRow";
 export { JsonLd } from "./JsonLd";

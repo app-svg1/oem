@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { Breadcrumbs, Button, PhotoPlaceholder, ScoreChip, testedScore } from "@/components/ui";
+import { Breadcrumbs, FlowButton, PhotoPlaceholder, ScoreChip, testedScore } from "@/components/ui";
 import type { Product } from "@/lib/types";
 import s from "./DepartmentChapters.module.css";
 import cutoutList from "./cutouts.json";
@@ -92,7 +92,7 @@ export function DepartmentChapters({ name, slug, description, categories, proLin
                 <div aria-hidden="true" className={`${dark ? s.waves : s.wavesInk} pointer-events-none absolute inset-0`} />
                 <Link
                   href={c.href}
-                  className={`${s.flip} page-container group relative grid w-full items-center gap-lg py-xl lg:min-h-[340px] lg:grid-cols-12 lg:gap-xl lg:py-2xl ${dark ? "text-paper" : "text-ink"}`}
+                  className={`${s.flip} page-container group group/flow relative grid w-full items-center gap-lg py-xl lg:min-h-[340px] lg:grid-cols-12 lg:gap-xl lg:py-2xl ${dark ? "text-paper" : "text-ink"}`}
                 >
                   <div className={`grid gap-3 lg:col-span-6 ${dark ? "" : "lg:order-2 lg:col-start-7"}`}>
                     <h3 className="font-headline text-[40px] leading-[0.92] font-bold tracking-[-0.5px] text-balance group-hover:underline group-hover:decoration-accent group-hover:underline-offset-8 lg:text-[64px] lg:tracking-[-1px]">
@@ -103,9 +103,12 @@ export function DepartmentChapters({ name, slug, description, categories, proLin
                         {c.description}
                       </p>
                     )}
-                    <span className={`pt-2 font-body text-[15px] font-semibold ${dark ? "text-accent" : "text-accent-ink"}`}>
-                      {pick ? "See the ranking →" : count > 0 ? "See the products →" : "See the criteria →"}
-                    </span>
+                    <FlowButton
+                      as="span"
+                      tone={dark ? "dark" : "light"}
+                      text={pick ? "See the ranking" : count > 0 ? "See the products" : "See the criteria"}
+                      className="mt-2 justify-self-start"
+                    />
                   </div>
 
                   {pick && score !== null ? (
@@ -151,9 +154,12 @@ export function DepartmentChapters({ name, slug, description, categories, proLin
             </h2>
             <p className={`font-body text-body-lg text-pretty tabular-nums ${endsDark ? "text-ink-muted" : "text-navy-muted"}`}>{proLine}</p>
           </div>
-          <Button href={`/find-a-pro?department=${slug}`} variant="accent" size="lg" className="self-start lg:self-auto">
-            Find a pro
-          </Button>
+          <FlowButton
+            href={`/find-a-pro?department=${slug}`}
+            tone={endsDark ? "light" : "dark"}
+            text="Find a pro"
+            className="self-start lg:self-auto"
+          />
         </div>
       </section>
     </>
