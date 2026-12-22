@@ -329,23 +329,29 @@
   }
 }
 
-/* ---- One card ---- */
+/* ---- One card ----
+ * Liquid glass, owner 2026-12-22 ("cards don't show the liquid glass outline", "Apple OS feel"): every card, themed or
+ * plain, gets a gradient glass rim (.rim: bright at the top-left, clear down the sides, a soft return at the foot), a
+ * top sheen, and a spring lift on hover with a deeper shadow. On pointer devices a soft light follows the pointer
+ * across the card and its rim (--mx/--my, set by one throttled handler on the list). No backdrop-filter (speed rule). */
 .card {
+  --ease: cubic-bezier(0.32, 0.72, 0, 1);
+  --lift: 0 14px 32px -14px rgb(0 0 0 / 0.55);
+  --lift-hover: 0 28px 48px -18px rgb(0 0 0 / 0.7), 0 6px 14px -6px rgb(0 0 0 / 0.35);
   position: relative;
   border-radius: 16px;
   overflow: hidden;
+  isolation: isolate;
   padding: 14px 12px 12px;
-  transition: transform 140ms cubic-bezier(0.2, 0, 0, 1);
+  transition:
+    transform 520ms var(--ease),
+    box-shadow 520ms var(--ease),
+    --glow 400ms var(--ease);
 }
 @media (min-width: 1024px) {
   .card {
     border-radius: 24px;
     padding: 16px var(--card-px);
-  }
-}
-@media (hover: hover) {
-  .card:hover {
-    transform: translateY(-2px);
   }
 }
 /* Makers without a theme: matte charcoal tinted glass with faint compass arcs (the reference's plain cards). */
@@ -355,31 +361,98 @@
   background-image:
     repeating-radial-gradient(circle at 74% 52%, transparent 0, transparent 24px, rgb(248 253 255 / 0.05) 25px, transparent 26px),
     linear-gradient(145deg, rgb(46 58 68 / 0.9) 0%, rgb(26 35 42 / 0.96) 100%);
-  border: 1px solid rgb(248 253 255 / 0.16);
-  box-shadow:
-    inset 0 1px 0 rgb(255 255 255 / 0.18),
-    0 14px 32px -14px rgb(0 0 0 / 0.55);
+  box-shadow: var(--lift);
 }
-/* Themed cards: a hairline rim and a drop shadow so they sit in the glass vessel. Their fill stays the maker's. */
+/* Themed cards keep the maker's fill and its accent foot. */
 .themed {
-  border: 1px solid rgb(248 253 255 / 0.16);
   box-shadow:
-    inset 0 1px 0 rgb(255 255 255 / 0.18),
     inset 0 -2px 0 var(--brand-accent),
-    0 14px 32px -14px rgb(0 0 0 / 0.55);
+    var(--lift);
 }
-/* The glossy top sheen on every card (liquid glass). */
+@media (hover: hover) {
+  .card:hover {
+    transform: translateY(-4px);
+  }
+  .plain:hover {
+    box-shadow: var(--lift-hover);
+  }
+  .themed:hover {
+    box-shadow:
+      inset 0 -2px 0 var(--brand-accent),
+      var(--lift-hover);
+  }
+}
+.card:active {
+  transform: translateY(-1px) scale(0.995);
+  transition-duration: 160ms;
+}
+/* The glossy top sheen on every card, plus the pointer light. */
 .card::after {
   content: "";
   position: absolute;
   inset: 0;
   z-index: 1;
   pointer-events: none;
-  background: linear-gradient(165deg, rgb(255 255 255 / 0.2) 0%, rgb(255 255 255 / 0.03) 38%, transparent 64%);
+  background:
+    radial-gradient(420px circle at var(--mx, 50%) var(--my, -40%), rgb(255 255 255 / var(--glow, 0)), transparent 60%),
+    linear-gradient(165deg, rgb(255 255 255 / 0.2) 0%, rgb(255 255 255 / 0.03) 38%, transparent 64%);
+}
+/* The liquid glass rim: a 1px gradient border drawn with a mask, so it follows the rounded corners exactly. */
+.rim {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  pointer-events: none;
+  border-radius: inherit;
+  padding: 1px;
+  background:
+    radial-gradient(260px circle at var(--mx, 50%) var(--my, -40%), rgb(255 255 255 / calc(var(--glow, 0) * 6)), transparent 70%),
+    linear-gradient(
+      155deg,
+      rgb(255 255 255 / 0.62) 0%,
+      rgb(255 255 255 / 0.16) 22%,
+      rgb(255 255 255 / 0.05) 50%,
+      rgb(255 255 255 / 0.12) 78%,
+      rgb(255 255 255 / 0.34) 100%
+    );
+  -webkit-mask:
+    linear-gradient(#000 0 0) content-box,
+    linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask:
+    linear-gradient(#000 0 0) content-box exclude,
+    linear-gradient(#000 0 0);
+  opacity: 0.85;
+  transition: opacity 520ms var(--ease);
+}
+/* A second, inner rim: the thin bright line just inside the glass edge. */
+.rim::after {
+  content: "";
+  position: absolute;
+  inset: 1px;
+  border-radius: inherit;
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.22);
+}
+@media (hover: hover) {
+  .card:hover {
+    --glow: 0.07;
+  }
+  .card:hover .rim {
+    opacity: 1;
+  }
+}
+@property --glow {
+  syntax: "<number>";
+  inherits: true;
+  initial-value: 0;
 }
 /* The top score: a coral specular rim, as in the reference. */
-.top {
-  border: 1.5px solid rgb(255 122 69 / 0.85);
+.top .rim {
+  padding: 1.5px;
+  opacity: 1;
+  background:
+    radial-gradient(260px circle at var(--mx, 50%) var(--my, -40%), rgb(255 200 170 / calc(var(--glow, 0) * 8)), transparent 70%),
+    linear-gradient(155deg, #ffb48f 0%, rgb(255 122 69 / 0.9) 30%, rgb(255 122 69 / 0.55) 60%, #ff9a6e 100%);
 }
 @media (min-width: 1024px) {
   .top {
@@ -521,10 +594,6 @@
     inset: -24px calc(-1 * var(--card-px));
   }
 }
-.card:hover .name {
-  text-decoration: underline;
-  text-underline-offset: 3px;
-}
 .name:focus-visible {
   outline: none;
 }
@@ -629,6 +698,7 @@
   color: #0e1d21;
   background: var(--coral);
 }
+/* The breakdown button: a small glass circle; open, it fills coral and the chevron turns with a little spring. */
 .toggle {
   grid-column: 5;
   grid-row: 2;
@@ -641,9 +711,15 @@
   height: 44px;
   border-radius: 999px;
   color: var(--color-ink);
-  background: color-mix(in srgb, var(--color-ink) 10%, transparent);
-  border: 1px solid color-mix(in srgb, var(--color-ink) 25%, transparent);
-  transition: background-color 140ms cubic-bezier(0.2, 0, 0, 1), color 140ms cubic-bezier(0.2, 0, 0, 1);
+  background: linear-gradient(180deg, color-mix(in srgb, var(--color-ink) 16%, transparent), color-mix(in srgb, var(--color-ink) 6%, transparent));
+  box-shadow:
+    inset 0 0 0 1px color-mix(in srgb, var(--color-ink) 24%, transparent),
+    inset 0 1px 0 rgb(255 255 255 / 0.25),
+    0 4px 10px -4px rgb(0 0 0 / 0.4);
+  transition:
+    background 320ms cubic-bezier(0.32, 0.72, 0, 1),
+    color 320ms cubic-bezier(0.32, 0.72, 0, 1),
+    transform 320ms cubic-bezier(0.32, 0.72, 0, 1);
 }
 @media (min-width: 1024px) {
   .toggle {
@@ -653,14 +729,23 @@
     height: 40px;
   }
 }
-.toggle:hover {
-  color: var(--color-paper);
-  background: var(--color-ink);
+@media (hover: hover) {
+  .toggle:hover {
+    background: linear-gradient(180deg, color-mix(in srgb, var(--color-ink) 26%, transparent), color-mix(in srgb, var(--color-ink) 12%, transparent));
+    transform: scale(1.06);
+  }
+}
+.toggle:active {
+  transform: scale(0.92);
+}
+.toggle[aria-expanded="true"] {
+  color: #0e1d21;
+  background: linear-gradient(180deg, #ff9a6e, var(--coral));
 }
 .toggle svg {
   width: 18px;
   height: 18px;
-  transition: transform 200ms cubic-bezier(0.2, 0, 0, 1);
+  transition: transform 560ms cubic-bezier(0.34, 1.4, 0.5, 1);
 }
 .toggle[aria-expanded="true"] svg {
   transform: rotate(180deg);
@@ -669,57 +754,185 @@
   outline: 2px solid var(--coral);
   outline-offset: 2px;
 }
-.breakdown {
+
+/* The breakdown drawer (owner 2026-12-22: smooth, Apple-like). Always in the page; it opens by animating its grid row
+ * from 0fr to 1fr, which every current browser (Safari included) can do, and is inert while shut. */
+.drawer {
   position: relative;
   z-index: 4;
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 12px 16px;
-  margin: 16px 0 0;
-  padding: 16px 0 2px;
-  border-top: 1px solid color-mix(in srgb, var(--color-ink) 15%, transparent);
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 520ms cubic-bezier(0.32, 0.72, 0, 1);
+}
+.drawer[data-open] {
+  grid-template-rows: 1fr;
+}
+.drawerInner {
+  min-height: 0;
+  overflow: hidden;
+}
+/* The tray: a recessed glass well inside the card. */
+.tray {
+  margin-top: 14px;
+  padding: 14px;
+  border-radius: 14px;
+  background: linear-gradient(180deg, rgb(0 0 0 / 0.26), rgb(0 0 0 / 0.14));
+  box-shadow:
+    inset 0 0 0 1px rgb(255 255 255 / 0.1),
+    inset 0 1px 2px rgb(0 0 0 / 0.3),
+    0 1px 0 rgb(255 255 255 / 0.08);
+  opacity: 0;
+  transform: translateY(-8px) scale(0.985);
+  transform-origin: top center;
+  transition:
+    opacity 260ms ease,
+    transform 520ms cubic-bezier(0.32, 0.72, 0, 1);
+}
+[data-band="light"] .tray {
+  background: linear-gradient(180deg, rgb(255 255 255 / 0.5), rgb(255 255 255 / 0.32));
+  box-shadow:
+    inset 0 0 0 1px rgb(0 0 0 / 0.08),
+    inset 0 1px 2px rgb(0 0 0 / 0.06);
+}
+.drawer[data-open] .tray {
+  opacity: 1;
+  transform: none;
+  transition-delay: 60ms;
+}
+@media (min-width: 1024px) {
+  .tray {
+    margin-top: 18px;
+    padding: 18px 20px;
+    border-radius: 18px;
+  }
+}
+.breakdown {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 12px;
+  margin: 0;
+  padding: 0;
   list-style: none;
 }
-@media (min-width: 768px) {
+@media (min-width: 640px) {
   .breakdown {
-    grid-template-columns: repeat(auto-fit, minmax(128px, 1fr));
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px 28px;
+  }
+}
+@media (min-width: 1024px) {
+  .breakdown {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
 .breakdown li {
-  display: flex;
-  flex-direction: column;
-  gap: 2px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: baseline;
+  gap: 6px 12px;
+  opacity: 0;
+  transform: translateY(6px);
+  transition:
+    opacity 300ms ease,
+    transform 480ms cubic-bezier(0.32, 0.72, 0, 1);
+}
+.drawer[data-open] .breakdown li {
+  opacity: 1;
+  transform: none;
+  transition-delay: calc(90ms + var(--i, 0) * 35ms);
 }
 .breakdown .crit {
-  font-family: var(--poster-mono), ui-monospace, monospace;
-  font-size: 12px;
+  font-size: 13px;
   line-height: 1.3;
-  letter-spacing: 0.02em;
-  color: var(--color-ink-muted);
+  font-weight: 600;
+  color: var(--color-ink);
+  min-width: 0;
 }
 .breakdown .pts {
-  font-size: 14px;
-  font-weight: 600;
+  font-size: 13px;
+  font-weight: 700;
   font-variant-numeric: tabular-nums;
   color: var(--color-ink);
+  white-space: nowrap;
 }
 .breakdown .ptsWeight {
+  font-family: var(--poster-mono), ui-monospace, monospace;
+  font-size: 11px;
   font-weight: 400;
   color: var(--color-ink-muted);
 }
-.more {
+/* A mini bar per criterion: its points out of 10. */
+.mini {
   grid-column: 1 / -1;
-  padding-top: 4px;
+  height: 4px;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--color-ink) 14%, transparent);
+  overflow: hidden;
+}
+.mini > i {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: var(--color-ink);
+  transform-origin: left center;
+  transform: scaleX(0);
+  transition: transform 700ms cubic-bezier(0.32, 0.72, 0, 1);
+}
+.top .mini > i {
+  background: var(--coral);
+}
+.drawer[data-open] .mini > i {
+  transform: scaleX(var(--w, 0));
+  transition-delay: calc(140ms + var(--i, 0) * 35ms);
+}
+.more {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid color-mix(in srgb, var(--color-ink) 12%, transparent);
 }
 .more a {
   display: inline-flex;
   align-items: center;
-  min-height: 44px;
-  font-size: 14px;
+  gap: 8px;
+  min-height: 40px;
+  padding: 0 8px 0 16px;
+  border-radius: 999px;
+  font-size: 13px;
   font-weight: 600;
   color: var(--color-ink);
-  text-decoration: underline;
-  text-underline-offset: 3px;
+  background: color-mix(in srgb, var(--color-ink) 9%, transparent);
+  box-shadow:
+    inset 0 0 0 1px color-mix(in srgb, var(--color-ink) 18%, transparent),
+    inset 0 1px 0 rgb(255 255 255 / 0.18);
+  transition: background 320ms cubic-bezier(0.32, 0.72, 0, 1);
+}
+.more a > span {
+  display: grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 999px;
+  color: #0e1d21;
+  background: var(--coral);
+  transition: transform 420ms cubic-bezier(0.34, 1.4, 0.5, 1);
+}
+.more a svg {
+  width: 14px;
+  height: 14px;
+}
+@media (hover: hover) {
+  .more a:hover {
+    background: color-mix(in srgb, var(--color-ink) 16%, transparent);
+  }
+  .more a:hover > span {
+    transform: translateX(3px);
+  }
+}
+.more a:focus-visible {
+  outline: 2px solid var(--coral);
+  outline-offset: 2px;
 }
 
 /* Filtered out by the Ask bar, shown on request. */
@@ -806,7 +1019,7 @@
 }
 /* An open points rule takes the whole row on phones and tablets, so the text has room. */
 @media (max-width: 1023px) {
-  .spec:has(.ruleFold[open]) {
+  .spec:has(.ruleFold[data-open]) {
     grid-column: 1 / -1;
   }
 }
@@ -852,42 +1065,53 @@
   border-radius: 999px;
   background: var(--coral);
 }
-/* "Points rule": a quiet glass disclosure row with a turning chevron (owner 2026-12-21: Apple-like, one line). */
+/* "Points rule" (RuleFold.tsx): a quiet glass row with a chevron in a small circle that turns coral and flips with a
+ * little spring. Phones and tablets open it in place (grid row 0fr -> 1fr, smooth in Safari too); desktop floats it
+ * as a glass popover under the row. One Apple curve throughout. */
 .ruleFold {
+  --ease: cubic-bezier(0.32, 0.72, 0, 1);
+  position: relative;
   margin-top: 12px;
   border-radius: 14px;
   background: rgb(255 255 255 / 0.05);
   box-shadow:
     inset 0 0 0 1px rgb(248 253 255 / 0.12),
     inset 0 1px 0 rgb(255 255 255 / 0.1);
-  transition: background-color 200ms cubic-bezier(0.2, 0, 0, 1);
-  interpolate-size: allow-keywords;
+  transition:
+    background-color 320ms var(--ease),
+    box-shadow 320ms var(--ease);
 }
-.ruleFold:hover,
-.ruleFold[open] {
+@media (hover: hover) {
+  .ruleFold:hover {
+    background: rgb(255 255 255 / 0.08);
+  }
+}
+.ruleFold[data-open] {
   background: rgb(255 255 255 / 0.08);
+  box-shadow:
+    inset 0 0 0 1px rgb(255 122 69 / 0.4),
+    inset 0 1px 0 rgb(255 255 255 / 0.12);
 }
 .ruleBtn {
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 8px;
+  width: 100%;
   min-height: 44px;
   padding: 0 8px 0 14px;
   border-radius: 14px;
   cursor: pointer;
-  list-style: none;
   font-size: 13px;
   line-height: 1.2;
   font-weight: 600;
   letter-spacing: -0.005em;
   white-space: nowrap;
+  text-align: left;
   color: var(--on-surface);
   -webkit-user-select: none;
   user-select: none;
-}
-.ruleBtn::-webkit-details-marker {
-  display: none;
+  -webkit-tap-highlight-color: transparent;
 }
 .ruleBtn:focus-visible {
   outline: 2px solid var(--coral);
@@ -902,41 +1126,60 @@
   border-radius: 999px;
   color: var(--variant);
   background: rgb(255 255 255 / 0.08);
-  transition: transform 280ms cubic-bezier(0.2, 0, 0, 1), color 200ms ease, background-color 200ms ease;
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.12);
+  transition:
+    color 320ms var(--ease),
+    background-color 320ms var(--ease),
+    transform 320ms var(--ease);
 }
 .chev svg {
   width: 14px;
   height: 14px;
+  transition: transform 560ms cubic-bezier(0.34, 1.4, 0.5, 1);
 }
-.ruleFold:hover .chev {
-  color: var(--on-surface);
+@media (hover: hover) {
+  .ruleFold:hover .chev {
+    color: var(--on-surface);
+  }
 }
-.ruleFold[open] .chev {
-  transform: rotate(180deg);
+.ruleBtn:active .chev {
+  transform: scale(0.88);
+}
+.ruleFold[data-open] .chev {
   color: #0e1d21;
   background: var(--coral);
 }
-/* Smooth open where the browser can animate details (Chrome; Safari opens at once). */
-.ruleFold::details-content {
-  block-size: 0;
-  overflow: hidden;
-  opacity: 0;
-  transition:
-    block-size 320ms cubic-bezier(0.2, 0, 0, 1),
-    opacity 240ms ease,
-    content-visibility 320ms allow-discrete;
+.ruleFold[data-open] .chev svg {
+  transform: rotate(180deg);
 }
-.ruleFold[open]::details-content {
-  block-size: auto;
-  opacity: 1;
+.ruleDrawer {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 480ms var(--ease);
+}
+.ruleFold[data-open] .ruleDrawer {
+  grid-template-rows: 1fr;
+}
+.ruleInner {
+  min-height: 0;
+  overflow: hidden;
 }
 .ruleBody {
   display: grid;
   gap: 12px;
-  padding: 4px 14px 14px;
-  border-top: 1px solid rgb(248 253 255 / 0.08);
-  margin: 0 0;
-  padding-top: 12px;
+  margin: 0 14px;
+  padding: 12px 0 14px;
+  border-top: 1px solid rgb(248 253 255 / 0.1);
+  opacity: 0;
+  transform: translateY(-6px);
+  transition:
+    opacity 240ms ease,
+    transform 480ms var(--ease);
+}
+.ruleFold[data-open] .ruleBody {
+  opacity: 1;
+  transform: none;
+  transition-delay: 60ms;
 }
 .ruleBody p {
   margin: 0;
@@ -945,50 +1188,59 @@
   color: var(--variant);
   text-wrap: pretty;
 }
-/* Desktop: the rule opens as a glass popover under its button instead of stretching a narrow card. */
+/* Desktop: the rule floats as a glass popover under its row instead of stretching a narrow card. */
 @media (min-width: 1024px) {
   .spec {
     position: relative;
   }
-  .spec:has(.ruleFold[open]) {
+  .spec:has(.ruleFold[data-open]) {
     z-index: 30;
   }
-  .ruleFold {
-    position: relative;
-  }
-  .ruleFold::details-content {
-    block-size: auto;
-    overflow: visible;
-    opacity: 1;
-    transition: none;
-  }
-  .ruleBody {
+  .ruleDrawer {
     position: absolute;
-    top: calc(100% + 8px);
+    top: calc(100% + 10px);
     left: 0;
     z-index: 30;
     width: 340px;
-    padding: 16px 18px 18px;
-    border-top: 0;
+    grid-template-rows: 1fr;
     border-radius: 18px;
-    background: linear-gradient(160deg, rgb(36 54 60), rgb(16 31 36));
+    background:
+      radial-gradient(120% 80% at 0% 0%, rgb(255 255 255 / 0.09), transparent 60%),
+      linear-gradient(160deg, rgb(38 56 62), rgb(16 31 36));
     box-shadow:
       inset 0 0 0 1px rgb(248 253 255 / 0.16),
-      inset 0 1px 0 rgb(255 255 255 / 0.14),
-      0 24px 48px -16px rgb(0 0 0 / 0.7);
+      inset 0 1px 0 rgb(255 255 255 / 0.16),
+      0 30px 60px -18px rgb(0 0 0 / 0.75),
+      0 8px 18px -8px rgb(0 0 0 / 0.4);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-6px) scale(0.97);
+    transform-origin: top left;
+    transition:
+      opacity 200ms ease,
+      transform 380ms var(--ease),
+      visibility 0s linear 380ms;
+  }
+  .ruleFold[data-open] .ruleDrawer {
+    opacity: 1;
+    visibility: visible;
+    transform: none;
     transition:
       opacity 220ms ease,
-      transform 260ms cubic-bezier(0.2, 0, 0, 1);
+      transform 420ms var(--ease),
+      visibility 0s;
   }
-  @starting-style {
-    .ruleFold[open] .ruleBody {
-      opacity: 0;
-      transform: translateY(-6px) scale(0.98);
-    }
-  }
-  .spec:nth-last-child(-n + 3) .ruleBody {
+  .spec:nth-last-child(-n + 3) .ruleDrawer {
     left: auto;
     right: 0;
+    transform-origin: top right;
+  }
+  .ruleBody {
+    margin: 0;
+    padding: 16px 18px 18px;
+    border-top: 0;
+    opacity: 1;
+    transform: none;
   }
 }
 .ruleLabel {
@@ -1039,12 +1291,20 @@
 
 @media (prefers-reduced-motion: reduce) {
   .card,
+  .rim,
   .toggle,
   .toggle svg,
+  .drawer,
+  .tray,
+  .breakdown li,
+  .mini > i,
+  .more a > span,
   .chev,
+  .chev svg,
   .ruleFold,
-  .ruleFold::details-content {
-    transition: none;
+  .ruleDrawer,
+  .ruleBody {
+    transition: none !important;
   }
 }
 .panel :global(.text-paper) {

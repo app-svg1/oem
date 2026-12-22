@@ -1,12 +1,13 @@
 import type { CSSProperties } from "react";
 import type { Criterion } from "@/lib/types";
 import s from "./CategoryPoster.module.css";
+import { RuleFold } from "./RuleFold";
 
 /**
  * "How we rank" as the owner's "Dark Poster" bento strip (2026-12-21): one dark frosted card per criterion with its
  * weight in big coral figures, its name, a coral bar (full width = the heaviest criterion) and a "+ Points rule" fold
  * that opens the rule, then how it is measured. Everything comes from the category in content/categories.json.
- * No JavaScript: native details/summary.
+ * The fold is a small client component (RuleFold) so it opens smoothly in Safari too.
  */
 export function CriteriaBento({ criteria, label }: { criteria: Criterion[]; label: string }) {
   const max = Math.max(...criteria.map((c) => (Number.isFinite(c.weight) ? c.weight : 0)), 1);
@@ -28,31 +29,8 @@ export function CriteriaBento({ criteria, label }: { criteria: Criterion[]; labe
               <div aria-hidden="true" className={s.weightBar}>
                 {weight !== null && <i style={{ width: `${(weight / max) * 100}%` }} />}
               </div>
-              {/* Apple-style disclosure (owner 2026-12-21): one quiet glass row, a chevron that turns, a smooth open. */}
-              <details className={s.ruleFold}>
-                <summary className={s.ruleBtn}>
-                  <span>
-                    Points rule<span className="sr-only"> for {c.name}</span>
-                  </span>
-                  <span aria-hidden="true" className={s.chev}>
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round">
-                      <path d="m6 9 6 6 6-6" />
-                    </svg>
-                  </span>
-                </summary>
-                <div className={s.ruleBody}>
-                  {c.rule && (
-                    <p>
-                      <span className={s.ruleLabel}>Points</span>
-                      {c.rule}
-                    </p>
-                  )}
-                  <p>
-                    <span className={s.ruleLabel}>How it&rsquo;s measured</span>
-                    {c.description}
-                  </p>
-                </div>
-              </details>
+              {/* Apple-style disclosure (owner 2026-12-21/22): one quiet glass row, a chevron that turns, a smooth open. */}
+              <RuleFold name={c.name} rule={c.rule} description={c.description} />
             </div>
           </li>
         );

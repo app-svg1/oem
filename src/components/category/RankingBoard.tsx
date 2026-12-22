@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import type { CSSProperties } from "react";
+import type { CSSProperties, PointerEvent as ReactPointerEvent } from "react";
 import { useMemo, useRef, useState } from "react";
 import { flushSync } from "react-dom";
 import { Photo } from "@/components/ui";
@@ -55,6 +55,7 @@ export function RankingBoard({
 }: RankingBoardProps) {
   /** Cards whose per-criterion breakdown is open. */
   const [open, setOpen] = useState<Set<string>>(() => new Set());
+  const pointerFrame = useRef(0);
   const [query, setQuery] = useState("");
   const [ai, setAi] = useState<SmartState>({ status: "idle" });
   const [aiAnswer, setAiAnswer] = useState<{
@@ -278,7 +279,7 @@ export function RankingBoard({
         )}
 
         {shown.length > 0 && (
-          <ol aria-label={label} className={s.list}>
+          <ol aria-label={label} className={s.list} onPointerMove={followPointer} onPointerLeave={followPointer}>
             {shown.map((p) => row(p))}
           </ol>
         )}
@@ -315,6 +316,22 @@ export function RankingBoard({
     </>
   );
 
+  /** A soft light that follows the pointer across the card under it (mouse and pen only; one update a frame). */
+  function followPointer(e: ReactPointerEvent<HTMLOListElement>) {
+    if (e.pointerType === "touch") return;
+    const card = (e.target as HTMLElement).closest<HTMLElement>(`.${s.card}`);
+    const x = e.clientX;
+    const y = e.clientY;
+    if (pointerFrame.current) cancelAnimationFrame(pointerFrame.current);
+    pointerFrame.current = requestAnimationFrame(() => {
+      pointerFrame.current = 0;
+      if (!card || e.type === "pointerleave") return;
+      const r = card.getBoundingClientRect();
+      card.style.setProperty("--mx", `${x - r.left}px`);
+      card.style.setProperty("--my", `${y - r.top}px`);
+    });
+  }
+
   function row(p: RankItem) {
     const i = list.indexOf(p);
     const v = values[i];
@@ -341,6 +358,7 @@ export function RankingBoard({
         data-near-orange={p.card?.nearOrange ? "" : undefined}
         data-logo={p.card?.logoMode}
       >
+        <span aria-hidden="true" className={s.rim} />
         <div className={s.row}>
           <span
             className={cx(
@@ -457,21 +475,36 @@ export function RankingBoard({
           </button>
         </div>
 
-        {isOpen && (
-          <ul id={panelId} className={s.breakdown} aria-label={`${p.name}: points per criterion`}>
-            {criteria.map((c, ci) => (
-              <li key={c.name}>
-                <span className={s.crit}>{c.name}</span>
-                <span className={s.pts}>
-                  {p.pts[ci]} / 10 <span className={s.ptsWeight}>· {c.weight}%</span>
-                </span>
-              </li>
-            ))}
-            <li className={s.more}>
-              <Link href={`/products/${p.slug}`}>See the facts behind each score</Link>
-            </li>
-          </ul>
-        )}
+        {/* The breakdown drawer: always in the page, eased open (grid row 0fr -> 1fr), inert while shut. */}
+        <div id={panelId} className={s.drawer} data-open={isOpen ? "" : undefined} inert={!isOpen}>
+          <div className={s.drawerInner}>
+            <div className={s.tray}>
+              <ul className={s.breakdown} aria-label={`${p.name}: points per criterion`}>
+                {criteria.map((c, ci) => (
+                  <li key={c.name} style={{ "--i": ci } as CSSProperties}>
+                    <span className={s.crit}>{c.name}</span>
+                    <span className={s.pts}>
+                      {p.pts[ci]}/10 <span className={s.ptsWeight}>· {c.weight}%</span>
+                    </span>
+                    <span aria-hidden="true" className={s.mini}>
+                      <i style={{ "--w": (p.pts[ci] ?? 0) / 10 } as CSSProperties} />
+                    </span>
+                  </li>
+                ))}
+              </ul>
+              <div className={s.more}>
+                <Link href={`/products/${p.slug}`}>
+                  See the facts behind each score
+                  <span aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round">
+                      <path d="M5 12h14M13 6l6 6-6 6" />
+                    </svg>
+                  </span>
+                </Link>
+              </div>
+            </div>
+          </div>
+        </div>
       </li>
     );
   }
