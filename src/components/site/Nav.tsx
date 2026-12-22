@@ -7,7 +7,6 @@ import { useEffect, useRef, useState, type ReactNode, type RefObject } from "rea
 import { cx } from "@/components/ui/cx";
 import { mainNav } from "@/lib/site";
 import s from "./Nav.module.css";
-import { NavContour } from "./NavContour";
 import { Logo } from "./Wordmark";
 
 type Tone = "light" | "dark";
@@ -214,9 +213,18 @@ function InlineLinks({ pathname, tone }: { pathname: string; tone: Tone }) {
       {mainNav.map((item) => {
         const active = isActive(pathname, item.href);
         const color = active ? "" : tone === "dark" ? "text-white/80 hover:text-white" : "text-ink-muted hover:text-ink";
+        const underline = (
+          <span
+            aria-hidden="true"
+            className={cx("absolute inset-x-0 -bottom-[3px] h-[2px] origin-left bg-accent transition-transform", active ? "scale-x-100" : "scale-x-0")}
+          />
+        );
         return (
           <Link key={item.href} href={item.href} aria-current={active ? "page" : undefined} className={cx("flex h-11 items-center px-xs", navType, color)}>
-            <span className="relative">{item.label}</span>
+            <span className="relative">
+              {item.label}
+              {underline}
+            </span>
           </Link>
         );
       })}
@@ -295,8 +303,6 @@ export function Nav() {
   const pillRef = useRef<HTMLDivElement>(null);
   const dockRef = useRef<HTMLDivElement>(null);
   const logoRef = useRef<HTMLAnchorElement>(null);
-  const pillLinksRef = useRef<HTMLElement>(null);
-  const dockLinksRef = useRef<HTMLElement>(null);
   const [wide, setWide] = useState(true);
   useEffect(() => {
     const mq = window.matchMedia("(min-width: 1024px)");
@@ -336,13 +342,12 @@ export function Nav() {
       {/* ---------- Desktop: liquid glass pill ---------- */}
       <header className="pointer-events-none fixed inset-x-0 top-0 z-50 hidden px-md pt-md lg:block">
         <div ref={pillRef} data-tone={pill.tone} style={tint(pill.tint)} className={cx(s.liquid, "pointer-events-auto mx-auto max-w-[920px] rounded-full")}>
-          <NavContour host={pillLinksRef} pathname={pathname} />
           <div className="relative z-[2] flex h-14 items-center gap-md pr-md pl-lg">
             <Link href="/" className="flex shrink-0 items-center">
               <Logo className="block h-[22px] w-auto" />
               <span className="sr-only">bestfor.boats, home</span>
             </Link>
-            <nav ref={pillLinksRef} aria-label="Primary" className="ml-auto flex items-center gap-md">
+            <nav aria-label="Primary" className="ml-auto flex items-center gap-md">
               <InlineLinks pathname={pathname} tone={pill.tone} />
             </nav>
           </div>
@@ -364,8 +369,7 @@ export function Nav() {
           element touching the bottom edge into its toolbar area (a white band); this way the page shows there instead. */}
       <div className="pointer-events-none fixed inset-x-3 bottom-[max(12px,env(safe-area-inset-bottom))] z-50 *:pointer-events-auto lg:hidden">
         <div ref={dockRef} data-tone={dock.tone} style={tint(dock.tint)} className={cx(s.liquid, s.dock, "mx-auto max-w-[480px] rounded-[30px]")}>
-          <NavContour host={dockLinksRef} pathname={pathname} inset={5} lift={4} fit="content" />
-          <nav ref={dockLinksRef} aria-label="Primary" className="relative z-[2] grid h-[66px] grid-cols-5 items-center gap-[2px] p-[5px]">
+          <nav aria-label="Primary" className="relative z-[2] grid h-[66px] grid-cols-5 items-center gap-[2px] p-[5px]">
             {[...mainNav.slice(0, 2), null, ...mainNav.slice(2)].map((item) => {
               if (!item)
                 return (
