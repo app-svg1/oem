@@ -15,6 +15,7 @@ import styles from "./PageTransition.module.css";
  * - Clicks are caught in the capture phase, so Next's <Link> sees `defaultPrevented` and leaves the navigation to us
  *   (we prefetch at once and `router.push` when the curtain is down).
  * - Back/forward drops the curtain at once (the address has already changed) and then lifts it as usual.
+ *   A link with `data-transition-hold="<ms>"` (max 300) waits that long before sinking (FlowButton on phones).
  *   Programmatic pushes and search forms skip the curtain and only get the slide on arrival.
  * - No opacity or blur on #main: fading the whole page flashed the white body and lagged on phones.
  * - Never on the first load (the page's largest element must not start invisible) and off for reduced motion.
@@ -94,6 +95,10 @@ export function PageTransition() {
 
       e.preventDefault();
       const href = url.pathname + url.search + url.hash;
+      // A link may ask for a short beat before the page sinks (FlowButton on phones: its tap fill needs ~200 ms
+      // to read before the page moves). Capped so nothing can stall a navigation.
+      const holdAttr = ((e.target as Element | null)?.closest?.("a[href]") as HTMLElement | null)?.dataset.transitionHold;
+      const hold = Math.min(Math.max(Number(holdAttr) || 0, 0), 300);
       router.prefetch(href);
       phase.current = "leaving";
       document.documentElement.dataset.bfbLeaving = "";
@@ -105,6 +110,7 @@ export function PageTransition() {
         el.style.transformOrigin = `${cx - r.left}px ${cy - r.top}px`;
         return el.animate([{ transform: "none" }, { transform: "scale(0.965)" }], {
           duration: SINK_MS,
+          delay: hold,
           easing: EASE_OUT,
           fill: "forwards",
         });
@@ -114,7 +120,7 @@ export function PageTransition() {
           { opacity: 0, inset: "0px", borderRadius: "0px" },
           { opacity: 1, inset: "1.75vh 1.75vw", borderRadius: "22px" },
         ],
-        { duration: SINK_MS, easing: EASE_OUT, fill: "forwards" },
+        { duration: SINK_MS, delay: hold, easing: EASE_OUT, fill: "forwards" },
       );
 
       const wipe = curtain.animate(
@@ -122,7 +128,7 @@ export function PageTransition() {
           { clipPath: "inset(100% 0 0 0)", visibility: "visible" },
           { clipPath: "inset(0% 0 0 0)", visibility: "visible" },
         ],
-        { duration: WIPE_MS, delay: WIPE_DELAY_MS, easing: EASE_IN_OUT, fill: "forwards" },
+        { duration: WIPE_MS, delay: WIPE_DELAY_MS + hold, easing: EASE_IN_OUT, fill: "forwards" },
       );
       wipe.finished
         .then(() => {
