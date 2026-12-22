@@ -22,7 +22,7 @@ export type SpecRowsProps = {
 export function SpecRows({ specs, models, specsCheckedOn, sources, makerUrl }: SpecRowsProps) {
   const site = makerUrl?.replace(/^https?:\/\/(www\.)?/, "").replace(/\/.*$/, "");
   return (
-    <section aria-labelledby="specs-title" className="pp-glass p-lg md:p-xl">
+    <section id="specs" aria-labelledby="specs-title" className="pp-glass scroll-mt-[96px] p-lg md:p-xl lg:scroll-mt-[104px]">
       <PanelHead
         id="specs-title"
         title={specsCheckedOn ? "Verified specs" : "Specs"}
