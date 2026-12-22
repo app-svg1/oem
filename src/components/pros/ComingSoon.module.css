@@ -99,9 +99,14 @@
 .coming {
   margin: 0;
   flex-shrink: 0;
+  font: inherit;
+}
+/* The turn lives on this inner span, not the h1: PageTransition animates every page's h1 with a transform on arrival,
+   which would replace rotate(180deg) for the length of the slide and show the word upside down (owner, 2026-12-22). */
+.comingWord {
+  display: block;
   writing-mode: vertical-rl;
   transform: rotate(180deg);
-  font: inherit;
   letter-spacing: -0.03em;
   line-height: 0.84;
   color: rgb(255 255 255 / 0.96);

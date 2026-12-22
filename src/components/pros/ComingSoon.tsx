@@ -57,7 +57,9 @@ export function ComingSoon() {
         <div className={s.poster}>
           <h1 id="pros-coming-soon" className={s.coming}>
             <span className="sr-only">Find a pro: coming soon</span>
-            <span aria-hidden="true">Coming</span>
+            <span aria-hidden="true" className={s.comingWord}>
+              Coming
+            </span>
           </h1>
           <div aria-hidden="true" className={s.soon}>
             <span className={s.outline}>So</span>
