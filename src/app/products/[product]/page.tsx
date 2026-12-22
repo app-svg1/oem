@@ -7,12 +7,13 @@ import { AboutCompany } from "@/components/product/AboutCompany";
 import { brandFont } from "@/components/product/brand-fonts";
 import { PhoneScoreBar, type PhoneScoreBarLogo } from "@/components/product/PhoneScoreBar";
 import { ProsStrip } from "@/components/product/ProsStrip";
-import { ScoreAddsUp, type ScoreAddsUpRow } from "@/components/product/ScoreAddsUp";
+import { ScoreAddsUp } from "@/components/product/ScoreAddsUp";
 import { ScoreCard } from "@/components/product/ScoreCard";
 import { ProductAsk } from "@/components/product/ProductAsk";
 import { ProductStage } from "@/components/product/ProductStage";
 import { SpecRows } from "@/components/product/SpecRows";
-import { WhereItRanks, type RankNeighbour } from "@/components/product/WhereItRanks";
+import { pickKeySpecs, rankNeighbours, scoreRows } from "@/components/product/view";
+import { WhereItRanks } from "@/components/product/WhereItRanks";
 import { Arrow, Breadcrumbs, JsonLd, testedScore } from "@/components/ui";
 import { cx } from "@/components/ui/cx";
 import {
@@ -32,7 +33,7 @@ import { site } from "@/lib/site";
 import type { CSSProperties } from "react";
 import { logoRatio } from "@/lib/logo-ratio";
 import { accentNearOrange, brandThemeStyle, HOUSE_THEME, isLightBand, needsOrangeRing } from "@/lib/brand-theme";
-import type { Category, Product, ProductSource, Spec } from "@/lib/types";
+import type { ProductSource } from "@/lib/types";
 
 type Params = { product: string };
 type Props = { params: Promise<Params> };
@@ -347,58 +348,4 @@ export default async function ProductPage({ params }: Props) {
       )}
     </>
   );
-}
-
-/**
- * The breakdown as rows in the category's criterion order, with "best in category" marks: this product
- * has the highest points any ranked product in the category earned on that criterion.
- * Null unless the breakdown covers every criterion (otherwise the total could not match the score).
- */
-function scoreRows(product: Product, category: Category, ranked: Product[]): ScoreAddsUpRow[] | null {
-  const breakdown = product.scoreBreakdown;
-  if (!Array.isArray(breakdown) || breakdown.length === 0) return null;
-  const rows: ScoreAddsUpRow[] = [];
-  for (const k of category.criteria) {
-    const point = breakdown.find((b) => b.criterion === k.name);
-    if (!point || typeof point.points !== "number") return null;
-    const others = ranked
-      .filter((p) => p.slug !== product.slug)
-      .map((p) => p.scoreBreakdown?.find((b) => b.criterion === k.name)?.points)
-      .filter((n): n is number => typeof n === "number");
-    const top = Math.max(point.points, ...others);
-    const isBest = point.points === top;
-    rows.push({
-      criterion: k.name,
-      weight: k.weight,
-      points: point.points,
-      fact: point.fact,
-      source: point.source,
-      rule: k.rule,
-      best: isBest,
-      bestTiedWith: isBest ? others.filter((n) => n === top).length : 0,
-    });
-  }
-  return rows;
-}
-
-/** One above, this product, one below (three rows, clamped at the ends); the top three when unranked. */
-function rankNeighbours(ranked: Product[], ranks: number[], index: number): RankNeighbour[] {
-  const from = index >= 0 ? Math.max(0, Math.min(index - 1, ranked.length - 3)) : 0;
-  return ranked.slice(from, from + 3).map((p, i) => ({
-    slug: p.slug,
-    brand: p.brand,
-    name: p.name,
-    score: p.score as number,
-    rank: ranks[from + i],
-    tied: ranked.filter((q) => q.score === p.score).length > 1,
-    mine: from + i === index,
-  }));
-}
-
-/**
- * Up to four of the product's own specs for the photo callouts (and the first two for the score card), in the
- * maker's order, preferring values short enough for a chip (the full list is in Specs).
- */
-function pickKeySpecs(specs: Spec[]): Spec[] {
-  return specs.filter((s) => s.value.length <= 32 && s.label.length <= 32).slice(0, 4);
 }

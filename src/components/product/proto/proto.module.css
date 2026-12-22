@@ -1,0 +1,245 @@
+/*
+ * Product page prototypes (owner 2026-12-21/22). Both sit inside the product page's .bfb-brand-page.bfb-pp section,
+ * so the maker's --brand-* colours and the pp-* helpers in globals.css apply. No backdrop-filter on anything big
+ * (speed rules in CLAUDE.md): the sheet paints its frost; only the small floating bar blurs (14px).
+ */
+
+/* ---- A: one sheet ---- */
+
+/* The photo floats on the canvas: no frame around the stage. */
+.sheetPage :global(.pp-stage),
+.openStage :global(.pp-stage) {
+  background: none;
+  border: 0;
+  box-shadow: none;
+}
+
+.sheet {
+  border-radius: calc(var(--pp-radius) + 6px);
+  padding: 8px 20px;
+  background:
+    linear-gradient(165deg, rgb(255 255 255 / 0.1) 0%, rgb(255 255 255 / 0.03) 38%, rgb(255 255 255 / 0.05) 100%),
+    color-mix(in srgb, color-mix(in srgb, var(--brand-band) 76%, var(--brand-glow)) 55%, transparent);
+  border: 1px solid var(--pp-edge);
+  box-shadow:
+    inset 0 1px 0 rgb(255 255 255 / 0.3),
+    inset 0 -1px 0 rgb(255 255 255 / 0.06),
+    0 40px 80px -40px rgb(0 0 0 / 0.8);
+}
+:global(.bfb-pp[data-band="light"]) .sheet {
+  background: linear-gradient(165deg, rgb(255 255 255 / 0.82), rgb(255 255 255 / 0.58));
+  box-shadow:
+    inset 0 1px 0 #fff,
+    0 40px 70px -44px color-mix(in srgb, var(--brand-ink) 40%, transparent);
+}
+@media (min-width: 768px) {
+  .sheet {
+    padding: 12px 36px;
+  }
+}
+
+.part {
+  display: grid;
+  gap: 18px;
+  padding: 28px 0;
+  border-top: 1px solid var(--pp-hair);
+}
+.part:first-child {
+  border-top: 0;
+}
+@media (min-width: 1024px) {
+  .part {
+    grid-template-columns: 220px minmax(0, 1fr);
+    gap: 40px;
+    padding: 40px 0;
+  }
+}
+
+/* ---- B: open canvas ---- */
+
+/* At a glance: four facts on one line, divided by hairlines. */
+.glance {
+  display: none;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  border-top: 1px solid var(--pp-hair);
+  border-bottom: 1px solid var(--pp-hair);
+}
+.glance > div {
+  padding: 14px 16px 14px 0;
+  min-width: 0;
+}
+.glance > div:nth-child(even) {
+  padding-left: 16px;
+  border-left: 1px solid var(--pp-hair);
+}
+.glance > div:nth-child(n + 3) {
+  border-top: 1px solid var(--pp-hair);
+}
+.glance dt {
+  color: var(--pp-ink-soft);
+  font-family: var(--font-body);
+  font-size: 12px;
+}
+.glance dd {
+  margin-top: 4px;
+  font-family: var(--font-body);
+  font-weight: 600;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+
+/* The floating bar: a small glass pill that sticks under the nav and jumps between sections. */
+.jump {
+  position: sticky;
+  top: 80px;
+  z-index: 30;
+  display: none;
+  justify-content: center;
+  margin: 48px 0 8px;
+}
+.jumpGlass {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 5px;
+  border-radius: 9999px;
+  background: color-mix(in srgb, var(--brand-band) 62%, transparent);
+  -webkit-backdrop-filter: blur(14px) saturate(170%);
+  backdrop-filter: blur(14px) saturate(170%);
+  border: 1px solid var(--pp-edge);
+  box-shadow:
+    inset 0 1px 0 rgb(255 255 255 / 0.22),
+    0 16px 36px -16px rgb(0 0 0 / 0.7);
+}
+:global(.bfb-pp[data-band="light"]) .jumpGlass {
+  background: rgb(255 255 255 / 0.72);
+  box-shadow: 0 16px 36px -20px color-mix(in srgb, var(--brand-ink) 40%, transparent);
+}
+.jumpLink {
+  display: inline-flex;
+  align-items: center;
+  min-height: 36px;
+  padding: 0 16px;
+  border-radius: 9999px;
+  font-family: var(--font-body);
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--pp-ink-soft);
+  transition: background-color 0.32s cubic-bezier(0.32, 0.72, 0, 1), color 0.32s cubic-bezier(0.32, 0.72, 0, 1);
+}
+.jumpLink:hover {
+  color: var(--brand-ink);
+  background: color-mix(in srgb, var(--brand-ink) 9%, transparent);
+}
+.jumpScore {
+  margin-left: 6px;
+  padding: 0 16px 0 14px;
+  border-left: 1px solid var(--pp-hair);
+  font-family: var(--font-body);
+  font-size: 14px;
+  font-variant-numeric: tabular-nums;
+}
+
+.band {
+  display: grid;
+  gap: 18px;
+  padding: 36px 0;
+  border-top: 1px solid var(--pp-hair);
+  scroll-margin-top: 140px;
+}
+@media (min-width: 1024px) {
+  .band {
+    grid-template-columns: minmax(0, 4fr) minmax(0, 8fr);
+    gap: 48px;
+    padding: 64px 0;
+  }
+}
+
+/* B's Ask: just the pill, no box around it. */
+.openAsk :global(.pp-ask) {
+  background: none;
+  border: 0;
+  box-shadow: none;
+  border-radius: 0;
+  overflow: visible;
+}
+.openAsk :global(.pp-ask) > form {
+  border: 1px solid var(--pp-edge);
+  border-radius: 9999px;
+  padding: 6px 6px 6px 18px;
+  background: color-mix(in srgb, var(--brand-band) 55%, rgb(255 255 255 / 0.08));
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.18);
+}
+.openAsk :global(.pp-ask) > div {
+  padding-left: 18px;
+}
+
+/* ---- Switch ---- */
+
+.switchBar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 16px;
+  margin-bottom: 8px;
+}
+.seg {
+  display: inline-flex;
+  padding: 4px;
+  border-radius: 9999px;
+  background: color-mix(in srgb, var(--brand-ink) 8%, transparent);
+  border: 1px solid var(--pp-edge);
+}
+.segBtn {
+  min-height: 40px;
+  padding: 0 16px;
+  border-radius: 9999px;
+  font-family: var(--font-body);
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--pp-ink-soft);
+  transition: background-color 0.32s cubic-bezier(0.32, 0.72, 0, 1), color 0.32s cubic-bezier(0.32, 0.72, 0, 1);
+}
+.segBtn[aria-pressed="true"] {
+  background: var(--color-accent);
+  color: var(--color-on-accent);
+}
+.picker {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.pick {
+  display: inline-flex;
+  align-items: center;
+  min-height: 36px;
+  padding: 0 12px;
+  border-radius: 9999px;
+  font-family: var(--font-body);
+  font-size: 13px;
+  color: var(--pp-ink-soft);
+  border: 1px solid var(--pp-hair);
+}
+.pick[aria-current="page"] {
+  color: var(--brand-ink);
+  border-color: var(--pp-edge);
+  background: color-mix(in srgb, var(--brand-ink) 8%, transparent);
+}
+
+/* One heading mark per title (pp-mark); the page-wide h2 rule mark would add a second one. */
+.sheetPage.sheetPage :global(h2)::after,
+.openPage.openPage :global(h2)::after {
+  display: none;
+}
+
+/* Desktop only (Tailwind's max-lg:hidden loses to module rules, so the display is set here). */
+@media (min-width: 1024px) {
+  .glance {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .jump {
+    display: flex;
+  }
+}
