@@ -493,8 +493,8 @@ export function RankingBoard({
                 ))}
               </ul>
               <div className={s.more}>
-                <Link href={`/products/${p.slug}`}>
-                  See the facts behind each score
+                <Link href={`/products/${p.slug}#specs`}>
+                  See the full specs
                   <span aria-hidden="true">
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round">
                       <path d="M5 12h14M13 6l6 6-6 6" />
