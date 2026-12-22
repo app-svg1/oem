@@ -1,6 +1,7 @@
 import { Barlow_Condensed, Commissioner, Fragment_Mono } from "next/font/google";
 import Image from "next/image";
 import Link from "next/link";
+import { FlowButton } from "@/components/ui";
 import type { ReactNode } from "react";
 import s from "./SplitRankings.module.css";
 
@@ -71,18 +72,14 @@ export function SplitRankings({
           <ul className={s.grid}>
             {items.map((d, i) => (
               <li key={d.slug} id={`dept-${d.slug}`} className={s.cell}>
-                <Link href={d.href} className={s.card}>
+                <Link href={d.href} className={`${s.card} group/flow`}>
                   <div className={s.head}>
                     <span className={`${s.mono} ${s.index}`}>{pad(i + 1)}</span>
                     <h2 className={s.title}>{d.name}</h2>
                     <p className={s.desc}>{d.description}</p>
                   </div>
                   <div className={s.foot}>
-                    <span aria-hidden="true" className={s.go}>
-                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
-                        <path d="M5 12h14M13 6l6 6-6 6" />
-                      </svg>
-                    </span>
+                    <FlowButton as="span" tone="dark" text="See rankings" className={s.flow} />
                     {d.pick && (
                       <span aria-hidden="true" className={d.pick.cut ? s.cut : s.photo}>
                         <Image

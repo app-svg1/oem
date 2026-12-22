@@ -105,7 +105,7 @@ scripts/
 src/app/                 Routes (App Router); see the route table below
 src/components/
   ui/                      Shared components, import from "@/components/ui". Every one is shown at /components
-                           (flow-button.tsx: 21st.dev Flow Button in our orange, department pages only for now)
+                           (flow-button.tsx: 21st.dev Flow Button in our orange, department pages + Rankings hub only for now)
   site/                    Nav (+ Nav.module.css: liquid glass pill on desktop, bottom dock on phones; links only, no dropdowns), PageTransition (+ .module.css: page sinks back, navy curtain with the "b." mark wipes up, lifts off the new page), Footer (+ Footer.module.css: Swiss poster layout in liquid glass), FooterSignup, BootStripe, Wordmark/Logo (logo-paths.ts is generated, don't hand-edit)
   home/                    BoatDiagram, BoatSilhouette, HeroVideo, ZoneIcon
   rankings/                SplitRankings (the hub's dark split layout), FeaturedRail, RankingsSearch (+ RankingsAsk, the AI answer above ?q= results)
@@ -208,6 +208,7 @@ Newest first. One or two lines per piece of work: what changed, where, and what'
 
 | Date (UTC) | Session | Work |
 | --- | --- | --- |
+| 2026-12-22 | Add flow buttons to department pages | Owner: the flow buttons belong on the Rankings hub too (`/rankings`, the page they meant first). Each department cell's round arrow is now a dark-tone "See rankings" `FlowButton` (`SplitRankings.tsx`; old `.go` styles removed). Department pages keep theirs (owner: "looks good"). Deployed to production. |
 | 2026-12-22 | Add current-page contour to nav bar | Owner: the nav keeps its exact look, plus a "you are here" contour (after 21st.dev's Liquid Glass Contour Navigation, MIT): a thin orange line along the bottom of the glass that rises in a rounded dome around the current page, and glides to the new page on navigation. Desktop pill (replaces the old orange underline; hidden on home, where no link is current) and phone dock (dome hugs icon + label; on home it wraps the "b." badge). New `src/components/site/NavContour.tsx`. Deployed to production. |
 | 2026-12-22 | Add flow buttons to department pages | Owner's pick from 21st.dev: new `FlowButton` (`src/components/ui/flow-button.tsx`, uses `lucide-react`, new dependency) — outline pill, arrow slides in and an orange (`accent`) circle fills it, navy text on the orange. On department pages only (owner: nowhere else until asked): each chapter's "See the ranking / products / criteria" link and the "Find a pro" button. Fill runs on hover, press and keyboard focus (phones have no hover). Deployed to production. |
 | 2026-12-21 | Match all search bars to home hero | Owner: removed the clunky rectangle that showed inside search and email pills on focus (the site-wide focus box-shadow hit the bare input). New focus micro-interaction: the pill answers with a brighter rim, soft halo and lit glyph on one eased curve; standalone fields get a rim + halo. Covers home, Rankings and category bars, product Ask box, Find a pro Notify me, footer and page signups, ZIP and list-your-shop fields. Deployed to production. |
