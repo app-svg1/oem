@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { FlowButton } from "@/components/ui";
 import type { ReactNode } from "react";
+import { JumpMenu } from "./JumpMenu";
 import s from "./SplitRankings.module.css";
 
 // The owner's reference uses these three faces; loaded here only, so other pages don't fetch them.
@@ -50,18 +51,7 @@ export function SplitRankings({
             <p className={s.lede}>Every product that goes on a boat, ranked by the same rules.</p>
             <div className={s.search}>{search}</div>
           </div>
-          <nav aria-label="Jump to a department" className={s.jump}>
-            <ul>
-              {items.map((d, i) => (
-                <li key={d.slug}>
-                  <a href={`#dept-${d.slug}`} className={s.jumpLink}>
-                    <span className={s.mono}>{pad(i + 1)}</span>
-                    <span>{d.name}</span>
-                  </a>
-                </li>
-              ))}
-            </ul>
-          </nav>
+          <JumpMenu items={items.map((d) => ({ slug: d.slug, name: d.name }))} />
         </div>
       </aside>
 

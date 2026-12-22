@@ -145,11 +145,115 @@
   flex-direction: column;
   gap: 4px;
 }
+/* Desktop: the list is always open and the toggle is hidden. */
+.jumpToggle {
+  display: none;
+}
 @media (max-width: 1023px) {
-  .jump ul {
+  /* Phones and tablets: "Departments" row with a hamburger; the list folds under it (owner 2026-12-22). */
+  .jump {
+    padding-top: 8px;
+  }
+  .jumpToggle {
+    display: flex;
+    width: 100%;
+    min-height: 48px;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 0;
+    border: 0;
+    background: none;
+    color: var(--on-surface);
+    font-family: var(--split-sans), var(--font-body);
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 0.01em;
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .burger {
+    position: relative;
+    display: inline-block;
+    flex: none;
+    width: 40px;
+    height: 40px;
+    border-radius: 9999px;
+    background: rgb(248 253 255 / 0.06);
+    box-shadow: inset 0 0 0 1px rgb(248 253 255 / 0.16), inset 0 1px 0 rgb(255 255 255 / 0.12);
+    transition: background-color 300ms cubic-bezier(0.32, 0.72, 0, 1), box-shadow 300ms cubic-bezier(0.32, 0.72, 0, 1);
+  }
+  .burger i {
+    position: absolute;
+    left: 12px;
+    width: 16px;
+    height: 1.75px;
+    border-radius: 2px;
+    background: currentColor;
+    transition:
+      transform 420ms cubic-bezier(0.32, 0.72, 0, 1),
+      opacity 200ms ease;
+  }
+  .burger i:nth-child(1) {
+    top: 14px;
+  }
+  .burger i:nth-child(2) {
+    top: 19.1px;
+  }
+  .burger i:nth-child(3) {
+    top: 24.25px;
+  }
+  .jump[data-open] .burger {
+    background: rgb(255 122 69 / 0.16);
+    box-shadow: inset 0 0 0 1px rgb(255 122 69 / 0.45), inset 0 1px 0 rgb(255 255 255 / 0.12);
+  }
+  .jump[data-open] .burger i:nth-child(1) {
+    transform: translateY(5.1px) rotate(45deg);
+  }
+  .jump[data-open] .burger i:nth-child(2) {
+    opacity: 0;
+    transform: scaleX(0.4);
+  }
+  .jump[data-open] .burger i:nth-child(3) {
+    transform: translateY(-5.1px) rotate(-45deg);
+  }
+
+  /* The drawer: always in the page, eased open by its grid row (iPhone Safari animates this). */
+  .jumpDrawer {
     display: grid;
-    grid-template-columns: 1fr 1fr;
-    column-gap: 16px;
+    grid-template-rows: 0fr;
+    transition: grid-template-rows 520ms cubic-bezier(0.32, 0.72, 0, 1);
+  }
+  .jump[data-open] .jumpDrawer {
+    grid-template-rows: 1fr;
+  }
+  .jumpInner {
+    min-height: 0;
+    overflow: hidden;
+    /* Shut: out of the tab order and hidden from screen readers, after the close finishes. */
+    visibility: hidden;
+    transition: visibility 0s linear 520ms;
+  }
+  .jump[data-open] .jumpInner {
+    visibility: visible;
+    transition-delay: 0s;
+  }
+  .jump ul {
+    gap: 0;
+    padding: 4px 0 4px;
+  }
+  .jump li {
+    border-top: 1px solid rgb(248 253 255 / 0.07);
+    opacity: 0;
+    transform: translateY(-6px);
+    transition:
+      opacity 220ms ease,
+      transform 320ms cubic-bezier(0.32, 0.72, 0, 1);
+  }
+  .jump[data-open] li {
+    opacity: 1;
+    transform: none;
+    transition-delay: calc(60ms + var(--i, 0) * 28ms);
   }
 }
 .jumpLink {
@@ -164,9 +268,10 @@
 }
 @media (max-width: 1023px) {
   .jumpLink {
-    min-height: 44px;
+    min-height: 48px;
     align-items: center;
-    gap: 10px;
+    gap: 14px;
+    font-size: 15px;
     line-height: 1.25;
   }
 }
@@ -338,5 +443,13 @@
   .photo,
   .jumpLink {
     transition: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .burger,
+  .burger i,
+  .jumpDrawer,
+  .jump li {
+    transition: none !important;
   }
 }
